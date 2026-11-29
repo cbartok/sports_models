@@ -1,573 +1,411 @@
 {
-  "slate_date": "2026-11-28",
-  "updated_at": "2026-11-28 11:03 AM PST",
+  "slate_date": "2026-11-29",
+  "updated_at": "2026-11-29 10:56 AM PST",
   "games": [
     {
-      "date": "Nov 28",
-      "away_name": "Alcorn State",
-      "home_name": "Georgia Tech",
+      "date": "Nov 29",
+      "away_name": "Canisius",
+      "home_name": "UIC",
       "neutral": 0,
       "spread": null,
-      "prediction": 19.51,
+      "prediction": 18.41,
       "difference": null
     },
     {
-      "date": "Nov 28",
-      "away_name": "Austin Peay",
-      "home_name": "Furman",
-      "neutral": 0,
-      "spread": 7.5,
-      "prediction": 9.36,
-      "difference": 1.86
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Ball State",
-      "home_name": "Southern Indiana",
-      "neutral": 0,
-      "spread": null,
-      "prediction": -1.5,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Bethune-Cookman",
-      "home_name": "San Francisco",
-      "neutral": 0,
-      "spread": 9.5,
-      "prediction": 4.97,
-      "difference": -4.53
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Brown",
-      "home_name": "Air Force",
-      "neutral": 0,
-      "spread": 2.5,
-      "prediction": 1.87,
-      "difference": -0.63
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Bucknell",
-      "home_name": "Penn",
-      "neutral": 0,
-      "spread": 14.5,
-      "prediction": 13.08,
-      "difference": -1.42
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "California",
-      "home_name": "Minnesota",
-      "neutral": 1,
-      "spread": 6.5,
-      "prediction": 9.41,
-      "difference": 2.91
-    },
-    {
-      "date": "Nov 28",
+      "date": "Nov 29",
       "away_name": "Central Connecticut",
-      "home_name": "Navy",
-      "neutral": 1,
+      "home_name": "Fairfield",
+      "neutral": 0,
+      "spread": 8.5,
+      "prediction": 6.69,
+      "difference": -1.81
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Dartmouth",
+      "home_name": "Appalachian State",
+      "neutral": 0,
       "spread": null,
-      "prediction": -0.55,
+      "prediction": 12.03,
       "difference": null
     },
     {
-      "date": "Nov 28",
-      "away_name": "Chicago State",
-      "home_name": "Bradley",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 10.49,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Delaware",
-      "home_name": "Stony Brook",
-      "neutral": 0,
-      "spread": 6.5,
-      "prediction": 3.29,
-      "difference": -3.21
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Delaware State",
-      "home_name": "North Carolina A&T",
-      "neutral": 0,
-      "spread": 10.5,
-      "prediction": 8.99,
-      "difference": -1.51
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Denver",
-      "home_name": "New Mexico State",
-      "neutral": 0,
-      "spread": 3.5,
-      "prediction": 3.95,
-      "difference": 0.45
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Drake",
-      "home_name": "North Dakota State",
-      "neutral": 1,
-      "spread": -4.5,
-      "prediction": -2.87,
-      "difference": 1.63
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Drexel",
-      "home_name": "Mount St. Mary's",
-      "neutral": 0,
-      "spread": -5.5,
-      "prediction": -3.49,
-      "difference": 2.01
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Elon",
-      "home_name": "NC State",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 16.98,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Fordham",
-      "home_name": "Harvard",
+      "date": "Nov 29",
+      "away_name": "Davidson",
+      "home_name": "Florida Atlantic",
       "neutral": 0,
       "spread": -1.5,
-      "prediction": -2.92,
-      "difference": -1.42
+      "prediction": -2.79,
+      "difference": -1.29
     },
     {
-      "date": "Nov 28",
-      "away_name": "Georgia Southern",
-      "home_name": "UNC Asheville",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 0.25,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Hampton",
-      "home_name": "Radford",
+      "date": "Nov 29",
+      "away_name": "Drake",
+      "home_name": "North Texas",
       "neutral": 1,
-      "spread": null,
-      "prediction": 4.0,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Le Moyne",
-      "home_name": "Niagara",
-      "neutral": 1,
-      "spread": null,
-      "prediction": -2.35,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Lehigh",
-      "home_name": "Pepperdine",
-      "neutral": 1,
-      "spread": null,
-      "prediction": 7.61,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Liberty",
-      "home_name": "UNC Wilmington",
-      "neutral": 0,
-      "spread": 3.5,
-      "prediction": 4.15,
-      "difference": 0.65
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Louisville",
-      "home_name": "Creighton",
-      "neutral": 1,
-      "spread": -6.5,
-      "prediction": -1.89,
-      "difference": 4.61
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Loyola Marymount",
-      "home_name": "UC-San Diego",
-      "neutral": 0,
       "spread": 1.5,
-      "prediction": 1.44,
-      "difference": -0.06
+      "prediction": 2.19,
+      "difference": 0.69
     },
     {
-      "date": "Nov 28",
-      "away_name": "Maine",
+      "date": "Nov 29",
+      "away_name": "Eastern Washington",
+      "home_name": "Wyoming",
+      "neutral": 0,
+      "spread": 13.5,
+      "prediction": 9.97,
+      "difference": -3.53
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Florida Gulf Coast",
+      "home_name": "LSU New Orleans",
+      "neutral": 0,
+      "spread": -3.5,
+      "prediction": -1.79,
+      "difference": 1.71
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Grambling",
+      "home_name": "Southern Miss",
+      "neutral": 0,
+      "spread": 7.5,
+      "prediction": 6.98,
+      "difference": -0.52
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Hampton",
+      "home_name": "American",
+      "neutral": 0,
+      "spread": 7.5,
+      "prediction": 8.91,
+      "difference": 1.41
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Howard",
+      "home_name": "College of Charleston",
+      "neutral": 0,
+      "spread": 8.5,
+      "prediction": 6.08,
+      "difference": -2.42
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "IUPUI",
+      "home_name": "Tulsa",
+      "neutral": 0,
+      "spread": 14.5,
+      "prediction": 13.81,
+      "difference": -0.69
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Incarnate Word",
+      "home_name": "Grand Canyon",
+      "neutral": 0,
+      "spread": 30.5,
+      "prediction": 26.34,
+      "difference": -4.16
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Iona",
+      "home_name": "Bryant",
+      "neutral": 0,
+      "spread": -1.5,
+      "prediction": -0.07,
+      "difference": 1.43
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Le Moyne",
       "home_name": "Lafayette",
       "neutral": 0,
       "spread": 6.5,
-      "prediction": 6.31,
-      "difference": -0.19
+      "prediction": 4.97,
+      "difference": -1.53
     },
     {
-      "date": "Nov 28",
-      "away_name": "Manhattan",
-      "home_name": "Morgan State",
+      "date": "Nov 29",
+      "away_name": "Lipscomb",
+      "home_name": "Ohio State",
+      "neutral": 0,
+      "spread": 25.5,
+      "prediction": 20.78,
+      "difference": -4.72
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Louisiana-Monroe",
+      "home_name": "Tulane",
+      "neutral": 0,
+      "spread": 9.5,
+      "prediction": 10.35,
+      "difference": 0.85
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Loyola (IL)",
+      "home_name": "UMass",
       "neutral": 0,
       "spread": null,
-      "prediction": 0.84,
+      "prediction": 0.31,
       "difference": null
     },
     {
-      "date": "Nov 28",
-      "away_name": "Marist",
-      "home_name": "George Mason",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 14.97,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "McNeese State",
-      "home_name": "Louisiana",
-      "neutral": 0,
-      "spread": -7.5,
-      "prediction": -6.37,
-      "difference": 1.13
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Merrimack",
-      "home_name": "Hofstra",
-      "neutral": 0,
-      "spread": 1.5,
-      "prediction": 1.82,
-      "difference": 0.32
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Morehead State",
-      "home_name": "Charleston Southern",
-      "neutral": 1,
-      "spread": 2.5,
-      "prediction": 6.31,
-      "difference": 3.81
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "North Carolina Central",
-      "home_name": "Gardner-Webb",
-      "neutral": 0,
-      "spread": null,
-      "prediction": -0.2,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "North Florida",
-      "home_name": "Columbia",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 12.67,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "North Texas",
-      "home_name": "Boise State",
-      "neutral": 1,
-      "spread": 5.5,
-      "prediction": 7.08,
-      "difference": 1.58
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Northern Arizona",
-      "home_name": "Cal State Bakersfield",
-      "neutral": 0,
-      "spread": 6.5,
-      "prediction": 5.4,
-      "difference": -1.1
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Northern Colorado",
-      "home_name": "San Diego",
-      "neutral": 0,
-      "spread": 13.5,
-      "prediction": 13.6,
-      "difference": 0.1
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Northern Illinois",
-      "home_name": "Eastern Illinois",
-      "neutral": 0,
-      "spread": -10.5,
-      "prediction": -11.72,
-      "difference": -1.22
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Portland State",
-      "home_name": "Southern Illinois",
-      "neutral": 0,
-      "spread": 6.5,
-      "prediction": 3.85,
-      "difference": -2.65
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Prairie View",
-      "home_name": "Iowa",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 29.6,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Rider",
-      "home_name": "Army",
-      "neutral": 0,
-      "spread": 6.5,
-      "prediction": 9.3,
-      "difference": 2.8
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Robert Morris",
-      "home_name": "Northern Iowa",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 4.62,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Sacramento State",
-      "home_name": "Presbyterian",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 1.07,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "San Jose State",
-      "home_name": "Utah Valley",
-      "neutral": 0,
-      "spread": 5.5,
-      "prediction": 6.45,
-      "difference": 0.95
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Siena",
-      "home_name": "Seton Hall",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 16.76,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "South Alabama",
-      "home_name": "South Dakota State",
-      "neutral": 1,
-      "spread": 1.5,
-      "prediction": 0.76,
-      "difference": -0.74
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "South Carolina State",
-      "home_name": "Duquesne",
-      "neutral": 0,
-      "spread": 17.5,
-      "prediction": 14.74,
-      "difference": -2.76
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Southeast Missouri State",
-      "home_name": "Kansas City",
-      "neutral": 0,
-      "spread": 1.5,
-      "prediction": 4.33,
-      "difference": 2.83
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "St. Joseph's",
-      "home_name": "Monmouth",
-      "neutral": 0,
-      "spread": -4.5,
-      "prediction": -1.48,
-      "difference": 3.02
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "St. Thomas",
-      "home_name": "Princeton",
-      "neutral": 1,
-      "spread": null,
-      "prediction": -0.92,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Stonehill",
-      "home_name": "Notre Dame",
-      "neutral": 0,
-      "spread": 29.5,
-      "prediction": 29.41,
-      "difference": -0.09
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Tennessee Tech",
-      "home_name": "Eastern Kentucky",
-      "neutral": 0,
-      "spread": -5.5,
-      "prediction": -3.94,
-      "difference": 1.56
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Texas A&M-Commerce",
-      "home_name": "Marshall",
-      "neutral": 0,
-      "spread": 7.5,
-      "prediction": 9.94,
-      "difference": 2.44
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Texas-Rio Grande Valley",
-      "home_name": "UNLV",
-      "neutral": 0,
-      "spread": 10.5,
-      "prediction": 11.86,
-      "difference": 1.36
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "The Citadel",
-      "home_name": "High Point",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 22.88,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Toledo",
-      "home_name": "Valparaiso",
-      "neutral": 0,
-      "spread": 4.5,
-      "prediction": 3.65,
-      "difference": -0.85
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Towson",
-      "home_name": "Buffalo",
-      "neutral": 1,
-      "spread": -4.5,
-      "prediction": -3.19,
-      "difference": 1.31
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Troy",
-      "home_name": "Chattanooga",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 1.4,
-      "difference": null
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "UC-Irvine",
-      "home_name": "Seattle",
-      "neutral": 0,
-      "spread": 5.5,
-      "prediction": 4.54,
-      "difference": -0.96
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "UMass-Lowell",
-      "home_name": "American",
-      "neutral": 0,
-      "spread": 3.5,
-      "prediction": 3.67,
-      "difference": 0.17
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "Utah Tech",
-      "home_name": "Santa Clara",
-      "neutral": 0,
-      "spread": 16.5,
-      "prediction": 15.14,
-      "difference": -1.36
-    },
-    {
-      "date": "Nov 28",
-      "away_name": "VMI",
-      "home_name": "Richmond",
+      "date": "Nov 29",
+      "away_name": "Maryland-Eastern Shore",
+      "home_name": "Longwood",
       "neutral": 0,
       "spread": 14.5,
-      "prediction": 15.57,
-      "difference": 1.07
+      "prediction": 13.26,
+      "difference": -1.24
     },
     {
-      "date": "Nov 28",
-      "away_name": "Vermont",
+      "date": "Nov 29",
+      "away_name": "Memphis",
+      "home_name": "Dayton",
+      "neutral": 1,
+      "spread": null,
+      "prediction": -6.85,
+      "difference": null
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Merrimack",
       "home_name": "Colgate",
       "neutral": 1,
       "spread": null,
-      "prediction": 2.52,
+      "prediction": 0.65,
       "difference": null
     },
     {
-      "date": "Nov 28",
-      "away_name": "Weber State",
-      "home_name": "Cal State Fullerton",
+      "date": "Nov 29",
+      "away_name": "Milwaukee",
+      "home_name": "Oregon State",
+      "neutral": 0,
+      "spread": 17.5,
+      "prediction": 14.95,
+      "difference": -2.55
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Morehead State",
+      "home_name": "ETSU",
+      "neutral": 0,
+      "spread": 13.5,
+      "prediction": 12.98,
+      "difference": -0.52
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "NJIT",
+      "home_name": "Sacred Heart",
+      "neutral": 0,
+      "spread": 6.5,
+      "prediction": 7.25,
+      "difference": 0.75
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "New Hampshire",
+      "home_name": "Holy Cross",
+      "neutral": 0,
+      "spread": -3.5,
+      "prediction": -2.01,
+      "difference": 1.49
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Niagara",
+      "home_name": "Maine",
+      "neutral": 1,
+      "spread": null,
+      "prediction": 5.87,
+      "difference": null
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Nicholls State",
+      "home_name": "Texas State",
+      "neutral": 0,
+      "spread": 19.5,
+      "prediction": 16.41,
+      "difference": -3.09
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Norfolk State",
+      "home_name": "Washington",
+      "neutral": 0,
+      "spread": 22.5,
+      "prediction": 22.41,
+      "difference": -0.09
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "North Dakota",
+      "home_name": "Green Bay",
       "neutral": 0,
       "spread": 10.5,
-      "prediction": 13.79,
-      "difference": 3.29
+      "prediction": 7.9,
+      "difference": -2.6
     },
     {
-      "date": "Nov 28",
-      "away_name": "Western Illinois",
-      "home_name": "Coastal Carolina",
-      "neutral": 0,
+      "date": "Nov 29",
+      "away_name": "North Dakota State",
+      "home_name": "Boise State",
+      "neutral": 1,
       "spread": 11.5,
-      "prediction": 8.81,
-      "difference": -2.69
+      "prediction": 13.39,
+      "difference": 1.89
     },
     {
-      "date": "Nov 28",
-      "away_name": "Wofford",
-      "home_name": "Purdue-Fort Wayne",
+      "date": "Nov 29",
+      "away_name": "Portland",
+      "home_name": "Stanford",
       "neutral": 0,
+      "spread": 16.5,
+      "prediction": 12.64,
+      "difference": -3.86
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Queens (NC)",
+      "home_name": "Houston",
+      "neutral": 0,
+      "spread": 36.5,
+      "prediction": 31.15,
+      "difference": -5.35
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Quinnipiac",
+      "home_name": "Yale",
+      "neutral": 0,
+      "spread": 9.5,
+      "prediction": 8.78,
+      "difference": -0.72
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Radford",
+      "home_name": "UMass-Lowell",
+      "neutral": 1,
       "spread": null,
-      "prediction": 4.29,
+      "prediction": 0.96,
       "difference": null
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Rice",
+      "home_name": "Arkansas State",
+      "neutral": 0,
+      "spread": 5.5,
+      "prediction": 4.01,
+      "difference": -1.49
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "South Dakota State",
+      "home_name": "Fresno State",
+      "neutral": 1,
+      "spread": 1.5,
+      "prediction": 2.82,
+      "difference": 1.32
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "South Florida",
+      "home_name": "Saint Louis",
+      "neutral": 1,
+      "spread": 5.5,
+      "prediction": 5.16,
+      "difference": -0.34
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Tarleton State",
+      "home_name": "Texas Southern",
+      "neutral": 0,
+      "spread": -4.5,
+      "prediction": -3.33,
+      "difference": 1.17
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Tennessee State",
+      "home_name": "Oklahoma State",
+      "neutral": 0,
+      "spread": 23.5,
+      "prediction": 20.35,
+      "difference": -3.15
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "UTSA",
+      "home_name": "SIU-Edwardsville",
+      "neutral": 0,
+      "spread": -1.5,
+      "prediction": -0.99,
+      "difference": 0.51
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Utah State",
+      "home_name": "New Mexico",
+      "neutral": 0,
+      "spread": 2.5,
+      "prediction": -4.86,
+      "difference": -7.36
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Vermont",
+      "home_name": "Hofstra",
+      "neutral": 0,
+      "spread": 1.5,
+      "prediction": 1.38,
+      "difference": -0.12
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "West Florida",
+      "home_name": "Florida State",
+      "neutral": 1,
+      "spread": 24.5,
+      "prediction": 21.34,
+      "difference": -3.16
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "West Georgia",
+      "home_name": "USC Upstate",
+      "neutral": 0,
+      "spread": -1.5,
+      "prediction": 0.53,
+      "difference": 2.03
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "Western Carolina",
+      "home_name": "Charlotte",
+      "neutral": 0,
+      "spread": 10.5,
+      "prediction": 10.52,
+      "difference": 0.02
+    },
+    {
+      "date": "Nov 29",
+      "away_name": "William & Mary",
+      "home_name": "James Madison",
+      "neutral": 0,
+      "spread": 5.5,
+      "prediction": 9.43,
+      "difference": 3.93
     }
   ]
 }
