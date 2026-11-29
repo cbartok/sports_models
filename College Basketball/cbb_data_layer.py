@@ -1166,6 +1166,12 @@ class CbbDataLayer:
         data.dropna(inplace=True)
 
         data = self.create_opponent_adjusted_stats(data, 10)
+        hca_map = self.load_team_hca_map()
+        data["team_hca"] = np.where(
+            data["neutral"] == 1,
+            0.0,
+            data["home_name"].map(hca_map).fillna(3.10),
+        )
 
         odds = self.pull_current_odds(start_date, end_date)
         if not odds.empty:
@@ -1185,6 +1191,67 @@ class CbbDataLayer:
 
         data.drop(columns=["away_abbr", "home_abbr"], inplace=True)
         return data
+
+
+    @staticmethod
+    def load_team_hca_map(json_path="team_hca.json"):
+        import json as _json
+        if os.path.exists(json_path):
+            with open(json_path, encoding="utf-8") as f:
+                return _json.load(f)
+        return {}
+
+    @staticmethod
+    def add_historical_team_hca(full_df, window=3, prior=80.0, league_hca=3.10, save_json_path="team_hca.json"):
+        import json as _json
+        from sklearn.linear_model import Ridge
+
+        df = full_df.copy()
+        years = sorted(df["year"].unique())
+        strength_cols = ["team_rankings_rating", "home_ken_pom", "away_ken_pom"]
+
+        yr_resid = {}
+        for yr in years:
+            sub = df[df["year"] == yr]
+            X_yr = np.column_stack([sub[strength_cols].to_numpy(), sub["neutral"].to_numpy()])
+            y_yr = sub["result"].to_numpy()
+            lr = Ridge(alpha=10.0).fit(X_yr, y_yr)
+            X_n = X_yr.copy()
+            X_n[:, -1] = 1.0
+            resid = y_yr - lr.predict(X_n)
+            d = {}
+            for n, h, r in zip(sub["neutral"].to_numpy(), sub["home_name"].to_numpy(), resid):
+                if n == 0:
+                    s0, c0 = d.get(h, (0.0, 0.0))
+                    d[h] = (s0 + float(r), c0 + 1.0)
+            yr_resid[yr] = d
+
+        hca_col = np.zeros(len(df))
+        for yr in years:
+            mask = (df["year"] == yr).to_numpy()
+            prev_yrs = [y for y in years if yr - window <= y < yr]
+            agg = {}
+            for py in prev_yrs:
+                for h, (s0, c0) in yr_resid[py].items():
+                    ps, pc = agg.get(h, (0.0, 0.0))
+                    agg[h] = (ps + s0, pc + c0)
+            sub_y = df.loc[mask]
+            hca_col[mask] = [
+                0.0 if n == 1 else (agg.get(h, (0.0, 0.0))[0] + prior * league_hca) / (agg.get(h, (0.0, 0.0))[1] + prior)
+                for n, h in zip(sub_y["neutral"].to_numpy(), sub_y["home_name"].to_numpy())
+            ]
+        df["team_hca"] = np.round(hca_col, 4)
+
+        agg_latest = {}
+        for py in years[-window:]:
+            for h, (s0, c0) in yr_resid[py].items():
+                ps, pc = agg_latest.get(h, (0.0, 0.0))
+                agg_latest[h] = (ps + s0, pc + c0)
+        hca_map = {h: round((s0 + prior * league_hca) / (c0 + prior), 4) for h, (s0, c0) in sorted(agg_latest.items())}
+        if save_json_path:
+            with open(save_json_path, "w", encoding="utf-8") as f:
+                _json.dump(hca_map, f, indent=2)
+        return df, hca_map
 
     def create_historical_data(self, year):
         historical_data = self.pull_historical_schedule(year)

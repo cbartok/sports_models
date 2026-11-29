@@ -21,6 +21,7 @@ EnsembleModel = namedtuple("EnsembleModel", ["weights", "model_list", "cal_slope
 
 EARLY_FEATURE_COLUMNS = [
     "neutral",
+    "team_hca",
     "away_short_rest",
     "away_long_rest",
     "home_short_rest",
@@ -33,6 +34,7 @@ EARLY_FEATURE_COLUMNS = [
 
 FEATURE_COLUMNS = [
     "neutral",
+    "team_hca",
     "away_short_rest",
     "away_long_rest",
     "home_short_rest",
