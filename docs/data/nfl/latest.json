@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-11-29",
-  "updated_at": "2026-11-29 11:16 AM PST",
+  "updated_at": "2026-11-29 12:46 PM PST",
   "games": [
     {
       "date": "Dec 3",
@@ -8,8 +8,10 @@
       "home_name": "LA Rams",
       "neutral": 0,
       "spread": -1.5,
-      "prediction": 1.17,
-      "difference": 2.67
+      "away_qb": "Patrick Mahomes",
+      "home_qb": "Matthew Stafford",
+      "prediction": 0.57,
+      "difference": 2.07
     },
     {
       "date": "Nov 29",
@@ -17,8 +19,10 @@
       "home_name": "Minnesota",
       "neutral": 0,
       "spread": 6.5,
-      "prediction": 11.16,
-      "difference": 4.66
+      "away_qb": "Michael Penix Jr.",
+      "home_qb": "Kirk Cousins",
+      "prediction": 5.13,
+      "difference": -1.37
     },
     {
       "date": "Nov 29",
@@ -26,8 +30,10 @@
       "home_name": "Houston",
       "neutral": 0,
       "spread": 6.5,
-      "prediction": 8.47,
-      "difference": 1.97
+      "away_qb": "Jacoby Brissett",
+      "home_qb": "C.J. Stroud",
+      "prediction": 5.91,
+      "difference": -0.59
     },
     {
       "date": "Nov 29",
@@ -35,8 +41,10 @@
       "home_name": "Cleveland",
       "neutral": 0,
       "spread": 6.0,
-      "prediction": 1.2,
-      "difference": -4.8
+      "away_qb": "Fernando Mendoza",
+      "home_qb": "Deshaun Watson",
+      "prediction": 4.49,
+      "difference": -1.51
     },
     {
       "date": "Nov 29",
@@ -44,8 +52,10 @@
       "home_name": "Indianapolis",
       "neutral": 0,
       "spread": -4.5,
-      "prediction": -1.2,
-      "difference": 3.3
+      "away_qb": "J.J. McCarthy",
+      "home_qb": "Anthony Richardson",
+      "prediction": -0.95,
+      "difference": 3.55
     },
     {
       "date": "Nov 29",
@@ -53,8 +63,10 @@
       "home_name": "Miami",
       "neutral": 0,
       "spread": -6.5,
-      "prediction": -0.84,
-      "difference": 5.66
+      "away_qb": "Geno Smith",
+      "home_qb": "Kyle McCord",
+      "prediction": -1.23,
+      "difference": 5.27
     },
     {
       "date": "Nov 29",
@@ -62,8 +74,10 @@
       "home_name": "LA Chargers",
       "neutral": 0,
       "spread": -3.0,
-      "prediction": -4.8,
-      "difference": -1.8
+      "away_qb": "Drake Maye",
+      "home_qb": "DJ Uiagalelei",
+      "prediction": -4.84,
+      "difference": -1.84
     },
     {
       "date": "Nov 29",
@@ -71,8 +85,10 @@
       "home_name": "Cincinnati",
       "neutral": 0,
       "spread": 9.5,
-      "prediction": 14.04,
-      "difference": 4.54
+      "away_qb": "Tyler Shough",
+      "home_qb": "Joe Burrow",
+      "prediction": 7.67,
+      "difference": -1.83
     },
     {
       "date": "Nov 29",
@@ -80,8 +96,10 @@
       "home_name": "San Francisco",
       "neutral": 0,
       "spread": -1.5,
-      "prediction": 7.63,
-      "difference": 9.13
+      "away_qb": "Sam Darnold",
+      "home_qb": "Mac Jones",
+      "prediction": 2.78,
+      "difference": 4.28
     },
     {
       "date": "Nov 29",
@@ -89,17 +107,21 @@
       "home_name": "Jacksonville",
       "neutral": 0,
       "spread": 13.5,
-      "prediction": 25.73,
-      "difference": 12.23
+      "away_qb": "Cam Ward",
+      "home_qb": "Trevor Lawrence",
+      "prediction": 14.13,
+      "difference": 0.63
     },
     {
       "date": "Nov 29",
       "away_name": "Washington",
       "home_name": "Arizona",
       "neutral": 0,
-      "spread": -6.5,
-      "prediction": -5.12,
-      "difference": 1.38
+      "spread": -6.0,
+      "away_qb": "Jayden Daniels",
+      "home_qb": "Josh Johnson",
+      "prediction": -3.49,
+      "difference": 2.51
     },
     {
       "date": "Nov 30",
@@ -107,8 +129,10 @@
       "home_name": "Tampa Bay",
       "neutral": 0,
       "spread": 3.0,
-      "prediction": 6.27,
-      "difference": 3.27
+      "away_qb": "Bryce Young",
+      "home_qb": "Baker Mayfield",
+      "prediction": 4.54,
+      "difference": 1.54
     }
   ]
 }

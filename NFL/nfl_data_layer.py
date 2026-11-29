@@ -1,10 +1,21 @@
-import os
+"""
+NFL V2 Data Layer — 100% Point-in-Time (Zero End-of-Season Leakage) + Starting-QB EPA.
+
+Data sources (all free, zero API keys):
+  - nflverse games.csv (2009-present): schedules, scores, neutral flags, exact rest days,
+    Vegas closing spreads, and real-time / historical starting QBs (home_qb_id, away_qb_id).
+  - nflverse stats_team_week_{year}.csv: weekly team Off/Def Pass & Rush EPA/play,
+    aggregated strictly BEFORE Week k and blended with a decaying prior-season prior.
+  - nflverse stats_player_week_{year}.csv: weekly QB passing+rushing EPA/play,
+    decayed across seasons (0.70/yr) and regressed toward backup/rookie prior (-0.04 EPA/play).
+  - ESPN NFL Public JSON API: live DraftKings spreads for upcoming 7-day slate.
+"""
+
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import numpy as np
 import pandas as pd
 import requests
-from bs4 import BeautifulSoup
 
 DEFAULT_HEADERS = {
     "User-Agent": (
@@ -15,26 +26,25 @@ DEFAULT_HEADERS = {
 }
 
 ESPN_NFL_BASE_URL = "https://site.api.espn.com/apis/site/v2/sports/football/nfl"
-NFLVERSE_GAMES_URL = (
-    "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-)
+NFLVERSE_GAMES_URL = "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
 NFLVERSE_TEAM_WEEK_URL = (
     "https://github.com/nflverse/nflverse-data/releases/download/stats_team/"
     "stats_team_week_{year}.csv"
 )
+NFLVERSE_PLAYER_WEEK_URL = (
+    "https://github.com/nflverse/nflverse-data/releases/download/stats_player/"
+    "stats_player_week_{year}.csv"
+)
 
+RELOC_ABBR = {
+    "STL": "LA",
+    "LAR": "LA",
+    "SD": "LAC",
+    "OAK": "LV",
+    "WSH": "WAS",
+    "JAC": "JAX",
+}
 
-def _nfl_season_for_date(dt):
-    dt = pd.to_datetime(dt)
-    return dt.year - 1 if dt.month <= 2 else dt.year
-
-
-def _format_short_date(dt):
-    dt = pd.to_datetime(dt)
-    return f"{dt.strftime('%b')} {dt.day}"
-
-
-# Canonical NFL team names (matching TeamRankings / historical conventions)
 ABBR_TO_CANONICAL = {
     "ARI": "Arizona",
     "ATL": "Atlanta",
@@ -51,15 +61,10 @@ ABBR_TO_CANONICAL = {
     "HOU": "Houston",
     "IND": "Indianapolis",
     "JAX": "Jacksonville",
-    "JAC": "Jacksonville",
     "KC": "Kansas City",
     "LA": "LA Rams",
-    "LAR": "LA Rams",
-    "STL": "LA Rams",
     "LAC": "LA Chargers",
-    "SD": "LA Chargers",
     "LV": "Las Vegas",
-    "OAK": "Las Vegas",
     "MIA": "Miami",
     "MIN": "Minnesota",
     "NE": "New England",
@@ -73,59 +78,164 @@ ABBR_TO_CANONICAL = {
     "TB": "Tampa Bay",
     "TEN": "Tennessee",
     "WAS": "Washington",
-    "WSH": "Washington",
 }
 
 
+def _nfl_season_for_date(dt):
+    dt = pd.to_datetime(dt)
+    return dt.year - 1 if dt.month <= 2 else dt.year
+
+
+def _format_short_date(dt):
+    dt = pd.to_datetime(dt)
+    return f"{dt.strftime('%b')} {dt.day}"
+
+
 class NflDataLayer:
-    """
-    Data layer for NFL modeling.
-
-    Replaces sportsipy, defunct Football Outsiders DVOA, and Sportsbook Review with:
-      - Schedules, neutral/international flags, exact rest days (<6 short, >10 bye),
-        and historical closing spreads: nflverse games.csv (1999-present, zero API key)
-      - Opponent-adjusted efficiency (Net EPA/play, Off/Def Pass & Rush EPA/play):
-          nflverse stats_team_week_{year}.csv (replaces paywalled DVOA, zero API key)
-      - Live upcoming games & DraftKings spreads: ESPN NFL Public JSON API (zero API key)
-      - TeamRankings NFL (2 /ranking/ pages): concurrent ThreadPoolExecutor fetching
-    """
-
     def __init__(self, max_workers=10):
         self.max_workers = max_workers
         self.session = requests.Session()
         self.session.headers.update(DEFAULT_HEADERS)
         self._games_cache = None
 
-        self.team_replace = {
-            "Los Angeles Rams": "LA Rams",
-            "Los Angeles Chargers": "LA Chargers",
-            "L.A. Rams": "LA Rams",
-            "L.A. Chargers": "LA Chargers",
-            "St. Louis": "LA Rams",
-            "San Diego": "LA Chargers",
-            "Oakland": "Las Vegas",
-            "New York Giants": "NY Giants",
-            "New York Jets": "NY Jets",
-            "N.Y. Giants": "NY Giants",
-            "N.Y. Jets": "NY Jets",
-            "LA Rams": "LA Rams",
-            "LA Chargers": "LA Chargers",
-            "NY Giants": "NY Giants",
-            "NY Jets": "NY Jets",
-            "Washington Football Team": "Washington",
-            "Washington Commanders": "Washington",
-            "Washington Redskins": "Washington",
-        }
+    def normalize_abbr(self, series):
+        return series.astype(str).str.strip().str.upper().replace(RELOC_ABBR)
 
     def normalize_team_name(self, series):
-        s = series.astype(str).str.strip()
-        s = s.replace(ABBR_TO_CANONICAL)
-        return s.replace(self.team_replace)
+        return self.normalize_abbr(series).replace(ABBR_TO_CANONICAL)
 
     def _load_nflverse_games(self):
         if self._games_cache is None:
-            self._games_cache = pd.read_csv(NFLVERSE_GAMES_URL)
+            df = pd.read_csv(NFLVERSE_GAMES_URL)
+            df["home_abbr"] = self.normalize_abbr(df["home_team"])
+            df["away_abbr"] = self.normalize_abbr(df["away_team"])
+            self._games_cache = df
         return self._games_cache.copy()
+
+    def _fetch_team_week(self, year):
+        url = NFLVERSE_TEAM_WEEK_URL.format(year=year)
+        cols = [
+            "season", "week", "team", "opponent_team",
+            "passing_epa", "rushing_epa", "attempts", "sacks_suffered", "carries",
+        ]
+        try:
+            df = pd.read_csv(url, usecols=cols)
+        except Exception:
+            return pd.DataFrame(columns=cols)
+        df["team"] = self.normalize_abbr(df["team"])
+        df["opponent_team"] = self.normalize_abbr(df["opponent_team"])
+        return df
+
+    def _fetch_qb_week(self, year):
+        url = NFLVERSE_PLAYER_WEEK_URL.format(year=year)
+        cols = [
+            "season", "week", "player_id", "position",
+            "passing_epa", "rushing_epa", "attempts", "sacks_suffered", "carries",
+        ]
+        try:
+            df = pd.read_csv(url, usecols=cols)
+        except Exception:
+            return pd.DataFrame(columns=cols)
+        return df[df["position"] == "QB"].copy()
+
+    def _build_point_in_time_tables(self, years):
+        with ThreadPoolExecutor(max_workers=self.max_workers) as pool:
+            team_wks = pd.concat(list(pool.map(self._fetch_team_week, years)), ignore_index=True)
+            qb_wks = pd.concat(list(pool.map(self._fetch_qb_week, years)), ignore_index=True)
+
+        team_wks["pass_plays"] = team_wks["attempts"].fillna(0) + team_wks["sacks_suffered"].fillna(0)
+        team_wks["rush_plays"] = team_wks["carries"].fillna(0)
+        team_wks["tot_plays"] = team_wks["pass_plays"] + team_wks["rush_plays"]
+        team_wks["pass_epa"] = team_wks["passing_epa"].fillna(0)
+        team_wks["rush_epa"] = team_wks["rushing_epa"].fillna(0)
+        team_wks["tot_epa"] = team_wks["pass_epa"] + team_wks["rush_epa"]
+
+        agg_cols = ["tot_epa", "pass_epa", "rush_epa", "tot_plays", "pass_plays", "rush_plays"]
+        off_yr = team_wks.groupby(["season", "team"], as_index=False)[agg_cols].sum()
+        def_yr = (
+            team_wks.groupby(["season", "opponent_team"], as_index=False)[agg_cols]
+            .sum()
+            .rename(columns={"opponent_team": "team"})
+        )
+
+        prev_off, prev_def = {}, {}
+        for _, r in off_yr.iterrows():
+            prev_off[(int(r["season"]) + 1, r["team"])] = (
+                r["tot_epa"] / max(1, r["tot_plays"]),
+                r["pass_epa"] / max(1, r["pass_plays"]),
+                r["rush_epa"] / max(1, r["rush_plays"]),
+            )
+        for _, r in def_yr.iterrows():
+            prev_def[(int(r["season"]) + 1, r["team"])] = (
+                r["tot_epa"] / max(1, r["tot_plays"]),
+                r["pass_epa"] / max(1, r["pass_plays"]),
+                r["rush_epa"] / max(1, r["rush_plays"]),
+            )
+
+        team_wks = team_wks.sort_values(["season", "team", "week"])
+        off_cum, def_cum = {}, {}
+
+        all_teams = sorted(ABBR_TO_CANONICAL.keys())
+        for yr in years:
+            for tm in all_teams:
+                p_tot, p_pass, p_rush = prev_off.get((yr, tm), (0.0, 0.0, 0.0))
+                grp = team_wks[(team_wks["season"] == yr) & (team_wks["team"] == tm)]
+                c_te = c_pe = c_re = c_tp = c_pp = c_rp = 0.0
+                for wk in range(1, 24):
+                    off_cum[(yr, wk, tm)] = (
+                        (c_te + 350.0 * 0.6 * p_tot) / (c_tp + 350.0),
+                        (c_pe + 220.0 * 0.6 * p_pass) / (c_pp + 220.0),
+                        (c_re + 150.0 * 0.6 * p_rush) / (c_rp + 150.0),
+                    )
+                    wrow = grp[grp["week"] == wk]
+                    if not wrow.empty:
+                        c_te += float(wrow["tot_epa"].sum())
+                        c_pe += float(wrow["pass_epa"].sum())
+                        c_re += float(wrow["rush_epa"].sum())
+                        c_tp += float(wrow["tot_plays"].sum())
+                        c_pp += float(wrow["pass_plays"].sum())
+                        c_rp += float(wrow["rush_plays"].sum())
+
+                p_tot, p_pass, p_rush = prev_def.get((yr, tm), (0.0, 0.0, 0.0))
+                grp_d = team_wks[(team_wks["season"] == yr) & (team_wks["opponent_team"] == tm)]
+                c_te = c_pe = c_re = c_tp = c_pp = c_rp = 0.0
+                for wk in range(1, 24):
+                    def_cum[(yr, wk, tm)] = (
+                        (c_te + 350.0 * 0.6 * p_tot) / (c_tp + 350.0),
+                        (c_pe + 220.0 * 0.6 * p_pass) / (c_pp + 220.0),
+                        (c_re + 150.0 * 0.6 * p_rush) / (c_rp + 150.0),
+                    )
+                    wrow = grp_d[grp_d["week"] == wk]
+                    if not wrow.empty:
+                        c_te += float(wrow["tot_epa"].sum())
+                        c_pe += float(wrow["pass_epa"].sum())
+                        c_re += float(wrow["rush_epa"].sum())
+                        c_tp += float(wrow["tot_plays"].sum())
+                        c_pp += float(wrow["pass_plays"].sum())
+                        c_rp += float(wrow["rush_plays"].sum())
+
+        qb_wks["qb_plays"] = (
+            qb_wks["attempts"].fillna(0) + qb_wks["sacks_suffered"].fillna(0) + qb_wks["carries"].fillna(0)
+        )
+        qb_wks["qb_epa"] = qb_wks["passing_epa"].fillna(0) + qb_wks["rushing_epa"].fillna(0)
+        qb_wks = qb_wks.sort_values(["player_id", "season", "week"])
+
+        qb_lookup, qb_latest = {}, {}
+        for pid, grp in qb_wks.groupby("player_id"):
+            dec_epa, dec_plays, last_yr = 0.0, 0.0, None
+            for _, r in grp.iterrows():
+                yr, wk = int(r["season"]), int(r["week"])
+                if last_yr is not None and yr > last_yr:
+                    decay = 0.70 ** (yr - last_yr)
+                    dec_epa *= decay
+                    dec_plays *= decay
+                qb_lookup[(pid, yr, wk)] = (dec_epa + 200.0 * (-0.04)) / (dec_plays + 200.0)
+                dec_epa += float(r["qb_epa"])
+                dec_plays += float(r["qb_plays"])
+                last_yr = yr
+            qb_latest[pid] = (dec_epa + 200.0 * (-0.04)) / (dec_plays + 200.0)
+
+        return off_cum, def_cum, qb_lookup, qb_latest
 
     def _fetch_espn_scoreboard_day(self, day_dt):
         date_str = pd.to_datetime(day_dt).strftime("%Y%m%d")
@@ -141,7 +251,6 @@ class NflDataLayer:
             competitors = {c["homeAway"]: c for c in comp.get("competitors", [])}
             if "home" not in competitors or "away" not in competitors:
                 continue
-
             home, away = competitors["home"], competitors["away"]
             game_dt = pd.to_datetime(ev["date"], utc=True).tz_convert("US/Eastern")
             completed = comp.get("status", {}).get("type", {}).get("completed", False)
@@ -150,7 +259,6 @@ class NflDataLayer:
             odds_list = comp.get("odds") or []
             if odds_list and odds_list[0].get("spread") is not None:
                 try:
-                    # ESPN spread is negative when home is favored; negate so + = home favored
                     spread = -float(odds_list[0]["spread"])
                 except (TypeError, ValueError):
                     spread = np.nan
@@ -158,21 +266,17 @@ class NflDataLayer:
             games.append(
                 {
                     "game_id": str(ev["id"]),
-                    "datetime": game_dt.tz_localize(None),
                     "date": _format_short_date(game_dt),
                     "completed": completed,
                     "neutral": int(bool(comp.get("neutralSite", False))),
                     "away_abbr": away["team"].get("abbreviation", "").upper(),
-                    "away_name": away["team"].get("abbreviation", "").upper(),
                     "home_abbr": home["team"].get("abbreviation", "").upper(),
-                    "home_name": home["team"].get("abbreviation", "").upper(),
                     "espn_spread": spread,
                 }
             )
         return games
 
-    def pull_schedule(self, start_day, end_day, include_completed=False):
-        """Pull upcoming NFL games for [start_day, end_day] with rest days & live spreads."""
+    def create_dataframe(self, start_day, end_day, include_completed=False):
         start_dt = pd.to_datetime(start_day).normalize()
         end_dt = pd.to_datetime(end_day).normalize()
         days = pd.date_range(start_dt, end_dt, freq="D")
@@ -183,19 +287,7 @@ class NflDataLayer:
                 all_games.extend(f.result())
 
         if not all_games:
-            return pd.DataFrame(
-                columns=[
-                    "away_name",
-                    "home_name",
-                    "date",
-                    "neutral",
-                    "away_short_rest",
-                    "away_long_rest",
-                    "home_short_rest",
-                    "home_long_rest",
-                    "spread",
-                ]
-            )
+            return pd.DataFrame()
 
         df = pd.DataFrame(all_games).drop_duplicates("game_id")
         if not include_completed:
@@ -203,325 +295,134 @@ class NflDataLayer:
         if df.empty:
             return df
 
-        df["away_name"] = self.normalize_team_name(df["away_name"])
-        df["home_name"] = self.normalize_team_name(df["home_name"])
+        df["away_abbr"] = self.normalize_abbr(df["away_abbr"])
+        df["home_abbr"] = self.normalize_abbr(df["home_abbr"])
+        df["away_name"] = df["away_abbr"].replace(ABBR_TO_CANONICAL)
+        df["home_name"] = df["home_abbr"].replace(ABBR_TO_CANONICAL)
 
         season = _nfl_season_for_date(start_dt)
         nv = self._load_nflverse_games()
-        nv = nv[nv["season"] == season].copy()
-        nv["away_name"] = self.normalize_team_name(nv["away_team"])
-        nv["home_name"] = self.normalize_team_name(nv["home_team"])
-        nv["date"] = pd.to_datetime(nv["gameday"]).apply(_format_short_date)
+        nv_s = nv[nv["season"] == season].copy()
+        nv_s["date"] = pd.to_datetime(nv_s["gameday"]).apply(_format_short_date)
+
+        latest_qb = {}
+        for _, r in nv_s.sort_values("week").iterrows():
+            if pd.notna(r.get("home_qb_id")):
+                latest_qb[r["home_abbr"]] = (r["home_qb_id"], r.get("home_qb_name", ""))
+            if pd.notna(r.get("away_qb_id")):
+                latest_qb[r["away_abbr"]] = (r["away_qb_id"], r.get("away_qb_name", ""))
 
         df = df.merge(
-            nv[["date", "away_name", "home_name", "away_rest", "home_rest", "spread_line"]].drop_duplicates(
-                ["date", "away_name", "home_name"]
-            ),
-            on=["date", "away_name", "home_name"],
+            nv_s[
+                [
+                    "date", "week", "away_abbr", "home_abbr",
+                    "away_rest", "home_rest", "spread_line",
+                    "away_qb_id", "away_qb_name", "home_qb_id", "home_qb_name",
+                ]
+            ].drop_duplicates(["date", "away_abbr", "home_abbr"]),
+            on=["date", "away_abbr", "home_abbr"],
             how="left",
         )
 
-        df["away_short_rest"] = np.where(df["away_rest"] < 6, 1, 0)
-        df["away_long_rest"] = np.where(df["away_rest"] > 10, 1, 0)
-        df["home_short_rest"] = np.where(df["home_rest"] < 6, 1, 0)
-        df["home_long_rest"] = np.where(df["home_rest"] > 10, 1, 0)
-        df["spread"] = df["espn_spread"].combine_first(df["spread_line"])
+        years = list(range(max(2009, season - 3), season + 1))
+        off_cum, def_cum, qb_lookup, qb_latest = self._build_point_in_time_tables(years)
 
-        return df[
-            [
-                "away_name",
-                "home_name",
-                "date",
-                "neutral",
-                "away_short_rest",
-                "away_long_rest",
-                "home_short_rest",
-                "home_long_rest",
-                "spread",
-            ]
-        ].reset_index(drop=True)
+        rows = []
+        for _, g in df.iterrows():
+            wk = int(g["week"]) if pd.notna(g["week"]) else 1
+            ht, at = g["home_abbr"], g["away_abbr"]
+            ho = off_cum.get((season, wk, ht), (0.0, 0.0, 0.0))
+            ao = off_cum.get((season, wk, at), (0.0, 0.0, 0.0))
+            hd = def_cum.get((season, wk, ht), (0.0, 0.0, 0.0))
+            ad = def_cum.get((season, wk, at), (0.0, 0.0, 0.0))
 
-    def pull_historical_schedule(self, year):
-        """Pull all completed games, rest days, neutral flags, and Vegas closing spreads for a season."""
-        nv = self._load_nflverse_games()
-        df = nv[(nv["season"] == year) & nv["home_score"].notna() & nv["away_score"].notna()].copy()
+            hqb_id = g["home_qb_id"] if pd.notna(g.get("home_qb_id")) else latest_qb.get(ht, (None, ""))[0]
+            aqb_id = g["away_qb_id"] if pd.notna(g.get("away_qb_id")) else latest_qb.get(at, (None, ""))[0]
+            hqb_name = g["home_qb_name"] if pd.notna(g.get("home_qb_name")) else latest_qb.get(ht, (None, ""))[1]
+            aqb_name = g["away_qb_name"] if pd.notna(g.get("away_qb_name")) else latest_qb.get(at, (None, ""))[1]
 
-        df["away_name"] = self.normalize_team_name(df["away_team"])
-        df["home_name"] = self.normalize_team_name(df["home_team"])
-        df["date"] = pd.to_datetime(df["gameday"]).apply(_format_short_date)
-        df["year"] = year
-        df["neutral"] = np.where(df["location"] == "Neutral", 1, 0)
-        df["away_short_rest"] = np.where(df["away_rest"] < 6, 1, 0)
-        df["away_long_rest"] = np.where(df["away_rest"] > 10, 1, 0)
-        df["home_short_rest"] = np.where(df["home_rest"] < 6, 1, 0)
-        df["home_long_rest"] = np.where(df["home_rest"] > 10, 1, 0)
-        df["close"] = pd.to_numeric(df["spread_line"], errors="coerce")
+            hqb = qb_lookup.get((hqb_id, season, wk), qb_latest.get(hqb_id, -0.04))
+            aqb = qb_lookup.get((aqb_id, season, wk), qb_latest.get(aqb_id, -0.04))
+            spread = g["espn_spread"] if pd.notna(g["espn_spread"]) else g["spread_line"]
 
-        return df[
-            [
-                "away_name",
-                "away_score",
-                "home_name",
-                "home_score",
-                "date",
-                "year",
-                "neutral",
-                "away_short_rest",
-                "away_long_rest",
-                "home_short_rest",
-                "home_long_rest",
-                "close",
-            ]
-        ].reset_index(drop=True)
-
-    def pull_nflverse_epa_stats(self, year=None):
-        """
-        Compute season-level EPA/play (net, off/def, pass/rush) AND per-play
-        efficiency (points/play, yards/play, yards/rush, net yards/pass + opponent
-        counterparts) directly from nflverse CSVs (free, zero API key, zero WAF).
-        """
-        if year is None:
-            year = _nfl_season_for_date(pd.Timestamp.today())
-
-        url = NFLVERSE_TEAM_WEEK_URL.format(year=year)
-        raw_wk = pd.read_csv(url)
-
-        pass_plays = raw_wk["attempts"].fillna(0) + raw_wk["sacks_suffered"].fillna(0)
-        rush_plays = raw_wk["carries"].fillna(0)
-        net_pass_yds = raw_wk["passing_yards"].fillna(0) - raw_wk["sack_yards_lost"].fillna(0).abs()
-        rush_yds = raw_wk["rushing_yards"].fillna(0)
-
-        wk = pd.DataFrame(
-            {
-                "team": raw_wk["team"],
-                "opponent_team": raw_wk["opponent_team"],
-                "passing_epa": raw_wk["passing_epa"].fillna(0),
-                "rushing_epa": raw_wk["rushing_epa"].fillna(0),
-                "total_epa": raw_wk["passing_epa"].fillna(0) + raw_wk["rushing_epa"].fillna(0),
-                "pass_plays": pass_plays,
-                "rush_plays": rush_plays,
-                "total_plays": pass_plays + rush_plays,
-                "net_pass_yds": net_pass_yds,
-                "rush_yds": rush_yds,
-                "total_yds": net_pass_yds + rush_yds,
-            }
-        )
-
-        nv = self._load_nflverse_games()
-        nv_yr = nv[(nv["season"] == year) & nv["home_score"].notna() & nv["away_score"].notna()]
-        pts_home = nv_yr[["home_team", "home_score", "away_score"]].rename(
-            columns={"home_team": "team", "home_score": "pts_for", "away_score": "pts_against"}
-        )
-        pts_away = nv_yr[["away_team", "away_score", "home_score"]].rename(
-            columns={"away_team": "team", "away_score": "pts_for", "home_score": "pts_against"}
-        )
-        pts = pd.concat([pts_home, pts_away], ignore_index=True).groupby("team", as_index=False).sum()
-
-        agg_cols = [
-            "passing_epa", "rushing_epa", "total_epa",
-            "pass_plays", "rush_plays", "total_plays",
-            "net_pass_yds", "rush_yds", "total_yds",
-        ]
-        off = wk.groupby("team", as_index=False)[agg_cols].sum().merge(pts, on="team", how="left")
-        off["off_epa_play"] = off["total_epa"] / off["total_plays"].clip(lower=1)
-        off["off_pass_epa"] = off["passing_epa"] / off["pass_plays"].clip(lower=1)
-        off["off_rush_epa"] = off["rushing_epa"] / off["rush_plays"].clip(lower=1)
-        off["points_per_play"] = off["pts_for"].fillna(0) / off["total_plays"].clip(lower=1)
-        off["yards_per_play"] = off["total_yds"] / off["total_plays"].clip(lower=1)
-        off["yards_per_rush"] = off["rush_yds"] / off["rush_plays"].clip(lower=1)
-        off["yards_per_pass"] = off["net_pass_yds"] / off["pass_plays"].clip(lower=1)
-
-        deff = (
-            wk.groupby("opponent_team", as_index=False)[agg_cols]
-            .sum()
-            .rename(columns={"opponent_team": "team"})
-            .merge(pts[["team", "pts_against"]], on="team", how="left")
-        )
-        deff["def_epa_play"] = deff["total_epa"] / deff["total_plays"].clip(lower=1)
-        deff["def_pass_epa"] = deff["passing_epa"] / deff["pass_plays"].clip(lower=1)
-        deff["def_rush_epa"] = deff["rushing_epa"] / deff["rush_plays"].clip(lower=1)
-        deff["opponent_points_per_play"] = deff["pts_against"].fillna(0) / deff["total_plays"].clip(lower=1)
-        deff["opponent_yards_per_play"] = deff["total_yds"] / deff["total_plays"].clip(lower=1)
-        deff["opponent_yards_per_rush"] = deff["rush_yds"] / deff["rush_plays"].clip(lower=1)
-        deff["opponent_yards_per_pass"] = deff["net_pass_yds"] / deff["pass_plays"].clip(lower=1)
-
-        df = off[
-            [
-                "team", "off_epa_play", "off_pass_epa", "off_rush_epa",
-                "points_per_play", "yards_per_play", "yards_per_rush", "yards_per_pass",
-            ]
-        ].merge(
-            deff[
-                [
-                    "team", "def_epa_play", "def_pass_epa", "def_rush_epa",
-                    "opponent_points_per_play", "opponent_yards_per_play",
-                    "opponent_yards_per_rush", "opponent_yards_per_pass",
-                ]
-            ],
-            on="team",
-            how="inner",
-        )
-        df["net_epa_play"] = df["off_epa_play"] - df["def_epa_play"]
-        df.rename(columns={"team": "name"}, inplace=True)
-        df["name"] = self.normalize_team_name(df["name"])
-
-        num_cols = [c for c in df.columns if c != "name"]
-        df[num_cols] = (df[num_cols] - df[num_cols].mean()) / df[num_cols].std(ddof=0)
-        return df[["name"] + num_cols].reset_index(drop=True)
-
-    def _fetch_team_rankings_table(self, path, col_name, year=None, strip_record=False):
-        url = f"https://www.teamrankings.com/nfl/{path}"
-        if year is not None:
-            url = f"{url}?date={year + 1}-02-01"
-        resp = self.session.get(url, timeout=15)
-        resp.raise_for_status()
-        table = BeautifulSoup(resp.text, "lxml").find(
-            "table", attrs={"class": "tr-table datatable scrollable"}
-        )
-        if table is None:
-            raise RuntimeError(f"Could not find TeamRankings NFL table at {url}")
-        rows = [
-            (tds[1], tds[2])
-            for tr in table.find_all("tr")
-            for tds in [[td.get_text(strip=True) for td in tr.find_all("td") if td.get_text(strip=True)]]
-            if len(tds) >= 3 and tds[2] != "--"
-        ]
-        df = pd.DataFrame(rows, columns=["name", col_name])
-        if strip_record:
-            df["name"] = df["name"].str.replace(r"\s*\(\d+-\d+(?:-\d+)?\)$", "", regex=True).str.strip()
-        df[col_name] = df[col_name].str.rstrip("%").astype(float)
-        return df
-
-    def pull_team_rankings_data(self, year=None):
-        specs = [
-            ("ranking/predictive-by-other", "team_rankings_rating", True),
-            ("ranking/schedule-strength-by-other", "strength_of_schedule", True),
-        ]
-        results = {}
-        with ThreadPoolExecutor(max_workers=len(specs)) as pool:
-            fmap = {
-                pool.submit(self._fetch_team_rankings_table, p, c, year, sr): c
-                for p, c, sr in specs
-            }
-            for f in as_completed(fmap):
-                results[fmap[f]] = f.result()
-
-        ordered = [s[1] for s in specs]
-        df = results[ordered[0]]
-        for col in ordered[1:]:
-            df = df.merge(results[col], on="name", how="left")
-
-        df["name"] = self.normalize_team_name(df["name"])
-        df[ordered] = df[ordered].apply(pd.to_numeric, errors="coerce")
-        df.dropna(subset=ordered, inplace=True)
-        df[ordered] = (df[ordered] - df[ordered].mean()) / df[ordered].std(ddof=0)
-        return df.reset_index(drop=True)
-
-    def create_opponent_adjusted_stats(self, data, meta_cols):
-        u = data[meta_cols].copy()
-
-        u["net_epa"] = data["home_net_epa_play"] - data["away_net_epa_play"]
-        u["home_off_epa_matchup"] = data["home_off_epa_play"] + data["away_def_epa_play"]
-        u["away_off_epa_matchup"] = -data["away_off_epa_play"] - data["home_def_epa_play"]
-        u["home_pass_epa_matchup"] = data["home_off_pass_epa"] + data["away_def_pass_epa"]
-        u["away_pass_epa_matchup"] = -data["away_off_pass_epa"] - data["home_def_pass_epa"]
-        u["home_rush_epa_matchup"] = data["home_off_rush_epa"] + data["away_def_rush_epa"]
-        u["away_rush_epa_matchup"] = -data["away_off_rush_epa"] - data["home_def_rush_epa"]
-
-        u["team_rankings_rating"] = (
-            data["home_team_rankings_rating"] - data["away_team_rankings_rating"]
-        )
-        u["strength_of_schedule"] = (
-            data["home_strength_of_schedule"] - data["away_strength_of_schedule"]
-        )
-        u["away_points_per_play"] = (
-            -data["away_points_per_play"] - data["home_opponent_points_per_play"]
-        )
-        u["away_yards_per_play"] = (
-            -data["away_yards_per_play"] - data["home_opponent_yards_per_play"]
-        )
-        u["away_yards_per_rush"] = (
-            -data["away_yards_per_rush"] - data["home_opponent_yards_per_rush"]
-        )
-        u["away_yards_per_pass"] = (
-            -data["away_yards_per_pass"] - data["home_opponent_yards_per_pass"]
-        )
-        u["home_points_per_play"] = (
-            data["home_points_per_play"] + data["away_opponent_points_per_play"]
-        )
-        u["home_yards_per_play"] = (
-            data["home_yards_per_play"] + data["away_opponent_yards_per_play"]
-        )
-        u["home_yards_per_rush"] = (
-            data["home_yards_per_rush"] + data["away_opponent_yards_per_rush"]
-        )
-        u["home_yards_per_pass"] = (
-            data["home_yards_per_pass"] + data["away_opponent_yards_per_pass"]
-        )
-        return u
-
-    def _merge_team_features(self, games_df, year=None):
-        epa = self.pull_nflverse_epa_stats(year)
-        tr = self.pull_team_rankings_data(year)
-        return (
-            games_df.merge(epa.add_prefix("away_"), on="away_name", how="left")
-            .merge(epa.add_prefix("home_"), on="home_name", how="left")
-            .merge(tr.add_prefix("away_"), on="away_name", how="left")
-            .merge(tr.add_prefix("home_"), on="home_name", how="left")
-        )
-
-    def create_dataframe(self, start_day, end_day):
-        data = self.pull_schedule(start_day, end_day)
-        if data.empty:
-            return data
-
-        meta_cols = [
-            "away_name",
-            "home_name",
-            "date",
-            "neutral",
-            "away_short_rest",
-            "away_long_rest",
-            "home_short_rest",
-            "home_long_rest",
-            "spread",
-        ]
-        merged = self._merge_team_features(data, year=None)
-        feature_cols = [c for c in merged.columns if c not in meta_cols]
-        merged.dropna(subset=feature_cols, inplace=True)
-        return self.create_opponent_adjusted_stats(merged, meta_cols).reset_index(drop=True)
-
-    def create_historical_data(self, year):
-        df = self.pull_historical_schedule(year)
-        meta_cols = [
-            "away_name",
-            "away_score",
-            "home_name",
-            "home_score",
-            "date",
-            "year",
-            "neutral",
-            "away_short_rest",
-            "away_long_rest",
-            "home_short_rest",
-            "home_long_rest",
-            "close",
-        ]
-        merged = self._merge_team_features(df, year=year)
-        feature_cols = [c for c in merged.columns if c not in meta_cols]
-        merged.dropna(subset=feature_cols, inplace=True)
-        out = self.create_opponent_adjusted_stats(merged, meta_cols)
-        out["result"] = out["home_score"] - out["away_score"]
-        return out.dropna(subset=["result"]).reset_index(drop=True)
+            rows.append(
+                {
+                    "away_name": g["away_name"],
+                    "home_name": g["home_name"],
+                    "away_qb": aqb_name,
+                    "home_qb": hqb_name,
+                    "date": g["date"],
+                    "neutral": int(g["neutral"]),
+                    "away_short_rest": int(g["away_rest"] < 6) if pd.notna(g["away_rest"]) else 0,
+                    "away_long_rest": int(g["away_rest"] > 10) if pd.notna(g["away_rest"]) else 0,
+                    "home_short_rest": int(g["home_rest"] < 6) if pd.notna(g["home_rest"]) else 0,
+                    "home_long_rest": int(g["home_rest"] > 10) if pd.notna(g["home_rest"]) else 0,
+                    "spread": spread,
+                    "net_epa": (ho[0] - hd[0]) - (ao[0] - ad[0]),
+                    "home_off_epa_matchup": ho[0] + ad[0],
+                    "away_off_epa_matchup": -ao[0] - hd[0],
+                    "home_pass_epa_matchup": ho[1] + ad[1],
+                    "away_pass_epa_matchup": -ao[1] - hd[1],
+                    "home_rush_epa_matchup": ho[2] + ad[2],
+                    "away_rush_epa_matchup": -ao[2] - hd[2],
+                    "qb_epa_diff": hqb - aqb,
+                }
+            )
+        return pd.DataFrame(rows)
 
     def create_historical_dataframe(self, first_year=2010, last_year=2025):
-        full_data = pd.concat(
-            [self.create_historical_data(y) for y in range(first_year, last_year + 1)],
-            ignore_index=True,
-        )
-        full_data.to_csv("historical_nfl_data_full.csv", index=False)
-        model_df = full_data.drop(
-            columns=["away_name", "home_name", "home_score", "away_score", "date"]
-        )
+        nv = self._load_nflverse_games()
+        g_df = nv[
+            (nv["season"] >= first_year)
+            & (nv["season"] <= last_year)
+            & nv["home_score"].notna()
+            & nv["away_score"].notna()
+        ].sort_values(["season", "week"]).reset_index(drop=True)
+
+        years = list(range(first_year - 1, last_year + 1))
+        off_cum, def_cum, qb_lookup, _ = self._build_point_in_time_tables(years)
+
+        rows = []
+        for _, g in g_df.iterrows():
+            yr, wk = int(g["season"]), int(g["week"])
+            ht, at = g["home_abbr"], g["away_abbr"]
+            ho = off_cum.get((yr, wk, ht), (0.0, 0.0, 0.0))
+            ao = off_cum.get((yr, wk, at), (0.0, 0.0, 0.0))
+            hd = def_cum.get((yr, wk, ht), (0.0, 0.0, 0.0))
+            ad = def_cum.get((yr, wk, at), (0.0, 0.0, 0.0))
+
+            hqb = qb_lookup.get((g.get("home_qb_id"), yr, wk), -0.04)
+            aqb = qb_lookup.get((g.get("away_qb_id"), yr, wk), -0.04)
+
+            rows.append(
+                {
+                    "away_name": ABBR_TO_CANONICAL.get(at, at),
+                    "away_score": float(g["away_score"]),
+                    "home_name": ABBR_TO_CANONICAL.get(ht, ht),
+                    "home_score": float(g["home_score"]),
+                    "date": _format_short_date(g["gameday"]),
+                    "year": yr,
+                    "week": wk,
+                    "neutral": int(g["location"] == "Neutral"),
+                    "away_short_rest": int(g["away_rest"] < 6) if pd.notna(g["away_rest"]) else 0,
+                    "away_long_rest": int(g["away_rest"] > 10) if pd.notna(g["away_rest"]) else 0,
+                    "home_short_rest": int(g["home_rest"] < 6) if pd.notna(g["home_rest"]) else 0,
+                    "home_long_rest": int(g["home_rest"] > 10) if pd.notna(g["home_rest"]) else 0,
+                    "close": pd.to_numeric(g["spread_line"], errors="coerce"),
+                    "net_epa": (ho[0] - hd[0]) - (ao[0] - ad[0]),
+                    "home_off_epa_matchup": ho[0] + ad[0],
+                    "away_off_epa_matchup": -ao[0] - hd[0],
+                    "home_pass_epa_matchup": ho[1] + ad[1],
+                    "away_pass_epa_matchup": -ao[1] - hd[1],
+                    "home_rush_epa_matchup": ho[2] + ad[2],
+                    "away_rush_epa_matchup": -ao[2] - hd[2],
+                    "qb_epa_diff": hqb - aqb,
+                    "result": float(g["home_score"]) - float(g["away_score"]),
+                }
+            )
+
+        full_df = pd.DataFrame(rows)
+        full_df.to_csv("historical_nfl_data_full.csv", index=False)
+        model_df = full_df.drop(columns=["away_name", "home_name", "home_score", "away_score", "date"])
         model_df.to_csv("historical_nfl_data.csv", index=False)
         return model_df

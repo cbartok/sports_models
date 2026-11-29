@@ -58,7 +58,8 @@ def predict_week(start_date=None, end_date=None, output_csv="nfl_predictions.csv
     cal_intercept = getattr(nfl_model, 'cal_intercept', 0.0)
     predictions = cal_slope * np.dot(ensemble_preds, nfl_model.weights) + cal_intercept
 
-    results = data[["date", "away_name", "home_name", "neutral", "spread"]].copy()
+    cols = ["date", "away_name", "home_name", "neutral", "spread"] + [c for c in ("away_qb", "home_qb") if c in data.columns]
+    results = data[cols].copy()
     results["prediction"] = np.round(predictions, 2)
     results["difference"] = np.round(results["prediction"] - results["spread"], 2)
     results = results.drop_duplicates(subset=["away_name", "home_name"]).sort_values(

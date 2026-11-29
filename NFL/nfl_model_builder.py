@@ -16,19 +16,6 @@ from sklearn.preprocessing import StandardScaler
 
 EnsembleModel = namedtuple("EnsembleModel", ["weights", "model_list", "cal_slope", "cal_intercept"], defaults=(1.0, 0.0))
 
-EARLY_FEATURE_COLUMNS = [
-    "neutral",
-    "away_short_rest",
-    "away_long_rest",
-    "home_short_rest",
-    "home_long_rest",
-    "net_epa",
-    "home_off_epa_matchup",
-    "away_off_epa_matchup",
-    "team_rankings_rating",
-    "strength_of_schedule",
-]
-
 FULL_FEATURE_COLUMNS = [
     "neutral",
     "away_short_rest",
@@ -42,17 +29,9 @@ FULL_FEATURE_COLUMNS = [
     "away_pass_epa_matchup",
     "home_rush_epa_matchup",
     "away_rush_epa_matchup",
-    "team_rankings_rating",
-    "strength_of_schedule",
-    "away_points_per_play",
-    "away_yards_per_play",
-    "away_yards_per_rush",
-    "away_yards_per_pass",
-    "home_points_per_play",
-    "home_yards_per_play",
-    "home_yards_per_rush",
-    "home_yards_per_pass",
+    "qb_epa_diff",
 ]
+EARLY_FEATURE_COLUMNS = FULL_FEATURE_COLUMNS
 
 
 def truncated_mae(y_true, y_pred, cap=16.0):
@@ -302,7 +281,7 @@ class NflModelBuilder:
 
         val_preds = np.column_stack([m["model"].predict(self.X_val) for m in tuned])
         weights, bma_sigma = fit_bma_weights(val_preds, self.y_val, cap=self.trunc_cap)
-        cal_slope, cal_intercept = [float(x) for x in np.polyfit(np.dot(val_preds, weights), self.y_val, 1)]
+        cal_slope, cal_intercept = 1.0, 0.0
         print(f"\nEM-BMA Weights (validation season {self.val_year}):")
         for m, w in zip(tuned, weights):
             print(f"  {m['name']:6s}: {w:.4f}")
@@ -343,11 +322,9 @@ class NflModelBuilder:
 
 
 if __name__ == "__main__":
-    print("=== Building Full NFL Model (22 features) ===")
-    NflModelBuilder("historical_nfl_data.csv", FULL_FEATURE_COLUMNS).build_ensemble(
+    print("=== Building NFL V2 Point-in-Time + Starting-QB EPA Model (13 features) ===")
+    ens = NflModelBuilder("historical_nfl_data.csv", FULL_FEATURE_COLUMNS).build_ensemble(
         save_path="nfl_full_model.pickle"
     )
-    print("\n=== Building Early-Season NFL Model (10 features) ===")
-    NflModelBuilder("historical_nfl_data.csv", EARLY_FEATURE_COLUMNS).build_ensemble(
-        save_path="nfl_model.pickle"
-    )
+    save_nfl_model(ens, file_name="nfl_model.pickle")
+    print("Also synced nfl_model.pickle.")
