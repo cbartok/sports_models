@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-11-29",
-  "updated_at": "2026-11-29 10:58 AM PST",
+  "updated_at": "2026-11-29 11:16 AM PST",
   "games": [
     {
       "date": "Dec 4",
@@ -8,8 +8,8 @@
       "home_name": "Liberty",
       "neutral": 0,
       "spread": 13.5,
-      "prediction": 17.59,
-      "difference": 4.09
+      "prediction": 18.27,
+      "difference": 4.77
     },
     {
       "date": "Dec 4",
@@ -17,8 +17,8 @@
       "home_name": "Georgia Southern",
       "neutral": 0,
       "spread": 3.5,
-      "prediction": 0.42,
-      "difference": -3.08
+      "prediction": 0.98,
+      "difference": -2.52
     },
     {
       "date": "Dec 4",
@@ -26,8 +26,8 @@
       "home_name": "New Mexico",
       "neutral": 0,
       "spread": 7.0,
-      "prediction": 7.72,
-      "difference": 0.72
+      "prediction": 8.33,
+      "difference": 1.33
     },
     {
       "date": "Dec 4",
@@ -35,8 +35,8 @@
       "home_name": "Boise State",
       "neutral": 0,
       "spread": 16.5,
-      "prediction": 19.01,
-      "difference": 2.51
+      "prediction": 19.7,
+      "difference": 3.2
     },
     {
       "date": "Dec 4",
@@ -44,8 +44,8 @@
       "home_name": "Utah",
       "neutral": 1,
       "spread": 2.5,
-      "prediction": 7.34,
-      "difference": 4.84
+      "prediction": 7.94,
+      "difference": 5.44
     },
     {
       "date": "Dec 5",
@@ -53,8 +53,8 @@
       "home_name": "UCLA",
       "neutral": 1,
       "spread": -13.5,
-      "prediction": -1.78,
-      "difference": 11.72
+      "prediction": -1.24,
+      "difference": 12.26
     },
     {
       "date": "Dec 5",
@@ -62,8 +62,8 @@
       "home_name": "UTSA",
       "neutral": 0,
       "spread": 7.5,
-      "prediction": 1.23,
-      "difference": -6.27
+      "prediction": 1.8,
+      "difference": -5.7
     },
     {
       "date": "Dec 5",
@@ -71,8 +71,8 @@
       "home_name": "Georgia",
       "neutral": 1,
       "spread": 9.5,
-      "prediction": 9.52,
-      "difference": 0.02
+      "prediction": 10.14,
+      "difference": 0.64
     },
     {
       "date": "Dec 5",
@@ -80,8 +80,8 @@
       "home_name": "Buffalo",
       "neutral": 1,
       "spread": -7.0,
-      "prediction": -5.21,
-      "difference": 1.79
+      "prediction": -4.68,
+      "difference": 2.32
     },
     {
       "date": "Dec 5",
@@ -89,8 +89,8 @@
       "home_name": "Miami (FL)",
       "neutral": 1,
       "spread": 3.0,
-      "prediction": 1.72,
-      "difference": -1.28
+      "prediction": 2.29,
+      "difference": -0.71
     }
   ]
 }

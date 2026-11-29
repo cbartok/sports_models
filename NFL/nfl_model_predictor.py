@@ -54,7 +54,9 @@ def predict_week(start_date=None, end_date=None, output_csv="nfl_predictions.csv
     game_features = model_data[feature_cols].to_numpy()
 
     ensemble_preds = create_ensemble_fit_table(nfl_model.model_list, game_features)
-    predictions = np.dot(ensemble_preds, nfl_model.weights)
+    cal_slope = getattr(nfl_model, 'cal_slope', 1.0)
+    cal_intercept = getattr(nfl_model, 'cal_intercept', 0.0)
+    predictions = cal_slope * np.dot(ensemble_preds, nfl_model.weights) + cal_intercept
 
     results = data[["date", "away_name", "home_name", "neutral", "spread"]].copy()
     results["prediction"] = np.round(predictions, 2)

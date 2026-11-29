@@ -14,7 +14,7 @@ from sklearn.model_selection import GroupKFold, RandomizedSearchCV
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-EnsembleModel = namedtuple("EnsembleModel", ["weights", "model_list"])
+EnsembleModel = namedtuple("EnsembleModel", ["weights", "model_list", "cal_slope", "cal_intercept"], defaults=(1.0, 0.0))
 
 EARLY_FEATURE_COLUMNS = [
     "neutral", "away_short_rest", "away_long_rest", "home_short_rest", "home_long_rest",
@@ -158,9 +158,10 @@ class CfbModelBuilder:
 
         val_preds = np.column_stack([m["model"].predict(self.X_val) for m in tuned])
         weights, bma_sigma = fit_bma_weights(val_preds, self.y_val, cap=self.trunc_cap)
+        cal_slope, cal_intercept = [float(x) for x in np.polyfit(np.dot(val_preds, weights), self.y_val, 1)]
         test_preds = np.column_stack([m["model"].predict(self.X_test) for m in tuned])
         rows = [evaluate_predictions(self.y_test, test_preds[:, i], self.close_test, label=m["name"]) for i, m in enumerate(tuned)]
-        rows.append(evaluate_predictions(self.y_test, np.dot(test_preds, weights), self.close_test, label="BMA_ENSEMBLE"))
+        rows.append(evaluate_predictions(self.y_test, cal_slope * np.dot(test_preds, weights) + cal_intercept, self.close_test, label="BMA_ENSEMBLE"))
         print(pd.DataFrame(rows).to_string(index=False))
 
         model_list = []
@@ -172,7 +173,7 @@ class CfbModelBuilder:
         else:
             model_list = [{"name": m["name"], "model": m["model"]} for m in tuned]
 
-        ens = EnsembleModel(weights=weights, model_list=model_list)
+        ens = EnsembleModel(weights=weights, model_list=model_list, cal_slope=cal_slope, cal_intercept=cal_intercept)
         if save_path:
             save_cfb_model(ens, file_name=save_path)
             print(f"Saved ensemble model to {save_path}")

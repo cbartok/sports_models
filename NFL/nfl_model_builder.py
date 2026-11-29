@@ -14,7 +14,7 @@ from sklearn.model_selection import GroupKFold, RandomizedSearchCV
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-EnsembleModel = namedtuple("EnsembleModel", ["weights", "model_list"])
+EnsembleModel = namedtuple("EnsembleModel", ["weights", "model_list", "cal_slope", "cal_intercept"], defaults=(1.0, 0.0))
 
 EARLY_FEATURE_COLUMNS = [
     "neutral",
@@ -302,6 +302,7 @@ class NflModelBuilder:
 
         val_preds = np.column_stack([m["model"].predict(self.X_val) for m in tuned])
         weights, bma_sigma = fit_bma_weights(val_preds, self.y_val, cap=self.trunc_cap)
+        cal_slope, cal_intercept = [float(x) for x in np.polyfit(np.dot(val_preds, weights), self.y_val, 1)]
         print(f"\nEM-BMA Weights (validation season {self.val_year}):")
         for m, w in zip(tuned, weights):
             print(f"  {m['name']:6s}: {w:.4f}")
@@ -316,7 +317,7 @@ class NflModelBuilder:
         ]
         rows.append(
             evaluate_predictions(
-                self.y_test, np.dot(test_preds, weights), self.close_test, label="BMA_ENSEMBLE"
+                self.y_test, cal_slope * np.dot(test_preds, weights) + cal_intercept, self.close_test, label="BMA_ENSEMBLE"
             )
         )
         print(f"\nHeld-out Test Evaluation (Season {self.test_year}):")
@@ -334,7 +335,7 @@ class NflModelBuilder:
         else:
             model_list = [{"name": m["name"], "model": m["model"]} for m in tuned]
 
-        ens = EnsembleModel(weights=weights, model_list=model_list)
+        ens = EnsembleModel(weights=weights, model_list=model_list, cal_slope=cal_slope, cal_intercept=cal_intercept)
         if save_path:
             save_nfl_model(ens, file_name=save_path)
             print(f"Saved ensemble model to {save_path}")

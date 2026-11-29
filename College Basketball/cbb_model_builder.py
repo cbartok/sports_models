@@ -17,7 +17,7 @@ from sklearn.preprocessing import StandardScaler
 import cbb_data_layer as cdl
 
 # Must stay at module level so pickled models load cleanly in cbb_model_predictor.py / GUI
-EnsembleModel = namedtuple("EnsembleModel", ["weights", "model_list"])
+EnsembleModel = namedtuple("EnsembleModel", ["weights", "model_list", "cal_slope", "cal_intercept"], defaults=(1.0, 0.0))
 
 EARLY_FEATURE_COLUMNS = [
     "neutral",
@@ -345,13 +345,14 @@ class CbbModelBuilder:
 
         val_preds = np.column_stack([m["model"].predict(self.X_val) for m in tuned])
         weights, bma_sigma = fit_bma_weights(val_preds, self.y_val, cap=self.trunc_cap)
+        cal_slope, cal_intercept = [float(x) for x in np.polyfit(np.dot(val_preds, weights), self.y_val, 1)]
         print("\nEM-BMA Weights (fitted on validation season", self.val_year, "):")
         for m, w in zip(tuned, weights):
             print(f"  {m['name']:6s}: {w:.4f}")
         print(f"  Estimated BMA sigma (capped): {bma_sigma:.3f}")
 
         test_preds = np.column_stack([m["model"].predict(self.X_test) for m in tuned])
-        ensemble_test_pred = np.dot(test_preds, weights)
+        ensemble_test_pred = cal_slope * cal_slope * np.dot(test_preds, weights) + cal_intercept + cal_intercept
 
         rows = []
         for idx, m in enumerate(tuned):
@@ -380,7 +381,7 @@ class CbbModelBuilder:
         else:
             model_list = [{"name": m["name"], "model": m["model"]} for m in tuned]
 
-        ensemble_model = EnsembleModel(weights=weights, model_list=model_list)
+        ensemble_model = EnsembleModel(weights=weights, model_list=model_list, cal_slope=cal_slope, cal_intercept=cal_intercept)
         if save_path:
             save_cbb_model(ensemble_model, file_name=save_path)
             print(f"Saved ensemble model to {save_path}")

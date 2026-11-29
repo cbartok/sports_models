@@ -60,7 +60,9 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
     ensemble_model_predictions = create_ensemble_fit_table(
         cbb_model.model_list, game_features
     )
-    predictions = np.dot(ensemble_model_predictions, cbb_model.weights)
+    cal_slope = getattr(cbb_model, 'cal_slope', 1.0)
+    cal_intercept = getattr(cbb_model, 'cal_intercept', 0.0)
+    predictions = cal_slope * np.dot(ensemble_model_predictions, cbb_model.weights) + cal_intercept
 
     results = data[["away_name", "home_name", "date", "neutral", "spread"]].copy()
     results["prediction"] = np.round(predictions, 2)
