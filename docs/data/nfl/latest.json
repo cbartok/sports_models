@@ -1,24 +1,24 @@
 {
-  "slate_date": "2026-11-26",
-  "updated_at": "2026-11-26 11:56 PM PST",
+  "slate_date": "2026-11-29",
+  "updated_at": "2026-11-29 11:01 AM PST",
   "games": [
     {
-      "date": "Nov 27",
-      "away_name": "Denver",
-      "home_name": "Pittsburgh",
+      "date": "Dec 3",
+      "away_name": "Kansas City",
+      "home_name": "LA Rams",
       "neutral": 0,
-      "spread": -4.5,
-      "prediction": -2.38,
-      "difference": 2.12
+      "spread": -1.5,
+      "prediction": 0.68,
+      "difference": 2.18
     },
     {
       "date": "Nov 29",
       "away_name": "Atlanta",
       "home_name": "Minnesota",
       "neutral": 0,
-      "spread": 7.0,
-      "prediction": 9.75,
-      "difference": 2.75
+      "spread": 6.5,
+      "prediction": 9.71,
+      "difference": 3.21
     },
     {
       "date": "Nov 29",
@@ -26,71 +26,71 @@
       "home_name": "Houston",
       "neutral": 0,
       "spread": 6.5,
-      "prediction": 7.22,
-      "difference": 0.72
+      "prediction": 7.27,
+      "difference": 0.77
     },
     {
       "date": "Nov 29",
       "away_name": "Las Vegas",
       "home_name": "Cleveland",
       "neutral": 0,
-      "spread": 4.5,
-      "prediction": 0.48,
-      "difference": -4.02
+      "spread": 6.0,
+      "prediction": 0.7,
+      "difference": -5.3
     },
     {
       "date": "Nov 29",
       "away_name": "NY Giants",
       "home_name": "Indianapolis",
       "neutral": 0,
-      "spread": -6.0,
-      "prediction": -1.06,
-      "difference": 4.94
+      "spread": -4.5,
+      "prediction": -1.46,
+      "difference": 3.04
     },
     {
       "date": "Nov 29",
       "away_name": "NY Jets",
       "home_name": "Miami",
       "neutral": 0,
-      "spread": -5.5,
-      "prediction": -0.37,
-      "difference": 5.13
+      "spread": -6.5,
+      "prediction": -1.14,
+      "difference": 5.36
     },
     {
       "date": "Nov 29",
       "away_name": "New England",
       "home_name": "LA Chargers",
       "neutral": 0,
-      "spread": -2.5,
-      "prediction": -5.04,
-      "difference": -2.54
+      "spread": -3.0,
+      "prediction": -4.72,
+      "difference": -1.72
     },
     {
       "date": "Nov 29",
       "away_name": "New Orleans",
       "home_name": "Cincinnati",
       "neutral": 0,
-      "spread": 10.0,
-      "prediction": 11.86,
-      "difference": 1.86
+      "spread": 9.5,
+      "prediction": 12.31,
+      "difference": 2.81
     },
     {
       "date": "Nov 29",
       "away_name": "Seattle",
       "home_name": "San Francisco",
       "neutral": 0,
-      "spread": 3.0,
+      "spread": -1.5,
       "prediction": 6.52,
-      "difference": 3.52
+      "difference": 8.02
     },
     {
       "date": "Nov 29",
       "away_name": "Tennessee",
       "home_name": "Jacksonville",
       "neutral": 0,
-      "spread": 14.5,
-      "prediction": 22.97,
-      "difference": 8.47
+      "spread": 13.5,
+      "prediction": 22.88,
+      "difference": 9.38
     },
     {
       "date": "Nov 29",
@@ -107,8 +107,8 @@
       "home_name": "Tampa Bay",
       "neutral": 0,
       "spread": 3.0,
-      "prediction": 5.7,
-      "difference": 2.7
+      "prediction": 5.28,
+      "difference": 2.28
     }
   ]
 }
