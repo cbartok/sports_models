@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-11-29",
-  "updated_at": "2026-11-29 11:16 AM PST",
+  "updated_at": "2026-11-29 01:03 PM PST",
   "games": [
     {
       "date": "Dec 4",
@@ -9,7 +9,15 @@
       "neutral": 0,
       "spread": 13.5,
       "prediction": 18.27,
-      "difference": 4.77
+      "difference": 4.77,
+      "away_injuries": [
+        "F. Baret Jr. (WR, Out)",
+        "A. Watkins (WR, Out)",
+        "A. Paul (RB, Out)"
+      ],
+      "home_injuries": [
+        "J. Marshall (RB, Out)"
+      ]
     },
     {
       "date": "Dec 4",
@@ -18,7 +26,14 @@
       "neutral": 0,
       "spread": 3.5,
       "prediction": 0.98,
-      "difference": -2.52
+      "difference": -2.52,
+      "away_injuries": [
+        "D. Brooks (RB, Out)",
+        "D. Benedix (WR, Out)"
+      ],
+      "home_injuries": [
+        "A. Hollins (WR, Out)"
+      ]
     },
     {
       "date": "Dec 4",
@@ -27,7 +42,17 @@
       "neutral": 0,
       "spread": 7.0,
       "prediction": 8.33,
-      "difference": 1.33
+      "difference": 1.33,
+      "away_injuries": [
+        "D. Scott (RB, Out)",
+        "N. Punni (RB, Out)",
+        "B. Toliver (RB, Out)"
+      ],
+      "home_injuries": [
+        "J. Layne (QB, Out)",
+        "T. Walsh (TE, Out)",
+        "S. Miller (WR, Out)"
+      ]
     },
     {
       "date": "Dec 4",
@@ -36,7 +61,9 @@
       "neutral": 0,
       "spread": 16.5,
       "prediction": 19.7,
-      "difference": 3.2
+      "difference": 3.2,
+      "away_injuries": [],
+      "home_injuries": []
     },
     {
       "date": "Dec 4",
@@ -45,7 +72,12 @@
       "neutral": 1,
       "spread": 2.5,
       "prediction": 7.94,
-      "difference": 5.44
+      "difference": 5.44,
+      "away_injuries": [
+        "D. Lee Jr. (WR, Out)",
+        "C. Dickey (RB, Out)"
+      ],
+      "home_injuries": []
     },
     {
       "date": "Dec 5",
@@ -54,7 +86,13 @@
       "neutral": 1,
       "spread": -13.5,
       "prediction": -1.24,
-      "difference": 12.26
+      "difference": 12.26,
+      "away_injuries": [],
+      "home_injuries": [
+        "N. Iamaleava (QB, Out)",
+        "R. Pleasant (CB, Out)",
+        "J. Davis (OG, Out)"
+      ]
     },
     {
       "date": "Dec 5",
@@ -63,7 +101,11 @@
       "neutral": 0,
       "spread": 7.5,
       "prediction": 1.8,
-      "difference": -5.7
+      "difference": -5.7,
+      "away_injuries": [],
+      "home_injuries": [
+        "B. Donnell (RB, Out)"
+      ]
     },
     {
       "date": "Dec 5",
@@ -72,16 +114,33 @@
       "neutral": 1,
       "spread": 9.5,
       "prediction": 10.14,
-      "difference": 0.64
+      "difference": 0.64,
+      "away_injuries": [
+        "T. Goosby (OG, Out)"
+      ],
+      "home_injuries": [
+        "I. Canion (WR, Out)",
+        "D. Dowdell (RB, Out)"
+      ]
     },
     {
       "date": "Dec 5",
       "away_name": "Toledo",
       "home_name": "Buffalo",
       "neutral": 1,
-      "spread": -7.0,
+      "spread": -7.5,
       "prediction": -4.68,
-      "difference": 2.32
+      "difference": 2.82,
+      "away_injuries": [
+        "T. Kelleher (TE, Out)",
+        "K. Gilbert Jr. (WR, Out)",
+        "T. Jones (WR, Out)"
+      ],
+      "home_injuries": [
+        "E. Holmes (QB, Out)",
+        "B. Mays (WR, Out)",
+        "T. Richards (WR, Out)"
+      ]
     },
     {
       "date": "Dec 5",
@@ -90,7 +149,13 @@
       "neutral": 1,
       "spread": 3.0,
       "prediction": 2.29,
-      "difference": -0.71
+      "difference": -0.71,
+      "away_injuries": [],
+      "home_injuries": [
+        "J. Moore (WR, Out)",
+        "C. Brown (RB, Out)",
+        "L. Gilbert (TE, Out)"
+      ]
     }
   ]
 }

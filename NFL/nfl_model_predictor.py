@@ -69,6 +69,42 @@ def predict_week(start_date=None, end_date=None, output_csv="nfl_predictions.csv
     return results
 
 
+
+def _fetch_espn_nfl_injuries(max_per_team=3):
+    """Fetch Out/Doubtful NFL injuries from ESPN (best-effort, never fails predictions)."""
+    try:
+        import requests
+        data = requests.get("https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries", timeout=15).json()
+        out = {}
+        for grp in data.get("injuries", []):
+            tname = grp.get("displayName", "")
+            items = []
+            for inj in grp.get("injuries", []):
+                st = str(inj.get("status", ""))
+                if st not in ("Out", "Doubtful"):
+                    continue
+                ath = inj.get("athlete", {})
+                name = ath.get("shortName") or ath.get("displayName", "")
+                pos = ath.get("position", {}).get("abbreviation", "")
+                prio = (0 if pos == "QB" else 1, 0 if st == "Out" else 1)
+                items.append((prio, f"{name} ({pos}, {st})"))
+            items.sort(key=lambda x: x[0])
+            out[tname] = [x[1] for x in items[:max_per_team]]
+        return out
+    except Exception as exc:
+        print(f"Skipping ESPN NFL injury watch ({exc})")
+        return {}
+
+
+def _match_espn_nfl_team(canonical, espn_map):
+    if not espn_map:
+        return []
+    c_low = str(canonical).lower().replace("la ", "los angeles ").replace("ny ", "new york ").strip()
+    for k, v in espn_map.items():
+        if k.lower().startswith(c_low):
+            return v
+    return []
+
 def export_github_pages_json(results_df, target_date=None, data_dir="../docs/data/nfl"):
     """Overwrite latest.json for the GitHub Pages dashboard (no daily archive bloat)."""
     if not data_dir:
@@ -83,6 +119,10 @@ def export_github_pages_json(results_df, target_date=None, data_dir="../docs/dat
     )
 
     records = json.loads(results_df.copy().to_json(orient="records"))
+    inj_map = _fetch_espn_nfl_injuries()
+    for r in records:
+        r["away_injuries"] = _match_espn_nfl_team(r.get("away_name", ""), inj_map)
+        r["home_injuries"] = _match_espn_nfl_team(r.get("home_name", ""), inj_map)
     payload = {
         "slate_date": slate_date,
         "updated_at": now_pt.strftime("%Y-%m-%d %I:%M %p %Z"),

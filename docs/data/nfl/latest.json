@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-11-29",
-  "updated_at": "2026-11-29 12:46 PM PST",
+  "updated_at": "2026-11-29 01:03 PM PST",
   "games": [
     {
       "date": "Dec 3",
@@ -11,18 +11,17 @@
       "away_qb": "Patrick Mahomes",
       "home_qb": "Matthew Stafford",
       "prediction": 0.57,
-      "difference": 2.07
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Atlanta",
-      "home_name": "Minnesota",
-      "neutral": 0,
-      "spread": 6.5,
-      "away_qb": "Michael Penix Jr.",
-      "home_qb": "Kirk Cousins",
-      "prediction": 5.13,
-      "difference": -1.37
+      "difference": 2.07,
+      "away_injuries": [
+        "G. Nussmeier (QB, Out)",
+        "K. Walker III (RB, Out)",
+        "D. Pounds (OT, Out)"
+      ],
+      "home_injuries": [
+        "T. Simpson (QB, Out)",
+        "S. Avila (G, Out)",
+        "D. Peterson III (LB, Out)"
+      ]
     },
     {
       "date": "Nov 29",
@@ -33,7 +32,17 @@
       "away_qb": "Jacoby Brissett",
       "home_qb": "C.J. Stroud",
       "prediction": 5.91,
-      "difference": -0.59
+      "difference": -0.59,
+      "away_injuries": [
+        "E. Sarratt (WR, Out)",
+        "A. Randall (RB, Out)",
+        "C. Rivers (CB, Out)"
+      ],
+      "home_injuries": [
+        "K. Rutledge (G, Out)",
+        "N. Thomas (OT, Out)",
+        "B. Jordan (TE, Out)"
+      ]
     },
     {
       "date": "Nov 29",
@@ -44,7 +53,15 @@
       "away_qb": "Fernando Mendoza",
       "home_qb": "Deshaun Watson",
       "prediction": 4.49,
-      "difference": -1.51
+      "difference": -1.51,
+      "away_injuries": [
+        "D. Luter Jr. (CB, Out)",
+        "A. Butler (DT, Out)",
+        "T. Hemingway (DT, Out)"
+      ],
+      "home_injuries": [
+        "D. Barnett (DE, Out)"
+      ]
     },
     {
       "date": "Nov 29",
@@ -55,7 +72,17 @@
       "away_qb": "J.J. McCarthy",
       "home_qb": "Anthony Richardson",
       "prediction": -0.95,
-      "difference": 3.55
+      "difference": 3.55,
+      "away_injuries": [
+        "D. Phillips (CB, Out)",
+        "T. Johnson (TE, Out)",
+        "J. Pinnock (S, Out)"
+      ],
+      "home_injuries": [
+        "S. Buechele (QB, Out)",
+        "C. Ward (CB, Out)",
+        "J. Tillery (DT, Out)"
+      ]
     },
     {
       "date": "Nov 29",
@@ -66,7 +93,17 @@
       "away_qb": "Geno Smith",
       "home_qb": "Kyle McCord",
       "prediction": -1.23,
-      "difference": 5.27
+      "difference": 5.27,
+      "away_injuries": [
+        "J. Woods (TE, Out)",
+        "T. Wallace (LB, Out)",
+        "N. Lynn (DE, Out)"
+      ],
+      "home_injuries": [
+        "M. Washington (WR, Out)",
+        "J. Joly (TE, Out)",
+        "J. Simpson (S, Out)"
+      ]
     },
     {
       "date": "Nov 29",
@@ -77,7 +114,17 @@
       "away_qb": "Drake Maye",
       "home_qb": "DJ Uiagalelei",
       "prediction": -4.84,
-      "difference": -1.84
+      "difference": -1.84,
+      "away_injuries": [
+        "D. Maye (QB, Out)",
+        "W. Rouse (OL, Out)",
+        "D. Crownover (OT, Out)"
+      ],
+      "home_injuries": [
+        "J. Herbert (QB, Out)",
+        "A. Mesidor (LB, Out)",
+        "T. Still (CB, Out)"
+      ]
     },
     {
       "date": "Nov 29",
@@ -88,7 +135,17 @@
       "away_qb": "Tyler Shough",
       "home_qb": "Joe Burrow",
       "prediction": 7.67,
-      "difference": -1.83
+      "difference": -1.83,
+      "away_injuries": [
+        "Z. Wilson (QB, Out)",
+        "A. Richards (OT, Out)",
+        "T. Fuaga (OT, Out)"
+      ],
+      "home_injuries": [
+        "B. Parker II (OT, Out)",
+        "D. Risner (G, Out)",
+        "L. Robinson (DT, Out)"
+      ]
     },
     {
       "date": "Nov 29",
@@ -99,7 +156,17 @@
       "away_qb": "Sam Darnold",
       "home_qb": "Mac Jones",
       "prediction": 2.78,
-      "difference": 4.28
+      "difference": 4.28,
+      "away_injuries": [
+        "J. Milroe (QB, Out)",
+        "E. Wilson (RB, Out)",
+        "Q. Nelson (G, Out)"
+      ],
+      "home_injuries": [
+        "B. Purdy (QB, Out)",
+        "J. Watkins (WR, Out)",
+        "E. Prysock (CB, Out)"
+      ]
     },
     {
       "date": "Nov 29",
@@ -110,7 +177,17 @@
       "away_qb": "Cam Ward",
       "home_qb": "Trevor Lawrence",
       "prediction": 14.13,
-      "difference": 0.63
+      "difference": 0.63,
+      "away_injuries": [
+        "M. Wright (PK, Out)",
+        "N. Stackhouse (DT, Out)",
+        "C. Thornton (CB, Out)"
+      ],
+      "home_injuries": [
+        "D. Striggow (DE, Out)",
+        "B. Tuten (RB, Out)",
+        "P. Washington (WR, Out)"
+      ]
     },
     {
       "date": "Nov 29",
@@ -121,7 +198,17 @@
       "away_qb": "Jayden Daniels",
       "home_qb": "Josh Johnson",
       "prediction": -3.49,
-      "difference": 2.51
+      "difference": 2.51,
+      "away_injuries": [
+        "A. Kaliakmanis (QB, Out)",
+        "A. Robertson (CB, Out)",
+        "T. Togiai (G, Out)"
+      ],
+      "home_injuries": [
+        "J. Aguilar (QB, Out)",
+        "C. Beck (QB, Out)",
+        "S. Thomas V (CB, Out)"
+      ]
     },
     {
       "date": "Nov 30",
@@ -132,7 +219,14 @@
       "away_qb": "Bryce Young",
       "home_qb": "Baker Mayfield",
       "prediction": 4.54,
-      "difference": 1.54
+      "difference": 1.54,
+      "away_injuries": [
+        "P. Jones II (LB, Out)",
+        "B. Okereke (LB, Out)"
+      ],
+      "home_injuries": [
+        "A. Winfield Jr. (S, Out)"
+      ]
     }
   ]
 }

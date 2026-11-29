@@ -70,6 +70,54 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
     return results
 
 
+
+def _fetch_covers_injuries(url, max_per_team=3):
+    """Fetch Out/Doubtful injuries from Covers.com (best-effort, never fails predictions)."""
+    try:
+        import requests
+        from bs4 import BeautifulSoup
+        hdr = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0.0.0 Safari/537.36"}
+        resp = requests.get(url, headers=hdr, timeout=15)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "lxml")
+        parsed, cur = {}, None
+        for tb in soup.find_all("table"):
+            rows = [[" ".join(td.get_text(" ", strip=True).split()) for td in tr.find_all(["th", "td"])] for tr in tb.find_all("tr")]
+            if not rows:
+                continue
+            if len(rows) == 1 and len(rows[0]) >= 3 and rows[0][2].startswith("("):
+                cur = rows[0][1]
+                parsed[cur] = []
+            elif cur and rows[0][0] == "Player":
+                items = []
+                for row in rows[1:]:
+                    if len(row) >= 3:
+                        player, pos, status = row[0], row[1], row[2]
+                        sl = status.lower()
+                        if sl.startswith("out") or sl.startswith("doubtful"):
+                            st = "Out" if sl.startswith("out") else "Doubtful"
+                            prio = (0 if pos == "QB" else 1, 0 if st == "Out" else 1)
+                            items.append((prio, f"{player} ({pos}, {st})"))
+                items.sort(key=lambda x: x[0])
+                parsed[cur] = [x[1] for x in items[:max_per_team]]
+        return parsed
+    except Exception as exc:
+        print(f"Skipping Covers injury watch ({exc})")
+        return {}
+
+
+def _match_covers_team(canonical, covers_map):
+    if not covers_map:
+        return []
+    c_low = str(canonical).lower().strip()
+    best = None
+    for k, v in covers_map.items():
+        kl = k.lower()
+        if kl.startswith(c_low + " ") or kl == c_low:
+            if best is None or len(k) < len(best[0]):
+                best = (k, v)
+    return best[1] if best else []
+
 def export_github_pages_json(results_df, target_date=None, data_dir="../docs/data/cfb"):
     """Overwrite latest.json for the GitHub Pages dashboard (no daily archive bloat)."""
     if not data_dir:
@@ -84,6 +132,10 @@ def export_github_pages_json(results_df, target_date=None, data_dir="../docs/dat
     )
 
     records = json.loads(results_df.copy().to_json(orient="records"))
+    inj_map = _fetch_covers_injuries("https://www.covers.com/sport/football/ncaaf/injuries")
+    for r in records:
+        r["away_injuries"] = _match_covers_team(r.get("away_name", ""), inj_map)
+        r["home_injuries"] = _match_covers_team(r.get("home_name", ""), inj_map)
     payload = {
         "slate_date": slate_date,
         "updated_at": now_pt.strftime("%Y-%m-%d %I:%M %p %Z"),
