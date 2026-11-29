@@ -1,10 +1,6 @@
 name: Daily NFL Predictions
 
 on:
-  schedule:
-    # 6:21 AM Pacific daily during NFL season (Sep-Feb)
-    - cron: "21 6 * 9-12,1-2 *"
-      timezone: "America/Los_Angeles"
   workflow_dispatch:
     inputs:
       start_date:

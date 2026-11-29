@@ -1,10 +1,6 @@
 name: Daily MLB Predictions (Every 30m, 7 AM - 7:30 PM PT)
 
 on:
-  schedule:
-    # Every 30 min from 7:05 AM to 7:35 PM Pacific during MLB season (Mar-Oct)
-    - cron: "5,35 7-19 * 3-10 *"
-      timezone: "America/Los_Angeles"
   workflow_dispatch:
     inputs:
       target_date:

@@ -1,10 +1,6 @@
 name: Daily CBB Predictions
 
 on:
-  schedule:
-    # 6:13 AM Pacific daily during CBB season (Nov-Apr)
-    - cron: "13 6 * 1-4,11-12 *"
-      timezone: "America/Los_Angeles"
   workflow_dispatch:
     inputs:
       target_date:
