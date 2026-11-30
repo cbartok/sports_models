@@ -1,370 +1,118 @@
 {
-  "slate_date": "2026-11-29",
-  "updated_at": "2026-11-29 01:02 PM PST",
+  "slate_date": "2026-11-30",
+  "updated_at": "2026-11-30 07:01 AM PST",
   "games": [
     {
-      "date": "Nov 29",
-      "away_name": "Drake",
-      "home_name": "North Texas",
-      "neutral": 1,
-      "spread": 1.5,
-      "prediction": 2.22,
-      "difference": 0.72,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Eastern Washington",
-      "home_name": "Wyoming",
+      "date": "Nov 30",
+      "away_name": "Binghamton",
+      "home_name": "Fairleigh Dickinson",
       "neutral": 0,
-      "spread": null,
-      "prediction": 11.3,
-      "difference": null,
+      "spread": 3.5,
+      "prediction": 2.48,
+      "difference": -1.02,
       "away_injuries": [],
       "home_injuries": []
     },
     {
-      "date": "Nov 29",
-      "away_name": "Florida Gulf Coast",
-      "home_name": "LSU New Orleans",
+      "date": "Nov 30",
+      "away_name": "Chicago State",
+      "home_name": "Evansville",
       "neutral": 0,
-      "spread": -3.5,
-      "prediction": -2.04,
-      "difference": 1.46,
+      "spread": 7.5,
+      "prediction": 8.89,
+      "difference": 1.39,
       "away_injuries": [],
       "home_injuries": []
     },
     {
-      "date": "Nov 29",
-      "away_name": "Grambling",
-      "home_name": "Southern Miss",
+      "date": "Nov 30",
+      "away_name": "Florida A&M",
+      "home_name": "Kennesaw State",
       "neutral": 0,
-      "spread": null,
-      "prediction": 7.87,
-      "difference": null,
+      "spread": 25.5,
+      "prediction": 22.07,
+      "difference": -3.43,
       "away_injuries": [],
       "home_injuries": []
     },
     {
-      "date": "Nov 29",
-      "away_name": "Hampton",
-      "home_name": "American",
+      "date": "Nov 30",
+      "away_name": "Lindenwood",
+      "home_name": "Missouri State",
       "neutral": 0,
-      "spread": null,
-      "prediction": 9.73,
-      "difference": null,
+      "spread": 7.5,
+      "prediction": 6.42,
+      "difference": -1.08,
       "away_injuries": [],
       "home_injuries": []
     },
     {
-      "date": "Nov 29",
-      "away_name": "Howard",
-      "home_name": "College of Charleston",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 6.41,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "IUPUI",
-      "home_name": "Tulsa",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 15.15,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Incarnate Word",
-      "home_name": "Grand Canyon",
-      "neutral": 0,
-      "spread": 30.5,
-      "prediction": 28.78,
-      "difference": -1.72,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Iona",
-      "home_name": "Bryant",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 0.32,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Le Moyne",
-      "home_name": "Lafayette",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 4.32,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Lipscomb",
-      "home_name": "Ohio State",
-      "neutral": 0,
-      "spread": 24.5,
-      "prediction": 22.64,
-      "difference": -1.86,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Maryland-Eastern Shore",
-      "home_name": "Longwood",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 14.13,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Milwaukee",
-      "home_name": "Oregon State",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 17.16,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Morehead State",
-      "home_name": "ETSU",
-      "neutral": 0,
-      "spread": 13.5,
-      "prediction": 14.41,
-      "difference": 0.91,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "NJIT",
-      "home_name": "Sacred Heart",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 7.97,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Nicholls State",
-      "home_name": "Texas State",
-      "neutral": 0,
-      "spread": 19.5,
-      "prediction": 17.96,
-      "difference": -1.54,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Norfolk State",
-      "home_name": "Washington",
+      "date": "Nov 30",
+      "away_name": "Montana",
+      "home_name": "Arizona State",
       "neutral": 0,
       "spread": 22.5,
-      "prediction": 24.33,
-      "difference": 1.83,
+      "prediction": 17.84,
+      "difference": -4.66,
       "away_injuries": [],
       "home_injuries": []
     },
     {
-      "date": "Nov 29",
-      "away_name": "North Dakota State",
-      "home_name": "Boise State",
-      "neutral": 1,
+      "date": "Nov 30",
+      "away_name": "Montana State",
+      "home_name": "South Dakota",
+      "neutral": 0,
+      "spread": -4.5,
+      "prediction": -7.39,
+      "difference": -2.89,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Nov 30",
+      "away_name": "Rider",
+      "home_name": "UConn",
+      "neutral": 0,
+      "spread": 44.5,
+      "prediction": 42.33,
+      "difference": -2.17,
+      "away_injuries": [],
+      "home_injuries": [
+        "N. Khamenia (F, Out)"
+      ]
+    },
+    {
+      "date": "Nov 30",
+      "away_name": "Southeast Missouri State",
+      "home_name": "Wichita State",
+      "neutral": 0,
+      "spread": 20.5,
+      "prediction": 22.55,
+      "difference": 2.05,
+      "away_injuries": [],
+      "home_injuries": [
+        "N. Hill (F, Out)"
+      ]
+    },
+    {
+      "date": "Nov 30",
+      "away_name": "Washington State",
+      "home_name": "Murray State",
+      "neutral": 0,
+      "spread": 10.5,
+      "prediction": 9.44,
+      "difference": -1.06,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Nov 30",
+      "away_name": "Western Illinois",
+      "home_name": "Houston Christian",
+      "neutral": 0,
       "spread": 13.5,
-      "prediction": 14.42,
-      "difference": 0.92,
-      "away_injuries": [],
-      "home_injuries": [
-        "T. Rodgers (G, Out)"
-      ]
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Portland",
-      "home_name": "Stanford",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 14.07,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Queens (NC)",
-      "home_name": "Houston",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 34.29,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Rice",
-      "home_name": "Arkansas State",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 4.56,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "South Dakota State",
-      "home_name": "Fresno State",
-      "neutral": 1,
-      "spread": 1.5,
-      "prediction": 2.86,
-      "difference": 1.36,
-      "away_injuries": [],
-      "home_injuries": [
-        "N. Zulemie (G, Out)"
-      ]
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "South Florida",
-      "home_name": "Saint Louis",
-      "neutral": 1,
-      "spread": 6.5,
-      "prediction": 5.52,
-      "difference": -0.98,
-      "away_injuries": [
-        "A. Dancler (G, Out)"
-      ],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Tarleton State",
-      "home_name": "Texas Southern",
-      "neutral": 0,
-      "spread": -3.5,
-      "prediction": -3.58,
-      "difference": -0.08,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Tennessee State",
-      "home_name": "Oklahoma State",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 22.21,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": [
-        "K. Clary (NA, Out)"
-      ]
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "UTSA",
-      "home_name": "SIU-Edwardsville",
-      "neutral": 0,
-      "spread": null,
-      "prediction": -1.05,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Utah State",
-      "home_name": "New Mexico",
-      "neutral": 0,
-      "spread": null,
-      "prediction": -5.21,
-      "difference": null,
-      "away_injuries": [
-        "C. Turnbull (F, Out)"
-      ],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Vermont",
-      "home_name": "Hofstra",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 1.04,
-      "difference": null,
-      "away_injuries": [
-        "G. Yalden (F, Out)"
-      ],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "West Florida",
-      "home_name": "Florida State",
-      "neutral": 1,
-      "spread": null,
-      "prediction": 23.31,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": [
-        "A. Swinton (F, Out)"
-      ]
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "West Georgia",
-      "home_name": "USC Upstate",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 0.49,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "Western Carolina",
-      "home_name": "Charlotte",
-      "neutral": 0,
-      "spread": null,
-      "prediction": 11.35,
-      "difference": null,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 29",
-      "away_name": "William & Mary",
-      "home_name": "James Madison",
-      "neutral": 0,
-      "spread": 5.5,
-      "prediction": 10.2,
-      "difference": 4.7,
+      "prediction": 11.74,
+      "difference": -1.76,
       "away_injuries": [],
       "home_injuries": []
     }
