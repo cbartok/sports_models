@@ -276,6 +276,42 @@ class NflDataLayer:
             )
         return games
 
+    def _fetch_espn_out_qbs(self):
+        """Return {canonical_team_name: set of lowercased Out/Doubtful QB last names} from ESPN."""
+        try:
+            data = self.session.get(f"{ESPN_NFL_BASE_URL}/injuries", timeout=15).json()
+            out = {}
+            for grp in data.get("injuries", []):
+                tname = grp.get("displayName", "").lower()
+                qbs = set()
+                for inj in grp.get("injuries", []):
+                    st = str(inj.get("status", ""))
+                    if st not in ("Out", "Doubtful"):
+                        continue
+                    ath = inj.get("athlete", {})
+                    if ath.get("position", {}).get("abbreviation") == "QB":
+                        full = str(ath.get("displayName", "")).strip().lower()
+                        if full:
+                            qbs.add(full)
+                            qbs.add(full.split()[-1])
+                if qbs:
+                    out[tname] = qbs
+            return out
+        except Exception:
+            return {}
+
+    @staticmethod
+    def _is_qb_out(canonical_team, qb_name, espn_out_qbs):
+        if not qb_name or not espn_out_qbs:
+            return False
+        c_low = str(canonical_team).lower().replace("la ", "los angeles ").replace("ny ", "new york ").strip()
+        q_low = str(qb_name).strip().lower()
+        q_last = q_low.split()[-1] if q_low else ""
+        for k, qbs in espn_out_qbs.items():
+            if k.startswith(c_low):
+                return (q_low in qbs) or (q_last in qbs)
+        return False
+
     def create_dataframe(self, start_day, end_day, include_completed=False):
         start_dt = pd.to_datetime(start_day).normalize()
         end_dt = pd.to_datetime(end_day).normalize()
@@ -326,6 +362,7 @@ class NflDataLayer:
 
         years = list(range(max(2009, season - 3), season + 1))
         off_cum, def_cum, qb_lookup, qb_latest = self._build_point_in_time_tables(years)
+        espn_out_qbs = self._fetch_espn_out_qbs()
 
         rows = []
         for _, g in df.iterrows():
@@ -343,6 +380,14 @@ class NflDataLayer:
 
             hqb = qb_lookup.get((hqb_id, season, wk), qb_latest.get(hqb_id, -0.04))
             aqb = qb_lookup.get((aqb_id, season, wk), qb_latest.get(aqb_id, -0.04))
+            h_starter_out = self._is_qb_out(g["home_name"], hqb_name, espn_out_qbs)
+            a_starter_out = self._is_qb_out(g["away_name"], aqb_name, espn_out_qbs)
+            if h_starter_out:
+                hqb = -0.04
+                hqb_name = f"Backup ({hqb_name.split()[-1]} Out)"
+            if a_starter_out:
+                aqb = -0.04
+                aqb_name = f"Backup ({aqb_name.split()[-1]} Out)"
             spread = g["espn_spread"] if pd.notna(g["espn_spread"]) else g["spread_line"]
 
             rows.append(
@@ -351,6 +396,7 @@ class NflDataLayer:
                     "home_name": g["home_name"],
                     "away_qb": aqb_name,
                     "home_qb": hqb_name,
+                    "starter_qb_out": bool(h_starter_out or a_starter_out),
                     "date": g["date"],
                     "neutral": int(g["neutral"]),
                     "away_short_rest": int(g["away_rest"] < 6) if pd.notna(g["away_rest"]) else 0,
