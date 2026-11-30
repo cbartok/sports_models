@@ -1,0 +1,330 @@
+{
+  "updated_at": "2026-11-30 01:37 PM PST",
+  "totals": {
+    "cbb": {
+      "all": {
+        "w": 0,
+        "l": 0,
+        "p": 0
+      },
+      "edge_1": {
+        "w": 0,
+        "l": 0,
+        "p": 0
+      },
+      "edge_2": {
+        "w": 0,
+        "l": 0,
+        "p": 0
+      },
+      "edge_3": {
+        "w": 0,
+        "l": 0,
+        "p": 0
+      }
+    },
+    "cfb": {
+      "all": {
+        "w": 0,
+        "l": 0,
+        "p": 0
+      },
+      "edge_1": {
+        "w": 0,
+        "l": 0,
+        "p": 0
+      },
+      "edge_2": {
+        "w": 0,
+        "l": 0,
+        "p": 0
+      },
+      "edge_3": {
+        "w": 0,
+        "l": 0,
+        "p": 0
+      }
+    },
+    "nfl": {
+      "all": {
+        "w": 0,
+        "l": 0,
+        "p": 0
+      },
+      "edge_1": {
+        "w": 0,
+        "l": 0,
+        "p": 0
+      },
+      "edge_2": {
+        "w": 0,
+        "l": 0,
+        "p": 0
+      },
+      "edge_3": {
+        "w": 0,
+        "l": 0,
+        "p": 0
+      }
+    },
+    "mlb": {
+      "all_official": {
+        "w": 0,
+        "l": 0,
+        "units": 0.0
+      },
+      "ev_2_5": {
+        "w": 0,
+        "l": 0,
+        "units": 0.0
+      }
+    }
+  },
+  "pending": {
+    "cbb": {
+      "2026-11-30|Binghamton|Fairleigh Dickinson": {
+        "game_date": "2026-11-30",
+        "away_name": "Binghamton",
+        "home_name": "Fairleigh Dickinson",
+        "spread": 3.5,
+        "prediction": 2.48
+      },
+      "2026-11-30|Chicago State|Evansville": {
+        "game_date": "2026-11-30",
+        "away_name": "Chicago State",
+        "home_name": "Evansville",
+        "spread": 7.5,
+        "prediction": 8.89
+      },
+      "2026-11-30|Florida A&M|Kennesaw State": {
+        "game_date": "2026-11-30",
+        "away_name": "Florida A&M",
+        "home_name": "Kennesaw State",
+        "spread": 25.5,
+        "prediction": 22.07
+      },
+      "2026-11-30|Lindenwood|Missouri State": {
+        "game_date": "2026-11-30",
+        "away_name": "Lindenwood",
+        "home_name": "Missouri State",
+        "spread": 7.5,
+        "prediction": 6.42
+      },
+      "2026-11-30|Montana|Arizona State": {
+        "game_date": "2026-11-30",
+        "away_name": "Montana",
+        "home_name": "Arizona State",
+        "spread": 22.5,
+        "prediction": 17.84
+      },
+      "2026-11-30|Montana State|South Dakota": {
+        "game_date": "2026-11-30",
+        "away_name": "Montana State",
+        "home_name": "South Dakota",
+        "spread": -4.5,
+        "prediction": -7.39
+      },
+      "2026-11-30|Rider|UConn": {
+        "game_date": "2026-11-30",
+        "away_name": "Rider",
+        "home_name": "UConn",
+        "spread": 44.5,
+        "prediction": 42.33
+      },
+      "2026-11-30|Southeast Missouri State|Wichita State": {
+        "game_date": "2026-11-30",
+        "away_name": "Southeast Missouri State",
+        "home_name": "Wichita State",
+        "spread": 20.5,
+        "prediction": 22.55
+      },
+      "2026-11-30|Washington State|Murray State": {
+        "game_date": "2026-11-30",
+        "away_name": "Washington State",
+        "home_name": "Murray State",
+        "spread": 10.5,
+        "prediction": 9.44
+      },
+      "2026-11-30|Western Illinois|Houston Christian": {
+        "game_date": "2026-11-30",
+        "away_name": "Western Illinois",
+        "home_name": "Houston Christian",
+        "spread": 13.5,
+        "prediction": 11.74
+      }
+    },
+    "cfb": {
+      "2026-12-04|Jacksonville State|Liberty": {
+        "game_date": "2026-12-04",
+        "away_name": "Jacksonville State",
+        "home_name": "Liberty",
+        "spread": 13.5,
+        "prediction": 18.27
+      },
+      "2026-12-04|Louisiana Tech|Georgia Southern": {
+        "game_date": "2026-12-04",
+        "away_name": "Louisiana Tech",
+        "home_name": "Georgia Southern",
+        "spread": 3.0,
+        "prediction": 0.98
+      },
+      "2026-12-04|North Dakota State|New Mexico": {
+        "game_date": "2026-12-04",
+        "away_name": "North Dakota State",
+        "home_name": "New Mexico",
+        "spread": 7.0,
+        "prediction": 8.33
+      },
+      "2026-12-04|San Diego State|Boise State": {
+        "game_date": "2026-12-04",
+        "away_name": "San Diego State",
+        "home_name": "Boise State",
+        "spread": 16.5,
+        "prediction": 19.7
+      },
+      "2026-12-04|Texas Tech|Utah": {
+        "game_date": "2026-12-04",
+        "away_name": "Texas Tech",
+        "home_name": "Utah",
+        "spread": 2.5,
+        "prediction": 7.94
+      },
+      "2026-12-05|Indiana|UCLA": {
+        "game_date": "2026-12-05",
+        "away_name": "Indiana",
+        "home_name": "UCLA",
+        "spread": -13.5,
+        "prediction": -1.24
+      },
+      "2026-12-05|North Texas|UTSA": {
+        "game_date": "2026-12-05",
+        "away_name": "North Texas",
+        "home_name": "UTSA",
+        "spread": 7.5,
+        "prediction": 1.8
+      },
+      "2026-12-05|Texas|Georgia": {
+        "game_date": "2026-12-05",
+        "away_name": "Texas",
+        "home_name": "Georgia",
+        "spread": 9.5,
+        "prediction": 10.14
+      },
+      "2026-12-05|Toledo|Buffalo": {
+        "game_date": "2026-12-05",
+        "away_name": "Toledo",
+        "home_name": "Buffalo",
+        "spread": -7.5,
+        "prediction": -4.68
+      },
+      "2026-12-05|Wake Forest|Miami (FL)": {
+        "game_date": "2026-12-05",
+        "away_name": "Wake Forest",
+        "home_name": "Miami (FL)",
+        "spread": 3.5,
+        "prediction": 2.29
+      }
+    },
+    "nfl": {
+      "2026-12-03|Kansas City|LA Rams": {
+        "game_date": "2026-12-03",
+        "away_name": "Kansas City",
+        "home_name": "LA Rams",
+        "spread": -1.5,
+        "prediction": 0.57
+      },
+      "2026-12-06|Buffalo|New England": {
+        "game_date": "2026-12-06",
+        "away_name": "Buffalo",
+        "home_name": "New England",
+        "spread": -10.0,
+        "prediction": -4.25
+      },
+      "2026-12-06|Carolina|Minnesota": {
+        "game_date": "2026-12-06",
+        "away_name": "Carolina",
+        "home_name": "Minnesota",
+        "spread": 6.5,
+        "prediction": 4.68
+      },
+      "2026-12-06|Cincinnati|Cleveland": {
+        "game_date": "2026-12-06",
+        "away_name": "Cincinnati",
+        "home_name": "Cleveland",
+        "spread": -7.5,
+        "prediction": -4.65
+      },
+      "2026-12-06|Detroit|Atlanta": {
+        "game_date": "2026-12-06",
+        "away_name": "Detroit",
+        "home_name": "Atlanta",
+        "spread": -4.5,
+        "prediction": -5.44
+      },
+      "2026-12-06|Green Bay|New Orleans": {
+        "game_date": "2026-12-06",
+        "away_name": "Green Bay",
+        "home_name": "New Orleans",
+        "spread": -6.5,
+        "prediction": -3.1
+      },
+      "2026-12-06|Houston|Pittsburgh": {
+        "game_date": "2026-12-06",
+        "away_name": "Houston",
+        "home_name": "Pittsburgh",
+        "spread": -3.0,
+        "prediction": -0.5
+      },
+      "2026-12-06|Jacksonville|Chicago": {
+        "game_date": "2026-12-06",
+        "away_name": "Jacksonville",
+        "home_name": "Chicago",
+        "spread": 3.5,
+        "prediction": -3.94
+      },
+      "2026-12-06|LA Chargers|Tampa Bay": {
+        "game_date": "2026-12-06",
+        "away_name": "LA Chargers",
+        "home_name": "Tampa Bay",
+        "spread": 6.5,
+        "prediction": 8.25
+      },
+      "2026-12-06|Miami|Denver": {
+        "game_date": "2026-12-06",
+        "away_name": "Miami",
+        "home_name": "Denver",
+        "spread": 14.5,
+        "prediction": 9.58
+      },
+      "2026-12-06|Philadelphia|Arizona": {
+        "game_date": "2026-12-06",
+        "away_name": "Philadelphia",
+        "home_name": "Arizona",
+        "spread": -4.5,
+        "prediction": -0.16
+      },
+      "2026-12-06|San Francisco|NY Giants": {
+        "game_date": "2026-12-06",
+        "away_name": "San Francisco",
+        "home_name": "NY Giants",
+        "spread": -6.0,
+        "prediction": -3.21
+      },
+      "2026-12-06|Washington|Tennessee": {
+        "game_date": "2026-12-06",
+        "away_name": "Washington",
+        "home_name": "Tennessee",
+        "spread": -5.5,
+        "prediction": -4.66
+      },
+      "2026-11-30|Carolina|Tampa Bay": {
+        "game_date": "2026-11-30",
+        "away_name": "Carolina",
+        "home_name": "Tampa Bay",
+        "spread": 3.5,
+        "prediction": 4.54
+      }
+    },
+    "mlb": {}
+  }
+}
