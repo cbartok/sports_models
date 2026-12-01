@@ -1,10 +1,7 @@
 name: Weekly Golf Outright Predictions (Tue/Wed/Thu + Sun Final)
 
 on:
-  schedule:
-    # Tue/Wed/Thu at 8:00 AM PT (15:00 UTC PDT / 16:00 UTC PST) + Sun evening final update
-    - cron: "0 15 * * 2,3,4"
-    - cron: "0 2 * * 1"
+  # Triggered via cron-job.org (workflow_dispatch) or manually
   workflow_dispatch:
     inputs:
       force_remodel:
