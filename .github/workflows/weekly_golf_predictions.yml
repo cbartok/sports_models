@@ -1,0 +1,56 @@
+name: Weekly Golf Outright Predictions (Tue/Wed/Thu + Sun Final)
+
+on:
+  schedule:
+    # Tue/Wed/Thu at 8:00 AM PT (15:00 UTC PDT / 16:00 UTC PST) + Sun evening final update
+    - cron: "0 15 * * 2,3,4"
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+    inputs:
+      force_remodel:
+        description: "Force re-running model even if tournament is Live/Final (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "Golf/requirements.txt"
+
+      - name: Install dependencies
+        run: pip install -r "Golf/requirements.txt"
+
+      - name: Run weekly Golf outright model & refresh FanDuel odds
+        working-directory: "Golf"
+        run: |
+          if [ "${{ github.event.inputs.force_remodel }}" = "true" ]; then
+            python golf_weekly_runner.py --force
+          else
+            python golf_weekly_runner.py
+          fi
+
+      - name: Publish updated Golf predictions to GitHub Pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/golf/latest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Golf predictions ($(TZ='America/Los_Angeles' date +'%Y-%m-%d %H:%M %Z'))"
+            git pull --rebase origin master
+            git push
+          else
+            echo "No changes in docs/data/golf/latest.json to commit."
+          fi
