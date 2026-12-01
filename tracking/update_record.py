@@ -31,6 +31,7 @@ LATEST_PATHS = {
     "cfb": os.path.join(REPO_ROOT, "docs", "data", "cfb", "latest.json"),
     "nfl": os.path.join(REPO_ROOT, "docs", "data", "nfl", "latest.json"),
     "mlb": os.path.join(REPO_ROOT, "docs", "data", "mlb", "latest.json"),
+    "golf": os.path.join(REPO_ROOT, "docs", "data", "golf", "latest.json"),
 }
 
 NFL_ABBR_TO_NAME = {
@@ -44,6 +45,17 @@ NFL_ABBR_TO_NAME = {
     "PIT": "Pittsburgh", "SEA": "Seattle", "SF": "San Francisco", "TB": "Tampa Bay",
     "TEN": "Tennessee", "WAS": "Washington", "WSH": "Washington",
 }
+
+
+def _empty_golf_totals():
+    return {
+        "events": 0,
+        "ev_plays": {"w": 0, "l": 0, "units": 0.0, "expected_wins": 0.0},
+        "ev_10_plus": {"w": 0, "l": 0, "units": 0.0, "expected_wins": 0.0},
+        "top_10_winner": 0,
+        "top_20_winner": 0,
+        "winner_ranks": [],
+    }
 
 
 def _empty_record():
@@ -64,15 +76,19 @@ def _empty_record():
                 "all_official": {"w": 0, "l": 0, "units": 0.0},
                 "ev_2_5": {"w": 0, "l": 0, "units": 0.0},
             },
+            "golf": _empty_golf_totals(),
         },
-        "pending": {"cbb": {}, "cfb": {}, "nfl": {}, "mlb": {}},
+        "pending": {"cbb": {}, "cfb": {}, "nfl": {}, "mlb": {}, "golf": {}},
     }
 
 
 def _load_record():
     if os.path.exists(RECORD_JSON):
         with open(RECORD_JSON, encoding="utf-8") as f:
-            return json.load(f)
+            rec = json.load(f)
+        rec.setdefault("totals", {}).setdefault("golf", _empty_golf_totals())
+        rec.setdefault("pending", {}).setdefault("golf", {})
+        return rec
     return _empty_record()
 
 
@@ -292,6 +308,156 @@ def _grade_mlb(record: dict, now_pt: datetime) -> tuple[int, int]:
     return graded_count, added
 
 
+def _fetch_espn_golf_winner(event_id: str, year: int) -> str | None:
+    """Look up the final winner of a completed PGA Tour event from ESPN scoreboard."""
+    try:
+        resp = requests.get(
+            "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard",
+            params={"dates": str(year)},
+            timeout=15,
+        )
+        resp.raise_for_status()
+        for ev in resp.json().get("events", []):
+            if str(ev.get("id", "")) != str(event_id):
+                continue
+            status_name = ev.get("status", {}).get("type", {}).get("name", "")
+            if status_name != "STATUS_FINAL":
+                return None
+            comp = (ev.get("competitions") or [{}])[0]
+            for c in comp.get("competitors", []):
+                if c.get("order") == 1:
+                    return c.get("athlete", {}).get("displayName")
+    except Exception:
+        return None
+    return None
+
+
+def _grade_golf(record: dict, now_pt: datetime) -> tuple[int, int]:
+    """
+    Track and grade PGA Tour +EV outright picks (flat 1u per pick) + Expected Wins
+    and model winner rank capture.
+
+    - While state == 'pre', updates pending picks with the latest pre-tournament closing odds.
+    - Once state == 'in' or 'post', pending picks are locked so live odds never overwrite them.
+    - Once the tournament finishes ('post'), grades all locked +EV picks and removes from pending.
+    """
+    pending = record["pending"]["golf"]
+    totals = record["totals"]["golf"]
+
+    latest_payload = None
+    latest_path = LATEST_PATHS["golf"]
+    if os.path.exists(latest_path):
+        with open(latest_path, encoding="utf-8") as f:
+            latest_payload = json.load(f)
+
+    # 1. Add/update current tournament in pending BEFORE grading (so a single post-event run still grades cleanly)
+    added = 0
+    if latest_payload and latest_payload.get("event_id"):
+        eid = str(latest_payload["event_id"])
+        ev_state = latest_payload.get("state", "pre")
+        players = latest_payload.get("players", [])
+        ev_picks = [
+            {
+                "name": p["name"],
+                "norm_name": p["norm_name"],
+                "book_odds": int(p["book_odds"]),
+                "model_win_prob": float(p["model_win_prob"]),
+                "ev_pct": float(p["ev_pct"]),
+            }
+            for p in players
+            if p.get("ev_pct") is not None and float(p["ev_pct"]) > 0 and p.get("book_odds") is not None
+        ]
+        # Players in latest.json are sorted descending by model_win_prob
+        player_ranks = {p["norm_name"]: idx + 1 for idx, p in enumerate(players)}
+
+        existing = pending.get(eid)
+        if existing is None and ev_state in ("pre", "in"):
+            pending[eid] = {
+                "tournament": latest_payload.get("tournament", "PGA Tour Event"),
+                "start_date": latest_payload.get("start_date", now_pt.strftime("%Y-%m-%d")),
+                "end_date": latest_payload.get("end_date", ""),
+                "odds_locked": bool(latest_payload.get("odds_locked", False)),
+                "picks": ev_picks,
+                "player_ranks": player_ranks,
+            }
+            added = len(ev_picks)
+        elif existing is not None and not existing.get("odds_locked", False) and ev_state == "pre":
+            # Refresh pre-tournament closing odds & +EV picks until Round 1 tees off
+            existing["picks"] = ev_picks
+            existing["player_ranks"] = player_ranks
+            existing["odds_locked"] = False
+            added = len(ev_picks)
+        elif existing is not None and ev_state in ("in", "post"):
+            existing["odds_locked"] = True
+
+    # 2. Grade any pending tournaments that have finished
+    graded_events = 0
+    to_remove = []
+    for eid, ev in list(pending.items()):
+        winner = None
+        if latest_payload and str(latest_payload.get("event_id", "")) == eid:
+            if latest_payload.get("state") == "post" and latest_payload.get("winner"):
+                winner = latest_payload["winner"]
+        if winner is None:
+            try:
+                ev_year = int(str(ev.get("start_date", now_pt.year))[:4])
+            except ValueError:
+                ev_year = now_pt.year
+            winner = _fetch_espn_golf_winner(eid, ev_year)
+
+        if not winner:
+            # Expire stale ungradeable entries older than 21 days
+            try:
+                end_str = ev.get("end_date") or ev.get("start_date", "")
+                if end_str and (now_pt.date() - datetime.strptime(end_str, "%Y-%m-%d").date()).days > 21:
+                    to_remove.append(eid)
+            except ValueError:
+                pass
+            continue
+
+        win_key = _norm_key(winner)
+        totals["events"] += 1
+
+        # Track winner's pre-tournament model rank
+        matched_rank = None
+        for nm, rk in (ev.get("player_ranks") or {}).items():
+            if _norm_key(nm) == win_key:
+                matched_rank = int(rk)
+                break
+        if matched_rank is not None:
+            totals["winner_ranks"].append(matched_rank)
+            if matched_rank <= 10:
+                totals["top_10_winner"] += 1
+            if matched_rank <= 20:
+                totals["top_20_winner"] += 1
+
+        # Grade every locked +EV outright pick (flat 1u)
+        for pick in ev.get("picks", []):
+            won = _norm_key(pick["norm_name"]) == win_key
+            am = float(pick["book_odds"])
+            profit = (am / 100.0 if am > 0 else 100.0 / abs(am)) if won else -1.0
+            prob = float(pick["model_win_prob"])
+
+            b_all = totals["ev_plays"]
+            b_all["w" if won else "l"] += 1
+            b_all["units"] = round(b_all["units"] + profit, 2)
+            b_all["expected_wins"] = round(b_all["expected_wins"] + prob, 3)
+
+            if float(pick["ev_pct"]) >= 10.0:
+                b_10 = totals["ev_10_plus"]
+                b_10["w" if won else "l"] += 1
+                b_10["units"] = round(b_10["units"] + profit, 2)
+                b_10["expected_wins"] = round(b_10["expected_wins"] + prob, 3)
+
+        to_remove.append(eid)
+        graded_events += 1
+
+    for eid in to_remove:
+        pending.pop(eid, None)
+
+    return graded_events, added
+
+
 def _fmt_wlp(b: dict) -> str:
     w, l, p = b["w"], b["l"], b["p"]
     decided = w + l
@@ -332,6 +498,45 @@ def _write_markdown(record: dict):
         "| :--- | :---: | :---: |",
         f"| **All Official-Lineup Top Side** | {_fmt_mlb(m['all_official'])} | {len(record['pending']['mlb'])} |",
         f"| **+EV ≥ 2.5% Plays** | {_fmt_mlb(m['ev_2_5'])} | — |",
+    ]
+
+    g = t["golf"]
+    g_pending_events = record["pending"]["golf"]
+    pending_all_picks = sum(len(ev.get("picks", [])) for ev in g_pending_events.values())
+    pending_10_picks = sum(
+        sum(1 for p in ev.get("picks", []) if float(p.get("ev_pct", 0.0)) >= 10.0)
+        for ev in g_pending_events.values()
+    )
+
+    def _fmt_golf_wins(b):
+        return f"{b['w']}-{b['l']} ({b['expected_wins']:.2f} exp)"
+
+    def _fmt_golf_units(b):
+        bets = b["w"] + b["l"]
+        roi = f"{(b['units'] / bets) * 100:+.1f}%" if bets > 0 else "—"
+        return f"{b['units']:+.2f}u ({roi})"
+
+    ev_cnt = g["events"]
+    t10_str = f"{(g['top_10_winner'] / ev_cnt) * 100:.1f}%" if ev_cnt > 0 else "—"
+    t20_str = f"{(g['top_20_winner'] / ev_cnt) * 100:.1f}%" if ev_cnt > 0 else "—"
+    ranks = sorted(g.get("winner_ranks", []))
+    if ranks:
+        mid = len(ranks) // 2
+        med_rk = ranks[mid] if len(ranks) % 2 == 1 else (ranks[mid - 1] + ranks[mid]) / 2.0
+        med_str = f"{med_rk:.1f}"
+    else:
+        med_str = "—"
+
+    lines += [
+        "",
+        "## PGA Tour Golf Outrights (+EV Plays, Flat 1u)",
+        "",
+        "| Tier | Actual Wins (Expected) | Units (ROI) | Pending Picks |",
+        "| :--- | :---: | :---: | :---: |",
+        f"| **All +EV Plays (> 0%)** | {_fmt_golf_wins(g['ev_plays'])} | {_fmt_golf_units(g['ev_plays'])} | {pending_all_picks} ({len(g_pending_events)} event{'s' if len(g_pending_events) != 1 else ''}) |",
+        f"| **Strong +EV Plays (≥ 10%)** | {_fmt_golf_wins(g['ev_10_plus'])} | {_fmt_golf_units(g['ev_10_plus'])} | {pending_10_picks} |",
+        "",
+        f"*Tournaments Graded: {ev_cnt} · Top-10 Winner Capture: {t10_str} · Top-20 Winner Capture: {t20_str} · Median Winner Rank: {med_str}*",
         "",
     ]
     with open(RECORD_MD, "w", encoding="utf-8") as f:
@@ -340,7 +545,7 @@ def _write_markdown(record: dict):
 
 def main():
     parser = argparse.ArgumentParser(description="Update running W-L-P record for a sport.")
-    parser.add_argument("--sport", required=True, choices=["cbb", "cfb", "nfl", "mlb"])
+    parser.add_argument("--sport", required=True, choices=["cbb", "cfb", "nfl", "mlb", "golf"])
     args = parser.parse_args()
 
     os.makedirs(os.path.dirname(RECORD_JSON), exist_ok=True)
@@ -349,6 +554,8 @@ def main():
 
     if args.sport == "mlb":
         graded, added = _grade_mlb(record, now_pt)
+    elif args.sport == "golf":
+        graded, added = _grade_golf(record, now_pt)
     else:
         graded, added = _grade_spread_sport(record, args.sport, now_pt)
 
@@ -357,9 +564,10 @@ def main():
         json.dump(record, f, indent=2)
     _write_markdown(record)
 
+    unit_lbl = "tournaments" if args.sport == "golf" else "games"
     print(
-        f"[{args.sport.upper()}] Graded {graded} finished games | "
-        f"Tracking {len(record['pending'][args.sport])} pending games."
+        f"[{args.sport.upper()}] Graded {graded} finished {unit_lbl} | "
+        f"Tracking {len(record['pending'][args.sport])} pending {unit_lbl}."
     )
 
 

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 07:04 AM PST",
+  "updated_at": "2026-12-01 08:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -78,6 +78,24 @@
         "l": 0,
         "units": 0.0
       }
+    },
+    "golf": {
+      "events": 0,
+      "ev_plays": {
+        "w": 0,
+        "l": 0,
+        "units": 0.0,
+        "expected_wins": 0.0
+      },
+      "ev_10_plus": {
+        "w": 0,
+        "l": 0,
+        "units": 0.0,
+        "expected_wins": 0.0
+      },
+      "top_10_winner": 0,
+      "top_20_winner": 0,
+      "winner_ranks": []
     }
   },
   "pending": {
@@ -605,6 +623,59 @@
         "prediction": 1.24
       }
     },
-    "mlb": {}
+    "mlb": {},
+    "golf": {
+      "401850982": {
+        "tournament": "Hero World Challenge",
+        "start_date": "2026-12-03",
+        "end_date": "2026-12-06",
+        "odds_locked": false,
+        "picks": [
+          {
+            "name": "Matt Fitzpatrick",
+            "norm_name": "matt fitzpatrick",
+            "book_odds": 1500,
+            "model_win_prob": 0.0791,
+            "ev_pct": 26.56
+          },
+          {
+            "name": "Si Woo Kim",
+            "norm_name": "si woo kim",
+            "book_odds": 1600,
+            "model_win_prob": 0.0641,
+            "ev_pct": 8.96
+          },
+          {
+            "name": "Jacob Bridgeman",
+            "norm_name": "jacob bridgeman",
+            "book_odds": 2200,
+            "model_win_prob": 0.05174,
+            "ev_pct": 19.01
+          }
+        ],
+        "player_ranks": {
+          "scottie scheffler": 1,
+          "matt fitzpatrick": 2,
+          "si woo kim": 3,
+          "chris gotterup": 4,
+          "sam burns": 5,
+          "xander schauffele": 6,
+          "jacob bridgeman": 7,
+          "cameron young": 8,
+          "j j spaun": 9,
+          "hideki matsuyama": 10,
+          "ryan gerard": 11,
+          "justin thomas": 12,
+          "robert macintyre": 13,
+          "michael brennan": 14,
+          "tom kim": 15,
+          "akshay bhatia": 16,
+          "keegan bradley": 17,
+          "sepp straka": 18,
+          "rickie fowler": 19,
+          "tiger woods": 20
+        }
+      }
+    }
   }
 }

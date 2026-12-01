@@ -39,15 +39,18 @@ jobs:
             python golf_weekly_runner.py
           fi
 
+      - name: Update Golf Outright +EV Ledger
+        run: python tracking/update_record.py --sport golf
+
       - name: Publish updated Golf predictions to GitHub Pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/golf/latest.json
+          git add docs/data/golf/latest.json tracking/record.json tracking/RECORD.md
           if ! git diff --cached --quiet; then
             git commit -m "Update Golf predictions ($(TZ='America/Los_Angeles' date +'%Y-%m-%d %H:%M %Z'))"
             git pull --rebase origin master
             git push
           else
-            echo "No changes in docs/data/golf/latest.json to commit."
+            echo "No changes in Golf predictions or ledger to commit."
           fi

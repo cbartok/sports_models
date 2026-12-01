@@ -1,6 +1,6 @@
 # Live Out-of-Sample Performance Record
 
-*Last updated: 2026-12-01 07:04 AM PST*
+*Last updated: 2026-12-01 08:02 AM PST*
 
 ## Spread Models (ATS: Wins–Losses–Pushes)
 
@@ -16,3 +16,12 @@
 | :--- | :---: | :---: |
 | **All Official-Lineup Top Side** | 0-0 (—, +0.00u) | 0 |
 | **+EV ≥ 2.5% Plays** | 0-0 (—, +0.00u) | — |
+
+## PGA Tour Golf Outrights (+EV Plays, Flat 1u)
+
+| Tier | Actual Wins (Expected) | Units (ROI) | Pending Picks |
+| :--- | :---: | :---: | :---: |
+| **All +EV Plays (> 0%)** | 0-0 (0.00 exp) | +0.00u (—) | 3 (1 event) |
+| **Strong +EV Plays (≥ 10%)** | 0-0 (0.00 exp) | +0.00u (—) | 2 |
+
+*Tournaments Graded: 0 · Top-10 Winner Capture: — · Top-20 Winner Capture: — · Median Winner Rank: —*
