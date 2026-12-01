@@ -1,6 +1,6 @@
 {
-  "slate_date": "2026-11-30",
-  "updated_at": "2026-11-30 07:02 AM PST",
+  "slate_date": "2026-12-01",
+  "updated_at": "2026-12-01 07:03 AM PST",
   "games": [
     {
       "date": "Dec 4",
@@ -8,8 +8,8 @@
       "home_name": "Liberty",
       "neutral": 0,
       "spread": 13.5,
-      "prediction": 18.27,
-      "difference": 4.77,
+      "prediction": 17.43,
+      "difference": 3.93,
       "away_injuries": [
         "F. Baret Jr. (WR, Out)",
         "A. Watkins (WR, Out)",
@@ -24,9 +24,9 @@
       "away_name": "Louisiana Tech",
       "home_name": "Georgia Southern",
       "neutral": 0,
-      "spread": 3.0,
-      "prediction": 0.98,
-      "difference": -2.02,
+      "spread": 2.5,
+      "prediction": 4.51,
+      "difference": 2.01,
       "away_injuries": [
         "D. Brooks (RB, Out)",
         "D. Benedix (WR, Out)"
@@ -41,8 +41,8 @@
       "home_name": "New Mexico",
       "neutral": 0,
       "spread": 7.0,
-      "prediction": 8.33,
-      "difference": 1.33,
+      "prediction": 9.23,
+      "difference": 2.23,
       "away_injuries": [
         "D. Scott (RB, Out)",
         "N. Punni (RB, Out)",
@@ -60,8 +60,8 @@
       "home_name": "Boise State",
       "neutral": 0,
       "spread": 16.5,
-      "prediction": 19.7,
-      "difference": 3.2,
+      "prediction": 19.29,
+      "difference": 2.79,
       "away_injuries": [],
       "home_injuries": []
     },
@@ -71,8 +71,8 @@
       "home_name": "Utah",
       "neutral": 1,
       "spread": 2.5,
-      "prediction": 7.94,
-      "difference": 5.44,
+      "prediction": 8.5,
+      "difference": 6.0,
       "away_injuries": [
         "D. Lee Jr. (WR, Out)",
         "C. Dickey (RB, Out)"
@@ -84,9 +84,9 @@
       "away_name": "Indiana",
       "home_name": "UCLA",
       "neutral": 1,
-      "spread": -13.5,
-      "prediction": -1.24,
-      "difference": 12.26,
+      "spread": -14.0,
+      "prediction": -4.88,
+      "difference": 9.12,
       "away_injuries": [],
       "home_injuries": [
         "N. Iamaleava (QB, Out)",
@@ -100,8 +100,8 @@
       "home_name": "UTSA",
       "neutral": 0,
       "spread": 7.5,
-      "prediction": 1.8,
-      "difference": -5.7,
+      "prediction": 1.79,
+      "difference": -5.71,
       "away_injuries": [],
       "home_injuries": [
         "B. Donnell (RB, Out)"
@@ -113,8 +113,8 @@
       "home_name": "Georgia",
       "neutral": 1,
       "spread": 9.5,
-      "prediction": 10.14,
-      "difference": 0.64,
+      "prediction": 11.71,
+      "difference": 2.21,
       "away_injuries": [
         "T. Goosby (OG, Out)"
       ],
@@ -129,8 +129,8 @@
       "home_name": "Buffalo",
       "neutral": 1,
       "spread": -7.5,
-      "prediction": -4.68,
-      "difference": 2.82,
+      "prediction": -4.77,
+      "difference": 2.73,
       "away_injuries": [
         "T. Kelleher (TE, Out)",
         "K. Gilbert Jr. (WR, Out)",
@@ -148,8 +148,8 @@
       "home_name": "Miami (FL)",
       "neutral": 1,
       "spread": 3.5,
-      "prediction": 2.29,
-      "difference": -1.21,
+      "prediction": 2.45,
+      "difference": -1.05,
       "away_injuries": [],
       "home_injuries": [
         "J. Moore (WR, Out)",
