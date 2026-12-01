@@ -1,4 +1,4 @@
-name: Weekly Golf Outright Predictions (Tue/Wed/Thu + Sun Final)
+name: Weekly Golf Outright Predictions (Mon–Thu 1 AM + Sun Final)
 
 on:
   # Triggered via cron-job.org (workflow_dispatch) or manually

@@ -115,6 +115,26 @@ def run_weekly_sync(force_remodel: bool = False, use_cache: bool = True) -> dict
         event_year=event_year,
     )
 
+    # Preserve opening pre-tournament odds across Mon-Thu runs for the same event
+    prev_by_norm: dict[str, dict] = {}
+    if existing and existing.get("event_id") == event_id:
+        prev_by_norm = {p["norm_name"]: p for p in existing.get("players", [])}
+
+    for p in projections:
+        cur_odds = p.get("book_odds")
+        prev = prev_by_norm.get(p["norm_name"], {})
+        open_odds = prev.get("open_book_odds")
+        if open_odds is None:
+            open_odds = prev.get("book_odds")
+        if open_odds is None:
+            open_odds = cur_odds
+        p["open_book_odds"] = open_odds
+        p["odds_move"] = (
+            int(cur_odds) - int(open_odds)
+            if cur_odds is not None and open_odds is not None
+            else None
+        )
+
     # Summary KPIs for frontend header
     ev_plays = [p for p in projections if p["ev_pct"] is not None and p["ev_pct"] > 0]
     top_ev = max(ev_plays, key=lambda x: x["ev_pct"]) if ev_plays else None
