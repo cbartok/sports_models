@@ -1,12 +1,12 @@
 # Live Out-of-Sample Performance Record
 
-*Last updated: 2026-11-30 01:37 PM PST*
+*Last updated: 2026-12-01 07:01 AM PST*
 
 ## Spread Models (ATS: Wins–Losses–Pushes)
 
 | Sport | All Games | Edge ≥ 1.0 | Edge ≥ 2.0 | Edge ≥ 3.0 | Pending |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **CBB** | 0-0-0 (—) | 0-0-0 (—) | 0-0-0 (—) | 0-0-0 (—) | 10 |
+| **CBB** | 6-4-0 (60.0%) | 6-4-0 (60.0%) | 4-1-0 (80.0%) | 2-0-0 (100.0%) | 50 |
 | **CFB** | 0-0-0 (—) | 0-0-0 (—) | 0-0-0 (—) | 0-0-0 (—) | 10 |
 | **NFL** | 0-0-0 (—) | 0-0-0 (—) | 0-0-0 (—) | 0-0-0 (—) | 14 |
 

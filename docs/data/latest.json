@@ -1,118 +1,633 @@
 {
-  "slate_date": "2026-11-30",
-  "updated_at": "2026-11-30 07:01 AM PST",
+  "slate_date": "2026-12-01",
+  "updated_at": "2026-12-01 07:01 AM PST",
   "games": [
     {
-      "date": "Nov 30",
-      "away_name": "Binghamton",
-      "home_name": "Fairleigh Dickinson",
+      "date": "Dec 1",
+      "away_name": "Alabama A&M",
+      "home_name": "Chattanooga",
+      "neutral": 0,
+      "spread": 11.5,
+      "prediction": 9.41,
+      "difference": -2.09,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Albany (NY)",
+      "home_name": "Penn State",
+      "neutral": 0,
+      "spread": 19.5,
+      "prediction": 22.52,
+      "difference": 3.02,
+      "away_injuries": [],
+      "home_injuries": [
+        "R. Blums (G, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Alcorn State",
+      "home_name": "Iowa State",
+      "neutral": 0,
+      "spread": 42.5,
+      "prediction": 38.6,
+      "difference": -3.9,
+      "away_injuries": [],
+      "home_injuries": [
+        "C. Wiggins (G, Out)",
+        "K. Toure (G, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Arkansas",
+      "home_name": "UNC",
+      "neutral": 0,
+      "spread": -1.5,
+      "prediction": 1.05,
+      "difference": 2.55,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Auburn",
+      "home_name": "Clemson",
+      "neutral": 0,
+      "spread": -3.5,
+      "prediction": -4.86,
+      "difference": -1.36,
+      "away_injuries": [],
+      "home_injuries": [
+        "H. Reynolds (G, Out)",
+        "Z. Foster (G, Out)",
+        "C. Welling (F, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Belmont",
+      "home_name": "Western Kentucky",
+      "neutral": 0,
+      "spread": 7.5,
+      "prediction": 8.81,
+      "difference": 1.31,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Boston College",
+      "home_name": "Georgia",
+      "neutral": 0,
+      "spread": 8.5,
+      "prediction": 9.55,
+      "difference": 1.05,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Boston University",
+      "home_name": "Fordham",
+      "neutral": 0,
+      "spread": 9.5,
+      "prediction": 10.23,
+      "difference": 0.73,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Brown",
+      "home_name": "Rhode Island",
+      "neutral": 0,
+      "spread": 11.5,
+      "prediction": 13.31,
+      "difference": 1.81,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Columbia",
+      "home_name": "St. John's (NY)",
+      "neutral": 0,
+      "spread": 27.5,
+      "prediction": 25.66,
+      "difference": -1.84,
+      "away_injuries": [
+        "M. Franklin (G, Out)"
+      ],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Denver",
+      "home_name": "Air Force",
       "neutral": 0,
       "spread": 3.5,
-      "prediction": 2.48,
-      "difference": -1.02,
+      "prediction": -0.25,
+      "difference": -3.75,
       "away_injuries": [],
       "home_injuries": []
     },
     {
-      "date": "Nov 30",
-      "away_name": "Chicago State",
-      "home_name": "Evansville",
+      "date": "Dec 1",
+      "away_name": "Drexel",
+      "home_name": "Old Dominion",
       "neutral": 0,
-      "spread": 7.5,
-      "prediction": 8.89,
-      "difference": 1.39,
+      "spread": 5.5,
+      "prediction": 7.32,
+      "difference": 1.82,
       "away_injuries": [],
       "home_injuries": []
     },
     {
-      "date": "Nov 30",
-      "away_name": "Florida A&M",
-      "home_name": "Kennesaw State",
+      "date": "Dec 1",
+      "away_name": "Duke",
+      "home_name": "Florida",
       "neutral": 0,
-      "spread": 25.5,
-      "prediction": 22.07,
-      "difference": -3.43,
+      "spread": 3.5,
+      "prediction": 2.23,
+      "difference": -1.27,
       "away_injuries": [],
       "home_injuries": []
     },
     {
-      "date": "Nov 30",
-      "away_name": "Lindenwood",
-      "home_name": "Missouri State",
+      "date": "Dec 1",
+      "away_name": "Florida State",
+      "home_name": "Tennessee",
       "neutral": 0,
-      "spread": 7.5,
-      "prediction": 6.42,
-      "difference": -1.08,
+      "spread": 5.5,
+      "prediction": 8.15,
+      "difference": 2.65,
+      "away_injuries": [
+        "A. Swinton (F, Out)"
+      ],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Furman",
+      "home_name": "Troy",
+      "neutral": 0,
+      "spread": -3.5,
+      "prediction": -2.62,
+      "difference": 0.88,
       "away_injuries": [],
       "home_injuries": []
     },
     {
-      "date": "Nov 30",
-      "away_name": "Montana",
-      "home_name": "Arizona State",
+      "date": "Dec 1",
+      "away_name": "Hawaii",
+      "home_name": "San Diego",
       "neutral": 0,
-      "spread": 22.5,
-      "prediction": 17.84,
-      "difference": -4.66,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 30",
-      "away_name": "Montana State",
-      "home_name": "South Dakota",
-      "neutral": 0,
-      "spread": -4.5,
-      "prediction": -7.39,
-      "difference": -2.89,
-      "away_injuries": [],
-      "home_injuries": []
-    },
-    {
-      "date": "Nov 30",
-      "away_name": "Rider",
-      "home_name": "UConn",
-      "neutral": 0,
-      "spread": 44.5,
-      "prediction": 42.33,
-      "difference": -2.17,
-      "away_injuries": [],
-      "home_injuries": [
-        "N. Khamenia (F, Out)"
-      ]
-    },
-    {
-      "date": "Nov 30",
-      "away_name": "Southeast Missouri State",
-      "home_name": "Wichita State",
-      "neutral": 0,
-      "spread": 20.5,
-      "prediction": 22.55,
+      "spread": 5.5,
+      "prediction": 7.55,
       "difference": 2.05,
       "away_injuries": [],
-      "home_injuries": [
-        "N. Hill (F, Out)"
-      ]
+      "home_injuries": []
     },
     {
-      "date": "Nov 30",
-      "away_name": "Washington State",
-      "home_name": "Murray State",
+      "date": "Dec 1",
+      "away_name": "Iowa",
+      "home_name": "Purdue",
       "neutral": 0,
-      "spread": 10.5,
-      "prediction": 9.44,
-      "difference": -1.06,
+      "spread": 1.5,
+      "prediction": -0.92,
+      "difference": -2.42,
       "away_injuries": [],
       "home_injuries": []
     },
     {
-      "date": "Nov 30",
-      "away_name": "Western Illinois",
-      "home_name": "Houston Christian",
+      "date": "Dec 1",
+      "away_name": "Jacksonville",
+      "home_name": "UCF",
+      "neutral": 0,
+      "spread": 19.5,
+      "prediction": 19.51,
+      "difference": 0.01,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "LSU New Orleans",
+      "home_name": "Arizona",
+      "neutral": 0,
+      "spread": 36.5,
+      "prediction": 37.52,
+      "difference": 1.02,
+      "away_injuries": [],
+      "home_injuries": [
+        "R. Godfrey (F, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Little Rock",
+      "home_name": "Jacksonville State",
+      "neutral": 0,
+      "spread": 3.5,
+      "prediction": 6.07,
+      "difference": 2.57,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Mercer",
+      "home_name": "Georgia State",
+      "neutral": 0,
+      "spread": 2.5,
+      "prediction": 5.7,
+      "difference": 3.2,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Mercyhurst",
+      "home_name": "West Virginia",
+      "neutral": 0,
+      "spread": 30.5,
+      "prediction": 30.42,
+      "difference": -0.08,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Mississippi Valley State",
+      "home_name": "Michigan",
+      "neutral": 0,
+      "spread": 40.5,
+      "prediction": 32.73,
+      "difference": -7.77,
+      "away_injuries": [],
+      "home_injuries": [
+        "J. Hartman (G, Out)",
+        "L. Cosby (F, Out)",
+        "B. McCoy Jr. (G, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "New Haven",
+      "home_name": "Delaware State",
+      "neutral": 0,
+      "spread": 1.5,
+      "prediction": -0.76,
+      "difference": -2.26,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Norfolk State",
+      "home_name": "Seattle",
+      "neutral": 0,
+      "spread": 20.5,
+      "prediction": 20.34,
+      "difference": -0.16,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "North Alabama",
+      "home_name": "DePaul",
+      "neutral": 0,
+      "spread": 24.5,
+      "prediction": 27.91,
+      "difference": 3.41,
+      "away_injuries": [],
+      "home_injuries": [
+        "A. Delalic (G, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Northern Iowa",
+      "home_name": "Kansas",
+      "neutral": 0,
+      "spread": 29.5,
+      "prediction": 31.89,
+      "difference": 2.39,
+      "away_injuries": [],
+      "home_injuries": [
+        "M. Council Jr. (G, Out)",
+        "G. Mordini (F, Out)",
+        "T. Stokes (G, Doubtful)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Ole Miss",
+      "home_name": "Virginia Tech",
+      "neutral": 0,
+      "spread": 1.5,
+      "prediction": -2.6,
+      "difference": -4.1,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Oral Roberts",
+      "home_name": "Creighton",
+      "neutral": 0,
+      "spread": null,
+      "prediction": 24.33,
+      "difference": null,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Oregon",
+      "home_name": "UCLA",
+      "neutral": 0,
+      "spread": 11.5,
+      "prediction": 10.12,
+      "difference": -1.38,
+      "away_injuries": [
+        "T. Riley IV (G, Out)"
+      ],
+      "home_injuries": [
+        "F. Jovic (F, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Pepperdine",
+      "home_name": "Abilene Christian",
+      "neutral": 0,
+      "spread": -4.5,
+      "prediction": -3.51,
+      "difference": 0.99,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Pitt",
+      "home_name": "Missouri",
+      "neutral": 0,
+      "spread": 7.5,
+      "prediction": 5.48,
+      "difference": -2.02,
+      "away_injuries": [],
+      "home_injuries": [
+        "J. Carey (F, Out)",
+        "A. Chronister (G, Out)",
+        "A. Boateng (G, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Portland",
+      "home_name": "UC-Davis",
+      "neutral": 0,
+      "spread": 2.5,
+      "prediction": 2.56,
+      "difference": 0.06,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Richmond",
+      "home_name": "East Carolina",
+      "neutral": 0,
+      "spread": null,
+      "prediction": -2.08,
+      "difference": null,
+      "away_injuries": [
+        "J. McCaffery (F, Out)"
+      ],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Rutgers",
+      "home_name": "Indiana",
+      "neutral": 0,
+      "spread": 11.5,
+      "prediction": 9.24,
+      "difference": -2.26,
+      "away_injuries": [],
+      "home_injuries": [
+        "P. Moody (G, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "South Carolina",
+      "home_name": "NC State",
+      "neutral": 0,
+      "spread": 8.5,
+      "prediction": 7.47,
+      "difference": -1.03,
+      "away_injuries": [
+        "G. Polk (G, Out)",
+        "M. Alessanco (F, Out)"
+      ],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Southeastern Louisiana",
+      "home_name": "George Washington",
+      "neutral": 0,
+      "spread": 18.5,
+      "prediction": 18.61,
+      "difference": 0.11,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Southern Indiana",
+      "home_name": "West Georgia",
+      "neutral": 0,
+      "spread": 3.5,
+      "prediction": 0.8,
+      "difference": -2.7,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Stephen F. Austin",
+      "home_name": "SMU",
+      "neutral": 0,
+      "spread": 12.5,
+      "prediction": 11.68,
+      "difference": -0.82,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Stonehill",
+      "home_name": "Providence",
+      "neutral": 0,
+      "spread": 30.5,
+      "prediction": 32.62,
+      "difference": 2.12,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Syracuse",
+      "home_name": "Oklahoma",
+      "neutral": 0,
+      "spread": 5.5,
+      "prediction": 5.43,
+      "difference": -0.07,
+      "away_injuries": [],
+      "home_injuries": [
+        "D. Brennan (F, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Tennessee Tech",
+      "home_name": "Middle Tennessee",
+      "neutral": 0,
+      "spread": -3.5,
+      "prediction": -2.06,
+      "difference": 1.44,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Texas",
+      "home_name": "Louisville",
+      "neutral": 0,
+      "spread": 4.5,
+      "prediction": 4.16,
+      "difference": -0.34,
+      "away_injuries": [
+        "J. Clark (F, Out)",
+        "M. Lewis (G, Out)"
+      ],
+      "home_injuries": [
+        "D. Montgomery (G, Out)",
+        "G. Dynes (C, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "The Citadel",
+      "home_name": "Charleston Southern",
+      "neutral": 0,
+      "spread": 4.5,
+      "prediction": 2.88,
+      "difference": -1.62,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "UNC Greensboro",
+      "home_name": "VMI",
+      "neutral": 0,
+      "spread": 2.5,
+      "prediction": 2.0,
+      "difference": -0.5,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "UT Arlington",
+      "home_name": "Colorado State",
       "neutral": 0,
       "spread": 13.5,
-      "prediction": 11.74,
-      "difference": -1.76,
+      "prediction": 12.12,
+      "difference": -1.38,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "UTEP",
+      "home_name": "Colorado",
+      "neutral": 0,
+      "spread": 8.5,
+      "prediction": 7.69,
+      "difference": -0.81,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Villanova",
+      "home_name": "Temple",
+      "neutral": 0,
+      "spread": -8.5,
+      "prediction": -11.19,
+      "difference": -2.69,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Wagner",
+      "home_name": "Marquette",
+      "neutral": 0,
+      "spread": 35.5,
+      "prediction": 32.08,
+      "difference": -3.42,
+      "away_injuries": [],
+      "home_injuries": [
+        "C. Hamilton (F, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Wake Forest",
+      "home_name": "LSU",
+      "neutral": 0,
+      "spread": 10.5,
+      "prediction": 10.52,
+      "difference": 0.02,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Wisconsin",
+      "home_name": "Northwestern",
+      "neutral": 0,
+      "spread": -6.5,
+      "prediction": -4.14,
+      "difference": 2.36,
+      "away_injuries": [
+        "J. Ball (G, Out)",
+        "J. Janicki (G, Out)",
+        "L. Fenderson (G, Out)"
+      ],
+      "home_injuries": [
+        "R. Soulis (F, Out)",
+        "L. McEldon (F, Out)"
+      ]
+    },
+    {
+      "date": "Dec 1",
+      "away_name": "Wofford",
+      "home_name": "La Salle",
+      "neutral": 0,
+      "spread": 5.5,
+      "prediction": 6.73,
+      "difference": 1.23,
       "away_injuries": [],
       "home_injuries": []
     }
