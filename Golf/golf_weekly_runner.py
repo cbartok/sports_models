@@ -25,8 +25,9 @@ from data_sources import (
     fetch_pgatour_live_odds,
     fetch_pgatour_sg_splits,
     load_historical_events,
+    normalize_event_name,
 )
-from model import build_rating_state, project_tournament_field
+from model import build_rating_state, get_venue_turf, project_tournament_field
 
 PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -102,11 +103,16 @@ def run_weekly_sync(force_remodel: bool = False, use_cache: bool = True) -> dict
         for k, v in pga_odds.get("odds_by_norm_name", {}).items()
     ]
 
+    event_key = normalize_event_name(espn_ev["name"])
+    event_year = int(espn_ev["date"][:4]) if espn_ev.get("date") else now_pt.year
+
     projections, hold_pct = project_tournament_field(
         field_players=field,
         state=rating_state,
         odds_by_norm_name=pga_odds.get("odds_by_norm_name", {}),
         sg_splits=sg_splits,
+        event_key=event_key,
+        event_year=event_year,
     )
 
     # Summary KPIs for frontend header
@@ -126,6 +132,8 @@ def run_weekly_sync(force_remodel: bool = False, use_cache: bool = True) -> dict
         "odds_locked": state in ("in", "post"),
         "updated_at": updated_str,
         "model_meta": {
+            "model_version": "v2",
+            "turf": get_venue_turf(event_key),
             "historical_events": len(hist_events),
             "tour_offsets": {
                 "dpwt_vs_pga": round(rating_state.tour_offsets.get("eur", -0.65), 3),

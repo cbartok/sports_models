@@ -17,8 +17,10 @@ import numpy as np
 from data_sources import load_historical_events
 from model import (
     RatingState,
+    estimate_course_adjustments,
     estimate_player_skill,
     exact_win_probs,
+    load_prior_sg_profiles,
     measure_tour_offsets,
     update_state_with_event,
 )
@@ -33,6 +35,7 @@ def run_backtest(eval_years: tuple[int, ...] = (2025, 2026)) -> None:
         use_cache=True,
     )
     offsets = measure_tour_offsets(events)
+    prior_sg_map = load_prior_sg_profiles()
     print(
         f"Loaded {len(events)} multi-tour events | "
         f"Empirical Offsets: DPWT {offsets['eur']:+.3f}, KFT {offsets['ntw']:+.3f}"
@@ -43,6 +46,7 @@ def run_backtest(eval_years: tuple[int, ...] = (2025, 2026)) -> None:
         player_rounds=defaultdict(list),
         player_last_tour={},
         pga_anchor=0.0,
+        prior_sg_map=prior_sg_map,
     )
 
     results = {yr: {"ll": [], "naive_ll": [], "ranks": [], "preds": [], "actuals": []} for yr in eval_years}
@@ -50,12 +54,14 @@ def run_backtest(eval_years: tuple[int, ...] = (2025, 2026)) -> None:
     for ev in events:
         tour = ev["tour"]
         yr = ev["year"]
+        ek = ev.get("event_key", "")
         players = ev["players"]
         n_players = len(players)
+        norm_names = [p.get("norm_name") or p["id"] for p in players]
 
         pre_mus = [
-            estimate_player_skill(p.get("norm_name") or p["id"], state, default_tour=tour)[0]
-            for p in players
+            estimate_player_skill(nm, state, default_tour=tour)[0]
+            for nm in norm_names
         ]
 
         if tour == "pga" and yr in eval_years and n_players >= 30:
@@ -67,7 +73,14 @@ def run_backtest(eval_years: tuple[int, ...] = (2025, 2026)) -> None:
                     winner_idxs = [i for i in full_players if sum(players[i]["rounds"]) == min_tot]
                 winner_idx = winner_idxs[0]
 
-                win_probs = exact_win_probs(pre_mus)
+                course_adj, _, _ = estimate_course_adjustments(
+                    norm_names=norm_names,
+                    event_key=ek,
+                    event_year=yr,
+                    state=state,
+                )
+                adj_mus = np.asarray(pre_mus, dtype=float) + course_adj
+                win_probs = exact_win_probs(adj_mus)
                 wp = max(1e-6, float(win_probs[winner_idx]))
                 results[yr]["ll"].append(-math.log(wp))
                 results[yr]["naive_ll"].append(math.log(n_players))
