@@ -414,10 +414,10 @@
       "difference": 3.47,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/2 - 6:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "3:52 - 1st",
+      "away_score": 14,
+      "home_score": 21,
       "pick_result": null
     },
     {
@@ -558,10 +558,10 @@
       "difference": -2.6,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/2 - 6:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "18:06 - 1st",
+      "away_score": 0,
+      "home_score": 4,
       "pick_result": null
     },
     {
@@ -577,10 +577,10 @@
         "B. Nixon Jr. (G, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/2 - 6:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "17:57 - 1st",
+      "away_score": 0,
+      "home_score": 2,
       "pick_result": null
     },
     {
@@ -827,10 +827,10 @@
       "difference": -1.16,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/2 - 6:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "17:54 - 1st",
+      "away_score": 5,
+      "home_score": 3,
       "pick_result": null
     },
     {
@@ -843,10 +843,10 @@
       "difference": -3.12,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/2 - 6:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "17:27 - 1st",
+      "away_score": 5,
+      "home_score": 2,
       "pick_result": null
     },
     {
@@ -1022,5 +1022,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-02 12:01 PM PST"
+  "scores_updated_at": "2026-12-02 03:35 PM PST"
 }
