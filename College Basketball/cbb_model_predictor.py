@@ -22,6 +22,30 @@ def create_ensemble_fit_table(model_list, features):
     return forecast_fit_table
 
 
+def _flip_neutral_features(df):
+    """Construct the exact swapped (home <-> away) feature DataFrame for neutral-site symmetrization."""
+    flipped = df.copy()
+    if "team_hca" in flipped.columns:
+        flipped["team_hca"] = 0.0
+    for a_col, h_col in (("away_short_rest", "home_short_rest"), ("away_long_rest", "home_long_rest")):
+        if a_col in flipped.columns and h_col in flipped.columns:
+            flipped[a_col], flipped[h_col] = df[h_col].values, df[a_col].values
+    for col in ("team_rankings_rating", "strength_of_schedule"):
+        if col in flipped.columns:
+            flipped[col] = -df[col].values
+    swap_neg_pairs = (
+        ("home_ken_pom", "away_ken_pom"),
+        ("home_efficiency", "away_efficiency"),
+        ("home_rebounding", "away_rebounding"),
+        ("home_turnover_rate", "away_turnover_rate"),
+        ("home_ft_rate", "away_ft_rate"),
+    )
+    for h_col, a_col in swap_neg_pairs:
+        if h_col in flipped.columns and a_col in flipped.columns:
+            flipped[h_col], flipped[a_col] = -df[a_col].values, -df[h_col].values
+    return flipped
+
+
 def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions.csv", force_full=None):
     """Fetch games + features + current spreads for target_date (Pacific) and run the BMA ensemble."""
     if target_date is None:
@@ -63,6 +87,14 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
     cal_slope = getattr(cbb_model, 'cal_slope', 1.0)
     cal_intercept = getattr(cbb_model, 'cal_intercept', 0.0)
     predictions = cal_slope * np.dot(ensemble_model_predictions, cbb_model.weights) + cal_intercept
+
+    # Exact neutral-site symmetry: average (A vs B) and -(B vs A) so designated home/away order cannot bias margin
+    neutral_mask = model_data["neutral"].to_numpy() == 1
+    if np.any(neutral_mask):
+        flipped_df = _flip_neutral_features(model_data.loc[neutral_mask])
+        flipped_preds = create_ensemble_fit_table(cbb_model.model_list, flipped_df[feature_cols].to_numpy())
+        rev_predictions = cal_slope * np.dot(flipped_preds, cbb_model.weights) + cal_intercept
+        predictions[neutral_mask] = 0.5 * (predictions[neutral_mask] - rev_predictions)
 
     results = data[["away_name", "home_name", "date", "neutral", "spread"]].copy()
     results["prediction"] = np.round(predictions, 2)

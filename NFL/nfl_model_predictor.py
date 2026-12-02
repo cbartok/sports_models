@@ -21,6 +21,26 @@ def create_ensemble_fit_table(model_list, features):
     return forecast_fit_table
 
 
+def _flip_neutral_features(df):
+    """Construct the exact swapped (home <-> away) feature DataFrame for neutral-site symmetrization."""
+    flipped = df.copy()
+    for a_col, h_col in (("away_short_rest", "home_short_rest"), ("away_long_rest", "home_long_rest")):
+        if a_col in flipped.columns and h_col in flipped.columns:
+            flipped[a_col], flipped[h_col] = df[h_col].values, df[a_col].values
+    for col in ("net_epa", "qb_epa_diff"):
+        if col in flipped.columns:
+            flipped[col] = -df[col].values
+    swap_neg_pairs = (
+        ("home_off_epa_matchup", "away_off_epa_matchup"),
+        ("home_pass_epa_matchup", "away_pass_epa_matchup"),
+        ("home_rush_epa_matchup", "away_rush_epa_matchup"),
+    )
+    for h_col, a_col in swap_neg_pairs:
+        if h_col in flipped.columns and a_col in flipped.columns:
+            flipped[h_col], flipped[a_col] = -df[a_col].values, -df[h_col].values
+    return flipped
+
+
 def predict_week(start_date=None, end_date=None, output_csv="nfl_predictions.csv", force_full=None):
     now_pt = datetime.now(PACIFIC_TZ)
     ref_date = pd.Timestamp(now_pt.date()) if start_date is None else pd.to_datetime(start_date)
@@ -57,6 +77,14 @@ def predict_week(start_date=None, end_date=None, output_csv="nfl_predictions.csv
     cal_slope = getattr(nfl_model, 'cal_slope', 1.0)
     cal_intercept = getattr(nfl_model, 'cal_intercept', 0.0)
     predictions = cal_slope * np.dot(ensemble_preds, nfl_model.weights) + cal_intercept
+
+    # Exact neutral-site symmetry: average (A vs B) and -(B vs A) so designated home/away order cannot bias margin
+    neutral_mask = model_data["neutral"].to_numpy() == 1
+    if np.any(neutral_mask):
+        flipped_df = _flip_neutral_features(model_data.loc[neutral_mask])
+        flipped_preds = create_ensemble_fit_table(nfl_model.model_list, flipped_df[feature_cols].to_numpy())
+        rev_predictions = cal_slope * np.dot(flipped_preds, nfl_model.weights) + cal_intercept
+        predictions[neutral_mask] = 0.5 * (predictions[neutral_mask] - rev_predictions)
 
     cols = ["date", "away_name", "home_name", "neutral", "spread"] + [c for c in ("away_qb", "home_qb", "starter_qb_out") if c in data.columns]
     results = data[cols].copy()

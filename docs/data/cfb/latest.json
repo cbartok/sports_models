@@ -1,15 +1,15 @@
 {
   "slate_date": "2026-12-02",
-  "updated_at": "2026-12-02 07:02 AM PST",
+  "updated_at": "2026-12-02 07:43 AM PST",
   "games": [
     {
       "date": "Dec 4",
       "away_name": "Jacksonville State",
       "home_name": "Liberty",
       "neutral": 0,
-      "spread": 12.5,
+      "spread": 13.5,
       "prediction": 17.43,
-      "difference": 4.93,
+      "difference": 3.93,
       "away_injuries": [
         "F. Baret Jr. (WR, Out)",
         "A. Watkins (WR, Out)",
@@ -71,8 +71,8 @@
       "home_name": "Utah",
       "neutral": 1,
       "spread": 2.5,
-      "prediction": 8.5,
-      "difference": 6.0,
+      "prediction": 6.17,
+      "difference": 3.67,
       "away_injuries": [
         "D. Lee Jr. (WR, Out)",
         "C. Dickey (RB, Out)"
@@ -98,8 +98,8 @@
       "home_name": "Georgia",
       "neutral": 1,
       "spread": 9.5,
-      "prediction": 11.71,
-      "difference": 2.21,
+      "prediction": 10.2,
+      "difference": 0.7,
       "away_injuries": [
         "T. Goosby (OG, Out)"
       ],
@@ -114,8 +114,8 @@
       "home_name": "Buffalo",
       "neutral": 1,
       "spread": -7.5,
-      "prediction": -4.77,
-      "difference": 2.73,
+      "prediction": -6.39,
+      "difference": 1.11,
       "away_injuries": [
         "T. Kelleher (TE, Out)",
         "K. Gilbert Jr. (WR, Out)",
@@ -133,8 +133,8 @@
       "home_name": "Indiana",
       "neutral": 1,
       "spread": 14.0,
-      "prediction": 8.62,
-      "difference": -5.38,
+      "prediction": 6.75,
+      "difference": -7.25,
       "away_injuries": [
         "N. Iamaleava (QB, Out)",
         "R. Pleasant (CB, Out)",
@@ -148,8 +148,8 @@
       "home_name": "Miami (FL)",
       "neutral": 1,
       "spread": 3.5,
-      "prediction": 2.45,
-      "difference": -1.05,
+      "prediction": 0.5,
+      "difference": -3.0,
       "away_injuries": [],
       "home_injuries": [
         "J. Moore (WR, Out)",

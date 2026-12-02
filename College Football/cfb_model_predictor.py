@@ -21,6 +21,30 @@ def create_ensemble_fit_table(model_list, features):
     return forecast_fit_table
 
 
+def _flip_neutral_features(df):
+    """Construct the exact swapped (home <-> away) feature DataFrame for neutral-site symmetrization."""
+    flipped = df.copy()
+    for a_col, h_col in (("away_short_rest", "home_short_rest"), ("away_long_rest", "home_long_rest")):
+        if a_col in flipped.columns and h_col in flipped.columns:
+            flipped[a_col], flipped[h_col] = df[h_col].values, df[a_col].values
+    for col in ("f_plus", "fei", "sf_plus", "team_rankings_rating", "strength_of_schedule"):
+        if col in flipped.columns:
+            flipped[col] = -df[col].values
+    swap_neg_pairs = (
+        ("home_of_vs_away_df", "away_of_vs_home_df"),
+        ("home_points_per_play", "away_points_per_play"),
+        ("home_yards_per_play", "away_yards_per_play"),
+        ("home_yards_per_rush", "away_yards_per_rush"),
+        ("home_yards_per_pass", "away_yards_per_pass"),
+        ("home_sacked_percentage", "away_sacked_percentage"),
+        ("home_turnovers", "away_turnovers"),
+    )
+    for h_col, a_col in swap_neg_pairs:
+        if h_col in flipped.columns and a_col in flipped.columns:
+            flipped[h_col], flipped[a_col] = -df[a_col].values, -df[h_col].values
+    return flipped
+
+
 def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv", force_full=None):
     now_pt = datetime.now(PACIFIC_TZ)
     ref_date = pd.Timestamp(now_pt.date()) if start_date is None else pd.to_datetime(start_date)
@@ -61,6 +85,14 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
     cal_slope = getattr(cfb_model, 'cal_slope', 1.0)
     cal_intercept = getattr(cfb_model, 'cal_intercept', 0.0)
     predictions = cal_slope * np.dot(ensemble_preds, cfb_model.weights) + cal_intercept
+
+    # Exact neutral-site symmetry: average (A vs B) and -(B vs A) so designated home/away order cannot bias margin
+    neutral_mask = model_data["neutral"].to_numpy() == 1
+    if np.any(neutral_mask):
+        flipped_df = _flip_neutral_features(model_data.loc[neutral_mask])
+        flipped_preds = create_ensemble_fit_table(cfb_model.model_list, flipped_df[feature_cols].to_numpy())
+        rev_predictions = cal_slope * np.dot(flipped_preds, cfb_model.weights) + cal_intercept
+        predictions[neutral_mask] = 0.5 * (predictions[neutral_mask] - rev_predictions)
 
     results = data[["date", "away_name", "home_name", "neutral", "spread"]].copy()
     results["prediction"] = np.round(predictions, 2)
