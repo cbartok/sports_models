@@ -1,15 +1,15 @@
 {
-  "slate_date": "2026-12-01",
-  "updated_at": "2026-12-01 07:03 AM PST",
+  "slate_date": "2026-12-02",
+  "updated_at": "2026-12-02 07:02 AM PST",
   "games": [
     {
       "date": "Dec 4",
       "away_name": "Jacksonville State",
       "home_name": "Liberty",
       "neutral": 0,
-      "spread": 13.5,
+      "spread": 12.5,
       "prediction": 17.43,
-      "difference": 3.93,
+      "difference": 4.93,
       "away_injuries": [
         "F. Baret Jr. (WR, Out)",
         "A. Watkins (WR, Out)",
@@ -41,8 +41,8 @@
       "home_name": "New Mexico",
       "neutral": 0,
       "spread": 7.0,
-      "prediction": 9.23,
-      "difference": 2.23,
+      "prediction": 9.22,
+      "difference": 2.22,
       "away_injuries": [
         "D. Scott (RB, Out)",
         "N. Punni (RB, Out)",
@@ -81,27 +81,12 @@
     },
     {
       "date": "Dec 5",
-      "away_name": "Indiana",
-      "home_name": "UCLA",
-      "neutral": 1,
-      "spread": -14.0,
-      "prediction": -4.88,
-      "difference": 9.12,
-      "away_injuries": [],
-      "home_injuries": [
-        "N. Iamaleava (QB, Out)",
-        "R. Pleasant (CB, Out)",
-        "J. Davis (OG, Out)"
-      ]
-    },
-    {
-      "date": "Dec 5",
       "away_name": "North Texas",
       "home_name": "UTSA",
       "neutral": 0,
-      "spread": 7.5,
+      "spread": 7.0,
       "prediction": 1.79,
-      "difference": -5.71,
+      "difference": -5.21,
       "away_injuries": [],
       "home_injuries": [
         "B. Donnell (RB, Out)"
@@ -141,6 +126,21 @@
         "B. Mays (WR, Out)",
         "T. Richards (WR, Out)"
       ]
+    },
+    {
+      "date": "Dec 5",
+      "away_name": "UCLA",
+      "home_name": "Indiana",
+      "neutral": 1,
+      "spread": 14.0,
+      "prediction": 8.62,
+      "difference": -5.38,
+      "away_injuries": [
+        "N. Iamaleava (QB, Out)",
+        "R. Pleasant (CB, Out)",
+        "J. Davis (OG, Out)"
+      ],
+      "home_injuries": []
     },
     {
       "date": "Dec 5",
