@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-02 07:04 AM PST",
+  "updated_at": "2026-12-02 12:01 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 30,
+        "w": 32,
         "l": 27,
         "p": 0
       },
       "edge_1": {
-        "w": 23,
+        "w": 24,
         "l": 21,
         "p": 0
       },
       "edge_2": {
-        "w": 14,
+        "w": 15,
         "l": 11,
         "p": 0
       },
       "edge_3": {
-        "w": 7,
+        "w": 8,
         "l": 2,
         "p": 0
       }
@@ -324,13 +324,6 @@
         "spread": -17.5,
         "prediction": -18.96
       },
-      "2026-12-02|Jackson State|Memphis": {
-        "game_date": "2026-12-02",
-        "away_name": "Jackson State",
-        "home_name": "Memphis",
-        "spread": 27.5,
-        "prediction": 24.46
-      },
       "2026-12-02|Kentucky|Virginia": {
         "game_date": "2026-12-02",
         "away_name": "Kentucky",
@@ -471,13 +464,6 @@
         "spread": 2.5,
         "prediction": 0.71
       },
-      "2026-12-02|UMBC|Army": {
-        "game_date": "2026-12-02",
-        "away_name": "UMBC",
-        "home_name": "Army",
-        "spread": 2.5,
-        "prediction": 2.4
-      },
       "2026-12-02|UMass|Eastern Michigan": {
         "game_date": "2026-12-02",
         "away_name": "UMass",
@@ -568,7 +554,7 @@
         "game_date": "2026-12-04",
         "away_name": "Jacksonville State",
         "home_name": "Liberty",
-        "spread": 12.5,
+        "spread": 13.5,
         "prediction": 17.43
       },
       "2026-12-04|Louisiana Tech|Georgia Southern": {
@@ -597,7 +583,7 @@
         "away_name": "Texas Tech",
         "home_name": "Utah",
         "spread": 2.5,
-        "prediction": 8.5
+        "prediction": 6.17
       },
       "2026-12-05|Indiana|UCLA": {
         "game_date": "2026-12-05",
@@ -618,28 +604,28 @@
         "away_name": "Texas",
         "home_name": "Georgia",
         "spread": 9.5,
-        "prediction": 11.71
+        "prediction": 10.2
       },
       "2026-12-05|Toledo|Buffalo": {
         "game_date": "2026-12-05",
         "away_name": "Toledo",
         "home_name": "Buffalo",
         "spread": -7.5,
-        "prediction": -4.77
+        "prediction": -6.39
       },
       "2026-12-05|Wake Forest|Miami (FL)": {
         "game_date": "2026-12-05",
         "away_name": "Wake Forest",
         "home_name": "Miami (FL)",
         "spread": 3.5,
-        "prediction": 2.45
+        "prediction": 0.5
       },
       "2026-12-05|UCLA|Indiana": {
         "game_date": "2026-12-05",
         "away_name": "UCLA",
         "home_name": "Indiana",
         "spread": 14.0,
-        "prediction": 8.62
+        "prediction": 6.75
       }
     },
     "nfl": {

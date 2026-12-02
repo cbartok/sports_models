@@ -1,0 +1,44 @@
+name: Hourly Live Scores & Pick Grading (CBB / CFB / NFL)
+
+on:
+  # Triggered hourly via cron-job.org (e.g., 10:35 AM – 10:35 PM PT) or manually
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-data
+  cancel-in-progress: false
+
+jobs:
+  refresh-scores:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install lightweight dependency
+        run: pip install requests
+
+      - name: Refresh live/final scores & grade finished picks
+        run: python tracking/refresh_live_scores.py
+
+      - name: Commit and push if scores or graded records changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/latest.json docs/data/cfb/latest.json docs/data/nfl/latest.json tracking/record.json tracking/RECORD.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh live scores & grade picks ($(TZ='America/Los_Angeles' date +'%Y-%m-%d %H:%M %Z'))"
+            git pull --rebase origin master
+            git push
+          else
+            echo "No live score or ledger changes to commit."
+          fi
