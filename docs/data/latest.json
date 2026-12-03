@@ -17,11 +17,11 @@
         "M. Allen (F, Out)",
         "L. Cason (G, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "16:21 - 2nd",
-      "away_score": 36,
-      "home_score": 66,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 68,
+      "home_score": 101,
+      "pick_result": "W"
     },
     {
       "date": "Dec 2",
@@ -65,11 +65,11 @@
       "difference": 1.78,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "15:21 - 2nd",
-      "away_score": 42,
-      "home_score": 55,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 67,
+      "home_score": 93,
+      "pick_result": "W"
     },
     {
       "date": "Dec 2",
@@ -161,11 +161,11 @@
       "difference": -5.38,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "7:46 - 2nd",
-      "away_score": 55,
-      "home_score": 58,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 78,
+      "home_score": 74,
+      "pick_result": "W"
     },
     {
       "date": "Dec 2",
@@ -335,9 +335,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "3:04 - 1st",
-      "away_score": 30,
-      "home_score": 47,
+      "status_detail": "6:06 - 2nd",
+      "away_score": 60,
+      "home_score": 92,
       "pick_result": null
     },
     {
@@ -382,11 +382,11 @@
       "difference": -0.08,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "13:00 - 2nd",
-      "away_score": 53,
-      "home_score": 65,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 80,
+      "home_score": 90,
+      "pick_result": "W"
     },
     {
       "date": "Dec 2",
@@ -660,9 +660,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "5:51 - 1st",
-      "away_score": 15,
-      "home_score": 29,
+      "status_detail": "5:37 - 2nd",
+      "away_score": 52,
+      "home_score": 74,
       "pick_result": null
     },
     {
@@ -746,9 +746,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "17:06 - 2nd",
-      "away_score": 39,
-      "home_score": 38,
+      "status_detail": "0:05 - 2nd",
+      "away_score": 72,
+      "home_score": 75,
       "pick_result": null
     },
     {
@@ -795,11 +795,11 @@
       "difference": -1.79,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "1:31 - 2nd",
-      "away_score": 78,
-      "home_score": 69,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 94,
+      "home_score": 84,
+      "pick_result": "W"
     },
     {
       "date": "Dec 2",
@@ -892,9 +892,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:32 - 1st",
-      "away_score": 21,
-      "home_score": 14,
+      "status_detail": "11:37 - 2nd",
+      "away_score": 50,
+      "home_score": 37,
       "pick_result": null
     },
     {
@@ -965,10 +965,10 @@
       "home_injuries": [
         "E. Reibe (C, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/2 - 10:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "Halftime",
+      "away_score": 29,
+      "home_score": 30,
       "pick_result": null
     },
     {
@@ -1022,5 +1022,5 @@
       "pick_result": "W"
     }
   ],
-  "scores_updated_at": "2026-12-02 07:35 PM PST"
+  "scores_updated_at": "2026-12-02 08:35 PM PST"
 }

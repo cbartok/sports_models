@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-02 07:35 PM PST",
+  "updated_at": "2026-12-02 08:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 65,
-        "l": 45,
+        "w": 74,
+        "l": 46,
         "p": 0
       },
       "edge_1": {
-        "w": 49,
+        "w": 55,
         "l": 31,
         "p": 0
       },
       "edge_2": {
-        "w": 26,
+        "w": 27,
         "l": 18,
         "p": 0
       },
       "edge_3": {
-        "w": 14,
+        "w": 15,
         "l": 5,
         "p": 0
       }
@@ -121,30 +121,6 @@
         "spread": 18.5,
         "prediction": 18.61
       },
-      "2026-12-02|Alabama|Miami (FL)": {
-        "game_date": "2026-12-02",
-        "away_name": "Alabama",
-        "home_name": "Miami (FL)",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 7.29
-      },
-      "2026-12-02|Austin Peay|Wyoming": {
-        "game_date": "2026-12-02",
-        "away_name": "Austin Peay",
-        "home_name": "Wyoming",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 16.28
-      },
-      "2026-12-02|California|Utah": {
-        "game_date": "2026-12-02",
-        "away_name": "California",
-        "home_name": "Utah",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -3.88
-      },
       "2026-12-02|Cornell|LIU": {
         "game_date": "2026-12-02",
         "away_name": "Cornell",
@@ -160,14 +136,6 @@
         "neutral": 0,
         "spread": 12.5,
         "prediction": 13.3
-      },
-      "2026-12-02|Georgia Tech|Mississippi State": {
-        "game_date": "2026-12-02",
-        "away_name": "Georgia Tech",
-        "home_name": "Mississippi State",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 13.42
       },
       "2026-12-02|Louisiana-Monroe|Lamar": {
         "game_date": "2026-12-02",
@@ -209,14 +177,6 @@
         "spread": 11.5,
         "prediction": 13.94
       },
-      "2026-12-02|Tulane|Southern Miss": {
-        "game_date": "2026-12-02",
-        "away_name": "Tulane",
-        "home_name": "Southern Miss",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 0.71
-      },
       "2026-12-02|UNLV|San Francisco": {
         "game_date": "2026-12-02",
         "away_name": "UNLV",
@@ -232,6 +192,14 @@
         "neutral": 0,
         "spread": 14.5,
         "prediction": 15.65
+      },
+      "2026-12-02|Alabama|Miami (FL)": {
+        "game_date": "2026-12-02",
+        "away_name": "Alabama",
+        "home_name": "Miami (FL)",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 7.29
       },
       "2026-12-02|Bowling Green State|Kent State": {
         "game_date": "2026-12-02",
