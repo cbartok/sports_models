@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-03",
-  "updated_at": "2026-12-03 01:05 PM PST",
+  "updated_at": "2026-12-03 01:35 PM PST",
   "model_mode": "FULL",
   "games": [
     {
@@ -81,10 +81,10 @@
       "away_score": 0,
       "home_score": 0,
       "spread": 10.5,
-      "prediction": 11.9,
-      "difference": 1.4,
-      "home_off_delta": -1.1,
-      "home_def_delta": -0.47,
+      "prediction": 11.65,
+      "difference": 1.15,
+      "home_off_delta": -1.63,
+      "home_def_delta": -0.3,
       "away_off_delta": -2.11,
       "away_def_delta": 0.45,
       "home_injuries": [
