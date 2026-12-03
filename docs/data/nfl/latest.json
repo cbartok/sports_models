@@ -1,6 +1,6 @@
 {
-  "slate_date": "2026-12-02",
-  "updated_at": "2026-12-02 11:01 PM PST",
+  "slate_date": "2026-12-03",
+  "updated_at": "2026-12-03 05:04 AM PST",
   "games": [
     {
       "date": "Dec 3",
@@ -57,12 +57,12 @@
       "away_name": "Cincinnati",
       "home_name": "Cleveland",
       "neutral": 0,
-      "spread": -7.0,
+      "spread": -6.5,
       "away_qb": "Joe Burrow",
       "home_qb": "Shedeur Sanders",
       "starter_qb_out": false,
       "prediction": -4.93,
-      "difference": 2.07,
+      "difference": 1.57,
       "away_injuries": [],
       "home_injuries": []
     },
