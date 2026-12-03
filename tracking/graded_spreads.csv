@@ -1,5 +1,7 @@
 date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_score,actual_margin,outcome
+2026-12-01,cbb,Albany (NY),Penn State,0,19.5,22.52,3.02,64,97,33,W
 2026-12-01,cbb,Arkansas,UNC,0,-1.5,1.05,2.55,83,82,-1,W
+2026-12-01,cbb,Southeastern Louisiana,George Washington,0,18.5,18.61,0.11,61,78,17,L
 2026-12-02,cbb,Alabama,Miami (FL),0,6.5,7.29,0.79,68,101,33,W
 2026-12-02,cbb,American,Maryland,0,17.5,16.7,-0.8,81,89,8,W
 2026-12-02,cbb,Arkansas-Pine Bluff,Saint Louis,0,43.5,38.12,-5.38,65,110,45,L
