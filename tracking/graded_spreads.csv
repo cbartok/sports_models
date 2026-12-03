@@ -1,4 +1,37 @@
 date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_score,actual_margin,outcome
+2026-12-02,cbb,American,Maryland,0,17.5,16.7,-0.8,81,89,8,W
+2026-12-02,cbb,Ball State,Akron,0,12.5,11.91,-0.59,53,71,18,L
+2026-12-02,cbb,Bowling Green State,Kent State,0,4.5,4.96,0.46,74,82,8,W
+2026-12-02,cbb,Bucknell,Delaware,0,5.5,9.18,3.68,54,79,25,W
+2026-12-02,cbb,Buffalo,Western Michigan,0,7.5,8.19,0.69,64,75,11,W
+2026-12-02,cbb,Campbell,Longwood,0,1.5,1.09,-0.41,76,79,3,L
+2026-12-02,cbb,Central Michigan,Miami (OH),0,13.5,12.34,-1.16,83,93,10,W
+2026-12-02,cbb,Coastal Carolina,Queens (NC),0,4.5,6.33,1.83,62,86,24,W
+2026-12-02,cbb,Dartmouth,Davidson,0,13.5,18.21,4.71,59,74,15,W
+2026-12-02,cbb,Detroit,Purdue-Fort Wayne,0,12.5,10.87,-1.63,65,58,-7,W
+2026-12-02,cbb,Florida Atlantic,Florida International,0,2.5,0.85,-1.65,97,83,-14,W
+2026-12-02,cbb,George Mason,High Point,0,3.5,6.06,2.56,49,72,23,W
+2026-12-02,cbb,Georgia Southern,USC Upstate,0,-4.5,-4.56,-0.06,81,88,7,L
 2026-12-02,cbb,Harvard,New Hampshire,0,-5.5,-2.03,3.47,48,55,7,W
+2026-12-02,cbb,Holy Cross,Northeastern,0,15.5,12.51,-2.99,54,89,35,L
+2026-12-02,cbb,Kentucky,Virginia,0,13.5,12.89,-0.61,76,73,-3,W
+2026-12-02,cbb,Loyola (MD),Dayton,0,22.5,23.58,1.08,43,87,44,W
 2026-12-02,cbb,Maryland-Eastern Shore,Stony Brook,0,18.5,15.9,-2.6,47,62,15,W
+2026-12-02,cbb,Minnesota,Michigan State,0,7.5,9.67,2.17,67,81,14,W
+2026-12-02,cbb,Monmouth,Cincinnati,0,25.5,23.59,-1.91,53,75,22,W
+2026-12-02,cbb,Navy,NJIT,0,1.5,-1.27,-2.77,58,74,16,L
+2026-12-02,cbb,Northern Kentucky,Oakland,0,6.5,5.45,-1.05,84,75,-9,W
+2026-12-02,cbb,Presbyterian,Butler,0,18.5,18.27,-0.23,70,74,4,W
+2026-12-02,cbb,SIU-Edwardsville,Indiana State,0,5.5,6.58,1.08,55,69,14,W
+2026-12-02,cbb,Samford,UAB,0,5.5,6.59,1.09,85,83,-2,L
+2026-12-02,cbb,Texas Southern,Xavier,0,35.5,32.43,-3.07,68,96,28,W
+2026-12-02,cbb,Toledo,Ohio,0,3.5,2.26,-1.24,85,82,-3,W
+2026-12-02,cbb,UMass,Eastern Michigan,0,2.5,1.34,-1.16,64,68,4,L
 2026-12-02,cbb,UMass-Lowell,Georgetown,0,19.5,16.38,-3.12,82,93,11,W
+2026-12-02,cbb,UNC Wilmington,Marshall,0,-3.5,0.85,4.35,86,75,-11,L
+2026-12-02,cbb,UT-Martin,Eastern Kentucky,0,-4.5,-1.37,3.13,72,67,-5,L
+2026-12-02,cbb,Valparaiso,UIC,0,4.5,3.82,-0.68,70,79,9,L
+2026-12-02,cbb,Vanderbilt,Notre Dame,0,-5.5,-7.62,-2.12,82,67,-15,W
+2026-12-02,cbb,West Florida,South Florida,0,18.5,21.46,2.96,60,94,34,W
+2026-12-02,cbb,Winthrop,South Carolina State,0,-1.5,-0.9,0.6,81,80,-1,W
+2026-12-02,cbb,Youngstown State,Cleveland State,0,1.5,0.68,-0.82,87,77,-10,W
