@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-03",
-  "updated_at": "2026-12-03 10:35 AM PST",
+  "updated_at": "2026-12-03 11:05 AM PST",
   "model_mode": "FULL",
   "games": [
     {
@@ -48,9 +48,9 @@
       "home_name": "Chicago Bulls",
       "away_score": 0,
       "home_score": 0,
-      "spread": -3.5,
+      "spread": -4.5,
       "prediction": 0.39,
-      "difference": 3.89,
+      "difference": 4.89,
       "home_off_delta": 1.35,
       "home_def_delta": -0.47,
       "away_off_delta": -0.49,
