@@ -138,6 +138,52 @@ def _fetch_covers_injuries(url, max_per_team=3):
         return {}
 
 
+def _fetch_gridiron_injuries(url="https://gridironandwine.com/ncaaf/players/injury-report/", max_per_team=4):
+    """Fetch official conference Out/Doubtful availability reports from Gridiron & Wine (best-effort)."""
+    try:
+        import re
+        import requests
+        from bs4 import BeautifulSoup
+        hdr = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0.0.0 Safari/537.36"}
+        resp = requests.get(url, headers=hdr, timeout=15)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "lxml")
+        parsed = {}
+        for side in soup.select("div.gwl-side"):
+            tm_el = side.select_one(".gwl-tm a") or side.select_one(".gwl-tm")
+            if not tm_el:
+                continue
+            team_name = " ".join(tm_el.get_text(" ", strip=True).split())
+            if not team_name:
+                continue
+            items = []
+            for sub in side.select("div.gwl-sub"):
+                st_el = sub.select_one(".gwl-st")
+                if not st_el:
+                    continue
+                st_txt = st_el.get_text(strip=True)
+                if st_txt not in ("Out", "Doubtful"):
+                    continue
+                # Extract each "PlayerName <span class='gwl-dim'>POS</span>" pair
+                for dim in sub.select("span.gwl-dim"):
+                    pos = dim.get_text(strip=True)
+                    if not pos or pos.startswith("+"):
+                        continue
+                    prev = dim.previous_sibling
+                    raw_name = str(prev) if prev else ""
+                    player = re.sub(r"^[\s,]+|[\s,]+$", "", raw_name)
+                    if player:
+                        prio = (0 if pos == "QB" else 1, 0 if st_txt == "Out" else 1)
+                        items.append((prio, f"{player} ({pos}, {st_txt})"))
+            if items:
+                items.sort(key=lambda x: x[0])
+                parsed[team_name] = [x[1] for x in items[:max_per_team]]
+        return parsed
+    except Exception as exc:
+        print(f"Skipping Gridiron & Wine injury watch ({exc})")
+        return {}
+
+
 def _match_covers_team(canonical, covers_map):
     if not covers_map:
         return []
@@ -164,10 +210,12 @@ def export_github_pages_json(results_df, target_date=None, data_dir="../docs/dat
     )
 
     records = json.loads(results_df.copy().to_json(orient="records"))
-    inj_map = _fetch_covers_injuries("https://www.covers.com/sport/football/ncaaf/injuries")
+    gw_map = _fetch_gridiron_injuries()
+    covers_map = _fetch_covers_injuries("https://www.covers.com/sport/football/ncaaf/injuries")
     for r in records:
-        r["away_injuries"] = _match_covers_team(r.get("away_name", ""), inj_map)
-        r["home_injuries"] = _match_covers_team(r.get("home_name", ""), inj_map)
+        away_nm, home_nm = r.get("away_name", ""), r.get("home_name", "")
+        r["away_injuries"] = _match_covers_team(away_nm, gw_map) or _match_covers_team(away_nm, covers_map)
+        r["home_injuries"] = _match_covers_team(home_nm, gw_map) or _match_covers_team(home_nm, covers_map)
     payload = {
         "slate_date": slate_date,
         "updated_at": now_pt.strftime("%Y-%m-%d %I:%M %p %Z"),
