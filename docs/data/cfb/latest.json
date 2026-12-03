@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-02",
-  "updated_at": "2026-12-02 07:43 AM PST",
+  "updated_at": "2026-12-02 10:48 PM PST",
   "games": [
     {
       "date": "Dec 4",
@@ -24,15 +24,18 @@
       "away_name": "Louisiana Tech",
       "home_name": "Georgia Southern",
       "neutral": 0,
-      "spread": 2.5,
+      "spread": 3.0,
       "prediction": 4.51,
-      "difference": 2.01,
+      "difference": 1.51,
       "away_injuries": [
-        "D. Brooks (RB, Out)",
-        "D. Benedix (WR, Out)"
+        "Dane Benedix (WR, Out)",
+        "Za'Qwaun Nunn (DL, Out)"
       ],
       "home_injuries": [
-        "A. Hollins (WR, Out)"
+        "Ashton Hollins (WR, Out)",
+        "Caleb Ellis (DL, Out)",
+        "Colin Alexander (OL, Out)",
+        "Fabo Chaney (DB, Out)"
       ]
     },
     {
@@ -59,11 +62,18 @@
       "away_name": "San Diego State",
       "home_name": "Boise State",
       "neutral": 0,
-      "spread": 16.5,
+      "spread": 17.5,
       "prediction": 19.29,
-      "difference": 2.79,
-      "away_injuries": [],
-      "home_injuries": []
+      "difference": 1.79,
+      "away_injuries": [
+        "Bert Emanuel JR (WR, Out)",
+        "Charlie Stewart (ILB, Out)",
+        "Craig Walker (WR, Out)",
+        "DJ Overstreet (RB, Out)"
+      ],
+      "home_injuries": [
+        "Carson Rasmussen (OL, Out)"
+      ]
     },
     {
       "date": "Dec 4",
@@ -84,9 +94,9 @@
       "away_name": "North Texas",
       "home_name": "UTSA",
       "neutral": 0,
-      "spread": 7.0,
+      "spread": 6.5,
       "prediction": 1.79,
-      "difference": -5.21,
+      "difference": -4.71,
       "away_injuries": [],
       "home_injuries": [
         "B. Donnell (RB, Out)"
@@ -97,15 +107,17 @@
       "away_name": "Texas",
       "home_name": "Georgia",
       "neutral": 1,
-      "spread": 9.5,
+      "spread": 8.5,
       "prediction": 10.2,
-      "difference": 0.7,
+      "difference": 1.7,
       "away_injuries": [
         "T. Goosby (OG, Out)"
       ],
       "home_injuries": [
-        "I. Canion (WR, Out)",
-        "D. Dowdell (RB, Out)"
+        "Ashton Hollins (WR, Out)",
+        "Caleb Ellis (DL, Out)",
+        "Colin Alexander (OL, Out)",
+        "Fabo Chaney (DB, Out)"
       ]
     },
     {
@@ -147,9 +159,9 @@
       "away_name": "Wake Forest",
       "home_name": "Miami (FL)",
       "neutral": 1,
-      "spread": 3.5,
+      "spread": 3.0,
       "prediction": 0.5,
-      "difference": -3.0,
+      "difference": -2.5,
       "away_injuries": [],
       "home_injuries": [
         "J. Moore (WR, Out)",
