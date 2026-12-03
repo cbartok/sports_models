@@ -209,9 +209,14 @@ def _load_record():
 
 
 def _parse_short_date(short_str: str, ref_dt: datetime) -> str:
+    s = str(short_str or "").strip()
+    try:
+        return datetime.strptime(s[:10], "%Y-%m-%d").strftime("%Y-%m-%d")
+    except ValueError:
+        pass
     for yr in (ref_dt.year - 1, ref_dt.year, ref_dt.year + 1):
         try:
-            d = datetime.strptime(f"{short_str} {yr}", "%b %d %Y").date()
+            d = datetime.strptime(f"{s} {yr}", "%b %d %Y").date()
             if abs((d - ref_dt.date()).days) <= 180:
                 return d.strftime("%Y-%m-%d")
         except ValueError:
