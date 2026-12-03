@@ -62,6 +62,7 @@ FULL_FEATURE_COLUMNS = [
     "home_off_vs_away_def",
     "away_off_vs_home_def",
     "net_rating_diff",
+    "recent_net_rating_diff",
     "sos_diff",
     "expected_pace",
     "net_talent_diff",
@@ -322,8 +323,7 @@ class NbaModelBuilder:
 
         val_preds = np.column_stack([m["model"].predict(self.X_val) for m in tuned])
         weights, bma_sigma = fit_bma_weights(val_preds, self.y_val, cap=self.trunc_cap)
-        raw_val_ens = np.dot(val_preds, weights)
-        cal_slope, cal_intercept = [float(x) for x in np.polyfit(raw_val_ens, self.y_val, 1)]
+        cal_slope, cal_intercept = 1.0, 0.0
 
         print(f"\nEM-BMA Weights (fitted on validation season {self.val_year}):")
         for m, w in zip(tuned, weights):

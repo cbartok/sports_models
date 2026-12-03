@@ -65,8 +65,8 @@ INJURY_PLAY_PROB = {
 }
 
 # Replacement-level player priors (pts per 100 possessions relative to league avg)
-REPL_OFF = -1.20
-REPL_DEF = -1.00
+REPL_OFF = -1.80
+REPL_DEF = -1.40
 REPL_USG = 0.165
 REPL_REB = 0.085
 
@@ -206,8 +206,8 @@ class NbaDataLayer:
             return REPL_OFF, REPL_DEF, REPL_USG, REPL_REB, "W"
 
         poss = p_state["eff_poss"]
-        box_prior = 650.0
-        pm_prior = 1800.0
+        box_prior = 400.0
+        pm_prior = 1400.0
 
         off_box = (p_state["off_box_sum"] + box_prior * REPL_OFF) / (poss + box_prior)
         def_box = (p_state["def_box_sum"] + box_prior * REPL_DEF) / (poss + box_prior)
@@ -431,6 +431,8 @@ class NbaDataLayer:
             return {
                 "gp": 0.0,
                 "eff_w": 0.0,
+                "recent_w": 0.0,
+                "recent_net": 0.0,
                 "adj_off": lg_ortg,
                 "adj_def": lg_ortg,
                 "pace": lg_pace,
@@ -461,6 +463,8 @@ class NbaDataLayer:
             if prev_season is not None and yr != prev_season:
                 for tid, ts in team_state.items():
                     ts["eff_w"] = min(6.0, ts["eff_w"] * 0.35)
+                    ts["recent_w"] = min(2.0, ts["recent_w"] * 0.25)
+                    ts["recent_net"] *= 0.35
                     ts["adj_off"] = lg_ortg + 0.55 * (ts["adj_off"] - lg_ortg)
                     ts["adj_def"] = lg_ortg + 0.55 * (ts["adj_def"] - lg_ortg)
                     ts["off_efg"] = lg_efg + 0.45 * (ts["off_efg"] - lg_efg)
@@ -593,6 +597,7 @@ class NbaDataLayer:
                 "home_off_vs_away_def": round((h_ts["adj_off"] - lg_ortg) + (a_ts["adj_def"] - lg_ortg), 4),
                 "away_off_vs_home_def": round((a_ts["adj_off"] - lg_ortg) + (h_ts["adj_def"] - lg_ortg), 4),
                 "net_rating_diff": round(h_net_rating - a_net_rating, 4),
+                "recent_net_rating_diff": round(h_ts["recent_net"] - a_ts["recent_net"], 4),
                 "sos_diff": round(h_ts["sos"] - a_ts["sos"], 4),
                 "expected_pace": round(exp_pace - lg_pace, 4),
                 # MLB-Style Active Player Talent & Availability Deltas
@@ -707,6 +712,12 @@ class NbaDataLayer:
                 ts["eff_w"] = w_new
                 ts["gp"] += 1.0
 
+                rw_old = ts["recent_w"] * 0.85
+                rw_new = rw_old + 1.0
+                r_alpha = 1.0 / rw_new
+                ts["recent_net"] = (1 - r_alpha) * ts["recent_net"] + r_alpha * (adj_o - adj_d)
+                ts["recent_w"] = rw_new
+
                 tw_old = ts["talent_w"] * decay
                 tw_new = tw_old + 1.0
                 t_alpha = 1.0 / tw_new
@@ -772,8 +783,8 @@ class NbaDataLayer:
 
                 for rec, p_min, p_poss, fga, fta, oreb, dreb, ast, blk, tov, pm, raw_off, raw_def in parsed_recs:
                     pid = int(rec["PLAYER_ID"])
-                    off_box_100 = max(-14.0, min(14.0, raw_off + 0.55 * off_shift))
-                    def_box_100 = max(-10.0, min(10.0, raw_def + 0.70 * def_shift))
+                    off_box_100 = max(-18.0, min(18.0, raw_off + 0.55 * off_shift))
+                    def_box_100 = max(-12.0, min(12.0, raw_def + 0.70 * def_shift))
 
                     pm_100 = (pm / p_poss) * 100.0
                     on_off_100 = max(-20.0, min(20.0, pm_100 - t_net_g))
@@ -1085,6 +1096,7 @@ class NbaDataLayer:
                 "home_off_vs_away_def": round((h_ts["adj_off"] - lg_ortg) + (a_ts["adj_def"] - lg_ortg), 4),
                 "away_off_vs_home_def": round((a_ts["adj_off"] - lg_ortg) + (h_ts["adj_def"] - lg_ortg), 4),
                 "net_rating_diff": round(h_net - a_net, 4),
+                "recent_net_rating_diff": round(h_ts["recent_net"] - a_ts["recent_net"], 4),
                 "sos_diff": round(h_ts["sos"] - a_ts["sos"], 4),
                 "expected_pace": round(exp_pace - lg_pace, 4),
                 "net_talent_diff": round(net_talent_diff, 4),

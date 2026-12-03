@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 09:09 PM PST",
+  "updated_at": "2026-12-02 09:30 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -610,7 +610,7 @@
         "home_name": "Miami Heat",
         "neutral": 0,
         "spread": 10.5,
-        "prediction": 13.5
+        "prediction": 11.96
       },
       "2026-12-02|Cleveland Cavaliers|Chicago Bulls": {
         "game_date": "2026-12-02",
@@ -618,7 +618,7 @@
         "home_name": "Chicago Bulls",
         "neutral": 0,
         "spread": -4.5,
-        "prediction": 0.65
+        "prediction": 0.36
       },
       "2026-12-02|Utah Jazz|Portland Trail Blazers": {
         "game_date": "2026-12-02",
@@ -626,7 +626,7 @@
         "home_name": "Portland Trail Blazers",
         "neutral": 0,
         "spread": 10.5,
-        "prediction": 13.18
+        "prediction": 11.85
       }
     }
   }
