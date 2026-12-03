@@ -831,6 +831,11 @@ class NbaDataLayer:
             print(f"Saved {len(df)} NBA historical games to {output_csv}")
 
         if return_state:
+            last_date = str(games["GAME_DATE"].max()) if not games.empty else ""
+            processed = [
+                f"{r.GAME_DATE}|{normalize_abbr(r.TEAM_ABBREVIATION_H)}|{normalize_abbr(r.TEAM_ABBREVIATION_A)}"
+                for r in games.tail(400).itertuples(index=False)
+            ]
             state = {
                 "team_state": team_state,
                 "player_state": player_state,
@@ -838,6 +843,15 @@ class NbaDataLayer:
                 "team_dates": team_dates,
                 "lg_ortg": lg_ortg,
                 "lg_pace": lg_pace,
+                "lg_pts_per_tsa": lg_pts_per_tsa,
+                "lg_efg": lg_efg,
+                "lg_tov": lg_tov,
+                "lg_orb": lg_orb,
+                "lg_ftr": lg_ftr,
+                "lg_3par": lg_3par,
+                "last_synced_date": last_date,
+                "season_end_year": int(prev_season) if prev_season else current_nba_season_end_year(),
+                "processed_games": processed,
             }
             return df, state
         return df
@@ -1115,3 +1129,395 @@ class NbaDataLayer:
             })
 
         return pd.DataFrame(rows)
+
+    # ------------------------------------------------------------------
+    # 5. Persistent JSON State + Incremental ESPN Boxscore Sync
+    #    (100% immune to stats.nba.com Azure/GitHub Actions IP blocks)
+    # ------------------------------------------------------------------
+    @staticmethod
+    def save_state_json(state: dict, path: str) -> None:
+        """Persist rolling team/player state to compact JSON keyed by abbr & player_id."""
+        serializable = {
+            "last_synced_date": state.get("last_synced_date", ""),
+            "season_end_year": int(state.get("season_end_year", current_nba_season_end_year())),
+            "processed_games": list(state.get("processed_games", []))[-400:],
+            "lg_ortg": round(float(state["lg_ortg"]), 4),
+            "lg_pace": round(float(state["lg_pace"]), 4),
+            "lg_pts_per_tsa": round(float(state.get("lg_pts_per_tsa", 1.15)), 5),
+            "lg_efg": round(float(state.get("lg_efg", 0.540)), 5),
+            "lg_tov": round(float(state.get("lg_tov", 0.132)), 5),
+            "lg_orb": round(float(state.get("lg_orb", 0.240)), 5),
+            "lg_ftr": round(float(state.get("lg_ftr", 0.255)), 5),
+            "lg_3par": round(float(state.get("lg_3par", 0.400)), 5),
+            "team_state": {
+                str(tid): {k: (round(v, 5) if isinstance(v, float) else v) for k, v in ts.items()}
+                for tid, ts in state["team_state"].items()
+            },
+            "player_state": {
+                str(pid): {k: (round(v, 4) if isinstance(v, float) else v) for k, v in ps.items()}
+                for pid, ps in state["player_state"].items()
+                if ps.get("eff_poss", 0.0) >= 25.0
+            },
+            "team_roster_hist": {
+                str(tid): {str(pid): round(float(mpg), 3) for pid, mpg in mp.items() if mpg >= 3.0}
+                for tid, mp in state["team_roster_hist"].items()
+            },
+            "team_dates": {
+                str(tid): [pd.to_datetime(d).strftime("%Y-%m-%d") for d in dates[-10:]]
+                for tid, dates in state["team_dates"].items()
+            },
+        }
+        os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(serializable, f, separators=(",", ":"))
+
+    @staticmethod
+    def load_state_json(path: str) -> dict:
+        """Load persisted rolling NBA state from JSON."""
+        with open(path, "r", encoding="utf-8") as f:
+            raw = json.load(f)
+        return {
+            "last_synced_date": raw.get("last_synced_date", ""),
+            "season_end_year": int(raw.get("season_end_year", current_nba_season_end_year())),
+            "processed_games": list(raw.get("processed_games", [])),
+            "lg_ortg": float(raw["lg_ortg"]),
+            "lg_pace": float(raw["lg_pace"]),
+            "lg_pts_per_tsa": float(raw.get("lg_pts_per_tsa", 1.15)),
+            "lg_efg": float(raw.get("lg_efg", 0.540)),
+            "lg_tov": float(raw.get("lg_tov", 0.132)),
+            "lg_orb": float(raw.get("lg_orb", 0.240)),
+            "lg_ftr": float(raw.get("lg_ftr", 0.255)),
+            "lg_3par": float(raw.get("lg_3par", 0.400)),
+            "team_state": {int(tid): ts for tid, ts in raw["team_state"].items()},
+            "player_state": {int(pid): ps for pid, ps in raw["player_state"].items()},
+            "team_roster_hist": defaultdict(
+                dict,
+                {int(tid): {int(pid): float(m) for pid, m in mp.items()} for tid, mp in raw["team_roster_hist"].items()},
+            ),
+            "team_dates": defaultdict(
+                list,
+                {int(tid): [pd.to_datetime(d) for d in dates] for tid, dates in raw["team_dates"].items()},
+            ),
+        }
+
+    @staticmethod
+    def _parse_espn_pair(val: str) -> tuple[float, float]:
+        try:
+            a, b = str(val).split("-")
+            return float(a), float(b)
+        except Exception:
+            return 0.0, 0.0
+
+    def sync_state_from_espn(self, state: dict, up_to_date: str) -> int:
+        """
+        Incrementally ingest all completed NBA games from ESPN public API between
+        `state['last_synced_date']` and `up_to_date` (exclusive of in-progress/preview games).
+        Zero stats.nba.com calls required. Returns number of newly ingested games.
+        """
+        last_str = state.get("last_synced_date") or ""
+        end_dt = pd.to_datetime(up_to_date)
+        start_dt = (pd.to_datetime(last_str) - timedelta(days=1)) if last_str else (end_dt - timedelta(days=3))
+        if start_dt > end_dt:
+            return 0
+
+        # Check for offseason rollover
+        target_season = current_nba_season_end_year(end_dt.to_pydatetime())
+        if state.get("season_end_year") and target_season > int(state["season_end_year"]):
+            for ts in state["team_state"].values():
+                ts["eff_w"] = min(6.0, ts["eff_w"] * 0.35)
+                ts["recent_w"] = min(2.0, ts.get("recent_w", 0.0) * 0.25)
+                ts["recent_net"] = ts.get("recent_net", 0.0) * 0.35
+                ts["adj_off"] = state["lg_ortg"] + 0.55 * (ts["adj_off"] - state["lg_ortg"])
+                ts["adj_def"] = state["lg_ortg"] + 0.55 * (ts["adj_def"] - state["lg_ortg"])
+                ts["sos"] *= 0.25
+                ts["talent_w"] = min(4.0, ts["talent_w"] * 0.30)
+                ts["gp"] = 0.0
+            for ps in state["player_state"].values():
+                for k in ("eff_poss", "off_box_sum", "def_box_sum", "on_off_sum", "usg_num", "reb_foot_sum", "reb_sum", "ast_sum", "blk_sum"):
+                    ps[k] *= 0.65
+            for mp in state["team_roster_hist"].values():
+                for pid in list(mp.keys()):
+                    mp[pid] *= 0.85
+            state["team_dates"].clear()
+            state["season_end_year"] = target_season
+
+        team_state = state["team_state"]
+        player_state = state["player_state"]
+        team_roster_hist = state["team_roster_hist"]
+        team_dates = state["team_dates"]
+        processed = set(state.get("processed_games", []))
+
+        abbr_to_tid = {ts["abbr"]: tid for tid, ts in team_state.items() if ts.get("abbr")}
+        name_to_pid = {normalize_name(ps.get("name", "")): pid for pid, ps in player_state.items() if ps.get("name")}
+        next_synth_pid = max(player_state.keys(), default=9000000) + 1
+
+        ingested = 0
+        cur_dt = start_dt
+        while cur_dt <= end_dt:
+            d_iso = cur_dt.strftime("%Y-%m-%d")
+            ymd = cur_dt.strftime("%Y%m%d")
+            cur_dt += timedelta(days=1)
+
+            try:
+                sb = self.session.get(f"{ESPN_NBA_BASE}/scoreboard?dates={ymd}", timeout=15).json()
+            except Exception:
+                continue
+
+            for ev in sb.get("events", []):
+                comp = (ev.get("competitions") or [{}])[0]
+                st_type = comp.get("status", {}).get("type", {})
+                if not st_type.get("completed", False):
+                    continue
+                comps = comp.get("competitors", [])
+                hc = next((c for c in comps if c.get("homeAway") == "home"), None)
+                ac = next((c for c in comps if c.get("homeAway") == "away"), None)
+                if not hc or not ac:
+                    continue
+
+                h_abbr = normalize_abbr(hc["team"].get("abbreviation", ""))
+                a_abbr = normalize_abbr(ac["team"].get("abbreviation", ""))
+                gkey = f"{d_iso}|{h_abbr}|{a_abbr}"
+                if gkey in processed:
+                    continue
+
+                h_tid, a_tid = abbr_to_tid.get(h_abbr), abbr_to_tid.get(a_abbr)
+                if h_tid is None or a_tid is None:
+                    continue
+
+                try:
+                    sd = self.session.get(f"{ESPN_NBA_BASE}/summary?event={ev['id']}", timeout=15).json()
+                except Exception:
+                    continue
+
+                bs = sd.get("boxscore", {})
+                p_blocks = bs.get("players", [])
+                if len(p_blocks) < 2:
+                    continue
+
+                # Parse player stats per team from ESPN boxscore
+                team_players: dict[str, list[dict]] = {}
+                team_totals: dict[str, dict] = {}
+                for pb in p_blocks:
+                    abbr = normalize_abbr(pb.get("team", {}).get("abbreviation", ""))
+                    sgs = pb.get("statistics", [])
+                    if not sgs:
+                        continue
+                    labels = [str(x).upper() for x in sgs[0].get("labels", [])]
+                    idx = {lbl: i for i, lbl in enumerate(labels)}
+                    recs = []
+                    tot = defaultdict(float)
+                    for ath in sgs[0].get("athletes", []):
+                        vals = ath.get("stats", [])
+                        if not vals or ath.get("didNotPlay"):
+                            continue
+                        try:
+                            p_min = float(vals[idx["MIN"]]) if "MIN" in idx else 0.0
+                        except (ValueError, IndexError):
+                            continue
+                        if p_min <= 0.5:
+                            continue
+
+                        def _g(k):
+                            try:
+                                return float(vals[idx[k]]) if k in idx else 0.0
+                            except (ValueError, IndexError):
+                                return 0.0
+
+                        fgm, fga = self._parse_espn_pair(vals[idx["FG"]]) if "FG" in idx else (0.0, 0.0)
+                        fg3m, fg3a = self._parse_espn_pair(vals[idx["3PT"]]) if "3PT" in idx else (0.0, 0.0)
+                        ftm, fta = self._parse_espn_pair(vals[idx["FT"]]) if "FT" in idx else (0.0, 0.0)
+                        pts = _g("PTS")
+                        oreb = _g("OREB")
+                        dreb = _g("DREB")
+                        ast = _g("AST")
+                        stl = _g("STL")
+                        blk = _g("BLK")
+                        tov = _g("TO")
+                        pf = _g("PF")
+                        pm = _g("+/-")
+
+                        p_name = ath.get("athlete", {}).get("displayName", "")
+                        norm_nm = normalize_name(p_name)
+                        pid = name_to_pid.get(norm_nm)
+                        if pid is None:
+                            pid = next_synth_pid
+                            next_synth_pid += 1
+                            name_to_pid[norm_nm] = pid
+
+                        recs.append({
+                            "PLAYER_ID": pid, "PLAYER_NAME": p_name, "MIN": p_min,
+                            "PTS": pts, "FGM": fgm, "FGA": fga, "FG3M": fg3m, "FG3A": fg3a,
+                            "FTM": ftm, "FTA": fta, "OREB": oreb, "DREB": dreb,
+                            "AST": ast, "STL": stl, "BLK": blk, "TOV": tov, "PF": pf, "PLUS_MINUS": pm,
+                        })
+                        for k, v in [("MIN", p_min), ("PTS", pts), ("FGM", fgm), ("FGA", fga), ("FG3M", fg3m), ("FG3A", fg3a), ("FTM", ftm), ("FTA", fta), ("OREB", oreb), ("DREB", dreb), ("TOV", tov)]:
+                            tot[k] += v
+                    team_players[abbr] = recs
+                    team_totals[abbr] = tot
+
+                if h_abbr not in team_totals or a_abbr not in team_totals:
+                    continue
+                ht, at = team_totals[h_abbr], team_totals[a_abbr]
+                if ht["FGA"] < 30 or at["FGA"] < 30:
+                    continue
+
+                h_ts, a_ts = team_state[h_tid], team_state[a_tid]
+                is_po = 1 if ev.get("season", {}).get("type", 2) == 3 else 0
+
+                # Compute pre-game active talent (for avg_off/def_talent tracking)
+                def _eval_pre(tid: int, box_recs: list[dict], ts: dict):
+                    apids = {int(r["PLAYER_ID"]) for r in box_recs}
+                    entries = []
+                    for pid in (set(team_roster_hist[tid].keys()) | apids):
+                        is_act = pid in apids
+                        pmpg = team_roster_hist[tid].get(pid, 10.0 if is_act else 0.0)
+                        if not is_act and pmpg < 8.0:
+                            continue
+                        oi, di, u, rr, rl = self._get_player_ratings(player_state.get(pid))
+                        entries.append({"pid": pid, "base_min": max(4.0, pmpg), "p_play": 1.0 if is_act else 0.0, "off_imp": oi, "def_imp": di, "usg": u, "reb_rate": rr, "role": rl})
+                    alloc = self.project_rotation_minutes(entries, is_playoffs=bool(is_po))
+                    return self.aggregate_lineup_talent(alloc, season_avg_usg=ts["avg_usg"])
+
+                h_off_tal, h_def_tal, h_reb_foot, h_act_usg, _ = _eval_pre(h_tid, team_players[h_abbr], h_ts)
+                a_off_tal, a_def_tal, a_reb_foot, a_act_usg, _ = _eval_pre(a_tid, team_players[a_abbr], a_ts)
+
+                poss_h = ht["FGA"] + 0.44 * ht["FTA"] - ht["OREB"] + ht["TOV"]
+                poss_a = at["FGA"] + 0.44 * at["FTA"] - at["OREB"] + at["TOV"]
+                game_poss = max(60.0, 0.5 * (poss_h + poss_a))
+                game_min_h = max(240.0, ht["MIN"])
+                pace_48 = game_poss * (240.0 / game_min_h)
+                ortg_h = 100.0 * ht["PTS"] / game_poss
+                ortg_a = 100.0 * at["PTS"] / game_poss
+
+                efg_h = (ht["FGM"] + 0.5 * ht["FG3M"]) / max(1.0, ht["FGA"])
+                efg_a = (at["FGM"] + 0.5 * at["FG3M"]) / max(1.0, at["FGA"])
+                tov_h, tov_a = ht["TOV"] / game_poss, at["TOV"] / game_poss
+                orb_h = ht["OREB"] / max(1.0, ht["OREB"] + at["DREB"])
+                orb_a = at["OREB"] / max(1.0, at["OREB"] + ht["DREB"])
+                ftr_h, ftr_a = ht["FTA"] / max(1.0, ht["FGA"]), at["FTA"] / max(1.0, at["FGA"])
+                tpar_h, tpar_a = ht["FG3A"] / max(1.0, ht["FGA"]), at["FG3A"] / max(1.0, at["FGA"])
+
+                lg_ortg = state["lg_ortg"]
+                h_net_pre = h_ts["adj_off"] - h_ts["adj_def"]
+                a_net_pre = a_ts["adj_off"] - a_ts["adj_def"]
+
+                adj_ortg_h = ortg_h - (a_ts["adj_def"] - lg_ortg)
+                adj_drtg_h = ortg_a - (a_ts["adj_off"] - lg_ortg)
+                adj_ortg_a = ortg_a - (h_ts["adj_def"] - lg_ortg)
+                adj_drtg_a = ortg_h - (h_ts["adj_off"] - lg_ortg)
+
+                lg_efg, lg_tov, lg_orb, lg_ftr, lg_3par = state["lg_efg"], state["lg_tov"], state["lg_orb"], state["lg_ftr"], state["lg_3par"]
+                adj_oefg_h, adj_defg_h = efg_h - (a_ts["def_efg"] - lg_efg), efg_a - (a_ts["off_efg"] - lg_efg)
+                adj_oefg_a, adj_defg_a = efg_a - (h_ts["def_efg"] - lg_efg), efg_h - (h_ts["off_efg"] - lg_efg)
+                adj_otov_h, adj_dtov_h = tov_h - (a_ts["def_tov"] - lg_tov), tov_a - (a_ts["off_tov"] - lg_tov)
+                adj_otov_a, adj_dtov_a = tov_a - (h_ts["def_tov"] - lg_tov), tov_h - (h_ts["off_tov"] - lg_tov)
+                adj_oorb_h, adj_dorb_h = orb_h - (a_ts["def_orb"] - lg_orb), orb_a - (a_ts["off_orb"] - lg_orb)
+                adj_oorb_a, adj_dorb_a = orb_a - (h_ts["def_orb"] - lg_orb), orb_h - (h_ts["off_orb"] - lg_orb)
+                adj_oftr_h, adj_dftr_h = ftr_h - (a_ts["def_ftr"] - lg_ftr), ftr_a - (a_ts["off_ftr"] - lg_ftr)
+                adj_oftr_a, adj_dftr_a = ftr_a - (h_ts["def_ftr"] - lg_ftr), ftr_h - (h_ts["off_ftr"] - lg_ftr)
+                adj_o3p_h, adj_d3p_h = tpar_h - (a_ts["def_3par"] - lg_3par), tpar_a - (a_ts["off_3par"] - lg_3par)
+                adj_o3p_a, adj_d3p_a = tpar_a - (h_ts["def_3par"] - lg_3par), tpar_h - (h_ts["off_3par"] - lg_3par)
+
+                lg_a = 0.003
+                tsa_tot = (ht["FGA"] + 0.44 * ht["FTA"]) + (at["FGA"] + 0.44 * at["FTA"])
+                state["lg_pts_per_tsa"] = (1 - lg_a) * state["lg_pts_per_tsa"] + lg_a * ((ht["PTS"] + at["PTS"]) / max(1.0, tsa_tot))
+                state["lg_ortg"] = (1 - lg_a) * state["lg_ortg"] + lg_a * (0.5 * (ortg_h + ortg_a))
+                state["lg_pace"] = (1 - lg_a) * state["lg_pace"] + lg_a * pace_48
+                state["lg_efg"] = (1 - lg_a) * state["lg_efg"] + lg_a * (0.5 * (efg_h + efg_a))
+                state["lg_tov"] = (1 - lg_a) * state["lg_tov"] + lg_a * (0.5 * (tov_h + tov_a))
+                state["lg_orb"] = (1 - lg_a) * state["lg_orb"] + lg_a * (0.5 * (orb_h + orb_a))
+                state["lg_ftr"] = (1 - lg_a) * state["lg_ftr"] + lg_a * (0.5 * (ftr_h + ftr_a))
+                state["lg_3par"] = (1 - lg_a) * state["lg_3par"] + lg_a * (0.5 * (tpar_h + tpar_a))
+
+                decay = 0.955
+                for ts, adj_o, adj_d, opp_net, o_efg, d_efg, o_tov, d_tov, o_orb, d_orb, o_ftr, d_ftr, o_3p, d_3p, o_tal, d_tal, r_ft, u_act in [
+                    (h_ts, adj_ortg_h, adj_drtg_h, a_net_pre, adj_oefg_h, adj_defg_h, adj_otov_h, adj_dtov_h, adj_oorb_h, adj_dorb_h, adj_oftr_h, adj_dftr_h, adj_o3p_h, adj_d3p_h, h_off_tal, h_def_tal, h_reb_foot, h_act_usg),
+                    (a_ts, adj_ortg_a, adj_drtg_a, h_net_pre, adj_oefg_a, adj_defg_a, adj_otov_a, adj_dtov_a, adj_oorb_a, adj_dorb_a, adj_oftr_a, adj_dftr_a, adj_o3p_a, adj_d3p_a, a_off_tal, a_def_tal, a_reb_foot, a_act_usg),
+                ]:
+                    w_new = ts["eff_w"] * decay + 1.0
+                    alpha = 1.0 / w_new
+                    ts["adj_off"] = (1 - alpha) * ts["adj_off"] + alpha * adj_o
+                    ts["adj_def"] = (1 - alpha) * ts["adj_def"] + alpha * adj_d
+                    ts["pace"] = (1 - alpha) * ts["pace"] + alpha * pace_48
+                    ts["sos"] = (1 - alpha) * ts["sos"] + alpha * opp_net
+                    ts["off_efg"] = (1 - alpha) * ts["off_efg"] + alpha * o_efg
+                    ts["def_efg"] = (1 - alpha) * ts["def_efg"] + alpha * d_efg
+                    ts["off_tov"] = (1 - alpha) * ts["off_tov"] + alpha * o_tov
+                    ts["def_tov"] = (1 - alpha) * ts["def_tov"] + alpha * d_tov
+                    ts["off_orb"] = (1 - alpha) * ts["off_orb"] + alpha * o_orb
+                    ts["def_orb"] = (1 - alpha) * ts["def_orb"] + alpha * d_orb
+                    ts["off_ftr"] = (1 - alpha) * ts["off_ftr"] + alpha * o_ftr
+                    ts["def_ftr"] = (1 - alpha) * ts["def_ftr"] + alpha * d_ftr
+                    ts["off_3par"] = (1 - alpha) * ts["off_3par"] + alpha * o_3p
+                    ts["def_3par"] = (1 - alpha) * ts["def_3par"] + alpha * d_3p
+                    ts["eff_w"] = w_new
+                    ts["gp"] += 1.0
+
+                    rw_new = ts.get("recent_w", 0.0) * 0.85 + 1.0
+                    r_alpha = 1.0 / rw_new
+                    ts["recent_net"] = (1 - r_alpha) * ts.get("recent_net", 0.0) + r_alpha * (adj_o - adj_d)
+                    ts["recent_w"] = rw_new
+
+                    tw_new = ts["talent_w"] * decay + 1.0
+                    t_alpha = 1.0 / tw_new
+                    ts["avg_off_talent"] = (1 - t_alpha) * ts["avg_off_talent"] + t_alpha * o_tal
+                    ts["avg_def_talent"] = (1 - t_alpha) * ts["avg_def_talent"] + t_alpha * d_tal
+                    ts["avg_reb_foot"] = (1 - t_alpha) * ts["avg_reb_foot"] + t_alpha * r_ft
+                    ts["avg_usg"] = (1 - t_alpha) * ts["avg_usg"] + t_alpha * u_act
+                    ts["talent_w"] = tw_new
+
+                gdate_ts = pd.to_datetime(d_iso)
+                team_dates[h_tid].append(gdate_ts)
+                team_dates[a_tid].append(gdate_ts)
+
+                # Update player Bayesian xImpact
+                for tid, box_recs, t_off_m, t_def_m, t_net_g, t_min_tot in [
+                    (h_tid, team_players[h_abbr], adj_ortg_h - state["lg_ortg"], state["lg_ortg"] - adj_drtg_h, ortg_h - ortg_a, game_min_h),
+                    (a_tid, team_players[a_abbr], adj_ortg_a - state["lg_ortg"], state["lg_ortg"] - adj_drtg_a, ortg_a - ortg_h, max(240.0, at["MIN"])),
+                ]:
+                    parsed, w_off, w_def, w_min = [], 0.0, 0.0, 0.0
+                    for rec in box_recs:
+                        p_min = rec["MIN"]
+                        p_poss = max(1.0, (p_min / t_min_tot) * 5.0 * game_poss)
+                        tsa = rec["FGA"] + 0.44 * rec["FTA"]
+                        raw_off = (((rec["PTS"] - state["lg_pts_per_tsa"] * tsa) + 0.12 * rec["FG3M"] + 0.58 * rec["AST"] + 0.65 * rec["OREB"] - 1.15 * rec["TOV"]) / p_poss) * 100.0
+                        raw_def = ((1.35 * rec["STL"] + 0.85 * rec["BLK"] + 0.24 * rec["DREB"] - 0.30 * rec["PF"]) / p_poss) * 100.0
+                        w_off += p_min * raw_off
+                        w_def += p_min * raw_def
+                        w_min += p_min
+                        parsed.append((rec, p_min, p_poss, raw_off, raw_def))
+                    if w_min <= 0:
+                        continue
+                    off_shift = (t_off_m / 5.0) - (w_off / w_min)
+                    def_shift = (t_def_m / 5.0) - (w_def / w_min)
+                    for rec, p_min, p_poss, raw_off, raw_def in parsed:
+                        pid = rec["PLAYER_ID"]
+                        off_b = max(-18.0, min(18.0, raw_off + 0.55 * off_shift))
+                        def_b = max(-12.0, min(12.0, raw_def + 0.70 * def_shift))
+                        on_off = max(-20.0, min(20.0, (rec["PLUS_MINUS"] / p_poss) * 100.0 - t_net_g))
+                        ps = player_state.get(pid)
+                        if ps is None:
+                            ps = {"name": rec["PLAYER_NAME"], "team_id": tid, "eff_poss": 0.0, "off_box_sum": 0.0, "def_box_sum": 0.0, "on_off_sum": 0.0, "usg_num": 0.0, "reb_foot_sum": 0.0, "reb_sum": 0.0, "ast_sum": 0.0, "blk_sum": 0.0}
+                            player_state[pid] = ps
+                        p_dec = 0.986
+                        ps["name"] = rec["PLAYER_NAME"] or ps["name"]
+                        ps["team_id"] = tid
+                        ps["eff_poss"] = ps["eff_poss"] * p_dec + p_poss
+                        ps["off_box_sum"] = ps["off_box_sum"] * p_dec + off_b * p_poss
+                        ps["def_box_sum"] = ps["def_box_sum"] * p_dec + def_b * p_poss
+                        ps["on_off_sum"] = ps["on_off_sum"] * p_dec + on_off * p_poss
+                        ps["usg_num"] = ps["usg_num"] * p_dec + (rec["FGA"] + 0.44 * rec["FTA"] + rec["TOV"])
+                        ps["reb_foot_sum"] = ps["reb_foot_sum"] * p_dec + (rec["OREB"] + 0.70 * rec["DREB"])
+                        ps["reb_sum"] = ps["reb_sum"] * p_dec + (rec["OREB"] + rec["DREB"])
+                        ps["ast_sum"] = ps["ast_sum"] * p_dec + rec["AST"]
+                        ps["blk_sum"] = ps["blk_sum"] * p_dec + rec["BLK"]
+                        old_m = team_roster_hist[tid].get(pid)
+                        team_roster_hist[tid][pid] = p_min if old_m is None else (0.84 * old_m + 0.16 * p_min)
+
+                processed.add(gkey)
+                state["last_synced_date"] = max(state.get("last_synced_date", ""), d_iso)
+                ingested += 1
+
+        state["processed_games"] = sorted(processed)[-400:]
+        return ingested
+

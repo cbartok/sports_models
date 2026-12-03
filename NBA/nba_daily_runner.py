@@ -80,9 +80,20 @@ def run_daily_slate(
         except Exception:
             pass
 
-    cur_season = ndl.current_nba_season_end_year(slate_dt.to_pydatetime())
-    seasons = [cur_season - 2, cur_season - 1, cur_season]
-    _, state = dl.build_historical_dataset(seasons=seasons, include_playoffs=True, return_state=True)
+    state_path = os.path.join(base_dir, "nba_state.json")
+    if os.path.exists(state_path):
+        state = dl.load_state_json(state_path)
+        ingested = dl.sync_state_from_espn(state, up_to_date=slate_str)
+        if ingested > 0:
+            dl.save_state_json(state, state_path)
+            print(f"Synced {ingested} newly completed NBA games from ESPN into {state_path}")
+    else:
+        cur_season = ndl.current_nba_season_end_year(slate_dt.to_pydatetime())
+        seasons = [cur_season - 2, cur_season - 1, cur_season]
+        _, state = dl.build_historical_dataset(seasons=seasons, include_playoffs=True, return_state=True)
+        dl.save_state_json(state, state_path)
+        print(f"Bootstrapped NBA state snapshot to {state_path}")
+
     inj_map = dl.fetch_espn_injuries()
 
     feat_df = dl.build_live_features(games, state, inj_map, target_date=slate_str)
