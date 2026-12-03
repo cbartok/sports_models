@@ -11,7 +11,12 @@
       "prediction": 2.23,
       "difference": 0.73,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -22,7 +27,12 @@
       "prediction": 3.64,
       "difference": -0.86,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 10:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -33,7 +43,12 @@
       "prediction": 12.13,
       "difference": -0.37,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 10:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -46,7 +61,12 @@
       "away_injuries": [],
       "home_injuries": [
         "J. Tillery (G, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -57,7 +77,12 @@
       "prediction": 4.67,
       "difference": -0.83,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 10:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -68,7 +93,12 @@
       "prediction": 9.43,
       "difference": -0.07,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -79,7 +109,12 @@
       "prediction": -0.41,
       "difference": 1.09,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -90,7 +125,12 @@
       "prediction": 3.29,
       "difference": 0.79,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 8:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -101,7 +141,12 @@
       "prediction": -4.9,
       "difference": -2.4,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -112,7 +157,12 @@
       "prediction": 11.14,
       "difference": 0.64,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -123,7 +173,12 @@
       "prediction": 3.74,
       "difference": 1.24,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -137,7 +192,12 @@
       "home_injuries": [
         "J. Overway (F, Out)",
         "J. Edwards (G, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -148,7 +208,12 @@
       "prediction": -2.62,
       "difference": -1.12,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 6:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -159,7 +224,12 @@
       "prediction": 6.83,
       "difference": 0.33,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 10:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -170,7 +240,12 @@
       "prediction": 2.19,
       "difference": 0.69,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -192,7 +267,12 @@
       "prediction": 2.21,
       "difference": -2.29,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -203,7 +283,12 @@
       "prediction": 10.04,
       "difference": -0.46,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 10:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -214,7 +299,12 @@
       "prediction": -10.09,
       "difference": -0.59,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 9:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -225,7 +315,12 @@
       "prediction": -4.91,
       "difference": 1.59,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 10:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -236,7 +331,12 @@
       "prediction": -2.65,
       "difference": -1.15,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -247,7 +347,12 @@
       "prediction": 8.06,
       "difference": 2.56,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -260,7 +365,12 @@
       "away_injuries": [],
       "home_injuries": [
         "P. Moody (G, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 6:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 3",
@@ -271,7 +381,13 @@
       "prediction": -6.01,
       "difference": -2.51,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-03 07:35 AM PST"
 }

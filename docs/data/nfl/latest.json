@@ -20,7 +20,12 @@
       ],
       "home_injuries": [
         "C. Shelton (C, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/3 - 8:15 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 6",
@@ -231,5 +236,6 @@
       ],
       "home_injuries": []
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-03 07:35 AM PST"
 }
