@@ -30,6 +30,7 @@ from update_record import (  # noqa: E402
     RECORD_JSON,
     _grade_spread_sport,
     _load_record,
+    _names_match,
     _norm_key,
     _parse_short_date,
     _write_markdown,
@@ -154,13 +155,9 @@ def _refresh_sport_json(sport: str, now_pt: datetime) -> int:
         if gdate not in board_by_date:
             continue
 
-        ak, hk = _norm_key(g.get("away_name", "")), _norm_key(g.get("home_name", ""))
         matched = None
         for row in board_by_date[gdate]:
-            if (ak in row["away_keys"] and hk in row["home_keys"]) or (
-                any(ak in x or x in ak for x in row["away_keys"])
-                and any(hk in x or x in hk for x in row["home_keys"])
-            ):
+            if _names_match(g.get("away_name", ""), row["away_keys"]) and _names_match(g.get("home_name", ""), row["home_keys"]):
                 matched = row
                 break
         if matched is None:

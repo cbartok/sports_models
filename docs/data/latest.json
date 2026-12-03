@@ -272,7 +272,12 @@
       "prediction": -0.9,
       "difference": -2.4,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 92,
+      "home_score": 81,
+      "pick_result": "W"
     },
     {
       "date": "Dec 2",
@@ -528,7 +533,12 @@
       "prediction": 15.65,
       "difference": -0.85,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 78,
+      "home_score": 95,
+      "pick_result": "L"
     },
     {
       "date": "Dec 2",
@@ -690,7 +700,12 @@
       "prediction": 1.49,
       "difference": -1.01,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 67,
+      "home_score": 70,
+      "pick_result": "L"
     },
     {
       "date": "Dec 2",
@@ -733,7 +748,12 @@
       "prediction": 5.13,
       "difference": 0.63,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 79,
+      "home_score": 72,
+      "pick_result": "L"
     },
     {
       "date": "Dec 2",
@@ -965,11 +985,11 @@
       "home_injuries": [
         "E. Reibe (C, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "4:05 - 2nd",
-      "away_score": 60,
-      "home_score": 68,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 72,
+      "home_score": 77,
+      "pick_result": "L"
     },
     {
       "date": "Dec 2",
@@ -1022,5 +1042,5 @@
       "pick_result": "W"
     }
   ],
-  "scores_updated_at": "2026-12-02 09:35 PM PST"
+  "scores_updated_at": "2026-12-02 09:54 PM PST"
 }

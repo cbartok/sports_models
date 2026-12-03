@@ -223,6 +223,71 @@ def _norm_key(s: str) -> str:
     return "".join(ch for ch in str(s).lower() if ch.isalnum())
 
 
+TEAM_ALIAS_GROUPS = [
+    {"liu", "longisland", "longislanduniversity"},
+    {"iupui", "iuindy", "iuindianapolis"},
+    {"louisianamonroe", "ulmonroe", "ulm"},
+    {"louisianalafayette", "louisiana", "ullafayette"},
+    {"umass", "massachusetts"},
+    {"uconn", "connecticut"},
+    {"olemiss", "mississippi"},
+    {"unc", "northcarolina"},
+    {"unlv", "nevadalasvegas"},
+    {"usc", "southerncalifornia"},
+    {"ucf", "centralflorida"},
+    {"vcu", "virginiacommonwealth"},
+    {"smu", "southernmethodist"},
+    {"tcu", "texaschristian"},
+    {"byu", "brighamyoung"},
+    {"lsu", "louisianastate"},
+    {"utep", "texaselpaso"},
+    {"utsa", "texassanantonio"},
+    {"uta", "texasarlington", "utarlington"},
+    {"utrgv", "texasriograndevalley"},
+    {"fiu", "floridainternational"},
+    {"fau", "floridaatlantic"},
+    {"uab", "alabamabirmingham"},
+    {"uic", "illinoischicago"},
+    {"siue", "siuedwardsville"},
+    {"umkc", "kansascity"},
+    {"unomaha", "omaha"},
+    {"tamucc", "texasamcorpuschristi"},
+    {"ncstate", "northcarolinastate"},
+    {"appstate", "appalachianstate"},
+    {"penn", "pennsylvania"},
+    {"pitt", "pittsburgh"},
+    {"miamifl", "miami"},
+    {"miamioh", "miamiohio"},
+]
+
+
+def _team_match_keys(name: str) -> set[str]:
+    """Return normalized match keys for a team name, including St./Saint and common D1 aliases."""
+    k = _norm_key(name)
+    if not k:
+        return set()
+    keys = {k}
+    # Normalize St. <-> Saint (e.g. St. Peter's <-> Saint Peter's, St. John's <-> Saint John's)
+    if k.startswith("st") and len(k) > 2:
+        keys.add("saint" + k[2:])
+    if k.startswith("saint") and len(k) > 5:
+        keys.add("st" + k[5:])
+    for grp in TEAM_ALIAS_GROUPS:
+        if k in grp:
+            keys.update(grp)
+    return keys
+
+
+def _names_match(team_name: str, espn_keys: set[str]) -> bool:
+    cand_keys = _team_match_keys(team_name)
+    if cand_keys & espn_keys:
+        return True
+    for ck in cand_keys:
+        if len(ck) >= 4 and any(ck in ek or ek in ck for ek in espn_keys if len(ek) >= 4):
+            return True
+    return False
+
+
 def _fetch_espn_finals(sport: str, date_iso: str) -> list[dict]:
     url, extra = ESPN_ENDPOINTS[sport]
     params = dict(extra)
@@ -293,13 +358,9 @@ def _grade_spread_sport(record: dict, sport: str, now_pt: datetime) -> tuple[int
         except ValueError:
             pass
 
-        ak, hk = _norm_key(g["away_name"]), _norm_key(g["home_name"])
         matched = None
         for f in finals_by_date.get(gdate, []):
-            if (ak in f["away_keys"] and hk in f["home_keys"]) or (
-                any(ak in x or x in ak for x in f["away_keys"])
-                and any(hk in x or x in hk for x in f["home_keys"])
-            ):
+            if _names_match(g["away_name"], f["away_keys"]) and _names_match(g["home_name"], f["home_keys"]):
                 matched = f
                 break
         if matched is None:
@@ -366,8 +427,7 @@ def _grade_spread_sport(record: dict, sport: str, now_pt: datetime) -> tuple[int
             gdate = _parse_short_date(g.get("date", ""), now_pt)
             key = f"{gdate}|{g['away_name']}|{g['home_name']}"
             if gdate in finals_by_date:
-                ak, hk = _norm_key(g["away_name"]), _norm_key(g["home_name"])
-                if any(ak in f["away_keys"] and hk in f["home_keys"] for f in finals_by_date[gdate]):
+                if any(_names_match(g["away_name"], f["away_keys"]) and _names_match(g["home_name"], f["home_keys"]) for f in finals_by_date[gdate]):
                     continue
             pending[key] = {
                 "game_date": gdate,

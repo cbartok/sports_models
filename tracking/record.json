@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-02 09:35 PM PST",
+  "updated_at": "2026-12-02 09:54 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 82,
-        "l": 48,
+        "w": 89,
+        "l": 53,
         "p": 0
       },
       "edge_1": {
-        "w": 59,
-        "l": 32,
+        "w": 64,
+        "l": 34,
         "p": 0
       },
       "edge_2": {
-        "w": 28,
+        "w": 30,
         "l": 19,
         "p": 0
       },
@@ -129,107 +129,12 @@
         "spread": 19.5,
         "prediction": 22.52
       },
-      "2026-12-01|Arkansas|UNC": {
-        "game_date": "2026-12-01",
-        "away_name": "Arkansas",
-        "home_name": "UNC",
-        "spread": -1.5,
-        "prediction": 1.05
-      },
       "2026-12-01|Southeastern Louisiana|George Washington": {
         "game_date": "2026-12-01",
         "away_name": "Southeastern Louisiana",
         "home_name": "George Washington",
         "spread": 18.5,
         "prediction": 18.61
-      },
-      "2026-12-02|Cornell|LIU": {
-        "game_date": "2026-12-02",
-        "away_name": "Cornell",
-        "home_name": "LIU",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.9
-      },
-      "2026-12-02|Louisiana-Monroe|Lamar": {
-        "game_date": "2026-12-02",
-        "away_name": "Louisiana-Monroe",
-        "home_name": "Lamar",
-        "neutral": 0,
-        "spread": 16.5,
-        "prediction": 15.65
-      },
-      "2026-12-02|Robert Morris|IUPUI": {
-        "game_date": "2026-12-02",
-        "away_name": "Robert Morris",
-        "home_name": "IUPUI",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 1.49
-      },
-      "2026-12-02|St. Peter's|Manhattan": {
-        "game_date": "2026-12-02",
-        "away_name": "St. Peter's",
-        "home_name": "Manhattan",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 5.13
-      },
-      "2026-12-02|Washington|USC": {
-        "game_date": "2026-12-02",
-        "away_name": "Washington",
-        "home_name": "USC",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 15.65
-      },
-      "2026-12-02|Alabama|Miami (FL)": {
-        "game_date": "2026-12-02",
-        "away_name": "Alabama",
-        "home_name": "Miami (FL)",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 7.29
-      },
-      "2026-12-02|Bowling Green State|Kent State": {
-        "game_date": "2026-12-02",
-        "away_name": "Bowling Green State",
-        "home_name": "Kent State",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 4.96
-      },
-      "2026-12-02|Coastal Carolina|Queens (NC)": {
-        "game_date": "2026-12-02",
-        "away_name": "Coastal Carolina",
-        "home_name": "Queens (NC)",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 6.33
-      },
-      "2026-12-02|College of Charleston|Charlotte": {
-        "game_date": "2026-12-02",
-        "away_name": "College of Charleston",
-        "home_name": "Charlotte",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 6.01
-      },
-      "2026-12-02|Detroit|Purdue-Fort Wayne": {
-        "game_date": "2026-12-02",
-        "away_name": "Detroit",
-        "home_name": "Purdue-Fort Wayne",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 10.87
-      },
-      "2026-12-02|Georgia Southern|USC Upstate": {
-        "game_date": "2026-12-02",
-        "away_name": "Georgia Southern",
-        "home_name": "USC Upstate",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -4.56
       }
     },
     "cfb": {
