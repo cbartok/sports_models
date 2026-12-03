@@ -437,7 +437,11 @@ def _grade_spread_sport(record: dict, sport: str, now_pt: datetime) -> tuple[int
         for g in payload.get("games", []):
             if g.get("spread") is None or g.get("prediction") is None:
                 continue
+            if g.get("game_state") == "Final":
+                continue
             gdate = _parse_short_date(g.get("date", ""), now_pt)
+            if gdate <= today_iso and gdate not in finals_by_date:
+                finals_by_date[gdate] = _fetch_espn_finals(sport, gdate)
             key = f"{gdate}|{g['away_name']}|{g['home_name']}"
             if gdate in finals_by_date:
                 if any(_names_match(g["away_name"], f["away_keys"]) and _names_match(g["home_name"], f["home_keys"]) for f in finals_by_date[gdate]):
