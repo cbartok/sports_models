@@ -317,6 +317,7 @@ class CfbDataLayer:
         df[ordered] = df[ordered].apply(pd.to_numeric, errors="coerce")
         df.dropna(subset=ordered, inplace=True)
         df[ordered] = (df[ordered] - df[ordered].mean()) / df[ordered].std(ddof=0)
+        self._last_tr_rating = dict(zip(df["name"], df["team_rankings_rating"]))
         return df.reset_index(drop=True)
 
     def create_opponent_adjusted_stats(self, data, index_start):

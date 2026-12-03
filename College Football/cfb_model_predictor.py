@@ -96,11 +96,103 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
 
     results = data[["date", "away_name", "home_name", "neutral", "spread"]].copy()
     results["prediction"] = np.round(predictions, 2)
+
+    # Empirical starting-QB-out adjustment (2024-2025 FBS study, n=220: +4.5 pts for TR>0, +1.5 pts for TR<=0).
+    # Only triggers on confirmed official conference Out/Doubtful reports (Gridiron & Wine) matching ESPN's season passing leader.
+    gw_map = _fetch_gridiron_injuries()
+    leaders_map = _fetch_espn_cfb_passing_leaders(cfb_data, week_start, week_end) if gw_map else {}
+    tr_z = getattr(cfb_data, "_last_tr_rating", {})
+    qb_adjs, qb_notes = [], []
+    for _, row in results.iterrows():
+        an, hn = row["away_name"], row["home_name"]
+        a_qb, h_qb = leaders_map.get((an, hn), ("", ""))
+        a_out = _is_cfb_starter_qb_out(a_qb, _match_covers_team(an, gw_map))
+        h_out = _is_cfb_starter_qb_out(h_qb, _match_covers_team(hn, gw_map))
+        adj = 0.0
+        parts = []
+        if a_out:
+            pen = 4.5 if tr_z.get(an, 0.0) > 0.0 else 1.5
+            adj += pen
+            parts.append(f"{an} QB {a_qb} Out (+{pen:.1f})")
+        if h_out:
+            pen = 4.5 if tr_z.get(hn, 0.0) > 0.0 else 1.5
+            adj -= pen
+            parts.append(f"{hn} QB {h_qb} Out (-{pen:.1f})")
+        qb_adjs.append(round(adj, 2))
+        qb_notes.append(" · ".join(parts))
+
+    results["qb_out_adj"] = qb_adjs
+    results["qb_out_note"] = qb_notes
+    results["prediction"] = np.round(results["prediction"] + results["qb_out_adj"], 2)
     results["difference"] = np.round(results["prediction"] - results["spread"], 2)
     results = results.drop_duplicates(subset=["away_name", "home_name"]).sort_values(["date", "away_name"])
     results.to_csv(output_csv, index=False)
     return results
 
+
+def _fetch_espn_cfb_passing_leaders(cfb_data, start_date, end_date):
+    """Return {(away_name, home_name): (away_passing_leader, home_passing_leader)} from ESPN summaries (best-effort)."""
+    try:
+        from concurrent.futures import ThreadPoolExecutor, as_completed
+        days = pd.date_range(pd.to_datetime(start_date).normalize(), pd.to_datetime(end_date).normalize(), freq="D")
+        games = []
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            for f in as_completed([pool.submit(cfb_data._fetch_espn_scoreboard_day, d) for d in days]):
+                games.extend(f.result())
+        seen = {}
+        for g in games:
+            if not g.get("completed") and g.get("game_id"):
+                seen[g["game_id"]] = g
+
+        def _fetch_one(g):
+            r = cfb_data.session.get(f"{cdl.ESPN_CFB_BASE_URL}/summary", params={"event": g["game_id"]}, timeout=10)
+            r.raise_for_status()
+            a_qb, h_qb = "", ""
+            for tm in r.json().get("leaders", []):
+                tid = str(tm.get("team", {}).get("id", ""))
+                pl = [l for l in tm.get("leaders", []) if l.get("name") == "passingYards"]
+                nm = pl[0]["leaders"][0].get("athlete", {}).get("displayName", "") if pl and pl[0].get("leaders") else ""
+                if tid == g["away_id"]:
+                    a_qb = nm
+                elif tid == g["home_id"]:
+                    h_qb = nm
+            an = cfb_data.normalize_team_name(pd.Series([g["away_name"]])).iloc[0]
+            hn = cfb_data.normalize_team_name(pd.Series([g["home_name"]])).iloc[0]
+            return (an, hn), (a_qb, h_qb)
+
+        out = {}
+        with ThreadPoolExecutor(max_workers=10) as pool:
+            for f in as_completed([pool.submit(_fetch_one, g) for g in seen.values()]):
+                try:
+                    k, v = f.result()
+                    out[k] = v
+                except Exception:
+                    continue
+        return out
+    except Exception as exc:
+        print(f"Skipping ESPN CFB passing leaders ({exc})")
+        return {}
+
+
+def _is_cfb_starter_qb_out(qb_name, team_injuries):
+    """Check if ESPN's season passing leader matches a (QB, Out/Doubtful) entry in official availability reports."""
+    if not qb_name or not team_injuries:
+        return False
+    import re
+    clean = lambda s: re.sub(r"\b(jr|sr|ii|iii|iv)\.?(?=\s|$)", "", str(s).lower()).strip()
+    q_clean = clean(qb_name)
+    q_tokens = q_clean.split()
+    q_last = q_tokens[-1] if q_tokens else ""
+    if not q_last:
+        return False
+    for entry in team_injuries:
+        if "(QB, Out)" not in entry and "(QB, Doubtful)" not in entry:
+            continue
+        p_name = clean(entry.split("(")[0])
+        p_tokens = p_name.split()
+        if p_name == q_clean or (p_tokens and p_tokens[-1] == q_last):
+            return True
+    return False
 
 
 def _fetch_covers_injuries(url, max_per_team=3):
@@ -250,7 +342,8 @@ def upload_to_google_sheets(results_df, sheet_id=None, sheet_name="CFB Model Pre
 
     updated_ts = datetime.now(PACIFIC_TZ).strftime("%Y-%m-%d %I:%M %p %Z")
     headers = ["Date", "Away Team", "Home Team", "Neutral Site", "Vegas Spread (+ = Home Fav)", "Model Prediction (+ = Home Fav)", "Edge (Pred - Spread)"]
-    clean_df = results_df.copy().fillna("")
+    sheet_cols = ["date", "away_name", "home_name", "neutral", "spread", "prediction", "difference"]
+    clean_df = results_df[sheet_cols].copy().fillna("")
     rows = [[f"Last Updated: {updated_ts}", "", "", "", "", "", ""], headers] + clean_df.values.tolist()
     ws.clear()
     ws.update(range_name="A1", values=rows)

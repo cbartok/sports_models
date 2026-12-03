@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-02",
-  "updated_at": "2026-12-02 10:48 PM PST",
+  "updated_at": "2026-12-02 11:22 PM PST",
   "games": [
     {
       "date": "Dec 4",
@@ -9,6 +9,8 @@
       "neutral": 0,
       "spread": 13.5,
       "prediction": 17.43,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
       "difference": 3.93,
       "away_injuries": [
         "F. Baret Jr. (WR, Out)",
@@ -26,6 +28,8 @@
       "neutral": 0,
       "spread": 3.0,
       "prediction": 4.51,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
       "difference": 1.51,
       "away_injuries": [
         "Dane Benedix (WR, Out)",
@@ -45,6 +49,8 @@
       "neutral": 0,
       "spread": 7.0,
       "prediction": 9.22,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
       "difference": 2.22,
       "away_injuries": [
         "D. Scott (RB, Out)",
@@ -64,6 +70,8 @@
       "neutral": 0,
       "spread": 17.5,
       "prediction": 19.29,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
       "difference": 1.79,
       "away_injuries": [
         "Bert Emanuel JR (WR, Out)",
@@ -82,6 +90,8 @@
       "neutral": 1,
       "spread": 2.5,
       "prediction": 6.17,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
       "difference": 3.67,
       "away_injuries": [
         "D. Lee Jr. (WR, Out)",
@@ -96,6 +106,8 @@
       "neutral": 0,
       "spread": 6.5,
       "prediction": 1.79,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
       "difference": -4.71,
       "away_injuries": [],
       "home_injuries": [
@@ -109,6 +121,8 @@
       "neutral": 1,
       "spread": 8.5,
       "prediction": 10.2,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
       "difference": 1.7,
       "away_injuries": [
         "T. Goosby (OG, Out)"
@@ -127,6 +141,8 @@
       "neutral": 1,
       "spread": -7.5,
       "prediction": -6.39,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
       "difference": 1.11,
       "away_injuries": [
         "T. Kelleher (TE, Out)",
@@ -146,6 +162,8 @@
       "neutral": 1,
       "spread": 14.0,
       "prediction": 6.75,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
       "difference": -7.25,
       "away_injuries": [
         "N. Iamaleava (QB, Out)",
@@ -161,6 +179,8 @@
       "neutral": 1,
       "spread": 3.0,
       "prediction": 0.5,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
       "difference": -2.5,
       "away_injuries": [],
       "home_injuries": [
