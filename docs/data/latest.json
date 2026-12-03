@@ -16,7 +16,9 @@
       "status_detail": "12/3 - 7:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -32,7 +34,9 @@
       "status_detail": "12/3 - 10:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -48,7 +52,9 @@
       "status_detail": "12/3 - 10:30 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T03:30:00Z",
+      "start_time_pt": "7:30 PM PT"
     },
     {
       "date": "Dec 3",
@@ -66,7 +72,9 @@
       "status_detail": "12/3 - 7:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -82,7 +90,9 @@
       "status_detail": "12/3 - 10:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -98,7 +108,9 @@
       "status_detail": "12/3 - 8:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -114,7 +126,9 @@
       "status_detail": "12/3 - 8:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -130,7 +144,9 @@
       "status_detail": "12/3 - 8:30 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T01:30:00Z",
+      "start_time_pt": "5:30 PM PT"
     },
     {
       "date": "Dec 3",
@@ -146,7 +162,9 @@
       "status_detail": "12/3 - 7:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -162,7 +180,9 @@
       "status_detail": "12/3 - 8:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -178,7 +198,9 @@
       "status_detail": "12/3 - 8:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -197,7 +219,9 @@
       "status_detail": "12/3 - 7:30 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "date": "Dec 3",
@@ -213,7 +237,9 @@
       "status_detail": "12/3 - 6:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-03T23:00:00Z",
+      "start_time_pt": "3:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -229,7 +255,9 @@
       "status_detail": "12/3 - 10:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -245,7 +273,9 @@
       "status_detail": "12/3 - 7:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -272,7 +302,9 @@
       "status_detail": "12/3 - 8:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -288,7 +320,9 @@
       "status_detail": "12/3 - 10:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -304,7 +338,9 @@
       "status_detail": "12/3 - 9:30 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T02:30:00Z",
+      "start_time_pt": "6:30 PM PT"
     },
     {
       "date": "Dec 3",
@@ -320,7 +356,9 @@
       "status_detail": "12/3 - 10:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -336,7 +374,9 @@
       "status_detail": "12/3 - 8:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -352,7 +392,9 @@
       "status_detail": "12/3 - 9:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -370,7 +412,9 @@
       "status_detail": "12/3 - 6:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-03T23:00:00Z",
+      "start_time_pt": "3:00 PM PT"
     },
     {
       "date": "Dec 3",
@@ -386,8 +430,10 @@
       "status_detail": "12/3 - 8:00 PM EST",
       "away_score": null,
       "home_score": null,
-      "pick_result": null
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-03 07:35 AM PST"
+  "scores_updated_at": "2026-12-03 01:53 PM PST"
 }

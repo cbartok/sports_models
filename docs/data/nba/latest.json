@@ -17,8 +17,8 @@
       "home_abbr": "MIA",
       "away_name": "Washington Wizards",
       "home_name": "Miami Heat",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 10.5,
       "prediction": 11.94,
       "difference": 1.44,
@@ -30,7 +30,10 @@
       "away_injuries": [
         "Justin Champagnie (Out)",
         "Jamir Watkins (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "espn_id": "401910087",
@@ -46,8 +49,8 @@
       "home_abbr": "CHI",
       "away_name": "Cleveland Cavaliers",
       "home_name": "Chicago Bulls",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -4.5,
       "prediction": 0.39,
       "difference": 4.89,
@@ -62,7 +65,10 @@
       "away_injuries": [
         "Evan Mobley (Out)",
         "James Harden (Q)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "espn_id": "401910089",
@@ -78,8 +84,8 @@
       "home_abbr": "POR",
       "away_name": "Utah Jazz",
       "home_name": "Portland Trail Blazers",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 10.5,
       "prediction": 11.65,
       "difference": 1.15,
@@ -95,7 +101,11 @@
         "Svi Mykhailiuk (Out)",
         "Jaren Jackson Jr. (Out)",
         "Josh Green (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-03 01:53 PM PST"
 }

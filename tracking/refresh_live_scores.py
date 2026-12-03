@@ -94,6 +94,17 @@ def _fetch_espn_scoreboard(sport: str, date_iso: str) -> list[dict]:
                 teams["away"]["team"].get("displayName", ""),
             }
 
+        raw_dt = ev.get("date")
+        start_time_utc = None
+        start_time_pt = None
+        if raw_dt:
+            try:
+                dt_utc = datetime.fromisoformat(str(raw_dt).replace("Z", "+00:00"))
+                start_time_utc = dt_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+                start_time_pt = dt_utc.astimezone(PACIFIC_TZ).strftime("%-I:%M %p PT")
+            except ValueError:
+                pass
+
         out.append(
             {
                 "away_keys": {_norm_key(x) for x in a_names if x},
@@ -102,6 +113,8 @@ def _fetch_espn_scoreboard(sport: str, date_iso: str) -> list[dict]:
                 "status_detail": status_detail,
                 "away_score": away_score,
                 "home_score": home_score,
+                "start_time_utc": start_time_utc,
+                "start_time_pt": start_time_pt,
             }
         )
     return out
@@ -124,7 +137,7 @@ def _compute_pick_result(g: dict, away_score: int | None, home_score: int | None
 
 
 def _refresh_sport_json(sport: str, now_pt: datetime) -> int:
-    """Patch live/final scores in-place for a sport's latest.json. Returns number of games updated."""
+    """Patch live/final scores and start times in-place for a sport's latest.json. Returns number of games updated."""
     latest_path = LATEST_PATHS[sport]
     if not os.path.exists(latest_path):
         return 0
@@ -140,7 +153,7 @@ def _refresh_sport_json(sport: str, now_pt: datetime) -> int:
     game_dates = []
     for g in games:
         gdate = _parse_short_date(g.get("date", ""), now_pt) if g.get("date") else payload.get("slate_date", today_iso)
-        if gdate <= today_iso:
+        if gdate <= today_iso or not g.get("start_time_utc"):
             game_dates.append(gdate)
 
     dates_to_fetch = sorted(set(game_dates))
@@ -174,6 +187,9 @@ def _refresh_sport_json(sport: str, now_pt: datetime) -> int:
                 else None
             ),
         }
+        if matched["start_time_utc"]:
+            new_fields["start_time_utc"] = matched["start_time_utc"]
+            new_fields["start_time_pt"] = matched["start_time_pt"]
 
         if any(g.get(k) != v for k, v in new_fields.items()):
             g.update(new_fields)
