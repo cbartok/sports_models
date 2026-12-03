@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-02 06:35 PM PST",
+  "updated_at": "2026-12-02 07:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 58,
-        "l": 37,
+        "w": 65,
+        "l": 45,
         "p": 0
       },
       "edge_1": {
-        "w": 43,
-        "l": 27,
+        "w": 49,
+        "l": 31,
         "p": 0
       },
       "edge_2": {
-        "w": 25,
-        "l": 15,
+        "w": 26,
+        "l": 18,
         "p": 0
       },
       "edge_3": {
-        "w": 13,
-        "l": 4,
+        "w": 14,
+        "l": 5,
         "p": 0
       }
     },
@@ -129,14 +129,6 @@
         "spread": 6.5,
         "prediction": 7.29
       },
-      "2026-12-02|Arkansas-Pine Bluff|Saint Louis": {
-        "game_date": "2026-12-02",
-        "away_name": "Arkansas-Pine Bluff",
-        "home_name": "Saint Louis",
-        "neutral": 0,
-        "spread": 43.5,
-        "prediction": 38.12
-      },
       "2026-12-02|Austin Peay|Wyoming": {
         "game_date": "2026-12-02",
         "away_name": "Austin Peay",
@@ -145,14 +137,6 @@
         "spread": 14.5,
         "prediction": 16.28
       },
-      "2026-12-02|Bellarmine|Morehead State": {
-        "game_date": "2026-12-02",
-        "away_name": "Bellarmine",
-        "home_name": "Morehead State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -3.16
-      },
       "2026-12-02|California|Utah": {
         "game_date": "2026-12-02",
         "away_name": "California",
@@ -160,30 +144,6 @@
         "neutral": 0,
         "spread": 1.5,
         "prediction": -3.88
-      },
-      "2026-12-02|Central Arkansas|Houston": {
-        "game_date": "2026-12-02",
-        "away_name": "Central Arkansas",
-        "home_name": "Houston",
-        "neutral": 0,
-        "spread": 32.5,
-        "prediction": 29.74
-      },
-      "2026-12-02|Chicago State|Murray State": {
-        "game_date": "2026-12-02",
-        "away_name": "Chicago State",
-        "home_name": "Murray State",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 24.52
-      },
-      "2026-12-02|College of Charleston|Charlotte": {
-        "game_date": "2026-12-02",
-        "away_name": "College of Charleston",
-        "home_name": "Charlotte",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 6.01
       },
       "2026-12-02|Cornell|LIU": {
         "game_date": "2026-12-02",
@@ -209,38 +169,6 @@
         "spread": 13.5,
         "prediction": 13.42
       },
-      "2026-12-02|Grand Canyon|Oklahoma State": {
-        "game_date": "2026-12-02",
-        "away_name": "Grand Canyon",
-        "home_name": "Oklahoma State",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 5.38
-      },
-      "2026-12-02|Houston Christian|Louisiana": {
-        "game_date": "2026-12-02",
-        "away_name": "Houston Christian",
-        "home_name": "Louisiana",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.4
-      },
-      "2026-12-02|Illinois State|Eastern Illinois": {
-        "game_date": "2026-12-02",
-        "away_name": "Illinois State",
-        "home_name": "Eastern Illinois",
-        "neutral": 0,
-        "spread": -17.5,
-        "prediction": -18.96
-      },
-      "2026-12-02|Louisiana Tech|Texas State": {
-        "game_date": "2026-12-02",
-        "away_name": "Louisiana Tech",
-        "home_name": "Texas State",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 13.85
-      },
       "2026-12-02|Louisiana-Monroe|Lamar": {
         "game_date": "2026-12-02",
         "away_name": "Louisiana-Monroe",
@@ -248,14 +176,6 @@
         "neutral": 0,
         "spread": 16.5,
         "prediction": 15.65
-      },
-      "2026-12-02|Ohio State|Nebraska": {
-        "game_date": "2026-12-02",
-        "away_name": "Ohio State",
-        "home_name": "Nebraska",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 7.84
       },
       "2026-12-02|Pacific|Nevada": {
         "game_date": "2026-12-02",
@@ -297,14 +217,6 @@
         "spread": 2.5,
         "prediction": 0.71
       },
-      "2026-12-02|UNC Asheville|Lipscomb": {
-        "game_date": "2026-12-02",
-        "away_name": "UNC Asheville",
-        "home_name": "Lipscomb",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 8.1
-      },
       "2026-12-02|UNLV|San Francisco": {
         "game_date": "2026-12-02",
         "away_name": "UNLV",
@@ -336,6 +248,14 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 6.33
+      },
+      "2026-12-02|College of Charleston|Charlotte": {
+        "game_date": "2026-12-02",
+        "away_name": "College of Charleston",
+        "home_name": "Charlotte",
+        "neutral": 0,
+        "spread": 4.5,
+        "prediction": 6.01
       },
       "2026-12-02|Detroit|Purdue-Fort Wayne": {
         "game_date": "2026-12-02",
