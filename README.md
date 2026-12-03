@@ -4,6 +4,7 @@ Automated Python quantitative sports modeling pipelines for **College Basketball
 
 **Live Predictions Hub:** [cbartok.github.io/models](https://cbartok.github.io/models/)
 - [College Basketball (CBB)](https://cbartok.github.io/cbb/)
+- [NBA Pro Basketball](https://cbartok.github.io/nba/)
 - [College Football (CFB)](https://cbartok.github.io/cfb/)
 - [NFL](https://cbartok.github.io/nfl/)
 - [MLB](https://cbartok.github.io/mlb/)
@@ -15,12 +16,13 @@ Automated Python quantitative sports modeling pipelines for **College Basketball
 | Sport | Status | Data Sources (Zero API Key) | Model | Schedule (PT) |
 | :--- | :--- | :--- | :--- | :--- |
 | **College Basketball** | Active (11/2026) | ESPN Public JSON API, KenPom (direct HTTP / optional API), TeamRankings (concurrent) | 12-season (`2015–2026`, 62,629 games) EM-BMA Ensemble (**LASSO**, **RF**, **XGBoost**, **SVR**) — Early-Season (Nov 1–25) & Full-Season | Daily at **7:13 AM** (`Nov–Apr`) |
+| **NBA Pro Basketball** | Active (12/2026) | `stats.nba.com` (`leaguegamelog`), ESPN Public NBA API (DraftKings spreads, injuries, confirmed starters) | 8-season (`2019–2026`, 10,181 games incl. Playoffs) Hybrid EM-BMA Ensemble — 240-min Bayesian Player `xImpact` + Usage Damper + Opponent-Adjusted Four Factors & Playoff Rotation Gate | `cron-job.org` dispatch (`[PROJ]` → `[OFF]`, `Oct–Jun`) |
 | **College Football** | Active (11/2026) | ESPN CFB API (`groups=80`), BCFToys (`F+`, `OF+`, `DF+`, `SF+`, `FEI`), TeamRankings (14 stats, concurrent) | 12-season (`2014–2025`, 9,022 FBS games) EM-BMA Ensemble — Early-Season (Aug–Sep) & Full-Season (Oct–Jan) | Daily at **7:17 AM** (`Aug–Jan`, upcoming 7-day slate) |
 | **NFL** | Active (11/2026) | `nflverse` (`games.csv` + `stats_team_week_{year}.csv` EPA/play & efficiency), ESPN NFL API, TeamRankings (`/ranking/`) | 16-season (`2010–2025`, 4,363 games) EM-BMA Ensemble — Early-Season (Sep) & Full-Season (Oct–Feb) | Daily at **7:21 AM** (`Sep–Feb`, upcoming 7-day slate) |
 | **MLB** | Active (11/2026) | Official MLB Stats API (lineups, gameLogs, bullpen pitch loads), Baseball Savant (Statcast `xwOBA`, `xERA`, `OAA`, Framing, Baserunning), ESPN DraftKings Moneylines | Matchup-level Runs Above Average (RAA) + Pythagenpat Win Probability & Fair Odds (HFA calibrated on 17,006 games) | Every **30 min**, **7:00 AM–7:30 PM** (`Mar–Oct`) |
 | **Golf (PGA Tour)** | Active (11/2026) | ESPN Public Golf API (PGA, DP World Tour & Korn Ferry round scores), `pgatour.com` (live FanDuel outright odds & 4-component SG splits) | Multi-tour Field-Strength-Adjusted Strokes Gained + Dual-Half-Life Form Decay + Exact 72-Hole Outright Win % & Quarter-Kelly | **Tue/Wed/Thu** mornings + **Sun** final |
 
-All five workflows overwrite a single `latest.json` under `docs/data/` (no daily archive bloat) which is consumed directly by [cbartok.github.io](https://cbartok.github.io/models/).
+All six workflows overwrite a single `latest.json` under `docs/data/` (no daily archive bloat) which is consumed directly by [cbartok.github.io](https://cbartok.github.io/models/).
 
 ---
 

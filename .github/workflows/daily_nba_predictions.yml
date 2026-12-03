@@ -1,0 +1,50 @@
+name: Daily NBA Predictions (cron-job.org dispatch)
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: "Optional date (YYYY-MM-DD); leave blank for today (Pacific)"
+        required: false
+        default: ""
+
+jobs:
+  sync-and-publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "NBA/requirements.txt"
+
+      - name: Install dependencies
+        run: pip install -r "NBA/requirements.txt"
+
+      - name: Sync NBA hybrid spread slate ([PROJ] -> [OFF] -> locked)
+        working-directory: "NBA"
+        run: |
+          if [ -n "${{ github.event.inputs.target_date }}" ]; then
+            python nba_daily_runner.py --date "${{ github.event.inputs.target_date }}"
+          else
+            python nba_daily_runner.py
+          fi
+
+      - name: Publish updated NBA predictions to GitHub Pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python tracking/update_record.py --sport nba || true
+          git add docs/data/nba/latest.json tracking/record.json tracking/RECORD.md tracking/graded_spreads.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Update NBA predictions ($(TZ='America/Los_Angeles' date +'%Y-%m-%d %H:%M %Z'))"
+            git pull --rebase origin master
+            git push
+          else
+            echo "No changes in docs/data/nba/latest.json to commit."
+          fi

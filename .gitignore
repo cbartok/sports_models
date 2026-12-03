@@ -1,4 +1,4 @@
-﻿################################################################################
+################################################################################
 # This .gitignore file was automatically created by Microsoft(R) Visual Studio.
 ################################################################################
 
@@ -27,3 +27,7 @@ __pycache__
 /College Basketball/.ipynb_checkpoints
 /College Basketball/CBB Test .ipynb
 /google.json
+/NBA/cache/
+/NBA/__pycache__
+/NBA/nba_predictions.csv
+

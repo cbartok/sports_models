@@ -1,0 +1,101 @@
+{
+  "slate_date": "2026-12-03",
+  "updated_at": "2026-12-02 09:08 PM PST",
+  "model_mode": "FULL",
+  "games": [
+    {
+      "espn_id": "401910086",
+      "date": "2026-12-03",
+      "tip_pt": "4:30 PM PT",
+      "status": "Preview",
+      "game_state": "Preview",
+      "status_detail": "12/3 - 7:30 PM EST",
+      "lineup_status": "PROJ",
+      "is_playoffs": 0,
+      "neutral": 0,
+      "away_abbr": "WAS",
+      "home_abbr": "MIA",
+      "away_name": "Washington Wizards",
+      "home_name": "Miami Heat",
+      "away_score": 0,
+      "home_score": 0,
+      "spread": 10.5,
+      "prediction": 13.5,
+      "difference": 3.0,
+      "home_off_delta": 1.42,
+      "home_def_delta": 0.28,
+      "away_off_delta": 0.2,
+      "away_def_delta": 1.05,
+      "home_injuries": [],
+      "away_injuries": [
+        "Justin Champagnie (Out)",
+        "Jamir Watkins (Out)"
+      ]
+    },
+    {
+      "espn_id": "401910087",
+      "date": "2026-12-03",
+      "tip_pt": "5:00 PM PT",
+      "status": "Preview",
+      "game_state": "Preview",
+      "status_detail": "12/3 - 8:00 PM EST",
+      "lineup_status": "PROJ",
+      "is_playoffs": 0,
+      "neutral": 0,
+      "away_abbr": "CLE",
+      "home_abbr": "CHI",
+      "away_name": "Cleveland Cavaliers",
+      "home_name": "Chicago Bulls",
+      "away_score": 0,
+      "home_score": 0,
+      "spread": -4.5,
+      "prediction": 0.65,
+      "difference": 5.15,
+      "home_off_delta": 0.93,
+      "home_def_delta": -0.44,
+      "away_off_delta": -0.44,
+      "away_def_delta": -1.23,
+      "home_injuries": [
+        "Caleb Wilson (Out)",
+        "Norman Powell (Out)"
+      ],
+      "away_injuries": [
+        "Evan Mobley (Out)",
+        "James Harden (Q)"
+      ]
+    },
+    {
+      "espn_id": "401910089",
+      "date": "2026-12-03",
+      "tip_pt": "7:00 PM PT",
+      "status": "Preview",
+      "game_state": "Preview",
+      "status_detail": "12/3 - 10:00 PM EST",
+      "lineup_status": "PROJ",
+      "is_playoffs": 0,
+      "neutral": 0,
+      "away_abbr": "UTA",
+      "home_abbr": "POR",
+      "away_name": "Utah Jazz",
+      "home_name": "Portland Trail Blazers",
+      "away_score": 0,
+      "home_score": 0,
+      "spread": 10.5,
+      "prediction": 13.18,
+      "difference": 2.68,
+      "home_off_delta": -0.94,
+      "home_def_delta": -0.39,
+      "away_off_delta": -1.83,
+      "away_def_delta": 0.45,
+      "home_injuries": [
+        "Damian Lillard (Out)"
+      ],
+      "away_injuries": [
+        "Lauri Markkanen (Out)",
+        "Svi Mykhailiuk (Out)",
+        "Jaren Jackson Jr. (Out)",
+        "Josh Green (Out)"
+      ]
+    }
+  ]
+}

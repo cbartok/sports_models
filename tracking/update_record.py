@@ -25,7 +25,7 @@ GRADED_SPREADS_CSV = os.path.join(REPO_ROOT, "tracking", "graded_spreads.csv")
 GRADED_MLB_CSV = os.path.join(REPO_ROOT, "tracking", "graded_mlb.csv")
 GRADED_GOLF_CSV = os.path.join(REPO_ROOT, "tracking", "graded_golf.csv")
 
-SPREAD_LOG_CAPS = {"cbb": 1500, "cfb": 800, "nfl": 600}
+SPREAD_LOG_CAPS = {"cbb": 1500, "cfb": 800, "nfl": 600, "nba": 1500}
 MLB_LOG_CAP = 1500
 GOLF_LOG_CAP = 150
 
@@ -63,7 +63,7 @@ def _append_spread_log(new_rows: list[dict]) -> None:
             seen.add(k)
 
     # Enforce per-sport rolling window (keep most recent N games per sport)
-    by_sport: dict[str, list[dict]] = {"cbb": [], "cfb": [], "nfl": []}
+    by_sport: dict[str, list[dict]] = {"cbb": [], "cfb": [], "nfl": [], "nba": []}
     for r in existing:
         sp = r.get("sport", "")
         if sp in by_sport:
@@ -133,12 +133,14 @@ ESPN_ENDPOINTS = {
     "cbb": ("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard", {"groups": "50", "limit": 500}),
     "cfb": ("https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard", {"groups": "80", "limit": 500}),
     "nfl": ("https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard", {}),
+    "nba": ("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard", {}),
 }
 
 LATEST_PATHS = {
     "cbb": os.path.join(REPO_ROOT, "docs", "data", "latest.json"),
     "cfb": os.path.join(REPO_ROOT, "docs", "data", "cfb", "latest.json"),
     "nfl": os.path.join(REPO_ROOT, "docs", "data", "nfl", "latest.json"),
+    "nba": os.path.join(REPO_ROOT, "docs", "data", "nba", "latest.json"),
     "mlb": os.path.join(REPO_ROOT, "docs", "data", "mlb", "latest.json"),
     "golf": os.path.join(REPO_ROOT, "docs", "data", "golf", "latest.json"),
 }
@@ -167,27 +169,30 @@ def _empty_golf_totals():
     }
 
 
+def _empty_spread_buckets():
+    return {
+        "all": {"w": 0, "l": 0, "p": 0},
+        "edge_1": {"w": 0, "l": 0, "p": 0},
+        "edge_2": {"w": 0, "l": 0, "p": 0},
+        "edge_3": {"w": 0, "l": 0, "p": 0},
+    }
+
+
 def _empty_record():
-    def _buckets():
-        return {
-            "all": {"w": 0, "l": 0, "p": 0},
-            "edge_1": {"w": 0, "l": 0, "p": 0},
-            "edge_2": {"w": 0, "l": 0, "p": 0},
-            "edge_3": {"w": 0, "l": 0, "p": 0},
-        }
     return {
         "updated_at": "",
         "totals": {
-            "cbb": _buckets(),
-            "cfb": _buckets(),
-            "nfl": _buckets(),
+            "cbb": _empty_spread_buckets(),
+            "cfb": _empty_spread_buckets(),
+            "nfl": _empty_spread_buckets(),
+            "nba": _empty_spread_buckets(),
             "mlb": {
                 "all_official": {"w": 0, "l": 0, "units": 0.0},
                 "ev_2_5": {"w": 0, "l": 0, "units": 0.0},
             },
             "golf": _empty_golf_totals(),
         },
-        "pending": {"cbb": {}, "cfb": {}, "nfl": {}, "mlb": {}, "golf": {}},
+        "pending": {"cbb": {}, "cfb": {}, "nfl": {}, "nba": {}, "mlb": {}, "golf": {}},
     }
 
 
@@ -197,6 +202,8 @@ def _load_record():
             rec = json.load(f)
         rec.setdefault("totals", {}).setdefault("golf", _empty_golf_totals())
         rec.setdefault("pending", {}).setdefault("golf", {})
+        rec.setdefault("totals", {}).setdefault("nba", _empty_spread_buckets())
+        rec.setdefault("pending", {}).setdefault("nba", {})
         return rec
     return _empty_record()
 
@@ -743,7 +750,7 @@ def _write_markdown(record: dict):
         "| Sport | All Games | Edge ≥ 1.0 | Edge ≥ 2.0 | Edge ≥ 3.0 | Pending |",
         "| :--- | :---: | :---: | :---: | :---: | :---: |",
     ]
-    for sp, label in [("cbb", "**CBB**"), ("cfb", "**CFB**"), ("nfl", "**NFL**")]:
+    for sp, label in [("cbb", "**CBB**"), ("cfb", "**CFB**"), ("nfl", "**NFL**"), ("nba", "**NBA**")]:
         b = t[sp]
         lines.append(
             f"| {label} | {_fmt_wlp(b['all'])} | {_fmt_wlp(b['edge_1'])} | "
@@ -811,7 +818,7 @@ def _write_markdown(record: dict):
 
 def main():
     parser = argparse.ArgumentParser(description="Update running W-L-P record for a sport.")
-    parser.add_argument("--sport", required=True, choices=["cbb", "cfb", "nfl", "mlb", "golf"])
+    parser.add_argument("--sport", required=True, choices=["cbb", "cfb", "nfl", "nba", "mlb", "golf"])
     args = parser.parse_args()
 
     os.makedirs(os.path.dirname(RECORD_JSON), exist_ok=True)

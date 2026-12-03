@@ -35,7 +35,7 @@ from update_record import (  # noqa: E402
     _write_markdown,
 )
 
-SPREAD_SPORTS = ("cbb", "cfb", "nfl")
+SPREAD_SPORTS = ("cbb", "cfb", "nfl", "nba")
 
 
 def _fetch_espn_scoreboard(sport: str, date_iso: str) -> list[dict]:
