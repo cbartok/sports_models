@@ -44,7 +44,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python tracking/update_record.py --sport cbb || true
-          git add docs/data/latest.json tracking/record.json tracking/RECORD.md
+          git add docs/data/latest.json tracking/record.json tracking/RECORD.md tracking/graded_spreads.csv
           if ! git diff --cached --quiet; then
             git commit -m "Update daily CBB predictions ($(TZ='America/Los_Angeles' date +%Y-%m-%d))"
             git pull --rebase origin master

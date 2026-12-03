@@ -8,6 +8,7 @@ Stores ONLY:
 """
 
 import argparse
+import csv
 import json
 import os
 from datetime import datetime
@@ -19,6 +20,80 @@ PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECORD_JSON = os.path.join(REPO_ROOT, "tracking", "record.json")
 RECORD_MD = os.path.join(REPO_ROOT, "tracking", "RECORD.md")
+GRADED_SPREADS_CSV = os.path.join(REPO_ROOT, "tracking", "graded_spreads.csv")
+GRADED_MLB_CSV = os.path.join(REPO_ROOT, "tracking", "graded_mlb.csv")
+
+SPREAD_LOG_CAPS = {"cbb": 1500, "cfb": 800, "nfl": 600}
+MLB_LOG_CAP = 1500
+
+SPREAD_LOG_FIELDS = [
+    "date", "sport", "away_name", "home_name", "neutral",
+    "spread", "prediction", "edge", "away_score", "home_score", "actual_margin", "outcome",
+]
+MLB_LOG_FIELDS = [
+    "date", "game_pk", "away_abbr", "home_abbr",
+    "best_side", "best_ml", "best_ev", "away_score", "home_score", "outcome", "units",
+]
+
+
+def _append_spread_log(new_rows: list[dict]) -> None:
+    """Append graded spread games to tracking/graded_spreads.csv with per-sport rolling caps."""
+    if not new_rows:
+        return
+    existing: list[dict] = []
+    if os.path.exists(GRADED_SPREADS_CSV):
+        with open(GRADED_SPREADS_CSV, encoding="utf-8", newline="") as f:
+            existing = list(csv.DictReader(f))
+
+    seen = {(r["date"], r["sport"], r["away_name"], r["home_name"]) for r in existing}
+    for r in new_rows:
+        k = (str(r["date"]), str(r["sport"]), str(r["away_name"]), str(r["home_name"]))
+        if k not in seen:
+            existing.append({fld: r[fld] for fld in SPREAD_LOG_FIELDS})
+            seen.add(k)
+
+    # Enforce per-sport rolling window (keep most recent N games per sport)
+    by_sport: dict[str, list[dict]] = {"cbb": [], "cfb": [], "nfl": []}
+    for r in existing:
+        sp = r.get("sport", "")
+        if sp in by_sport:
+            by_sport[sp].append(r)
+
+    trimmed: list[dict] = []
+    for sp, rows in by_sport.items():
+        cap = SPREAD_LOG_CAPS.get(sp, 1000)
+        trimmed.extend(rows[-cap:])
+    trimmed.sort(key=lambda r: (r["date"], r["sport"], r["away_name"]))
+
+    os.makedirs(os.path.dirname(GRADED_SPREADS_CSV), exist_ok=True)
+    with open(GRADED_SPREADS_CSV, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=SPREAD_LOG_FIELDS)
+        w.writeheader()
+        w.writerows(trimmed)
+
+
+def _append_mlb_log(new_rows: list[dict]) -> None:
+    """Append graded MLB official-lineup games to tracking/graded_mlb.csv with rolling cap."""
+    if not new_rows:
+        return
+    existing: list[dict] = []
+    if os.path.exists(GRADED_MLB_CSV):
+        with open(GRADED_MLB_CSV, encoding="utf-8", newline="") as f:
+            existing = list(csv.DictReader(f))
+
+    seen = {str(r["game_pk"]) for r in existing}
+    for r in new_rows:
+        pk = str(r["game_pk"])
+        if pk not in seen:
+            existing.append({fld: r[fld] for fld in MLB_LOG_FIELDS})
+            seen.add(pk)
+
+    trimmed = existing[-MLB_LOG_CAP:]
+    os.makedirs(os.path.dirname(GRADED_MLB_CSV), exist_ok=True)
+    with open(GRADED_MLB_CSV, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=MLB_LOG_FIELDS)
+        w.writeheader()
+        w.writerows(trimmed)
 
 ESPN_ENDPOINTS = {
     "cbb": ("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard", {"groups": "50", "limit": 500}),
@@ -166,6 +241,7 @@ def _grade_spread_sport(record: dict, sport: str, now_pt: datetime) -> tuple[int
     finals_by_date = {d: _fetch_espn_finals(sport, d) for d in dates_to_check}
 
     graded_count = 0
+    logged_rows = []
     to_remove = []
     for key, g in list(pending.items()):
         gdate = g["game_date"]
@@ -213,11 +289,30 @@ def _grade_spread_sport(record: dict, sport: str, now_pt: datetime) -> tuple[int
         if abs_edge >= 3.0:
             totals["edge_3"][outcome] += 1
 
+        logged_rows.append(
+            {
+                "date": gdate,
+                "sport": sport,
+                "away_name": g["away_name"],
+                "home_name": g["home_name"],
+                "neutral": int(g.get("neutral", 0) or 0),
+                "spread": round(spread, 2),
+                "prediction": round(pred, 2),
+                "edge": round(diff, 2),
+                "away_score": int(round(matched["away_score"])),
+                "home_score": int(round(matched["home_score"])),
+                "actual_margin": int(round(margin)),
+                "outcome": outcome.upper(),
+            }
+        )
+
         to_remove.append(key)
         graded_count += 1
 
     for k in to_remove:
         pending.pop(k, None)
+
+    _append_spread_log(logged_rows)
 
     added = 0
     latest_path = LATEST_PATHS[sport]
@@ -237,6 +332,7 @@ def _grade_spread_sport(record: dict, sport: str, now_pt: datetime) -> tuple[int
                 "game_date": gdate,
                 "away_name": g["away_name"],
                 "home_name": g["home_name"],
+                "neutral": int(g.get("neutral", 0) or 0),
                 "spread": float(g["spread"]),
                 "prediction": float(g["prediction"]),
             }
@@ -249,6 +345,7 @@ def _grade_mlb(record: dict, now_pt: datetime) -> tuple[int, int]:
     pending = record["pending"]["mlb"]
     totals = record["totals"]["mlb"]
     graded_count = 0
+    logged_rows = []
 
     to_remove = []
     for pk_str, g in list(pending.items()):
@@ -276,6 +373,22 @@ def _grade_mlb(record: dict, now_pt: datetime) -> tuple[int, int]:
             if float(g["best_ev"]) >= 0.025:
                 totals["ev_2_5"]["w" if won else "l"] += 1
                 totals["ev_2_5"]["units"] = round(totals["ev_2_5"]["units"] + profit, 2)
+
+            logged_rows.append(
+                {
+                    "date": g["game_date"],
+                    "game_pk": pk_str,
+                    "away_abbr": g["away_abbr"],
+                    "home_abbr": g["home_abbr"],
+                    "best_side": g["best_side"],
+                    "best_ml": int(g["best_ml"]),
+                    "best_ev": round(float(g["best_ev"]), 4),
+                    "away_score": int(as_),
+                    "home_score": int(hs),
+                    "outcome": "W" if won else "L",
+                    "units": round(profit, 3),
+                }
+            )
             to_remove.append(pk_str)
             graded_count += 1
         except Exception:
@@ -283,6 +396,8 @@ def _grade_mlb(record: dict, now_pt: datetime) -> tuple[int, int]:
 
     for k in to_remove:
         pending.pop(k, None)
+
+    _append_mlb_log(logged_rows)
 
     added = 0
     latest_path = LATEST_PATHS["mlb"]
