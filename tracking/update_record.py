@@ -220,7 +220,10 @@ def _parse_short_date(short_str: str, ref_dt: datetime) -> str:
 
 
 def _norm_key(s: str) -> str:
-    return "".join(ch for ch in str(s).lower() if ch.isalnum())
+    import unicodedata
+    s = unicodedata.normalize("NFKD", str(s))
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    return "".join(ch for ch in s.lower() if ch.isalnum())
 
 
 TEAM_ALIAS_GROUPS = [
@@ -228,6 +231,15 @@ TEAM_ALIAS_GROUPS = [
     {"iupui", "iuindy", "iuindianapolis"},
     {"louisianamonroe", "ulmonroe", "ulm"},
     {"louisianalafayette", "louisiana", "ullafayette"},
+    {"albanyny", "ualbany", "albany"},
+    {"loyolail", "loyolachicago"},
+    {"ucsb", "ucsantabarbara"},
+    {"southernmississippi", "southernmiss"},
+    {"sanjosestate", "sjsu"},
+    {"collegeofcharleston", "charleston"},
+    {"southeasternlouisiana", "selouisiana"},
+    {"uscupstate", "southcarolinaupstate"},
+    {"samhoustonstate", "samhouston"},
     {"umass", "massachusetts"},
     {"uconn", "connecticut"},
     {"olemiss", "mississippi"},
@@ -282,8 +294,9 @@ def _names_match(team_name: str, espn_keys: set[str]) -> bool:
     cand_keys = _team_match_keys(team_name)
     if cand_keys & espn_keys:
         return True
+    # Only allow prefix match (e.g. "duke" matches "dukebluedevils"), never mid-word ("kansas" in "arkansas")
     for ck in cand_keys:
-        if len(ck) >= 4 and any(ck in ek or ek in ck for ek in espn_keys if len(ek) >= 4):
+        if len(ck) >= 4 and any(ek.startswith(ck) or ck.startswith(ek) for ek in espn_keys if len(ek) >= 4):
             return True
     return False
 
