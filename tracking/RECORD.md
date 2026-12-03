@@ -1,6 +1,6 @@
 # Live Out-of-Sample Performance Record
 
-*Last updated: 2026-12-03 05:04 AM PST*
+*Last updated: 2026-12-03 09:05 AM PST*
 
 ## Spread Models (ATS: Wins–Losses–Pushes)
 
@@ -9,7 +9,7 @@
 | **CBB** | 90-54-0 (62.5%) | 65-34-0 (65.7%) | 31-19-0 (62.0%) | 17-5-0 (77.3%) | 24 |
 | **CFB** | 0-0-0 (—) | 0-0-0 (—) | 0-0-0 (—) | 0-0-0 (—) | 11 |
 | **NFL** | 0-1-0 (0.0%) | 0-1-0 (0.0%) | 0-0-0 (—) | 0-0-0 (—) | 14 |
-| **NBA** | 0-0-0 (—) | 0-0-0 (—) | 0-0-0 (—) | 0-0-0 (—) | 3 |
+| **NBA** | 0-0-0 (—) | 0-0-0 (—) | 0-0-0 (—) | 0-0-0 (—) | 6 |
 
 ## MLB Moneyline (Official Lineups Only, Flat 1u)
 
