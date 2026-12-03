@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 01:00 AM PST",
+  "updated_at": "2026-12-03 05:01 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -121,7 +121,200 @@
     }
   },
   "pending": {
-    "cbb": {},
+    "cbb": {
+      "2026-12-03|Binghamton|Le Moyne": {
+        "game_date": "2026-12-03",
+        "away_name": "Binghamton",
+        "home_name": "Le Moyne",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": 2.23
+      },
+      "2026-12-03|Cal Poly|Cal State Northridge": {
+        "game_date": "2026-12-03",
+        "away_name": "Cal Poly",
+        "home_name": "Cal State Northridge",
+        "neutral": 0,
+        "spread": 4.5,
+        "prediction": 3.64
+      },
+      "2026-12-03|California Baptist|UC-San Diego": {
+        "game_date": "2026-12-03",
+        "away_name": "California Baptist",
+        "home_name": "UC-San Diego",
+        "neutral": 0,
+        "spread": 12.5,
+        "prediction": 12.13
+      },
+      "2026-12-03|Coppin State|VCU": {
+        "game_date": "2026-12-03",
+        "away_name": "Coppin State",
+        "home_name": "VCU",
+        "neutral": 0,
+        "spread": 31.5,
+        "prediction": 27.22
+      },
+      "2026-12-03|Eastern Washington|Portland State": {
+        "game_date": "2026-12-03",
+        "away_name": "Eastern Washington",
+        "home_name": "Portland State",
+        "neutral": 0,
+        "spread": 5.5,
+        "prediction": 4.67
+      },
+      "2026-12-03|Grambling|Howard": {
+        "game_date": "2026-12-03",
+        "away_name": "Grambling",
+        "home_name": "Howard",
+        "neutral": 0,
+        "spread": 9.5,
+        "prediction": 9.43
+      },
+      "2026-12-03|Idaho|Northern Colorado": {
+        "game_date": "2026-12-03",
+        "away_name": "Idaho",
+        "home_name": "Northern Colorado",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": -0.41
+      },
+      "2026-12-03|Idaho State|Southern Utah": {
+        "game_date": "2026-12-03",
+        "away_name": "Idaho State",
+        "home_name": "Southern Utah",
+        "neutral": 0,
+        "spread": 2.5,
+        "prediction": 3.29
+      },
+      "2026-12-03|James Madison|Elon": {
+        "game_date": "2026-12-03",
+        "away_name": "James Madison",
+        "home_name": "Elon",
+        "neutral": 0,
+        "spread": -2.5,
+        "prediction": -4.9
+      },
+      "2026-12-03|Missouri State|Arkansas State": {
+        "game_date": "2026-12-03",
+        "away_name": "Missouri State",
+        "home_name": "Arkansas State",
+        "neutral": 0,
+        "spread": 10.5,
+        "prediction": 11.14
+      },
+      "2026-12-03|Montana|Northern Arizona": {
+        "game_date": "2026-12-03",
+        "away_name": "Montana",
+        "home_name": "Northern Arizona",
+        "neutral": 0,
+        "spread": 2.5,
+        "prediction": 3.74
+      },
+      "2026-12-03|Northern Illinois|Green Bay": {
+        "game_date": "2026-12-03",
+        "away_name": "Northern Illinois",
+        "home_name": "Green Bay",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": -1.04
+      },
+      "2026-12-03|Princeton|Vermont": {
+        "game_date": "2026-12-03",
+        "away_name": "Princeton",
+        "home_name": "Vermont",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": -2.62
+      },
+      "2026-12-03|Sacramento State|Cal State Fullerton": {
+        "game_date": "2026-12-03",
+        "away_name": "Sacramento State",
+        "home_name": "Cal State Fullerton",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 6.83
+      },
+      "2026-12-03|South Dakota|North Florida": {
+        "game_date": "2026-12-03",
+        "away_name": "South Dakota",
+        "home_name": "North Florida",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": 2.19
+      },
+      "2026-12-03|Texas-Rio Grande Valley|Nicholls State": {
+        "game_date": "2026-12-03",
+        "away_name": "Texas-Rio Grande Valley",
+        "home_name": "Nicholls State",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": -0.12
+      },
+      "2026-12-03|UC-Davis|North Dakota State": {
+        "game_date": "2026-12-03",
+        "away_name": "UC-Davis",
+        "home_name": "North Dakota State",
+        "neutral": 0,
+        "spread": 4.5,
+        "prediction": 2.21
+      },
+      "2026-12-03|UC-Riverside|UC-Irvine": {
+        "game_date": "2026-12-03",
+        "away_name": "UC-Riverside",
+        "home_name": "UC-Irvine",
+        "neutral": 0,
+        "spread": 10.5,
+        "prediction": 10.04
+      },
+      "2026-12-03|UCSB|Cal State Bakersfield": {
+        "game_date": "2026-12-03",
+        "away_name": "UCSB",
+        "home_name": "Cal State Bakersfield",
+        "neutral": 0,
+        "spread": -9.5,
+        "prediction": -10.09
+      },
+      "2026-12-03|Utah Valley|Long Beach State": {
+        "game_date": "2026-12-03",
+        "away_name": "Utah Valley",
+        "home_name": "Long Beach State",
+        "neutral": 0,
+        "spread": -6.5,
+        "prediction": -4.91
+      },
+      "2026-12-03|Washington State|Southern Illinois": {
+        "game_date": "2026-12-03",
+        "away_name": "Washington State",
+        "home_name": "Southern Illinois",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": -2.65
+      },
+      "2026-12-03|Weber State|Utah Tech": {
+        "game_date": "2026-12-03",
+        "away_name": "Weber State",
+        "home_name": "Utah Tech",
+        "neutral": 0,
+        "spread": 5.5,
+        "prediction": 8.06
+      },
+      "2026-12-03|Western Illinois|Indiana": {
+        "game_date": "2026-12-03",
+        "away_name": "Western Illinois",
+        "home_name": "Indiana",
+        "neutral": 0,
+        "spread": 37.5,
+        "prediction": 34.83
+      },
+      "2026-12-03|Wright State|Milwaukee": {
+        "game_date": "2026-12-03",
+        "away_name": "Wright State",
+        "home_name": "Milwaukee",
+        "neutral": 0,
+        "spread": -3.5,
+        "prediction": -6.01
+      }
+    },
     "cfb": {
       "2026-12-04|Jacksonville State|Liberty": {
         "game_date": "2026-12-04",
