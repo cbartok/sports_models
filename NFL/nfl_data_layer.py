@@ -19,6 +19,8 @@ import requests
 
 QB_PRIOR_EPA = -0.12
 QB_PRIOR_PLAYS = 120.0
+QB_SWAP_EPA_WEIGHT = 0.75
+NFL_PASS_PLAY_SHARE = 0.58
 
 DEFAULT_HEADERS = {
     "User-Agent": (
@@ -407,6 +409,11 @@ class NflDataLayer:
             h_qb_delta = (hqb - float(np.mean(h_prior_qbs))) if h_prior_qbs else 0.0
             a_qb_delta = (aqb - float(np.mean(a_prior_qbs))) if a_prior_qbs else 0.0
 
+            ho_tot = ho[0] + NFL_PASS_PLAY_SHARE * QB_SWAP_EPA_WEIGHT * h_qb_delta
+            ao_tot = ao[0] + NFL_PASS_PLAY_SHARE * QB_SWAP_EPA_WEIGHT * a_qb_delta
+            ho_pass = ho[1] + QB_SWAP_EPA_WEIGHT * h_qb_delta
+            ao_pass = ao[1] + QB_SWAP_EPA_WEIGHT * a_qb_delta
+
             spread = g["espn_spread"] if pd.notna(g["espn_spread"]) else g["spread_line"]
 
             rows.append(
@@ -423,15 +430,14 @@ class NflDataLayer:
                     "home_short_rest": int(g["home_rest"] < 6) if pd.notna(g["home_rest"]) else 0,
                     "home_long_rest": int(g["home_rest"] > 10) if pd.notna(g["home_rest"]) else 0,
                     "spread": spread,
-                    "net_epa": (ho[0] - hd[0]) - (ao[0] - ad[0]),
-                    "home_off_epa_matchup": ho[0] + ad[0],
-                    "away_off_epa_matchup": -ao[0] - hd[0],
-                    "home_pass_epa_matchup": ho[1] + ad[1],
-                    "away_pass_epa_matchup": -ao[1] - hd[1],
+                    "net_epa": (ho_tot - hd[0]) - (ao_tot - ad[0]),
+                    "home_off_epa_matchup": ho_tot + ad[0],
+                    "away_off_epa_matchup": -ao_tot - hd[0],
+                    "home_pass_epa_matchup": ho_pass + ad[1],
+                    "away_pass_epa_matchup": -ao_pass - hd[1],
                     "home_rush_epa_matchup": ho[2] + ad[2],
                     "away_rush_epa_matchup": -ao[2] - hd[2],
                     "qb_epa_diff": hqb - aqb,
-                    "qb_delta_diff": h_qb_delta - a_qb_delta,
                 }
             )
         return pd.DataFrame(rows)
@@ -466,6 +472,11 @@ class NflDataLayer:
             h_qb_delta = (hqb - float(np.mean(h_hist))) if h_hist else 0.0
             a_qb_delta = (aqb - float(np.mean(a_hist))) if a_hist else 0.0
 
+            ho_tot = ho[0] + NFL_PASS_PLAY_SHARE * QB_SWAP_EPA_WEIGHT * h_qb_delta
+            ao_tot = ao[0] + NFL_PASS_PLAY_SHARE * QB_SWAP_EPA_WEIGHT * a_qb_delta
+            ho_pass = ho[1] + QB_SWAP_EPA_WEIGHT * h_qb_delta
+            ao_pass = ao[1] + QB_SWAP_EPA_WEIGHT * a_qb_delta
+
             rows.append(
                 {
                     "away_name": ABBR_TO_CANONICAL.get(at, at),
@@ -481,15 +492,14 @@ class NflDataLayer:
                     "home_short_rest": int(g["home_rest"] < 6) if pd.notna(g["home_rest"]) else 0,
                     "home_long_rest": int(g["home_rest"] > 10) if pd.notna(g["home_rest"]) else 0,
                     "close": pd.to_numeric(g["spread_line"], errors="coerce"),
-                    "net_epa": (ho[0] - hd[0]) - (ao[0] - ad[0]),
-                    "home_off_epa_matchup": ho[0] + ad[0],
-                    "away_off_epa_matchup": -ao[0] - hd[0],
-                    "home_pass_epa_matchup": ho[1] + ad[1],
-                    "away_pass_epa_matchup": -ao[1] - hd[1],
+                    "net_epa": (ho_tot - hd[0]) - (ao_tot - ad[0]),
+                    "home_off_epa_matchup": ho_tot + ad[0],
+                    "away_off_epa_matchup": -ao_tot - hd[0],
+                    "home_pass_epa_matchup": ho_pass + ad[1],
+                    "away_pass_epa_matchup": -ao_pass - hd[1],
                     "home_rush_epa_matchup": ho[2] + ad[2],
                     "away_rush_epa_matchup": -ao[2] - hd[2],
                     "qb_epa_diff": hqb - aqb,
-                    "qb_delta_diff": h_qb_delta - a_qb_delta,
                     "result": float(g["home_score"]) - float(g["away_score"]),
                 }
             )

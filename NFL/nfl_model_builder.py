@@ -30,7 +30,6 @@ FULL_FEATURE_COLUMNS = [
     "home_rush_epa_matchup",
     "away_rush_epa_matchup",
     "qb_epa_diff",
-    "qb_delta_diff",
 ]
 EARLY_FEATURE_COLUMNS = FULL_FEATURE_COLUMNS
 
@@ -323,7 +322,7 @@ class NflModelBuilder:
 
 
 if __name__ == "__main__":
-    print("=== Building NFL V2 Point-in-Time + Starting-QB EPA & Swap-Delta Model (14 features) ===")
+    print("=== Building NFL V2 Point-in-Time + Direct QB-Swap EPA Model (13 features) ===")
     ens = NflModelBuilder("historical_nfl_data.csv", FULL_FEATURE_COLUMNS).build_ensemble(
         save_path="nfl_full_model.pickle"
     )

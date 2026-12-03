@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-02",
-  "updated_at": "2026-12-02 10:48 PM PST",
+  "updated_at": "2026-12-02 11:01 PM PST",
   "games": [
     {
       "date": "Dec 3",
@@ -11,8 +11,8 @@
       "away_qb": "Patrick Mahomes",
       "home_qb": "Matthew Stafford",
       "starter_qb_out": false,
-      "prediction": 0.8,
-      "difference": 2.3,
+      "prediction": 0.75,
+      "difference": 2.25,
       "away_injuries": [
         "J. Moore (OT, Out)",
         "T. Smith (G, Out)",
@@ -31,8 +31,8 @@
       "away_qb": "Josh Allen",
       "home_qb": "Tommy DeVito",
       "starter_qb_out": false,
-      "prediction": -5.68,
-      "difference": 3.82,
+      "prediction": -6.42,
+      "difference": 3.08,
       "away_injuries": [],
       "home_injuries": [
         "D. Maye (QB, Out)"
@@ -47,8 +47,8 @@
       "away_qb": "Bryce Young",
       "home_qb": "Kirk Cousins",
       "starter_qb_out": false,
-      "prediction": 3.71,
-      "difference": -3.29,
+      "prediction": 3.65,
+      "difference": -3.35,
       "away_injuries": [],
       "home_injuries": []
     },
@@ -61,8 +61,8 @@
       "away_qb": "Joe Burrow",
       "home_qb": "Shedeur Sanders",
       "starter_qb_out": false,
-      "prediction": -5.33,
-      "difference": 1.67,
+      "prediction": -4.93,
+      "difference": 2.07,
       "away_injuries": [],
       "home_injuries": []
     },
@@ -75,8 +75,8 @@
       "away_qb": "Jared Goff",
       "home_qb": "Michael Penix Jr.",
       "starter_qb_out": false,
-      "prediction": -5.28,
-      "difference": -0.78,
+      "prediction": -4.93,
+      "difference": -0.43,
       "away_injuries": [],
       "home_injuries": []
     },
@@ -89,8 +89,8 @@
       "away_qb": "Jordan Love",
       "home_qb": "Spencer Rattler",
       "starter_qb_out": false,
-      "prediction": -4.43,
-      "difference": 1.07,
+      "prediction": -4.82,
+      "difference": 0.68,
       "away_injuries": [],
       "home_injuries": [
         "T. Shough (QB, Out)"
@@ -105,8 +105,8 @@
       "away_qb": "C.J. Stroud",
       "home_qb": "Mason Rudolph",
       "starter_qb_out": false,
-      "prediction": -0.35,
-      "difference": 2.15,
+      "prediction": -0.89,
+      "difference": 1.61,
       "away_injuries": [
         "D. Hunter (DE, Doubtful)"
       ],
@@ -123,8 +123,8 @@
       "away_qb": "Trevor Lawrence",
       "home_qb": "Caleb Williams",
       "starter_qb_out": false,
-      "prediction": -3.61,
-      "difference": -6.61,
+      "prediction": -3.18,
+      "difference": -6.18,
       "away_injuries": [
         "J. Jones (CB, Out)",
         "W. Little (OT, Out)"
@@ -142,8 +142,8 @@
       "away_qb": "DJ Uiagalelei",
       "home_qb": "Baker Mayfield",
       "starter_qb_out": false,
-      "prediction": 9.7,
-      "difference": 3.2,
+      "prediction": 10.79,
+      "difference": 4.29,
       "away_injuries": [
         "K. Vidal (RB, Doubtful)"
       ],
@@ -158,8 +158,8 @@
       "away_qb": "Kyle McCord",
       "home_qb": "Bo Nix",
       "starter_qb_out": false,
-      "prediction": 10.14,
-      "difference": -6.36,
+      "prediction": 10.91,
+      "difference": -5.59,
       "away_injuries": [],
       "home_injuries": []
     },
@@ -172,8 +172,8 @@
       "away_qb": "Joe Milton III",
       "home_qb": "Backup (Beck Out)",
       "starter_qb_out": true,
-      "prediction": -0.84,
-      "difference": 3.66,
+      "prediction": -1.0,
+      "difference": 3.5,
       "away_injuries": [
         "D. Goedert (TE, Doubtful)"
       ],
@@ -192,8 +192,8 @@
       "away_qb": "Brock Purdy",
       "home_qb": "J.J. McCarthy",
       "starter_qb_out": false,
-      "prediction": -6.78,
-      "difference": -0.28,
+      "prediction": -6.69,
+      "difference": -0.19,
       "away_injuries": [
         "D. Puni (G, Doubtful)"
       ],
@@ -208,8 +208,8 @@
       "away_qb": "Jayden Daniels",
       "home_qb": "Cam Ward",
       "starter_qb_out": false,
-      "prediction": -4.43,
-      "difference": -0.93,
+      "prediction": -3.97,
+      "difference": -0.47,
       "away_injuries": [
         "A. Williams (WR, Out)"
       ],
@@ -224,8 +224,8 @@
       "away_qb": "Dak Prescott",
       "home_qb": "Sam Darnold",
       "starter_qb_out": false,
-      "prediction": 1.5,
-      "difference": -5.0,
+      "prediction": 2.36,
+      "difference": -4.14,
       "away_injuries": [
         "T.J. Bass (G, Out)"
       ],
