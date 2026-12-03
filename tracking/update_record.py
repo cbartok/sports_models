@@ -10,6 +10,7 @@ Stores ONLY:
 import argparse
 import csv
 import json
+import math
 import os
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -22,9 +23,11 @@ RECORD_JSON = os.path.join(REPO_ROOT, "tracking", "record.json")
 RECORD_MD = os.path.join(REPO_ROOT, "tracking", "RECORD.md")
 GRADED_SPREADS_CSV = os.path.join(REPO_ROOT, "tracking", "graded_spreads.csv")
 GRADED_MLB_CSV = os.path.join(REPO_ROOT, "tracking", "graded_mlb.csv")
+GRADED_GOLF_CSV = os.path.join(REPO_ROOT, "tracking", "graded_golf.csv")
 
 SPREAD_LOG_CAPS = {"cbb": 1500, "cfb": 800, "nfl": 600}
 MLB_LOG_CAP = 1500
+GOLF_LOG_CAP = 150
 
 SPREAD_LOG_FIELDS = [
     "date", "sport", "away_name", "home_name", "neutral",
@@ -33,6 +36,13 @@ SPREAD_LOG_FIELDS = [
 MLB_LOG_FIELDS = [
     "date", "game_pk", "away_abbr", "home_abbr",
     "best_side", "best_ml", "best_ev", "away_score", "home_score", "outcome", "units",
+]
+GOLF_LOG_FIELDS = [
+    "date", "event_id", "tournament", "field_size", "winner",
+    "winner_model_rank", "winner_market_rank", "model_ll", "market_novig_ll",
+    "disagreement_pairs", "disagreement_h2h_pct",
+    "ev_picks", "ev_wins", "ev_expected_wins", "ev_units",
+    "ev_avg_finish", "ev_top10", "ev_top20",
 ]
 
 
@@ -92,6 +102,30 @@ def _append_mlb_log(new_rows: list[dict]) -> None:
     os.makedirs(os.path.dirname(GRADED_MLB_CSV), exist_ok=True)
     with open(GRADED_MLB_CSV, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=MLB_LOG_FIELDS)
+        w.writeheader()
+        w.writerows(trimmed)
+
+
+def _append_golf_log(new_rows: list[dict]) -> None:
+    """Append graded PGA Tour tournaments to tracking/graded_golf.csv with rolling cap."""
+    if not new_rows:
+        return
+    existing: list[dict] = []
+    if os.path.exists(GRADED_GOLF_CSV):
+        with open(GRADED_GOLF_CSV, encoding="utf-8", newline="") as f:
+            existing = list(csv.DictReader(f))
+
+    seen = {str(r["event_id"]) for r in existing}
+    for r in new_rows:
+        eid = str(r["event_id"])
+        if eid not in seen:
+            existing.append({fld: r[fld] for fld in GOLF_LOG_FIELDS})
+            seen.add(eid)
+
+    trimmed = existing[-GOLF_LOG_CAP:]
+    os.makedirs(os.path.dirname(GRADED_GOLF_CSV), exist_ok=True)
+    with open(GRADED_GOLF_CSV, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=GOLF_LOG_FIELDS)
         w.writeheader()
         w.writerows(trimmed)
 
@@ -423,8 +457,8 @@ def _grade_mlb(record: dict, now_pt: datetime) -> tuple[int, int]:
     return graded_count, added
 
 
-def _fetch_espn_golf_winner(event_id: str, year: int) -> str | None:
-    """Look up the final winner of a completed PGA Tour event from ESPN scoreboard."""
+def _fetch_espn_golf_results(event_id: str, year: int) -> tuple[str | None, dict[str, int]]:
+    """Look up final winner and full finish-order map {norm_key: order} for a completed PGA event."""
     try:
         resp = requests.get(
             "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard",
@@ -437,24 +471,32 @@ def _fetch_espn_golf_winner(event_id: str, year: int) -> str | None:
                 continue
             status_name = ev.get("status", {}).get("type", {}).get("name", "")
             if status_name != "STATUS_FINAL":
-                return None
+                return None, {}
             comp = (ev.get("competitions") or [{}])[0]
+            winner = None
+            finishes: dict[str, int] = {}
             for c in comp.get("competitors", []):
-                if c.get("order") == 1:
-                    return c.get("athlete", {}).get("displayName")
+                name = c.get("athlete", {}).get("displayName", "")
+                order = c.get("order")
+                if name and order is not None:
+                    finishes[_norm_key(name)] = int(order)
+                    if int(order) == 1 and winner is None:
+                        winner = name
+            return winner, finishes
     except Exception:
-        return None
-    return None
+        return None, {}
+    return None, {}
 
 
 def _grade_golf(record: dict, now_pt: datetime) -> tuple[int, int]:
     """
-    Track and grade PGA Tour +EV outright picks (flat 1u per pick) + Expected Wins
-    and model winner rank capture.
+    Track and grade PGA Tour +EV outright picks (flat 1u per pick), Expected Wins,
+    model winner rank capture, and tournament-level diagnostics in tracking/graded_golf.csv.
 
-    - While state == 'pre', updates pending picks with the latest pre-tournament closing odds.
-    - Once state == 'in' or 'post', pending picks are locked so live odds never overwrite them.
-    - Once the tournament finishes ('post'), grades all locked +EV picks and removes from pending.
+    - While state == 'pre', updates pending picks & field probabilities with latest closing odds.
+    - Once state == 'in' or 'post', pending snapshot is locked so live odds never overwrite it.
+    - Once the tournament finishes ('post'), grades all locked picks, logs 1 summary row to
+      tracking/graded_golf.csv, and removes the event from pending.
     """
     pending = record["pending"]["golf"]
     totals = record["totals"]["golf"]
@@ -465,7 +507,7 @@ def _grade_golf(record: dict, now_pt: datetime) -> tuple[int, int]:
         with open(latest_path, encoding="utf-8") as f:
             latest_payload = json.load(f)
 
-    # 1. Add/update current tournament in pending BEFORE grading (so a single post-event run still grades cleanly)
+    # 1. Add/update current tournament in pending BEFORE grading
     added = 0
     if latest_payload and latest_payload.get("event_id"):
         eid = str(latest_payload["event_id"])
@@ -484,6 +526,13 @@ def _grade_golf(record: dict, now_pt: datetime) -> tuple[int, int]:
         ]
         # Players in latest.json are sorted descending by model_win_prob
         player_ranks = {p["norm_name"]: idx + 1 for idx, p in enumerate(players)}
+        player_probs = {
+            p["norm_name"]: [
+                round(float(p["model_win_prob"]), 5),
+                round(float(p["market_devig_prob"]), 5) if p.get("market_devig_prob") is not None else None,
+            ]
+            for p in players
+        }
 
         existing = pending.get(eid)
         if existing is None and ev_state in ("pre", "in"):
@@ -494,31 +543,44 @@ def _grade_golf(record: dict, now_pt: datetime) -> tuple[int, int]:
                 "odds_locked": bool(latest_payload.get("odds_locked", False)),
                 "picks": ev_picks,
                 "player_ranks": player_ranks,
+                "player_probs": player_probs,
             }
             added = len(ev_picks)
         elif existing is not None and not existing.get("odds_locked", False) and ev_state == "pre":
             # Refresh pre-tournament closing odds & +EV picks until Round 1 tees off
             existing["picks"] = ev_picks
             existing["player_ranks"] = player_ranks
+            existing["player_probs"] = player_probs
             existing["odds_locked"] = False
             added = len(ev_picks)
         elif existing is not None and ev_state in ("in", "post"):
             existing["odds_locked"] = True
+            if "player_probs" not in existing:
+                existing["player_probs"] = player_probs
 
     # 2. Grade any pending tournaments that have finished
     graded_events = 0
+    logged_rows = []
     to_remove = []
     for eid, ev in list(pending.items()):
         winner = None
+        finishes: dict[str, int] = {}
         if latest_payload and str(latest_payload.get("event_id", "")) == eid:
             if latest_payload.get("state") == "post" and latest_payload.get("winner"):
                 winner = latest_payload["winner"]
-        if winner is None:
+                for pl in latest_payload.get("players", []):
+                    if pl.get("live_order") is not None:
+                        finishes[_norm_key(pl["norm_name"])] = int(pl["live_order"])
+        if winner is None or not finishes:
             try:
                 ev_year = int(str(ev.get("start_date", now_pt.year))[:4])
             except ValueError:
                 ev_year = now_pt.year
-            winner = _fetch_espn_golf_winner(eid, ev_year)
+            espn_winner, espn_finishes = _fetch_espn_golf_results(eid, ev_year)
+            if winner is None:
+                winner = espn_winner
+            if not finishes:
+                finishes = espn_finishes
 
         if not winner:
             # Expire stale ungradeable entries older than 21 days
@@ -534,8 +596,10 @@ def _grade_golf(record: dict, now_pt: datetime) -> tuple[int, int]:
         totals["events"] += 1
 
         # Track winner's pre-tournament model rank
+        player_ranks = ev.get("player_ranks") or {}
+        player_probs = ev.get("player_probs") or {}
         matched_rank = None
-        for nm, rk in (ev.get("player_ranks") or {}).items():
+        for nm, rk in player_ranks.items():
             if _norm_key(nm) == win_key:
                 matched_rank = int(rk)
                 break
@@ -546,12 +610,74 @@ def _grade_golf(record: dict, now_pt: datetime) -> tuple[int, int]:
             if matched_rank <= 20:
                 totals["top_20_winner"] += 1
 
+        # Compute Model vs. FanDuel No-Vig Log-Loss & Market Winner Rank
+        win_model_p = None
+        win_mkt_p = None
+        mkt_ranked = sorted(
+            [(nm, vals[1]) for nm, vals in player_probs.items() if vals and vals[1] is not None],
+            key=lambda x: -x[1],
+        )
+        winner_mkt_rank = ""
+        for idx, (nm, mp) in enumerate(mkt_ranked, start=1):
+            if _norm_key(nm) == win_key:
+                winner_mkt_rank = idx
+                win_mkt_p = mp
+                break
+        for nm, vals in player_probs.items():
+            if _norm_key(nm) == win_key and vals and vals[0] is not None:
+                win_model_p = vals[0]
+                break
+
+        model_ll = round(-math.log(max(1e-6, float(win_model_p))), 4) if win_model_p is not None else ""
+        mkt_ll = round(-math.log(max(1e-6, float(win_mkt_p))), 4) if win_mkt_p is not None else ""
+
+        # Pairwise disagreement matchups vs. FanDuel No-Vig (where Model and Market disagree on who is better)
+        comparable = []
+        for nm, vals in player_probs.items():
+            nk = _norm_key(nm)
+            if vals and vals[0] is not None and vals[1] is not None and nk in finishes:
+                comparable.append((float(vals[0]), float(vals[1]), int(finishes[nk])))
+        disagree_pairs = 0
+        disagree_wins = 0
+        n_comp = len(comparable)
+        for i in range(n_comp):
+            mi, ki, fi = comparable[i]
+            for j in range(i + 1, n_comp):
+                mj, kj, fj = comparable[j]
+                if fi == fj or mi == mj or ki == kj:
+                    continue
+                if (mi > mj) != (ki > kj):
+                    disagree_pairs += 1
+                    model_picked_i = mi > mj
+                    if (model_picked_i and fi < fj) or ((not model_picked_i) and fj < fi):
+                        disagree_wins += 1
+        disagree_pct = round(100.0 * disagree_wins / disagree_pairs, 2) if disagree_pairs > 0 else ""
+
         # Grade every locked +EV outright pick (flat 1u)
-        for pick in ev.get("picks", []):
-            won = _norm_key(pick["norm_name"]) == win_key
+        ev_wins = 0
+        ev_exp = 0.0
+        ev_units = 0.0
+        ev_finishes = []
+        ev_top10 = 0
+        ev_top20 = 0
+        picks = ev.get("picks", [])
+        for pick in picks:
+            pk = _norm_key(pick["norm_name"])
+            won = pk == win_key
             am = float(pick["book_odds"])
             profit = (am / 100.0 if am > 0 else 100.0 / abs(am)) if won else -1.0
             prob = float(pick["model_win_prob"])
+
+            ev_wins += 1 if won else 0
+            ev_exp += prob
+            ev_units += profit
+            if pk in finishes:
+                fin = finishes[pk]
+                ev_finishes.append(fin)
+                if fin <= 10:
+                    ev_top10 += 1
+                if fin <= 20:
+                    ev_top20 += 1
 
             b_all = totals["ev_plays"]
             b_all["w" if won else "l"] += 1
@@ -564,11 +690,36 @@ def _grade_golf(record: dict, now_pt: datetime) -> tuple[int, int]:
                 b_10["units"] = round(b_10["units"] + profit, 2)
                 b_10["expected_wins"] = round(b_10["expected_wins"] + prob, 3)
 
+        logged_rows.append(
+            {
+                "date": ev.get("start_date", ""),
+                "event_id": eid,
+                "tournament": ev.get("tournament", ""),
+                "field_size": len(player_ranks) or len(finishes),
+                "winner": winner,
+                "winner_model_rank": matched_rank if matched_rank is not None else "",
+                "winner_market_rank": winner_mkt_rank,
+                "model_ll": model_ll,
+                "market_novig_ll": mkt_ll,
+                "disagreement_pairs": disagree_pairs,
+                "disagreement_h2h_pct": disagree_pct,
+                "ev_picks": len(picks),
+                "ev_wins": ev_wins,
+                "ev_expected_wins": round(ev_exp, 3),
+                "ev_units": round(ev_units, 2),
+                "ev_avg_finish": round(sum(ev_finishes) / len(ev_finishes), 1) if ev_finishes else "",
+                "ev_top10": ev_top10,
+                "ev_top20": ev_top20,
+            }
+        )
+
         to_remove.append(eid)
         graded_events += 1
 
     for eid in to_remove:
         pending.pop(eid, None)
+
+    _append_golf_log(logged_rows)
 
     return graded_events, added
 

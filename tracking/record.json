@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 12:01 PM PST",
+  "updated_at": "2026-12-02 04:38 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -779,6 +779,88 @@
           "sepp straka": 18,
           "rickie fowler": 19,
           "tiger woods": 20
+        },
+        "player_probs": {
+          "scottie scheffler": [
+            0.30168,
+            0.29542
+          ],
+          "matt fitzpatrick": [
+            0.0791,
+            0.05038
+          ],
+          "si woo kim": [
+            0.0641,
+            0.0472
+          ],
+          "chris gotterup": [
+            0.05675,
+            0.0472
+          ],
+          "sam burns": [
+            0.05388,
+            0.05038
+          ],
+          "xander schauffele": [
+            0.05204,
+            0.07545
+          ],
+          "jacob bridgeman": [
+            0.05174,
+            0.03407
+          ],
+          "cameron young": [
+            0.0444,
+            0.05818
+          ],
+          "j j spaun": [
+            0.04263,
+            0.05038
+          ],
+          "hideki matsuyama": [
+            0.04049,
+            0.03758
+          ],
+          "ryan gerard": [
+            0.03747,
+            0.03758
+          ],
+          "justin thomas": [
+            0.0356,
+            0.04186
+          ],
+          "robert macintyre": [
+            0.03436,
+            0.03407
+          ],
+          "michael brennan": [
+            0.02657,
+            0.02986
+          ],
+          "tom kim": [
+            0.02316,
+            0.03758
+          ],
+          "akshay bhatia": [
+            0.02283,
+            0.01827
+          ],
+          "keegan bradley": [
+            0.01435,
+            0.02102
+          ],
+          "sepp straka": [
+            0.00924,
+            0.01614
+          ],
+          "rickie fowler": [
+            0.00902,
+            0.01191
+          ],
+          "tiger woods": [
+            0.00058,
+            0.00545
+          ]
         }
       }
     }
