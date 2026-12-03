@@ -334,11 +334,11 @@
         "N. Zulemie (G, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "6:06 - 2nd",
-      "away_score": 60,
-      "home_score": 92,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 76,
+      "home_score": 101,
+      "pick_result": "W"
     },
     {
       "date": "Dec 2",
@@ -659,11 +659,11 @@
       "difference": 0.53,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "5:37 - 2nd",
-      "away_score": 52,
-      "home_score": 74,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 64,
+      "home_score": 79,
+      "pick_result": "W"
     },
     {
       "date": "Dec 2",
@@ -745,11 +745,11 @@
       "difference": 2.44,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "0:05 - 2nd",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 72,
       "home_score": 75,
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "date": "Dec 2",
@@ -891,11 +891,11 @@
       "difference": -5.15,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "11:37 - 2nd",
-      "away_score": 50,
-      "home_score": 37,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 75,
+      "home_score": 58,
+      "pick_result": "W"
     },
     {
       "date": "Dec 2",
@@ -966,9 +966,9 @@
         "E. Reibe (C, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 29,
-      "home_score": 30,
+      "status_detail": "4:05 - 2nd",
+      "away_score": 60,
+      "home_score": 68,
       "pick_result": null
     },
     {
@@ -1022,5 +1022,5 @@
       "pick_result": "W"
     }
   ],
-  "scores_updated_at": "2026-12-02 08:35 PM PST"
+  "scores_updated_at": "2026-12-02 09:35 PM PST"
 }

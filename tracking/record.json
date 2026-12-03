@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-02 09:30 PM PST",
+  "updated_at": "2026-12-02 09:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 74,
-        "l": 46,
+        "w": 82,
+        "l": 48,
         "p": 0
       },
       "edge_1": {
-        "w": 55,
-        "l": 31,
+        "w": 59,
+        "l": 32,
         "p": 0
       },
       "edge_2": {
-        "w": 27,
-        "l": 18,
+        "w": 28,
+        "l": 19,
         "p": 0
       },
       "edge_3": {
-        "w": 15,
+        "w": 16,
         "l": 5,
         "p": 0
       }
@@ -151,14 +151,6 @@
         "spread": 1.5,
         "prediction": -0.9
       },
-      "2026-12-02|Fresno State|Santa Clara": {
-        "game_date": "2026-12-02",
-        "away_name": "Fresno State",
-        "home_name": "Santa Clara",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 13.3
-      },
       "2026-12-02|Louisiana-Monroe|Lamar": {
         "game_date": "2026-12-02",
         "away_name": "Louisiana-Monroe",
@@ -166,14 +158,6 @@
         "neutral": 0,
         "spread": 16.5,
         "prediction": 15.65
-      },
-      "2026-12-02|Pacific|Nevada": {
-        "game_date": "2026-12-02",
-        "away_name": "Pacific",
-        "home_name": "Nevada",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 12.03
       },
       "2026-12-02|Robert Morris|IUPUI": {
         "game_date": "2026-12-02",
@@ -190,22 +174,6 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 5.13
-      },
-      "2026-12-02|Stanford|Texas A&M": {
-        "game_date": "2026-12-02",
-        "away_name": "Stanford",
-        "home_name": "Texas A&M",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 13.94
-      },
-      "2026-12-02|UNLV|San Francisco": {
-        "game_date": "2026-12-02",
-        "away_name": "UNLV",
-        "home_name": "San Francisco",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -3.65
       },
       "2026-12-02|Washington|USC": {
         "game_date": "2026-12-02",
