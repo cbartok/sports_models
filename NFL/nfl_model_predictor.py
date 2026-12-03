@@ -27,7 +27,7 @@ def _flip_neutral_features(df):
     for a_col, h_col in (("away_short_rest", "home_short_rest"), ("away_long_rest", "home_long_rest")):
         if a_col in flipped.columns and h_col in flipped.columns:
             flipped[a_col], flipped[h_col] = df[h_col].values, df[a_col].values
-    for col in ("net_epa", "qb_epa_diff"):
+    for col in ("net_epa", "qb_epa_diff", "qb_delta_diff"):
         if col in flipped.columns:
             flipped[col] = -df[col].values
     swap_neg_pairs = (

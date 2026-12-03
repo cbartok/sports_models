@@ -7,7 +7,7 @@ Data sources (all free, zero API keys):
   - nflverse stats_team_week_{year}.csv: weekly team Off/Def Pass & Rush EPA/play,
     aggregated strictly BEFORE Week k and blended with a decaying prior-season prior.
   - nflverse stats_player_week_{year}.csv: weekly QB passing+rushing EPA/play,
-    decayed across seasons (0.70/yr) and regressed toward backup/rookie prior (-0.04 EPA/play).
+    decayed across seasons (0.70/yr) and regressed toward backup/rookie prior (-0.12 EPA/play, 120 plays).
   - ESPN NFL Public JSON API: live DraftKings spreads for upcoming 7-day slate.
 """
 
@@ -16,6 +16,9 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import numpy as np
 import pandas as pd
 import requests
+
+QB_PRIOR_EPA = -0.12
+QB_PRIOR_PLAYS = 120.0
 
 DEFAULT_HEADERS = {
     "User-Agent": (
@@ -229,11 +232,11 @@ class NflDataLayer:
                     decay = 0.70 ** (yr - last_yr)
                     dec_epa *= decay
                     dec_plays *= decay
-                qb_lookup[(pid, yr, wk)] = (dec_epa + 200.0 * (-0.04)) / (dec_plays + 200.0)
+                qb_lookup[(pid, yr, wk)] = (dec_epa + QB_PRIOR_PLAYS * QB_PRIOR_EPA) / (dec_plays + QB_PRIOR_PLAYS)
                 dec_epa += float(r["qb_epa"])
                 dec_plays += float(r["qb_plays"])
                 last_yr = yr
-            qb_latest[pid] = (dec_epa + 200.0 * (-0.04)) / (dec_plays + 200.0)
+            qb_latest[pid] = (dec_epa + QB_PRIOR_PLAYS * QB_PRIOR_EPA) / (dec_plays + QB_PRIOR_PLAYS)
 
         return off_cum, def_cum, qb_lookup, qb_latest
 
@@ -364,6 +367,16 @@ class NflDataLayer:
         off_cum, def_cum, qb_lookup, qb_latest = self._build_point_in_time_tables(years)
         espn_out_qbs = self._fetch_espn_out_qbs()
 
+        # Build each team's completed-game starting-QB EPA history for this season (for qb_delta_diff)
+        completed_s = nv_s[nv_s["home_score"].notna() & nv_s["away_score"].notna()].sort_values("week")
+        season_qb_hist = {}
+        for _, r in completed_s.iterrows():
+            rwk = int(r["week"])
+            h_q = qb_lookup.get((r.get("home_qb_id"), season, rwk), QB_PRIOR_EPA)
+            a_q = qb_lookup.get((r.get("away_qb_id"), season, rwk), QB_PRIOR_EPA)
+            season_qb_hist.setdefault(r["home_abbr"], []).append((rwk, h_q))
+            season_qb_hist.setdefault(r["away_abbr"], []).append((rwk, a_q))
+
         rows = []
         for _, g in df.iterrows():
             wk = int(g["week"]) if pd.notna(g["week"]) else 1
@@ -378,16 +391,22 @@ class NflDataLayer:
             hqb_name = g["home_qb_name"] if pd.notna(g.get("home_qb_name")) else latest_qb.get(ht, (None, ""))[1]
             aqb_name = g["away_qb_name"] if pd.notna(g.get("away_qb_name")) else latest_qb.get(at, (None, ""))[1]
 
-            hqb = qb_lookup.get((hqb_id, season, wk), qb_latest.get(hqb_id, -0.04))
-            aqb = qb_lookup.get((aqb_id, season, wk), qb_latest.get(aqb_id, -0.04))
+            hqb = qb_lookup.get((hqb_id, season, wk), qb_latest.get(hqb_id, QB_PRIOR_EPA))
+            aqb = qb_lookup.get((aqb_id, season, wk), qb_latest.get(aqb_id, QB_PRIOR_EPA))
             h_starter_out = self._is_qb_out(g["home_name"], hqb_name, espn_out_qbs)
             a_starter_out = self._is_qb_out(g["away_name"], aqb_name, espn_out_qbs)
             if h_starter_out:
-                hqb = -0.04
+                hqb = QB_PRIOR_EPA
                 hqb_name = f"Backup ({hqb_name.split()[-1]} Out)"
             if a_starter_out:
-                aqb = -0.04
+                aqb = QB_PRIOR_EPA
                 aqb_name = f"Backup ({aqb_name.split()[-1]} Out)"
+
+            h_prior_qbs = [q for rwk, q in season_qb_hist.get(ht, []) if rwk < wk]
+            a_prior_qbs = [q for rwk, q in season_qb_hist.get(at, []) if rwk < wk]
+            h_qb_delta = (hqb - float(np.mean(h_prior_qbs))) if h_prior_qbs else 0.0
+            a_qb_delta = (aqb - float(np.mean(a_prior_qbs))) if a_prior_qbs else 0.0
+
             spread = g["espn_spread"] if pd.notna(g["espn_spread"]) else g["spread_line"]
 
             rows.append(
@@ -412,6 +431,7 @@ class NflDataLayer:
                     "home_rush_epa_matchup": ho[2] + ad[2],
                     "away_rush_epa_matchup": -ao[2] - hd[2],
                     "qb_epa_diff": hqb - aqb,
+                    "qb_delta_diff": h_qb_delta - a_qb_delta,
                 }
             )
         return pd.DataFrame(rows)
@@ -428,6 +448,7 @@ class NflDataLayer:
         years = list(range(first_year - 1, last_year + 1))
         off_cum, def_cum, qb_lookup, _ = self._build_point_in_time_tables(years)
 
+        team_qb_hist = {}
         rows = []
         for _, g in g_df.iterrows():
             yr, wk = int(g["season"]), int(g["week"])
@@ -437,8 +458,13 @@ class NflDataLayer:
             hd = def_cum.get((yr, wk, ht), (0.0, 0.0, 0.0))
             ad = def_cum.get((yr, wk, at), (0.0, 0.0, 0.0))
 
-            hqb = qb_lookup.get((g.get("home_qb_id"), yr, wk), -0.04)
-            aqb = qb_lookup.get((g.get("away_qb_id"), yr, wk), -0.04)
+            hqb = qb_lookup.get((g.get("home_qb_id"), yr, wk), QB_PRIOR_EPA)
+            aqb = qb_lookup.get((g.get("away_qb_id"), yr, wk), QB_PRIOR_EPA)
+
+            h_hist = team_qb_hist.get((yr, ht), [])
+            a_hist = team_qb_hist.get((yr, at), [])
+            h_qb_delta = (hqb - float(np.mean(h_hist))) if h_hist else 0.0
+            a_qb_delta = (aqb - float(np.mean(a_hist))) if a_hist else 0.0
 
             rows.append(
                 {
@@ -463,9 +489,12 @@ class NflDataLayer:
                     "home_rush_epa_matchup": ho[2] + ad[2],
                     "away_rush_epa_matchup": -ao[2] - hd[2],
                     "qb_epa_diff": hqb - aqb,
+                    "qb_delta_diff": h_qb_delta - a_qb_delta,
                     "result": float(g["home_score"]) - float(g["away_score"]),
                 }
             )
+            team_qb_hist.setdefault((yr, ht), []).append(hqb)
+            team_qb_hist.setdefault((yr, at), []).append(aqb)
 
         full_df = pd.DataFrame(rows)
         full_df.to_csv("historical_nfl_data_full.csv", index=False)
