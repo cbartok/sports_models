@@ -63,6 +63,7 @@ HL_LONG = 65.0
 HL_SHORT = 10.0
 W_SHORT = 0.35
 ROOKIE_PRIOR_PGA = -0.55
+ZERO_ROUND_PRIOR_PGA = -2.5
 PRIOR_ROUNDS = 14.0
 PROVEN_ROUNDS = 40.0
 SIGMA_ROUND = 2.83
@@ -272,7 +273,8 @@ def estimate_player_skill(
     hist = state.player_rounds.get(norm_name)
 
     if not hist:
-        return prior_val, prior_val, prior_val, 0
+        debut_prior = ZERO_ROUND_PRIOR_PGA if tour == "pga" else prior_val
+        return debut_prior, debut_prior, debut_prior, 0
 
     arr = np.asarray(hist[-150:], dtype=float)
     n_tot = len(arr)
