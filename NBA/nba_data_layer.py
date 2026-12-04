@@ -313,10 +313,34 @@ class NbaDataLayer:
                         add = min(r["min_cap"] - r["proj_min"], gap * (w / w_sum))
                         r["proj_min"] += add
             else:
-                # Excess minutes (> 240): shave proportionally from bench first, then all
-                scale = 240.0 / max(1.0, total_m)
-                for r in active:
-                    r["proj_min"] *= scale
+                # Excess minutes (> 240): shave from deep bench (ranks 8+) first,
+                # then secondary bench (ranks 5-7), before touching top-5 starters
+                excess = total_m - 240.0
+                # Pass 1: deep bench (ranks 8..11) down to 0
+                if excess > 0.05 and len(active) > 8:
+                    deep = active[8:]
+                    deep_sum = sum(r["proj_min"] for r in deep)
+                    if deep_sum > 0:
+                        cut = min(excess, deep_sum)
+                        for r in deep:
+                            r["proj_min"] -= cut * (r["proj_min"] / deep_sum)
+                        excess -= cut
+                # Pass 2: secondary bench (ranks 5..7) down to 60% of current
+                if excess > 0.05 and len(active) > 5:
+                    mid = active[5:8]
+                    mid_room = [0.40 * r["proj_min"] for r in mid]
+                    room_sum = sum(mid_room)
+                    if room_sum > 0:
+                        cut = min(excess, room_sum)
+                        for r, rm in zip(mid, mid_room):
+                            r["proj_min"] -= cut * (rm / room_sum)
+                        excess -= cut
+                # Pass 3: if still > 240, proportionally scale all remaining
+                if excess > 0.05:
+                    cur_tot = sum(r["proj_min"] for r in active)
+                    scale = 240.0 / max(1.0, cur_tot)
+                    for r in active:
+                        r["proj_min"] *= scale
                 break
 
         return active
