@@ -958,9 +958,40 @@ class NbaDataLayer:
                     inj_map[abbr][p_name] = st
         return dict(inj_map)
 
+    def fetch_nba_confirmed_starters(self, date_iso: str) -> dict[str, set[str]]:
+        """
+        Fetch official pre-game confirmed starting 5s (~30 min before tip-off) from NBA.com's
+        daily lineups JSON feed (single lightweight request for the entire slate).
+        Returns {team_abbr: {normalized_starter_names}} for teams whose lineupStatus == 'Confirmed'.
+        """
+        try:
+            ymd = str(date_iso).replace("-", "")[:8]
+            url = f"https://stats.nba.com/js/data/leaders/00_daily_lineups_{ymd}.json"
+            resp = self.session.get(url, timeout=12)
+            resp.raise_for_status()
+            data = resp.json()
+            starters: dict[str, set[str]] = {}
+            for g in data.get("games", []):
+                for side in ("awayTeam", "homeTeam"):
+                    tm = g.get(side) or {}
+                    abbr = normalize_abbr(tm.get("teamAbbreviation", ""))
+                    if not abbr:
+                        continue
+                    confirmed_names = {
+                        normalize_name(p.get("playerName", ""))
+                        for p in (tm.get("players") or [])[:5]
+                        if str(p.get("lineupStatus", "")).strip().lower() == "confirmed"
+                        and p.get("playerName")
+                    }
+                    if len(confirmed_names) >= 5:
+                        starters[abbr] = confirmed_names
+            return starters
+        except Exception:
+            return {}
+
     def fetch_espn_confirmed_starters(self, espn_event_id: str) -> dict[str, set[str]]:
         """
-        Check ESPN game summary for confirmed starting 5 (~25-30 min pre-tip).
+        Fallback check on ESPN game summary for confirmed starting 5.
         Returns {team_abbr: {normalized_starter_names}} if starters are posted.
         """
         try:
@@ -1000,6 +1031,7 @@ class NbaDataLayer:
         lg_ortg = state["lg_ortg"]
         lg_pace = state["lg_pace"]
 
+        nba_confirmed_all = self.fetch_nba_confirmed_starters(gdate.strftime("%Y-%m-%d"))
         abbr_to_tid = {ts["abbr"]: tid for tid, ts in team_state.items() if ts.get("abbr")}
         rows = []
 
@@ -1026,7 +1058,16 @@ class NbaDataLayer:
             rest_diff = max(-3, min(3, h_rest - a_rest))
             alt_hca = ALTITUDE_BOOST.get(h_abbr, 0.0) * (1.35 if a_b2b else 1.0)
 
-            confirmed = self.fetch_espn_confirmed_starters(g["espn_id"]) if g["status"] == "Preview" else {}
+            confirmed = {}
+            if g["status"] == "Preview":
+                for ab in (h_abbr, a_abbr):
+                    if ab in nba_confirmed_all:
+                        confirmed[ab] = nba_confirmed_all[ab]
+                if (h_abbr not in confirmed) or (a_abbr not in confirmed):
+                    espn_conf = self.fetch_espn_confirmed_starters(g["espn_id"])
+                    for ab in (h_abbr, a_abbr):
+                        if ab not in confirmed and ab in espn_conf:
+                            confirmed[ab] = espn_conf[ab]
             both_official = (h_abbr in confirmed) and (a_abbr in confirmed)
 
             def _eval_live_team(tid: int, abbr: str, ts: dict, b2b_flag: int):
