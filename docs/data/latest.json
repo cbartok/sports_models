@@ -12,10 +12,10 @@
       "difference": 0.73,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/3 - 7:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "Halftime",
+      "away_score": 26,
+      "home_score": 26,
       "pick_result": null,
       "start_time_utc": "2026-12-04T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
@@ -68,10 +68,10 @@
       "home_injuries": [
         "J. Tillery (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/3 - 7:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "Halftime",
+      "away_score": 28,
+      "home_score": 44,
       "pick_result": null,
       "start_time_utc": "2026-12-04T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
@@ -158,10 +158,10 @@
       "difference": -2.4,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/3 - 7:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "Halftime",
+      "away_score": 30,
+      "home_score": 37,
       "pick_result": null,
       "start_time_utc": "2026-12-04T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
@@ -215,10 +215,10 @@
         "J. Overway (F, Out)",
         "J. Edwards (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/3 - 7:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "9:29 - 1st",
+      "away_score": 15,
+      "home_score": 22,
       "pick_result": null,
       "start_time_utc": "2026-12-04T00:30:00Z",
       "start_time_pt": "4:30 PM PT"
@@ -233,11 +233,11 @@
       "difference": -1.12,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/3 - 6:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 78,
+      "home_score": 73,
+      "pick_result": "W",
       "start_time_utc": "2026-12-03T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
     },
@@ -269,10 +269,10 @@
       "difference": 0.69,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/3 - 7:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "Halftime",
+      "away_score": 42,
+      "home_score": 28,
       "pick_result": null,
       "start_time_utc": "2026-12-04T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
@@ -408,11 +408,11 @@
       "home_injuries": [
         "P. Moody (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/3 - 6:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 57,
+      "home_score": 88,
+      "pick_result": "W",
       "start_time_utc": "2026-12-03T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
     },
@@ -435,5 +435,5 @@
       "start_time_pt": "5:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-03 01:53 PM PST"
+  "scores_updated_at": "2026-12-03 04:54 PM PST"
 }

@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-03 04:35 PM PST",
+  "updated_at": "2026-12-03 04:54 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 90,
+        "w": 92,
         "l": 54,
         "p": 0
       },
       "edge_1": {
-        "w": 65,
+        "w": 67,
         "l": 34,
         "p": 0
       },
       "edge_2": {
-        "w": 31,
+        "w": 32,
         "l": 19,
         "p": 0
       },
@@ -218,14 +218,6 @@
         "spread": 1.5,
         "prediction": -1.04
       },
-      "2026-12-03|Princeton|Vermont": {
-        "game_date": "2026-12-03",
-        "away_name": "Princeton",
-        "home_name": "Vermont",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -2.62
-      },
       "2026-12-03|Sacramento State|Cal State Fullerton": {
         "game_date": "2026-12-03",
         "away_name": "Sacramento State",
@@ -297,14 +289,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 8.06
-      },
-      "2026-12-03|Western Illinois|Indiana": {
-        "game_date": "2026-12-03",
-        "away_name": "Western Illinois",
-        "home_name": "Indiana",
-        "neutral": 0,
-        "spread": 37.5,
-        "prediction": 34.83
       },
       "2026-12-03|Wright State|Milwaukee": {
         "game_date": "2026-12-03",
