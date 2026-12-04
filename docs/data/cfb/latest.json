@@ -20,10 +20,10 @@
       "home_injuries": [
         "J. Marshall (RB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/4 - 6:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "12:52 - 2nd",
+      "away_score": 0,
+      "home_score": 3,
       "pick_result": null,
       "start_time_utc": "2026-12-04T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
@@ -275,5 +275,5 @@
       "start_time_pt": "9:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-04 07:45 AM PST"
+  "scores_updated_at": "2026-12-04 03:45 PM PST"
 }
