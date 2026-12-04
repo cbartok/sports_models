@@ -19,7 +19,14 @@
       ],
       "home_injuries": [
         "J. Marshall (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/4 - 6:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T23:00:00Z",
+      "start_time_pt": "3:00 PM PT"
     },
     {
       "date": "Dec 4",
@@ -40,7 +47,14 @@
         "Caleb Ellis (DL, Out)",
         "Colin Alexander (OL, Out)",
         "Fabo Chaney (DB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/4 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-05T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 4",
@@ -63,7 +77,14 @@
         "James Laubstein (QB, Out)",
         "Abraham Williams (WR, Out)",
         "Cody Thumlert (DE, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/4 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-05T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 4",
@@ -83,7 +104,14 @@
       ],
       "home_injuries": [
         "Carson Rasmussen (OL, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/4 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-05T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 4",
@@ -99,7 +127,14 @@
         "D. Lee Jr. (WR, Out)",
         "C. Dickey (RB, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/4 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-05T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 5",
@@ -114,7 +149,14 @@
       "away_injuries": [],
       "home_injuries": [
         "B. Donnell (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/5 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-06T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 5",
@@ -136,7 +178,14 @@
         "AJ Kruah (ILB, Out)",
         "Amaris Williams (OLB, Out)",
         "Kyron Jones (DB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/5 - 4:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-05T21:00:00Z",
+      "start_time_pt": "1:00 PM PT"
     },
     {
       "date": "Dec 5",
@@ -157,7 +206,14 @@
         "E. Holmes (QB, Out)",
         "B. Mays (WR, Out)",
         "T. Richards (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/5 - 12:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-05T17:00:00Z",
+      "start_time_pt": "9:00 AM PT"
     },
     {
       "date": "Dec 5",
@@ -180,7 +236,14 @@
         "Drew Clausen (LS, Out)",
         "Joe Brunner (OL, Out)",
         "A.J. Harris (DB, Doubtful)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/5 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-06T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 5",
@@ -202,7 +265,15 @@
         "J. Moore (WR, Out)",
         "C. Brown (RB, Out)",
         "L. Gilbert (TE, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/5 - 12:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-05T17:00:00Z",
+      "start_time_pt": "9:00 AM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-04 07:45 AM PST"
 }
