@@ -32,7 +32,10 @@
       "away_injuries": [
         "Justin Champagnie (Out)",
         "Jamir Watkins (Out)"
-      ]
+      ],
+      "pick_result": "L",
+      "start_time_utc": "2026-12-04T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "espn_id": "401910087",
@@ -63,7 +66,10 @@
       ],
       "away_injuries": [
         "Evan Mobley (Out)"
-      ]
+      ],
+      "pick_result": "L",
+      "start_time_utc": "2026-12-04T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "espn_id": "401910089",
@@ -71,7 +77,7 @@
       "tip_pt": "7:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "47.4 - 1st",
+      "status_detail": "9:58 - 2nd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -79,8 +85,8 @@
       "home_abbr": "POR",
       "away_name": "Utah Jazz",
       "home_name": "Portland Trail Blazers",
-      "away_score": 23,
-      "home_score": 11,
+      "away_score": 32,
+      "home_score": 15,
       "spread": 10.5,
       "prediction": 11.65,
       "difference": 1.15,
@@ -96,7 +102,11 @@
         "Svi Mykhailiuk (Out)",
         "Jaren Jackson Jr. (Out)",
         "Josh Green (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-03 07:45 PM PST"
 }

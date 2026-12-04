@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-03 07:35 PM PST",
+  "updated_at": "2026-12-03 07:45 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 93,
-        "l": 58,
+        "w": 97,
+        "l": 63,
         "p": 0
       },
       "edge_1": {
-        "w": 68,
-        "l": 36,
+        "w": 71,
+        "l": 39,
         "p": 0
       },
       "edge_2": {
-        "w": 33,
+        "w": 35,
         "l": 21,
         "p": 0
       },
@@ -146,46 +146,6 @@
         "spread": 5.5,
         "prediction": 4.67
       },
-      "2026-12-03|Grambling|Howard": {
-        "game_date": "2026-12-03",
-        "away_name": "Grambling",
-        "home_name": "Howard",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 9.43
-      },
-      "2026-12-03|Idaho|Northern Colorado": {
-        "game_date": "2026-12-03",
-        "away_name": "Idaho",
-        "home_name": "Northern Colorado",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.41
-      },
-      "2026-12-03|Idaho State|Southern Utah": {
-        "game_date": "2026-12-03",
-        "away_name": "Idaho State",
-        "home_name": "Southern Utah",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 3.29
-      },
-      "2026-12-03|Missouri State|Arkansas State": {
-        "game_date": "2026-12-03",
-        "away_name": "Missouri State",
-        "home_name": "Arkansas State",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 11.14
-      },
-      "2026-12-03|Montana|Northern Arizona": {
-        "game_date": "2026-12-03",
-        "away_name": "Montana",
-        "home_name": "Northern Arizona",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 3.74
-      },
       "2026-12-03|Sacramento State|Cal State Fullerton": {
         "game_date": "2026-12-03",
         "away_name": "Sacramento State",
@@ -193,22 +153,6 @@
         "neutral": 0,
         "spread": 6.5,
         "prediction": 6.83
-      },
-      "2026-12-03|Texas-Rio Grande Valley|Nicholls State": {
-        "game_date": "2026-12-03",
-        "away_name": "Texas-Rio Grande Valley",
-        "home_name": "Nicholls State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.12
-      },
-      "2026-12-03|UC-Davis|North Dakota State": {
-        "game_date": "2026-12-03",
-        "away_name": "UC-Davis",
-        "home_name": "North Dakota State",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 2.21
       },
       "2026-12-03|UC-Riverside|UC-Irvine": {
         "game_date": "2026-12-03",
@@ -234,14 +178,6 @@
         "spread": -6.5,
         "prediction": -4.91
       },
-      "2026-12-03|Washington State|Southern Illinois": {
-        "game_date": "2026-12-03",
-        "away_name": "Washington State",
-        "home_name": "Southern Illinois",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -2.65
-      },
       "2026-12-03|Weber State|Utah Tech": {
         "game_date": "2026-12-03",
         "away_name": "Weber State",
@@ -249,14 +185,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 8.06
-      },
-      "2026-12-03|Wright State|Milwaukee": {
-        "game_date": "2026-12-03",
-        "away_name": "Wright State",
-        "home_name": "Milwaukee",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -6.01
       }
     },
     "cfb": {
