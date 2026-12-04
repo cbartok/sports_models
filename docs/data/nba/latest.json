@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-03",
-  "updated_at": "2026-12-03 06:05 PM PST",
+  "updated_at": "2026-12-03 06:35 PM PST",
   "model_mode": "FULL",
   "games": [
     {
@@ -9,7 +9,7 @@
       "tip_pt": "4:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "6:20 - 3rd",
+      "status_detail": "7:34 - 4th",
       "lineup_status": "PROJ",
       "is_playoffs": 0,
       "neutral": 0,
@@ -17,16 +17,18 @@
       "home_abbr": "MIA",
       "away_name": "Washington Wizards",
       "home_name": "Miami Heat",
-      "away_score": 73,
-      "home_score": 62,
+      "away_score": 95,
+      "home_score": 92,
       "spread": 10.5,
       "prediction": 11.94,
       "difference": 1.44,
-      "home_off_delta": 1.61,
-      "home_def_delta": 0.29,
+      "home_off_delta": 1.63,
+      "home_def_delta": 0.44,
       "away_off_delta": 0.45,
       "away_def_delta": 1.25,
-      "home_injuries": [],
+      "home_injuries": [
+        "Pelle Larsson (Q)"
+      ],
       "away_injuries": [
         "Justin Champagnie (Out)",
         "Jamir Watkins (Out)"
@@ -38,7 +40,7 @@
       "tip_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "47.3 - 2nd",
+      "status_detail": "6:23 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -46,8 +48,8 @@
       "home_abbr": "CHI",
       "away_name": "Cleveland Cavaliers",
       "home_name": "Chicago Bulls",
-      "away_score": 54,
-      "home_score": 54,
+      "away_score": 73,
+      "home_score": 61,
       "spread": -4.5,
       "prediction": -0.15,
       "difference": 4.35,
