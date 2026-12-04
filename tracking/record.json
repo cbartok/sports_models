@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 04:05 PM PST",
+  "updated_at": "2026-12-03 04:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -668,8 +668,8 @@
         "away_name": "Cleveland Cavaliers",
         "home_name": "Chicago Bulls",
         "neutral": 0,
-        "spread": -4.5,
-        "prediction": 0.39
+        "spread": -5.5,
+        "prediction": -0.15
       },
       "2026-12-03|Utah Jazz|Portland Trail Blazers": {
         "game_date": "2026-12-03",
