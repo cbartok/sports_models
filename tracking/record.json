@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 05:00 AM PST",
+  "updated_at": "2026-12-04 05:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -273,7 +273,7 @@
         "away_name": "Jacksonville State",
         "home_name": "Liberty",
         "neutral": 0,
-        "spread": 13.5,
+        "spread": 12.5,
         "prediction": 17.43
       },
       "2026-12-04|Louisiana Tech|Georgia Southern": {
@@ -289,7 +289,7 @@
         "away_name": "North Dakota State",
         "home_name": "New Mexico",
         "neutral": 0,
-        "spread": 7.0,
+        "spread": 9.5,
         "prediction": 9.22
       },
       "2026-12-04|San Diego State|Boise State": {
@@ -320,7 +320,7 @@
         "away_name": "North Texas",
         "home_name": "UTSA",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 4.5,
         "prediction": 1.79
       },
       "2026-12-05|Texas|Georgia": {
@@ -328,7 +328,7 @@
         "away_name": "Texas",
         "home_name": "Georgia",
         "neutral": 1,
-        "spread": 8.5,
+        "spread": 7.5,
         "prediction": 10.2
       },
       "2026-12-05|Toledo|Buffalo": {
