@@ -34,13 +34,13 @@ FULL_FEATURE_COLUMNS = [
 EARLY_FEATURE_COLUMNS = FULL_FEATURE_COLUMNS
 
 
-def truncated_mae(y_true, y_pred, cap=16.0):
-    """Truncated MAE loss for NFL: caps absolute errors above 16 pts (2 scores)."""
+def truncated_mae(y_true, y_pred, cap=21.0):
+    """Truncated MAE loss for NFL: caps absolute errors above 21 pts (3 scores)."""
     diff = np.minimum(np.abs(np.asarray(y_true) - np.asarray(y_pred)), cap)
     return float(np.mean(diff))
 
 
-def fit_bma_weights(val_preds_matrix, y_val, cap=16.0, max_iter=500, tol=1e-7):
+def fit_bma_weights(val_preds_matrix, y_val, cap=21.0, max_iter=500, tol=1e-7):
     """Estimate Bayesian Model Averaging (BMA) ensemble weights via EM (Raftery et al., 2005)."""
     F = np.asarray(val_preds_matrix, dtype=float)
     y = np.asarray(y_val, dtype=float).reshape(-1, 1)
@@ -72,7 +72,7 @@ def fit_bma_weights(val_preds_matrix, y_val, cap=16.0, max_iter=500, tol=1e-7):
 def evaluate_predictions(y_true, y_pred, spreads=None, label=""):
     metrics = {
         "model": label,
-        "trunc_mae_16": truncated_mae(y_true, y_pred, cap=16.0),
+        "trunc_mae_21": truncated_mae(y_true, y_pred, cap=21.0),
         "mae": mean_absolute_error(y_true, y_pred),
         "rmse": root_mean_squared_error(y_true, y_pred),
     }
@@ -113,7 +113,7 @@ class NflModelBuilder:
         feature_columns=None,
         val_year=None,
         test_year=None,
-        trunc_cap=16.0,
+        trunc_cap=21.0,
         random_state=42,
     ):
         self.data_path = data_path
