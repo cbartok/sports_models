@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 07:05 PM PST",
+  "updated_at": "2026-12-03 07:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -100,22 +100,22 @@
     "nba": {
       "all": {
         "w": 0,
-        "l": 0,
+        "l": 2,
         "p": 0
       },
       "edge_1": {
         "w": 0,
-        "l": 0,
+        "l": 2,
         "p": 0
       },
       "edge_2": {
         "w": 0,
-        "l": 0,
+        "l": 1,
         "p": 0
       },
       "edge_3": {
         "w": 0,
-        "l": 0,
+        "l": 1,
         "p": 0
       }
     }
@@ -599,22 +599,6 @@
       }
     },
     "nba": {
-      "2026-12-03|Washington Wizards|Miami Heat": {
-        "game_date": "2026-12-03",
-        "away_name": "Washington Wizards",
-        "home_name": "Miami Heat",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 11.94
-      },
-      "2026-12-03|Cleveland Cavaliers|Chicago Bulls": {
-        "game_date": "2026-12-03",
-        "away_name": "Cleveland Cavaliers",
-        "home_name": "Chicago Bulls",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -0.15
-      },
       "2026-12-03|Utah Jazz|Portland Trail Blazers": {
         "game_date": "2026-12-03",
         "away_name": "Utah Jazz",

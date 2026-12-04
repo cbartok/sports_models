@@ -70,3 +70,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-03,cbb,Princeton,Vermont,0,-1.5,-2.62,-1.12,78,73,-5,W
 2026-12-03,cbb,South Dakota,North Florida,0,1.5,2.19,0.69,78,67,-11,L
 2026-12-03,cbb,Western Illinois,Indiana,0,37.5,34.83,-2.67,57,88,31,W
+2026-12-03,nba,Cleveland Cavaliers,Chicago Bulls,0,-4.5,-0.15,4.35,116,104,-12,L
+2026-12-03,nba,Washington Wizards,Miami Heat,0,10.5,11.94,1.44,121,125,4,L
