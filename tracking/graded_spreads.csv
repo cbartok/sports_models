@@ -76,8 +76,11 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-03,cbb,South Dakota,North Florida,0,1.5,2.19,0.69,78,67,-11,L
 2026-12-03,cbb,Texas-Rio Grande Valley,Nicholls State,0,-1.5,-0.12,1.38,77,72,-5,L
 2026-12-03,cbb,UC-Davis,North Dakota State,0,4.5,2.21,-2.29,98,95,-3,W
+2026-12-03,cbb,UCSB,Cal State Bakersfield,0,-9.5,-10.09,-0.59,67,72,5,L
 2026-12-03,cbb,Washington State,Southern Illinois,0,-1.5,-2.65,-1.15,69,84,15,L
+2026-12-03,cbb,Weber State,Utah Tech,0,5.5,8.06,2.56,77,82,5,L
 2026-12-03,cbb,Western Illinois,Indiana,0,37.5,34.83,-2.67,57,88,31,W
 2026-12-03,cbb,Wright State,Milwaukee,0,-3.5,-6.01,-2.51,86,67,-19,W
 2026-12-03,nba,Cleveland Cavaliers,Chicago Bulls,0,-4.5,-0.15,4.35,116,104,-12,L
 2026-12-03,nba,Washington Wizards,Miami Heat,0,10.5,11.94,1.44,121,125,4,L
+2026-12-03,nfl,Kansas City,LA Rams,0,-1.5,0.75,2.25,17,10,-7,L

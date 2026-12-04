@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-03 07:45 PM PST",
+  "updated_at": "2026-12-03 08:45 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 97,
-        "l": 63,
+        "l": 65,
         "p": 0
       },
       "edge_1": {
         "w": 71,
-        "l": 39,
+        "l": 40,
         "p": 0
       },
       "edge_2": {
         "w": 35,
-        "l": 21,
+        "l": 22,
         "p": 0
       },
       "edge_3": {
@@ -48,17 +48,17 @@
     "nfl": {
       "all": {
         "w": 0,
-        "l": 1,
+        "l": 2,
         "p": 0
       },
       "edge_1": {
         "w": 0,
-        "l": 1,
+        "l": 2,
         "p": 0
       },
       "edge_2": {
         "w": 0,
-        "l": 0,
+        "l": 1,
         "p": 0
       },
       "edge_3": {
@@ -162,14 +162,6 @@
         "spread": 10.5,
         "prediction": 10.04
       },
-      "2026-12-03|UCSB|Cal State Bakersfield": {
-        "game_date": "2026-12-03",
-        "away_name": "UCSB",
-        "home_name": "Cal State Bakersfield",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -10.09
-      },
       "2026-12-03|Utah Valley|Long Beach State": {
         "game_date": "2026-12-03",
         "away_name": "Utah Valley",
@@ -177,14 +169,6 @@
         "neutral": 0,
         "spread": -6.5,
         "prediction": -4.91
-      },
-      "2026-12-03|Weber State|Utah Tech": {
-        "game_date": "2026-12-03",
-        "away_name": "Weber State",
-        "home_name": "Utah Tech",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 8.06
       }
     },
     "cfb": {
@@ -277,14 +261,6 @@
       }
     },
     "nfl": {
-      "2026-12-03|Kansas City|LA Rams": {
-        "game_date": "2026-12-03",
-        "away_name": "Kansas City",
-        "home_name": "LA Rams",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.75
-      },
       "2026-12-06|Buffalo|New England": {
         "game_date": "2026-12-06",
         "away_name": "Buffalo",

@@ -77,7 +77,7 @@
       "tip_pt": "7:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "9:58 - 2nd",
+      "status_detail": "1:45 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -85,8 +85,8 @@
       "home_abbr": "POR",
       "away_name": "Utah Jazz",
       "home_name": "Portland Trail Blazers",
-      "away_score": 32,
-      "home_score": 15,
+      "away_score": 74,
+      "home_score": 77,
       "spread": 10.5,
       "prediction": 11.65,
       "difference": 1.15,
@@ -108,5 +108,5 @@
       "start_time_pt": "7:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-03 07:45 PM PST"
+  "scores_updated_at": "2026-12-03 08:45 PM PST"
 }
