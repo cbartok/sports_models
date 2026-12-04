@@ -76,8 +76,8 @@
       "date": "2026-12-03",
       "tip_pt": "7:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "1:45 - 3rd",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -85,8 +85,8 @@
       "home_abbr": "POR",
       "away_name": "Utah Jazz",
       "home_name": "Portland Trail Blazers",
-      "away_score": 74,
-      "home_score": 77,
+      "away_score": 109,
+      "home_score": 118,
       "spread": 10.5,
       "prediction": 11.65,
       "difference": 1.15,
@@ -103,10 +103,10 @@
         "Jaren Jackson Jr. (Out)",
         "Josh Green (Out)"
       ],
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-04T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-03 08:45 PM PST"
+  "scores_updated_at": "2026-12-03 09:45 PM PST"
 }

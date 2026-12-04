@@ -64,7 +64,10 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-02,cbb,Winthrop,South Carolina State,0,-1.5,-0.9,0.6,81,80,-1,W
 2026-12-02,cbb,Youngstown State,Cleveland State,0,1.5,0.68,-0.82,87,77,-10,W
 2026-12-03,cbb,Binghamton,Le Moyne,0,1.5,2.23,0.73,60,59,-1,L
+2026-12-03,cbb,Cal Poly,Cal State Northridge,0,4.5,3.64,-0.86,92,96,4,W
+2026-12-03,cbb,California Baptist,UC-San Diego,0,12.5,12.13,-0.37,83,77,-6,W
 2026-12-03,cbb,Coppin State,VCU,0,31.5,27.22,-4.28,55,93,38,L
+2026-12-03,cbb,Eastern Washington,Portland State,0,5.5,4.67,-0.83,71,86,15,L
 2026-12-03,cbb,Grambling,Howard,0,9.5,9.43,-0.07,71,81,10,L
 2026-12-03,cbb,Idaho,Northern Colorado,0,-1.5,-0.41,1.09,74,76,2,W
 2026-12-03,cbb,Idaho State,Southern Utah,0,2.5,3.29,0.79,86,70,-16,L
@@ -73,14 +76,18 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-03,cbb,Montana,Northern Arizona,0,2.5,3.74,1.24,80,62,-18,L
 2026-12-03,cbb,Northern Illinois,Green Bay,0,1.5,-1.04,-2.54,74,71,-3,W
 2026-12-03,cbb,Princeton,Vermont,0,-1.5,-2.62,-1.12,78,73,-5,W
+2026-12-03,cbb,Sacramento State,Cal State Fullerton,0,6.5,6.83,0.33,84,94,10,W
 2026-12-03,cbb,South Dakota,North Florida,0,1.5,2.19,0.69,78,67,-11,L
 2026-12-03,cbb,Texas-Rio Grande Valley,Nicholls State,0,-1.5,-0.12,1.38,77,72,-5,L
 2026-12-03,cbb,UC-Davis,North Dakota State,0,4.5,2.21,-2.29,98,95,-3,W
+2026-12-03,cbb,UC-Riverside,UC-Irvine,0,10.5,10.04,-0.46,78,87,9,W
 2026-12-03,cbb,UCSB,Cal State Bakersfield,0,-9.5,-10.09,-0.59,67,72,5,L
+2026-12-03,cbb,Utah Valley,Long Beach State,0,-6.5,-4.91,1.59,68,80,12,W
 2026-12-03,cbb,Washington State,Southern Illinois,0,-1.5,-2.65,-1.15,69,84,15,L
 2026-12-03,cbb,Weber State,Utah Tech,0,5.5,8.06,2.56,77,82,5,L
 2026-12-03,cbb,Western Illinois,Indiana,0,37.5,34.83,-2.67,57,88,31,W
 2026-12-03,cbb,Wright State,Milwaukee,0,-3.5,-6.01,-2.51,86,67,-19,W
 2026-12-03,nba,Cleveland Cavaliers,Chicago Bulls,0,-4.5,-0.15,4.35,116,104,-12,L
+2026-12-03,nba,Utah Jazz,Portland Trail Blazers,0,10.5,11.65,1.15,109,118,9,L
 2026-12-03,nba,Washington Wizards,Miami Heat,0,10.5,11.94,1.44,121,125,4,L
 2026-12-03,nfl,Kansas City,LA Rams,0,-1.5,0.75,2.25,17,10,-7,L

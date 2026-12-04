@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-03 08:45 PM PST",
+  "updated_at": "2026-12-03 09:45 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 97,
-        "l": 65,
+        "w": 102,
+        "l": 66,
         "p": 0
       },
       "edge_1": {
-        "w": 71,
+        "w": 72,
         "l": 40,
         "p": 0
       },
@@ -100,12 +100,12 @@
     "nba": {
       "all": {
         "w": 0,
-        "l": 2,
+        "l": 3,
         "p": 0
       },
       "edge_1": {
         "w": 0,
-        "l": 2,
+        "l": 3,
         "p": 0
       },
       "edge_2": {
@@ -121,56 +121,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-03|Cal Poly|Cal State Northridge": {
-        "game_date": "2026-12-03",
-        "away_name": "Cal Poly",
-        "home_name": "Cal State Northridge",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 3.64
-      },
-      "2026-12-03|California Baptist|UC-San Diego": {
-        "game_date": "2026-12-03",
-        "away_name": "California Baptist",
-        "home_name": "UC-San Diego",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 12.13
-      },
-      "2026-12-03|Eastern Washington|Portland State": {
-        "game_date": "2026-12-03",
-        "away_name": "Eastern Washington",
-        "home_name": "Portland State",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 4.67
-      },
-      "2026-12-03|Sacramento State|Cal State Fullerton": {
-        "game_date": "2026-12-03",
-        "away_name": "Sacramento State",
-        "home_name": "Cal State Fullerton",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 6.83
-      },
-      "2026-12-03|UC-Riverside|UC-Irvine": {
-        "game_date": "2026-12-03",
-        "away_name": "UC-Riverside",
-        "home_name": "UC-Irvine",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 10.04
-      },
-      "2026-12-03|Utah Valley|Long Beach State": {
-        "game_date": "2026-12-03",
-        "away_name": "Utah Valley",
-        "home_name": "Long Beach State",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -4.91
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-04|Jacksonville State|Liberty": {
         "game_date": "2026-12-04",
@@ -502,15 +453,6 @@
         }
       }
     },
-    "nba": {
-      "2026-12-03|Utah Jazz|Portland Trail Blazers": {
-        "game_date": "2026-12-03",
-        "away_name": "Utah Jazz",
-        "home_name": "Portland Trail Blazers",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 11.65
-      }
-    }
+    "nba": {}
   }
 }
