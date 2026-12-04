@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-03",
-  "updated_at": "2026-12-03 06:35 PM PST",
+  "updated_at": "2026-12-03 07:05 PM PST",
   "model_mode": "FULL",
   "games": [
     {
@@ -9,7 +9,7 @@
       "tip_pt": "4:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "4:10 - 4th",
+      "status_detail": "2.5 - 4th",
       "lineup_status": "PROJ",
       "is_playoffs": 0,
       "neutral": 0,
@@ -17,8 +17,8 @@
       "home_abbr": "MIA",
       "away_name": "Washington Wizards",
       "home_name": "Miami Heat",
-      "away_score": 105,
-      "home_score": 105,
+      "away_score": 121,
+      "home_score": 123,
       "spread": 10.5,
       "prediction": 11.94,
       "difference": 1.44,
@@ -32,10 +32,7 @@
       "away_injuries": [
         "Justin Champagnie (Out)",
         "Jamir Watkins (Out)"
-      ],
-      "pick_result": null,
-      "start_time_utc": "2026-12-04T00:30:00Z",
-      "start_time_pt": "4:30 PM PT"
+      ]
     },
     {
       "espn_id": "401910087",
@@ -43,7 +40,7 @@
       "tip_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "2:56 - 3rd",
+      "status_detail": "8:15 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -51,8 +48,8 @@
       "home_abbr": "CHI",
       "away_name": "Cleveland Cavaliers",
       "home_name": "Chicago Bulls",
-      "away_score": 81,
-      "home_score": 67,
+      "away_score": 97,
+      "home_score": 84,
       "spread": -4.5,
       "prediction": -0.15,
       "difference": 4.35,
@@ -66,10 +63,7 @@
       ],
       "away_injuries": [
         "Evan Mobley (Out)"
-      ],
-      "pick_result": null,
-      "start_time_utc": "2026-12-04T01:00:00Z",
-      "start_time_pt": "5:00 PM PT"
+      ]
     },
     {
       "espn_id": "401910089",
@@ -78,15 +72,15 @@
       "status": "Preview",
       "game_state": "Preview",
       "status_detail": "12/3 - 10:00 PM EST",
-      "lineup_status": "PROJ",
+      "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
       "away_abbr": "UTA",
       "home_abbr": "POR",
       "away_name": "Utah Jazz",
       "home_name": "Portland Trail Blazers",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": 10.5,
       "prediction": 11.65,
       "difference": 1.15,
@@ -102,11 +96,7 @@
         "Svi Mykhailiuk (Out)",
         "Jaren Jackson Jr. (Out)",
         "Josh Green (Out)"
-      ],
-      "pick_result": null,
-      "start_time_utc": "2026-12-04T03:00:00Z",
-      "start_time_pt": "7:00 PM PT"
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-03 06:45 PM PST"
+  ]
 }
