@@ -9,7 +9,7 @@
       "tip_pt": "4:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "53.5 - 2nd",
+      "status_detail": "27.7 - 2nd",
       "lineup_status": "PROJ",
       "is_playoffs": 0,
       "neutral": 0,
@@ -17,7 +17,7 @@
       "home_abbr": "MIA",
       "away_name": "Washington Wizards",
       "home_name": "Miami Heat",
-      "away_score": 58,
+      "away_score": 62,
       "home_score": 51,
       "spread": 10.5,
       "prediction": 11.94,
@@ -30,7 +30,10 @@
       "away_injuries": [
         "Justin Champagnie (Out)",
         "Jamir Watkins (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "espn_id": "401910087",
@@ -38,7 +41,7 @@
       "tip_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "1:36 - 1st",
+      "status_detail": "33.5 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -47,7 +50,7 @@
       "away_name": "Cleveland Cavaliers",
       "home_name": "Chicago Bulls",
       "away_score": 23,
-      "home_score": 20,
+      "home_score": 23,
       "spread": -4.5,
       "prediction": -0.15,
       "difference": 4.35,
@@ -61,7 +64,10 @@
       ],
       "away_injuries": [
         "Evan Mobley (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "espn_id": "401910089",
@@ -77,8 +83,8 @@
       "home_abbr": "POR",
       "away_name": "Utah Jazz",
       "home_name": "Portland Trail Blazers",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 10.5,
       "prediction": 11.65,
       "difference": 1.15,
@@ -94,7 +100,11 @@
         "Svi Mykhailiuk (Out)",
         "Jaren Jackson Jr. (Out)",
         "Josh Green (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-04T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-03 05:36 PM PST"
 }
