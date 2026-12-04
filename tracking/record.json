@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 05:02 AM PST",
+  "updated_at": "2026-12-04 05:04 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -362,7 +362,7 @@
         "away_name": "Buffalo",
         "home_name": "New England",
         "neutral": 0,
-        "spread": -9.5,
+        "spread": -8.5,
         "prediction": -6.42
       },
       "2026-12-06|Carolina|Minnesota": {
@@ -378,7 +378,7 @@
         "away_name": "Cincinnati",
         "home_name": "Cleveland",
         "neutral": 0,
-        "spread": -6.5,
+        "spread": -7.0,
         "prediction": -4.93
       },
       "2026-12-06|Detroit|Atlanta": {
@@ -418,7 +418,7 @@
         "away_name": "LA Chargers",
         "home_name": "Tampa Bay",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 6.0,
         "prediction": 10.79
       },
       "2026-12-06|Miami|Denver": {
@@ -460,6 +460,14 @@
         "neutral": 0,
         "spread": 6.5,
         "prediction": 2.36
+      },
+      "2026-12-10|Minnesota|New England": {
+        "game_date": "2026-12-10",
+        "away_name": "Minnesota",
+        "home_name": "New England",
+        "neutral": 0,
+        "spread": -6.0,
+        "prediction": -2.05
       }
     },
     "mlb": {},
