@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 08:43 AM PST",
+  "updated_at": "2026-12-04 08:50 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -613,7 +613,7 @@
         "home_name": "Atlanta Hawks",
         "neutral": 0,
         "spread": -1.5,
-        "prediction": 2.34
+        "prediction": 2.23
       },
       "2026-12-04|San Antonio Spurs|Dallas Mavericks": {
         "game_date": "2026-12-04",
@@ -621,7 +621,7 @@
         "home_name": "Dallas Mavericks",
         "neutral": 0,
         "spread": -8.5,
-        "prediction": -8.02
+        "prediction": -7.88
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-04",
-  "updated_at": "2026-12-04 08:43 AM PST",
+  "updated_at": "2026-12-04 08:50 AM PST",
   "model_mode": "FULL",
   "games": [
     {
@@ -20,8 +20,8 @@
       "away_score": null,
       "home_score": null,
       "spread": -1.5,
-      "prediction": 2.34,
-      "difference": 3.84,
+      "prediction": 2.23,
+      "difference": 3.73,
       "home_off_delta": 0.11,
       "home_def_delta": 0.04,
       "away_off_delta": 1.52,
@@ -54,8 +54,8 @@
       "away_score": null,
       "home_score": null,
       "spread": -8.5,
-      "prediction": -8.02,
-      "difference": 0.48,
+      "prediction": -7.88,
+      "difference": 0.62,
       "home_off_delta": 0.28,
       "home_def_delta": 0.56,
       "away_off_delta": 0.75,
