@@ -530,10 +530,14 @@ class NbaDataLayer:
                 known_pids = set(team_roster_hist[tid].keys()) | active_pids
                 for pid in known_pids:
                     is_active = pid in active_pids
+                    ps_cur = player_state.get(pid)
+                    if not is_active:
+                        if not ps_cur or ps_cur.get("team_id") != tid or ps_cur.get("last_season") != yr:
+                            continue
                     prior_mpg = team_roster_hist[tid].get(pid, 10.0 if is_active else 0.0)
                     if not is_active and prior_mpg < 8.0:
                         continue
-                    off_i, def_i, usg, reb_r, role = self._get_player_ratings(player_state.get(pid))
+                    off_i, def_i, usg, reb_r, role = self._get_player_ratings(ps_cur)
                     entries.append({
                         "pid": pid,
                         "base_min": max(4.0, prior_mpg),
@@ -810,8 +814,10 @@ class NbaDataLayer:
                         player_state[pid] = ps
 
                     p_dec = 0.986
+                    prev_tid = ps.get("team_id")
                     ps["name"] = rec.get("PLAYER_NAME", ps["name"])
                     ps["team_id"] = tid
+                    ps["last_season"] = yr
                     ps["eff_poss"] = ps["eff_poss"] * p_dec + p_poss
                     ps["off_box_sum"] = ps["off_box_sum"] * p_dec + off_box_100 * p_poss
                     ps["def_box_sum"] = ps["def_box_sum"] * p_dec + def_box_100 * p_poss
@@ -821,6 +827,13 @@ class NbaDataLayer:
                     ps["reb_sum"] = ps["reb_sum"] * p_dec + (oreb + dreb)
                     ps["ast_sum"] = ps["ast_sum"] * p_dec + ast
                     ps["blk_sum"] = ps["blk_sum"] * p_dec + blk
+
+                    # Evict from previous team's rotation history on trade / signing
+                    if prev_tid is not None and prev_tid != tid:
+                        team_roster_hist[prev_tid].pop(pid, None)
+                    for other_tid, mp in team_roster_hist.items():
+                        if other_tid != tid and pid in mp:
+                            mp.pop(pid, None)
 
                     old_mpg = team_roster_hist[tid].get(pid)
                     team_roster_hist[tid][pid] = p_min if old_mpg is None else (0.84 * old_mpg + 0.16 * p_min)
@@ -1070,16 +1083,28 @@ class NbaDataLayer:
                             confirmed[ab] = espn_conf[ab]
             both_official = (h_abbr in confirmed) and (a_abbr in confirmed)
 
+            cur_season = current_nba_season_end_year(gdate.to_pydatetime())
+
             def _eval_live_team(tid: int, abbr: str, ts: dict, b2b_flag: int):
                 t_inj = inj_map.get(abbr, {})
                 t_starters = confirmed.get(abbr, set())
                 entries = []
                 notable_out = []
+                seen_norms = set()
+                allow_prior_season = ts.get("gp", 0.0) < 3.0
+
                 for pid, prior_mpg in team_roster_hist.get(tid, {}).items():
                     if prior_mpg < 6.0:
                         continue
                     ps = player_state.get(pid, {})
                     p_norm = normalize_name(ps.get("name", ""))
+                    # Strict current-team & current-season filter (prevents traded/departed ghosts)
+                    if ps.get("team_id") != tid and p_norm not in t_starters:
+                        continue
+                    if not allow_prior_season and ps.get("last_season") != cur_season and p_norm not in t_starters:
+                        continue
+
+                    seen_norms.add(p_norm)
                     st = t_inj.get(p_norm, "")
 
                     if p_norm in t_starters:
@@ -1100,6 +1125,27 @@ class NbaDataLayer:
                         "pid": pid,
                         "base_min": prior_mpg,
                         "p_play": p_play,
+                        "off_imp": off_i,
+                        "def_imp": def_i,
+                        "usg": usg,
+                        "reb_rate": reb_r,
+                        "role": role,
+                    })
+
+                # Include any newly-acquired/called-up confirmed starters not yet in team_roster_hist
+                for s_norm in t_starters:
+                    if s_norm in seen_norms:
+                        continue
+                    matched_pid, matched_ps = None, None
+                    for pid_k, ps_k in player_state.items():
+                        if normalize_name(ps_k.get("name", "")) == s_norm:
+                            matched_pid, matched_ps = pid_k, ps_k
+                            break
+                    off_i, def_i, usg, reb_r, role = self._get_player_ratings(matched_ps)
+                    entries.append({
+                        "pid": matched_pid or -1,
+                        "base_min": 26.0,
+                        "p_play": 1.0,
                         "off_imp": off_i,
                         "def_imp": def_i,
                         "usg": usg,
@@ -1541,8 +1587,10 @@ class NbaDataLayer:
                             ps = {"name": rec["PLAYER_NAME"], "team_id": tid, "eff_poss": 0.0, "off_box_sum": 0.0, "def_box_sum": 0.0, "on_off_sum": 0.0, "usg_num": 0.0, "reb_foot_sum": 0.0, "reb_sum": 0.0, "ast_sum": 0.0, "blk_sum": 0.0}
                             player_state[pid] = ps
                         p_dec = 0.986
+                        prev_tid = ps.get("team_id")
                         ps["name"] = rec["PLAYER_NAME"] or ps["name"]
                         ps["team_id"] = tid
+                        ps["last_season"] = target_season
                         ps["eff_poss"] = ps["eff_poss"] * p_dec + p_poss
                         ps["off_box_sum"] = ps["off_box_sum"] * p_dec + off_b * p_poss
                         ps["def_box_sum"] = ps["def_box_sum"] * p_dec + def_b * p_poss
@@ -1552,6 +1600,11 @@ class NbaDataLayer:
                         ps["reb_sum"] = ps["reb_sum"] * p_dec + (rec["OREB"] + rec["DREB"])
                         ps["ast_sum"] = ps["ast_sum"] * p_dec + rec["AST"]
                         ps["blk_sum"] = ps["blk_sum"] * p_dec + rec["BLK"]
+                        if prev_tid is not None and prev_tid != tid:
+                            team_roster_hist[prev_tid].pop(pid, None)
+                        for other_tid, mp in team_roster_hist.items():
+                            if other_tid != tid and pid in mp:
+                                mp.pop(pid, None)
                         old_m = team_roster_hist[tid].get(pid)
                         team_roster_hist[tid][pid] = p_min if old_m is None else (0.84 * old_m + 0.16 * p_min)
 
