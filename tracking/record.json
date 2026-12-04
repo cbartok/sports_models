@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03 06:35 PM PST",
+  "updated_at": "2026-12-03 06:45 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 92,
-        "l": 54,
+        "w": 93,
+        "l": 58,
         "p": 0
       },
       "edge_1": {
-        "w": 67,
-        "l": 34,
+        "w": 68,
+        "l": 36,
         "p": 0
       },
       "edge_2": {
-        "w": 32,
-        "l": 19,
+        "w": 33,
+        "l": 21,
         "p": 0
       },
       "edge_3": {
         "w": 17,
-        "l": 5,
+        "l": 6,
         "p": 0
       }
     },
@@ -122,14 +122,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-03|Binghamton|Le Moyne": {
-        "game_date": "2026-12-03",
-        "away_name": "Binghamton",
-        "home_name": "Le Moyne",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.23
-      },
       "2026-12-03|Cal Poly|Cal State Northridge": {
         "game_date": "2026-12-03",
         "away_name": "Cal Poly",
@@ -145,14 +137,6 @@
         "neutral": 0,
         "spread": 12.5,
         "prediction": 12.13
-      },
-      "2026-12-03|Coppin State|VCU": {
-        "game_date": "2026-12-03",
-        "away_name": "Coppin State",
-        "home_name": "VCU",
-        "neutral": 0,
-        "spread": 31.5,
-        "prediction": 27.22
       },
       "2026-12-03|Eastern Washington|Portland State": {
         "game_date": "2026-12-03",
@@ -186,14 +170,6 @@
         "spread": 2.5,
         "prediction": 3.29
       },
-      "2026-12-03|James Madison|Elon": {
-        "game_date": "2026-12-03",
-        "away_name": "James Madison",
-        "home_name": "Elon",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -4.9
-      },
       "2026-12-03|Missouri State|Arkansas State": {
         "game_date": "2026-12-03",
         "away_name": "Missouri State",
@@ -210,14 +186,6 @@
         "spread": 2.5,
         "prediction": 3.74
       },
-      "2026-12-03|Northern Illinois|Green Bay": {
-        "game_date": "2026-12-03",
-        "away_name": "Northern Illinois",
-        "home_name": "Green Bay",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -1.04
-      },
       "2026-12-03|Sacramento State|Cal State Fullerton": {
         "game_date": "2026-12-03",
         "away_name": "Sacramento State",
@@ -225,14 +193,6 @@
         "neutral": 0,
         "spread": 6.5,
         "prediction": 6.83
-      },
-      "2026-12-03|South Dakota|North Florida": {
-        "game_date": "2026-12-03",
-        "away_name": "South Dakota",
-        "home_name": "North Florida",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.19
       },
       "2026-12-03|Texas-Rio Grande Valley|Nicholls State": {
         "game_date": "2026-12-03",
