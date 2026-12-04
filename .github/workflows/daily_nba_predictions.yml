@@ -8,6 +8,10 @@ on:
         required: false
         default: ""
 
+concurrency:
+  group: publish-data
+  cancel-in-progress: false
+
 jobs:
   sync-and-publish:
     runs-on: ubuntu-latest
