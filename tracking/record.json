@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05 03:05 PM PST",
+  "updated_at": "2026-12-05 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 136,
-        "l": 106,
+        "w": 137,
+        "l": 109,
         "p": 0
       },
       "edge_1": {
-        "w": 87,
-        "l": 66,
+        "w": 88,
+        "l": 69,
         "p": 0
       },
       "edge_2": {
-        "w": 43,
-        "l": 37,
+        "w": 44,
+        "l": 39,
         "p": 0
       },
       "edge_3": {
-        "w": 18,
-        "l": 13,
+        "w": 19,
+        "l": 14,
         "p": 0
       }
     },
@@ -203,14 +203,6 @@
         "spread": 4.5,
         "prediction": 5.43
       },
-      "2026-12-05|Denver|SIU-Edwardsville": {
-        "game_date": "2026-12-05",
-        "away_name": "Denver",
-        "home_name": "SIU-Edwardsville",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -1.55
-      },
       "2026-12-05|Eastern Washington|Northern Colorado": {
         "game_date": "2026-12-05",
         "away_name": "Eastern Washington",
@@ -347,14 +339,6 @@
         "spread": 12.5,
         "prediction": 13.22
       },
-      "2026-12-05|Northwestern|BYU": {
-        "game_date": "2026-12-05",
-        "away_name": "Northwestern",
-        "home_name": "BYU",
-        "neutral": 1,
-        "spread": 14.5,
-        "prediction": 12.59
-      },
       "2026-12-05|Northwestern State|Lamar": {
         "game_date": "2026-12-05",
         "away_name": "Northwestern State",
@@ -362,14 +346,6 @@
         "neutral": 0,
         "spread": 13.5,
         "prediction": 11.67
-      },
-      "2026-12-05|Oral Roberts|Arkansas": {
-        "game_date": "2026-12-05",
-        "away_name": "Oral Roberts",
-        "home_name": "Arkansas",
-        "neutral": 1,
-        "spread": 23.5,
-        "prediction": 20.24
       },
       "2026-12-05|Purdue|Iowa State": {
         "game_date": "2026-12-05",
@@ -578,14 +554,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 5.25
-      },
-      "2026-12-05|Wofford|Mercer": {
-        "game_date": "2026-12-05",
-        "away_name": "Wofford",
-        "home_name": "Mercer",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 7.31
       },
       "2026-12-05|Xavier|Cincinnati": {
         "game_date": "2026-12-05",
