@@ -21,9 +21,9 @@
         "J. Marshall (RB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 3,
-      "home_score": 10,
+      "status_detail": "11:20 - 4th",
+      "away_score": 10,
+      "home_score": 17,
       "pick_result": null,
       "start_time_utc": "2026-12-04T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
@@ -49,9 +49,9 @@
         "Fabo Chaney (DB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "15:00 - 2nd",
-      "away_score": 7,
-      "home_score": 14,
+      "status_detail": "0:11 - 2nd",
+      "away_score": 14,
+      "home_score": 24,
       "pick_result": null,
       "start_time_utc": "2026-12-05T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
@@ -105,10 +105,10 @@
       "home_injuries": [
         "Carson Rasmussen (OL, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/4 - 8:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "End of 1st",
+      "away_score": 0,
+      "home_score": 8,
       "pick_result": null,
       "start_time_utc": "2026-12-05T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
@@ -128,10 +128,10 @@
         "C. Dickey (RB, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/4 - 8:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "5:31 - 1st",
+      "away_score": 3,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-05T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
@@ -275,5 +275,5 @@
       "start_time_pt": "9:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-04 04:45 PM PST"
+  "scores_updated_at": "2026-12-04 05:45 PM PST"
 }

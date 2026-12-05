@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-04 05:35 PM PST",
+  "updated_at": "2026-12-04 05:45 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 102,
-        "l": 66,
+        "w": 103,
+        "l": 69,
         "p": 0
       },
       "edge_1": {
         "w": 72,
-        "l": 40,
+        "l": 42,
         "p": 0
       },
       "edge_2": {
@@ -130,22 +130,6 @@
         "spread": 8.5,
         "prediction": 11.17
       },
-      "2026-12-04|Brown|Bryant": {
-        "game_date": "2026-12-04",
-        "away_name": "Brown",
-        "home_name": "Bryant",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 3.08
-      },
-      "2026-12-04|Columbia|New Haven": {
-        "game_date": "2026-12-04",
-        "away_name": "Columbia",
-        "home_name": "New Haven",
-        "neutral": 0,
-        "spread": -8.5,
-        "prediction": -8.66
-      },
       "2026-12-04|Florida A&M|Norfolk State": {
         "game_date": "2026-12-04",
         "away_name": "Florida A&M",
@@ -153,14 +137,6 @@
         "neutral": 1,
         "spread": 6.5,
         "prediction": 4.08
-      },
-      "2026-12-04|Grambling|Tennessee State": {
-        "game_date": "2026-12-04",
-        "away_name": "Grambling",
-        "home_name": "Tennessee State",
-        "neutral": 1,
-        "spread": 6.5,
-        "prediction": 5.16
       },
       "2026-12-04|Harvard|Duke": {
         "game_date": "2026-12-04",
@@ -209,14 +185,6 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 3.67
-      },
-      "2026-12-04|Mount St. Mary's|Niagara": {
-        "game_date": "2026-12-04",
-        "away_name": "Mount St. Mary's",
-        "home_name": "Niagara",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 1.53
       },
       "2026-12-04|Quinnipiac|Iona": {
         "game_date": "2026-12-04",
