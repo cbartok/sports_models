@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-04 07:35 PM PST",
+  "updated_at": "2026-12-04 07:45 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 108,
-        "l": 73,
+        "w": 111,
+        "l": 74,
         "p": 0
       },
       "edge_1": {
-        "w": 75,
-        "l": 45,
+        "w": 76,
+        "l": 46,
         "p": 0
       },
       "edge_2": {
-        "w": 37,
-        "l": 25,
+        "w": 38,
+        "l": 26,
         "p": 0
       },
       "edge_3": {
@@ -25,12 +25,12 @@
     },
     "cfb": {
       "all": {
-        "w": 0,
+        "w": 1,
         "l": 1,
         "p": 0
       },
       "edge_1": {
-        "w": 0,
+        "w": 1,
         "l": 1,
         "p": 0
       },
@@ -122,22 +122,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-04|Bradley|North Texas": {
-        "game_date": "2026-12-04",
-        "away_name": "Bradley",
-        "home_name": "North Texas",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 11.17
-      },
-      "2026-12-04|Florida A&M|Norfolk State": {
-        "game_date": "2026-12-04",
-        "away_name": "Florida A&M",
-        "home_name": "Norfolk State",
-        "neutral": 1,
-        "spread": 6.5,
-        "prediction": 4.08
-      },
       "2026-12-04|Hawaii|Loyola Marymount": {
         "game_date": "2026-12-04",
         "away_name": "Hawaii",
@@ -145,33 +129,9 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 4.32
-      },
-      "2026-12-04|Quinnipiac|Iona": {
-        "game_date": "2026-12-04",
-        "away_name": "Quinnipiac",
-        "home_name": "Iona",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 4.15
-      },
-      "2026-12-04|Sam Houston State|Rice": {
-        "game_date": "2026-12-04",
-        "away_name": "Sam Houston State",
-        "home_name": "Rice",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.76
       }
     },
     "cfb": {
-      "2026-12-04|Louisiana Tech|Georgia Southern": {
-        "game_date": "2026-12-04",
-        "away_name": "Louisiana Tech",
-        "home_name": "Georgia Southern",
-        "neutral": 0,
-        "spread": 3.0,
-        "prediction": 4.51
-      },
       "2026-12-04|North Dakota State|New Mexico": {
         "game_date": "2026-12-04",
         "away_name": "North Dakota State",
