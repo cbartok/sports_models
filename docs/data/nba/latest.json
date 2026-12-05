@@ -44,7 +44,7 @@
       "tip_pt": "6:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "1:57 - 2nd",
+      "status_detail": "End of 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -52,8 +52,8 @@
       "home_abbr": "DAL",
       "away_name": "San Antonio Spurs",
       "home_name": "Dallas Mavericks",
-      "away_score": 58,
-      "home_score": 46,
+      "away_score": 100,
+      "home_score": 86,
       "spread": -8.5,
       "prediction": -8.81,
       "difference": -0.31,
@@ -70,5 +70,5 @@
       "start_time_pt": "6:30 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-04 07:45 PM PST"
+  "scores_updated_at": "2026-12-04 08:45 PM PST"
 }

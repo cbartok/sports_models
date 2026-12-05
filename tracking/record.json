@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 07:45 PM PST",
+  "updated_at": "2026-12-04 08:45 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -26,12 +26,12 @@
     "cfb": {
       "all": {
         "w": 1,
-        "l": 1,
+        "l": 2,
         "p": 0
       },
       "edge_1": {
         "w": 1,
-        "l": 1,
+        "l": 2,
         "p": 0
       },
       "edge_2": {
@@ -139,14 +139,6 @@
         "neutral": 0,
         "spread": 9.5,
         "prediction": 9.22
-      },
-      "2026-12-04|San Diego State|Boise State": {
-        "game_date": "2026-12-04",
-        "away_name": "San Diego State",
-        "home_name": "Boise State",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 19.29
       },
       "2026-12-04|Texas Tech|Utah": {
         "game_date": "2026-12-04",
