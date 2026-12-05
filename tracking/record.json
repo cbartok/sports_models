@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-05 12:35 PM PST",
+  "updated_at": "2026-12-05 12:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 118,
-        "l": 84,
+        "l": 85,
         "p": 0
       },
       "edge_1": {
         "w": 77,
-        "l": 51,
+        "l": 52,
         "p": 0
       },
       "edge_2": {
         "w": 38,
-        "l": 28,
+        "l": 29,
         "p": 0
       },
       "edge_3": {
         "w": 17,
-        "l": 8,
+        "l": 9,
         "p": 0
       }
     },
     "cfb": {
       "all": {
-        "w": 3,
+        "w": 4,
         "l": 3,
         "p": 0
       },
       "edge_1": {
-        "w": 2,
+        "w": 3,
         "l": 3,
         "p": 0
       },
@@ -378,14 +378,6 @@
         "neutral": 0,
         "spread": 2.5,
         "prediction": 4.39
-      },
-      "2026-12-05|LIU|George Washington": {
-        "game_date": "2026-12-05",
-        "away_name": "LIU",
-        "home_name": "George Washington",
-        "neutral": 0,
-        "spread": 20.5,
-        "prediction": 17.25
       },
       "2026-12-05|La Salle|Drexel": {
         "game_date": "2026-12-05",
@@ -939,14 +931,6 @@
         "neutral": 1,
         "spread": 8.5,
         "prediction": 10.22
-      },
-      "2026-12-05|Toledo|Buffalo": {
-        "game_date": "2026-12-05",
-        "away_name": "Toledo",
-        "home_name": "Buffalo",
-        "neutral": 1,
-        "spread": -7.5,
-        "prediction": -6.41
       },
       "2026-12-05|UCLA|Indiana": {
         "game_date": "2026-12-05",

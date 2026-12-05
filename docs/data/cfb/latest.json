@@ -73,11 +73,11 @@
         "B. Mays (WR, Out)",
         "T. Richards (WR, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "2:51 - 4th",
-      "away_score": 16,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 17,
       "home_score": 16,
-      "pick_result": null,
+      "pick_result": "W",
       "start_time_utc": "2026-12-05T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
     },
@@ -141,5 +141,5 @@
       "start_time_pt": "9:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 12:28 PM PST"
+  "scores_updated_at": "2026-12-05 12:48 PM PST"
 }
