@@ -1,0 +1,54 @@
+name: Daily Tennis (ATP & WTA) Predictions
+
+on:
+  # Triggered via cron-job.org (workflow_dispatch) or manually
+  workflow_dispatch:
+    inputs:
+      rebuild:
+        description: "Force rebuild ATP & WTA models from latest match CSVs (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  predict-and-publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "Tennis/requirements.txt"
+
+      - name: Install dependencies
+        run: pip install -r "Tennis/requirements.txt"
+
+      - name: Run daily ATP & WTA Tennis model
+        working-directory: "Tennis"
+        run: |
+          DOW=$(TZ='America/Los_Angeles' date +%u)
+          if [ "${{ github.event.inputs.rebuild }}" = "true" ] || [ "$DOW" = "7" ]; then
+            python tennis_daily_runner.py --rebuild
+          else
+            python tennis_daily_runner.py
+          fi
+
+      - name: Publish updated Tennis predictions to GitHub Pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/tennis/latest.json Tennis/atp_model.pickle Tennis/wta_model.pickle
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Tennis predictions ($(TZ='America/Los_Angeles' date +'%Y-%m-%d %H:%M %Z'))"
+            git pull --rebase origin master
+            git push
+          else
+            echo "No changes in Tennis predictions to commit."
+          fi

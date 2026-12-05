@@ -1,6 +1,6 @@
 # sports_models
 
-Automated Python quantitative sports modeling pipelines for **College Basketball (CBB)**, **College Football (CFB)**, **NFL**, and **MLB**—requiring **zero paid API keys** and publishing directly to GitHub Pages.
+Automated Python prediction models for **7 sports**—**College Basketball**, **NBA**, **College Football**, **NFL**, **MLB**, **PGA Tour Golf**, and **ATP & WTA Tennis**—built entirely with free public data (no paid API keys) and published automatically to GitHub Pages.
 
 **Live Predictions Hub:** [cbartok.github.io/models](https://cbartok.github.io/models/)
 - [College Basketball (CBB)](https://cbartok.github.io/cbb/)
@@ -8,51 +8,59 @@ Automated Python quantitative sports modeling pipelines for **College Basketball
 - [College Football (CFB)](https://cbartok.github.io/cfb/)
 - [NFL](https://cbartok.github.io/nfl/)
 - [MLB](https://cbartok.github.io/mlb/)
+- [Golf (PGA Tour)](https://cbartok.github.io/golf/)
+- [Tennis (ATP & WTA)](https://cbartok.github.io/tennis/)
 
 ---
 
-## Status & Automation Schedule
+## Sports & Automation Overview
 
-| Sport | Status | Data Sources (Zero API Key) | Model | Schedule (PT) |
+| Sport | Season | What It Predicts | Free Data Sources | Update Schedule (PT) |
 | :--- | :--- | :--- | :--- | :--- |
-| **College Basketball** | Active (11/2026) | ESPN Public JSON API, KenPom (direct HTTP / optional API), TeamRankings (concurrent) | 12-season (`2015–2026`, 62,629 games) EM-BMA Ensemble (**LASSO**, **RF**, **XGBoost**, **SVR**) — Early-Season (Nov 1–25) & Full-Season | Daily at **7:13 AM** (`Nov–Apr`) |
-| **NBA Pro Basketball** | Active (12/2026) | `stats.nba.com` (`leaguegamelog`), ESPN Public NBA API (DraftKings spreads, injuries, confirmed starters) | 8-season (`2019–2026`, 10,181 games incl. Playoffs) Hybrid EM-BMA Ensemble — 240-min Bayesian Player `xImpact` + Usage Damper + Opponent-Adjusted Four Factors & Playoff Rotation Gate | `cron-job.org` dispatch (`[PROJ]` → `[OFF]`, `Oct–Jun`) |
-| **College Football** | Active (11/2026) | ESPN CFB API (`groups=80`), BCFToys (`F+`, `OF+`, `DF+`, `SF+`, `FEI`), TeamRankings (14 stats, concurrent) | 12-season (`2014–2025`, 9,022 FBS games) EM-BMA Ensemble — Early-Season (Aug–Sep) & Full-Season (Oct–Jan) | Daily at **7:17 AM** (`Aug–Jan`, upcoming 7-day slate) |
-| **NFL** | Active (11/2026) | `nflverse` (`games.csv` + `stats_team_week_{year}.csv` EPA/play & efficiency), ESPN NFL API, TeamRankings (`/ranking/`) | 16-season (`2010–2025`, 4,363 games) EM-BMA Ensemble — Early-Season (Sep) & Full-Season (Oct–Feb) | Daily at **7:21 AM** (`Sep–Feb`, upcoming 7-day slate) |
-| **MLB** | Active (11/2026) | Official MLB Stats API (lineups, gameLogs, bullpen pitch loads), Baseball Savant (Statcast `xwOBA`, `xERA`, `OAA`, Framing, Baserunning), ESPN DraftKings Moneylines | Matchup-level Runs Above Average (RAA) + Pythagenpat Win Probability & Fair Odds (HFA calibrated on 17,006 games) | Every **30 min**, **7:00 AM–7:30 PM** (`Mar–Oct`) |
-| **Golf (PGA Tour)** | Active (11/2026) | ESPN Public Golf API (PGA, DP World Tour & Korn Ferry round scores), `pgatour.com` (live FanDuel outright odds & 4-component SG splits) | Multi-tour Field-Strength-Adjusted Strokes Gained + Dual-Half-Life Form Decay + Exact 72-Hole Outright Win % & Quarter-Kelly | **Tue/Wed/Thu** mornings + **Sun** final |
+| **College Basketball** | Nov–Apr | Point spreads & edge vs. Vegas lines | ESPN, KenPom, TeamRankings | Daily at **7:13 AM** |
+| **NBA** | Oct–Jun | Point spreads & edge vs. Vegas lines | NBA.com stats, ESPN (injuries, lineups, odds) | Daily (`cron-job.org`, pregame & pre-tip) |
+| **College Football** | Aug–Jan | Point spreads across the upcoming 7-day slate | ESPN, BCFToys, TeamRankings | Daily at **7:17 AM** |
+| **NFL** | Sep–Feb | Point spreads across the upcoming 7-day slate | nflverse, ESPN, TeamRankings | Daily at **7:21 AM** |
+| **MLB** | Mar–Oct | Win probability, expected runs, fair odds & +EV | MLB Stats API, Baseball Savant, ESPN | Every **30 min**, **7:00 AM–7:30 PM** |
+| **Golf (PGA Tour)** | Jan–Nov | Tournament outright win odds & +EV | ESPN Golf API, PGATour.com | **Mon–Thu** mornings + **Sun** final (`cron-job.org`) |
+| **Tennis (ATP & WTA)** | Jan–Nov | Singles win probability, fair odds & +EV | TML-Database, Sackmann Archive, ESPN | Daily at **7:25 AM** (`cron-job.org`, weekly rebuild) |
 
-All six workflows overwrite a single `latest.json` under `docs/data/` (no daily archive bloat) which is consumed directly by [cbartok.github.io](https://cbartok.github.io/models/).
-
----
-
-## Spread Ensembles (CBB, CFB & NFL)
-
-All three spread models share a unified modeling framework replacing deprecated `sportsipy`, `selenium`, dead Football Outsiders, and Sportsbook Review scrapers:
-
-- **Spread Convention**: Positive spreads and predictions always favor the **home team** (matching `home_score - away_score`).
-- **Training & Validation**:
-  - Season-grouped `RandomizedSearchCV` (`GroupKFold` by year) to prevent end-of-season rating leakage.
-  - **Truncated MAE** scoring (`20 pts` for CBB, `16 pts` for CFB & NFL) + Pseudo-Huber loss (`reg:pseudohubererror`) for XGBoost so blowouts don't dominate tuning.
-  - **Expectation-Maximization Bayesian Model Averaging (EM-BMA)** weights fitted on a held-out validation season and evaluated out-of-sample on the most recent season before refitting on all seasons.
-- **Automatic Early-Season / Full-Season Switching**:
-  - **CBB**: Uses the 9-feature preseason-prior model (`cbb_early_model.pickle`: KenPom + TeamRankings predictive/SOS + rest) Nov 1–25, switching to the 17-feature full model (`cbb_model.pickle`) Nov 26–Apr.
-  - **CFB**: Uses the 12-feature model (`cfb_model.pickle`: BCFToys F+/FEI + TeamRankings predictive/SOS + rest) Aug–Sep, switching to the 24-feature full model (`cfb_full_model.pickle`) Oct–Jan.
-  - **NFL**: Uses the 10-feature model (`nfl_model.pickle`: `nflverse` EPA/play + TeamRankings predictive/SOS + short/bye rest) in Sep, switching to the 22-feature full model (`nfl_full_model.pickle`) Oct–Feb.
+Each workflow updates a single `latest.json` file under `docs/data/`, which powers the live tables on [cbartok.github.io](https://cbartok.github.io/models/).
 
 ---
 
-## MLB Pipeline
+## How Each Model Works (In Plain English)
 
-See [`MLB/README.md`](MLB/README.md) for full model details.
+### Spread Models — College Basketball, College Football & NFL
+All three football and basketball spread models follow the same core playbook:
+- **Multiple models voting together:** Instead of relying on a single formula, each sport combines four different machine-learning models whose weights are learned from past seasons.
+- **No peeking ahead:** Models are trained strictly on past seasons and tested on future seasons so accuracy reflects real-world performance. Blowouts are capped during training so a 45-point win doesn't distort normal game predictions.
+- **Early-season vs. mid-season mode:** Early in the year (when teams have played only a few games), the models lean on preseason strength ratings and schedule difficulty. Once enough games are played, they automatically switch to full in-season team stats, efficiency, and rest/bye-week adjustments.
 
-- **Offense (`Off_RAA`)**: 9-man starting batting order from the MLB Stats API evaluated with FanGraphs `wRC+`/`BsR` (if provided) or Bayesian-regressed Statcast `xwOBA` + `wOBA`, baserunning, and L/R platoon splits.
-- **Pitching & Bullpen (`Pitch_RAA_allowed`)**: Starter true-talent run rate (`SIERA` or `xERA`/`FIP` blend), exact `gameLog`-verified starter IP for swingmen/converted relievers, opener/bulk detection, and 2-day bullpen pitch-count fatigue weighting.
-- **Defense & Fair Odds (`Def_RAA`)**: Statcast OAA + catcher framing, 5-year ballpark factors, Pythagenpat win probability, and empirical Home-Field Advantage (`+0.1254` log-odds).
-- **Incremental State Machine (`MLB/mlb_daily_runner.py`)**:
-  - Uses `docs/data/mlb/latest.json` (keyed by `game_pk`) so each game is modeled at most twice: once with projected lineups and once when both teams post official 9-man lineups.
-  - Refreshes DraftKings moneylines and recomputes EV & Quarter-Kelly for `Preview` games without re-running the MLB model.
-  - Never deletes `Live` or `Final` games—locks pregame predictions & closing pregame odds at first pitch while updating live/final scores.
+### NBA Pro Basketball
+Basketball games swing dramatically when a star sits out or a team plays on back-to-back nights, so the NBA model blends **player-level** and **team-level** signals:
+- **Player impact & injuries:** Tracks every player's on-court value across all 240 team minutes, automatically redistributing usage when confirmed starters or key rotation players are ruled out.
+- **Team efficiency & schedule spots:** Combines opponent-adjusted shooting, turnovers, rebounding, and free-throw rates with rest days, back-to-backs, altitude, and tighter playoff rotations.
+- **Two-stage daily run:** Publishes an early projection with expected lineups and refreshes automatically right before tip-off once starting lineups and injury reports are official.
+
+### MLB Baseball
+Rather than treating teams as static averages, the MLB model builds every game from the actual daily matchup:
+- **Lineups & platoon splits:** Evaluates the exact 9-man batting order using batted-ball quality, baserunning, and lefty/righty splits.
+- **Starting pitching & bullpen fatigue:** Measures each starter's underlying run-prevention skill, checks recent workload, detects openers/bulk relievers, and accounts for how heavily each bullpen pitched over the previous two days.
+- **Defense, ballparks & home field:** Adjusts for fielding, catcher framing, 5-year ballpark factors, and home-field advantage, then converts expected runs into win probabilities and fair moneylines.
+- **Smart daily locking:** Runs once with projected lineups, upgrades automatically when both official lineups post, and locks pregame predictions and closing odds at first pitch.
+
+### Golf (PGA Tour)
+Golf requires projecting a 150-player field across 72 holes, not just a head-to-head matchup:
+- **Field-strength adjusted skill:** Pulls round-by-round scores across the PGA Tour, DP World Tour, and Korn Ferry Tour, adjusting every round for how tough the course and field were that day.
+- **Recent form vs. long-term talent:** Blends long-term baseline skill with short-term momentum so hot streaks matter without overreacting to one lucky weekend.
+- **Course fit & win odds:** Matches each player's strengths (driving, approach, short game, putting) to the specific course, simulates 4-round win probabilities for the entire field, and compares them against live sportsbook odds.
+
+### Tennis (ATP & WTA)
+Tennis is modeled separately for the men's (ATP) and women's (WTA) tours using both match history and the math of tennis scoring:
+- **Surface-aware ratings:** Tracks overall strength, surface-specific strength (Hard, Clay, Grass, and Indoor Hard on ATP), and margin of victory (winning `6-1 6-2` counts for more than sneaking by in three tiebreaks). Also includes Challenger and Qualifying matches so rising players aren't treated as unknowns.
+- **Serve & return matchups:** Measures how well each player serves and returns relative to the quality of their opponents and the speed of the court, then calculates exact match win probabilities—automatically accounting for Best-of-3 vs. Best-of-5 Grand Slam formats.
+- **Form slumps & context:** Accounts for recent court-time fatigue, long injury layoffs ("rust"), surface switches, and short-term serve slumps (such as streaks of elevated double faults on second serves).
 
 ---
 
@@ -64,6 +72,10 @@ cd "College Basketball" && pip install -r requirements.txt
 python cbb_model_predictor.py --no-sheets
 python cbb_model_builder.py
 
+# NBA
+cd NBA && pip install -r requirements.txt
+python nba_daily_runner.py
+
 # College Football
 cd "College Football" && pip install -r requirements.txt
 python cfb_model_predictor.py --no-sheets
@@ -74,13 +86,19 @@ cd NFL && pip install -r requirements.txt
 python nfl_model_predictor.py
 python nfl_model_builder.py
 
-# MLB (incremental daily sync + GitHub Pages JSON)
+# MLB
 cd MLB && pip install -r requirements.txt
-python mlb_daily_runner.py --date 2026-07-04
+python mlb_daily_runner.py
 
-# Golf (weekly PGA Tour outright runner + backtest)
+# Golf (PGA Tour)
 cd Golf && pip install -r requirements.txt
 python golf_weekly_runner.py
+python run_backtest.py
+
+# Tennis (ATP & WTA)
+cd Tennis && pip install -r requirements.txt
+python tennis_model_builder.py
+python tennis_daily_runner.py
 python run_backtest.py
 ```
 

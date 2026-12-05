@@ -1,0 +1,450 @@
+"""
+Zero-API-Key Data Ingestion for ATP & WTA Tennis.
+
+Historical & Ongoing Match Data:
+  - ATP Main Tour (2015-present): Tennismylife/TML-Database (yearly CSVs + ongoing_tourneys.csv)
+  - ATP Bridge (Qualifying + Challengers): Aneeshers/tennis-sackmann-archive
+  - WTA Main Tour (2015-2026): Aneeshers/tennis-sackmann-archive + official api.wtatennis.com
+  - WTA Bridge (Qualifying + WTA 125 + ITF >=50k): Aneeshers/tennis-sackmann-archive
+
+Live Daily Schedule, Scores & Odds:
+  - ESPN Public Tennis JSON API (site.api.espn.com/apis/site/v2/sports/tennis/{atp,wta}/scoreboard)
+"""
+
+from __future__ import annotations
+
+import concurrent.futures
+import os
+import re
+import time
+import unicodedata
+from datetime import datetime, timedelta
+from typing import Any
+from zoneinfo import ZoneInfo
+
+import numpy as np
+import pandas as pd
+import requests
+
+from odds import parse_american_odds
+
+PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
+CACHE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".cache")
+
+TML_BASE = "https://raw.githubusercontent.com/Tennismylife/TML-Database/master"
+ARCHIVE_BASE = "https://raw.githubusercontent.com/Aneeshers/tennis-sackmann-archive/main"
+ESPN_TENNIS_BASE = "https://site.api.espn.com/apis/site/v2/sports/tennis"
+ESPN_CORE_BASE = "https://sports.core.api.espn.com/v2/sports/tennis/leagues"
+
+HTTP_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (compatible; sports_models-tennis/1.0)"
+}
+
+ROUND_ORDER = {
+    "Q1": 1, "Q2": 2, "Q3": 3, "Q4": 4, "RR": 5,
+    "R128": 6, "R64": 7, "R32": 8, "R16": 9,
+    "QF": 10, "SF": 11, "BR": 11, "F": 12,
+}
+
+GRAND_SLAM_KEYWORDS = (
+    "australian open", "roland garros", "french open", "wimbledon", "us open", "u.s. open"
+)
+
+CLAY_KEYWORDS = (
+    "roland garros", "french open", "monte carlo", "monte-carlo", "madrid", "rome",
+    "internazionali", "barcelona", "munich", "hamburg", "geneva", "lyon", "estoril",
+    "marrakech", "houston", "charleston", "stuttgart", "strasbourg", "rabat", "bogota",
+    "buenos aires", "cordoba", "rio", "santiago", "bastad", "gstaad", "kitzbuhel",
+    "umag", "palermo", "budapest", "bucharest", "belgrade", "rouen", "parma", "lausanne",
+    "nordea open", "swiss open", "croatia open",
+)
+
+GRASS_KEYWORDS = (
+    "wimbledon", "queen", "halle", "eastbourne", "nottingham", "birmingham",
+    "hertogenbosch", "mallorca", "berlin", "bad homburg", "newport", "stuttgart open",
+    "boss open", "terra wortmann", "cinch", "hsbc championships", "libema", "rothesay",
+)
+
+INDOOR_KEYWORDS = (
+    "paris", "vienna", "basel", "rotterdam", "montpellier", "marseille", "metz",
+    "stockholm", "antwerp", "sofia", "linz", "ostrava", "dallas", "turin",
+    "astana", "almaty", "moscow", "st. petersburg", "gijon", "florence",
+    "luxembourg", "cluj", "stuttgart", "finals", "next gen", "laver cup",
+    "indoor", "open sud de france", "open 13", "erste bank", "swiss indoors",
+    "rolex paris", "abn amro",
+)
+
+
+def normalize_name(name: str) -> str:
+    """Accent-stripped lowercase alphanumeric player key for cross-source matching."""
+    if not isinstance(name, str):
+        return ""
+    s = unicodedata.normalize("NFKD", name)
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = s.lower().replace("-", " ").replace("'", "").replace(".", "")
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def infer_surface(tourney_name: str, month: int | None = None) -> str:
+    """Infer Hard / Clay / Grass from tournament name (with calendar fallback)."""
+    low = (tourney_name or "").lower()
+    for kw in GRASS_KEYWORDS:
+        if kw in low:
+            return "Grass"
+    for kw in CLAY_KEYWORDS:
+        if kw in low:
+            return "Clay"
+    if month == 6:
+        return "Grass"
+    if month in (4, 5):
+        return "Clay"
+    return "Hard"
+
+
+def infer_indoor(row_indoor: Any, tourney_name: str, surface: str) -> int:
+    """Return 1 for Indoor, 0 for Outdoor."""
+    if isinstance(row_indoor, str):
+        v = row_indoor.strip().upper()
+        if v == "I":
+            return 1
+        if v == "O":
+            return 0
+    if surface == "Grass":
+        return 0
+    low = (tourney_name or "").lower()
+    for kw in INDOOR_KEYWORDS:
+        if kw in low:
+            return 1
+    return 0
+
+
+def is_grand_slam(tourney_name: str) -> bool:
+    low = (tourney_name or "").lower()
+    return any(kw in low for kw in GRAND_SLAM_KEYWORDS)
+
+
+def _download_cached(url: str, cache_path: str, max_age_hours: float | None = None) -> str | None:
+    """Download URL to cache_path if missing or stale; return path or None on 404/error."""
+    os.makedirs(os.path.dirname(cache_path), exist_ok=True)
+    if os.path.exists(cache_path) and os.path.getsize(cache_path) > 50:
+        if max_age_hours is None:
+            return cache_path
+        age_h = (time.time() - os.path.getmtime(cache_path)) / 3600.0
+        if age_h < max_age_hours:
+            return cache_path
+    try:
+        resp = requests.get(url, headers=HTTP_HEADERS, timeout=20)
+        if resp.status_code == 200 and len(resp.content) > 50:
+            with open(cache_path, "wb") as f:
+                f.write(resp.content)
+            return cache_path
+    except requests.RequestException:
+        pass
+    return cache_path if os.path.exists(cache_path) and os.path.getsize(cache_path) > 50 else None
+
+
+def load_tour_history(
+    tour: str,
+    start_year: int = 2015,
+    end_year: int | None = None,
+    include_bridge: bool = True,
+    refresh_current: bool = False,
+) -> pd.DataFrame:
+    """
+    Download (with disk cache) and concatenate chronological main-tour + bridge match CSVs.
+    """
+    tour = tour.lower()
+    now_year = datetime.now(PACIFIC_TZ).year
+    if end_year is None:
+        end_year = now_year
+
+    tasks: list[tuple[str, str, float | None, int, bool]] = []
+    for yr in range(start_year, end_year + 1):
+        max_age = (0.0 if refresh_current else 6.0) if yr >= now_year else None
+        if tour == "atp":
+            url = f"{TML_BASE}/{yr}.csv"
+            cpath = os.path.join(CACHE_DIR, "atp", f"{yr}.csv")
+            tasks.append((url, cpath, max_age, yr, True))
+            if include_bridge:
+                burl = f"{ARCHIVE_BASE}/atp/atp_matches_qual_chall_{yr}.csv"
+                bcpath = os.path.join(CACHE_DIR, "atp_qual_chall", f"{yr}.csv")
+                tasks.append((burl, bcpath, max_age, yr, False))
+        else:
+            url = f"{ARCHIVE_BASE}/wta/wta_matches_{yr}.csv"
+            cpath = os.path.join(CACHE_DIR, "wta", f"{yr}.csv")
+            tasks.append((url, cpath, max_age, yr, True))
+            if include_bridge:
+                burl = f"{ARCHIVE_BASE}/wta/wta_matches_qual_itf_{yr}.csv"
+                bcpath = os.path.join(CACHE_DIR, "wta_qual_itf", f"{yr}.csv")
+                tasks.append((burl, bcpath, max_age, yr, False))
+
+    # Also grab TML ongoing_tourneys.csv for live ATP season updates
+    if tour == "atp" and end_year >= now_year:
+        tasks.append((
+            f"{TML_BASE}/ongoing_tourneys.csv",
+            os.path.join(CACHE_DIR, "atp", "ongoing_tourneys.csv"),
+            0.0 if refresh_current else 3.0,
+            now_year,
+            True,
+        ))
+
+    def _fetch(item):
+        url, cpath, max_age, yr, is_main = item
+        p = _download_cached(url, cpath, max_age_hours=max_age)
+        return (p, yr, is_main)
+
+    dfs = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        for path, yr, is_main in ex.map(_fetch, tasks):
+            if not path:
+                continue
+            try:
+                d = pd.read_csv(path, low_memory=False)
+            except Exception:
+                continue
+            if d.empty or "winner_name" not in d.columns:
+                continue
+            if tour == "wta" and not is_main and "tourney_level" in d.columns:
+                lvl = d["tourney_level"].astype(str).str.strip()
+                d = d[~lvl.isin(["10", "15", "25", "35"])].copy()
+            d["season"] = yr
+            d["is_main"] = is_main
+            dfs.append(d)
+
+    if not dfs:
+        raise RuntimeError(f"Failed to load any historical match CSVs for {tour.upper()}.")
+
+    df = pd.concat(dfs, ignore_index=True)
+
+    # Deduplicate ongoing_tourneys vs yearly CSV if both contain the same match
+    df["tourney_date"] = pd.to_datetime(
+        df["tourney_date"].astype(str).str[:8], format="%Y%m%d", errors="coerce"
+    )
+    df = df.dropna(subset=["tourney_date", "winner_name", "loser_name"])
+    df = df.drop_duplicates(
+        subset=["tourney_date", "winner_name", "loser_name", "round", "is_main"],
+        keep="first",
+    )
+
+    df["round_num"] = df["round"].map(ROUND_ORDER).fillna(5)
+    df["match_num"] = pd.to_numeric(df.get("match_num", 0), errors="coerce").fillna(0)
+    df["surface"] = df["surface"].fillna("Hard").astype(str).str.strip()
+    df.loc[~df["surface"].isin(["Hard", "Clay", "Grass"]), "surface"] = "Hard"
+
+    score_str = df["score"].fillna("").astype(str)
+    df["is_wo"] = score_str.str.contains(r"\bW/O\b|\bDEF\b|Walkover", case=False, regex=True)
+    df["is_ret"] = score_str.str.contains(r"\bRET\b", case=False, regex=True)
+    df = df[~df["is_wo"]].copy()
+
+    df["best_of"] = pd.to_numeric(df.get("best_of", 3), errors="coerce").fillna(3).astype(int)
+    if tour == "wta":
+        df["best_of"] = 3
+
+    df["tourney_key"] = (
+        df["tourney_name"].fillna("").astype(str).str.lower().str.strip()
+        + "_" + df["surface"].str.lower()
+    )
+
+    num_cols = [
+        "winner_rank", "loser_rank", "winner_rank_points", "loser_rank_points",
+        "winner_age", "loser_age", "winner_ht", "loser_ht", "minutes",
+        "w_ace", "w_df", "w_svpt", "w_1stIn", "w_1stWon", "w_2ndWon",
+        "l_ace", "l_df", "l_svpt", "l_1stIn", "l_1stWon", "l_2ndWon",
+    ]
+    for c in num_cols:
+        if c in df.columns:
+            df[c] = pd.to_numeric(df[c], errors="coerce")
+        else:
+            df[c] = np.nan
+
+    if "indoor" not in df.columns:
+        df["indoor"] = np.nan
+    for c in ("winner_hand", "loser_hand", "winner_ioc", "loser_ioc", "tourney_level"):
+        if c not in df.columns:
+            df[c] = ""
+
+    df["main_sort"] = df["is_main"].astype(int)
+    df = df.sort_values(
+        ["tourney_date", "main_sort", "tourney_id", "round_num", "match_num"]
+    ).reset_index(drop=True)
+    return df
+
+
+def _extract_espn_odds(comp: dict, tour: str, event_id: str) -> tuple[int | None, int | None, str | None]:
+    """
+    Extract pre-match American moneylines (player_a_ml, player_b_ml, provider) from
+    an ESPN competition payload (or Core API fallback if Preview and missing).
+    """
+    odds_list = comp.get("odds") or []
+    if not odds_list:
+        status_state = (comp.get("status", {}).get("type", {}).get("state") or "").lower()
+        if status_state == "pre" and event_id and comp.get("id"):
+            try:
+                url = f"{ESPN_CORE_BASE}/{tour}/events/{event_id}/competitions/{comp['id']}/odds?lang=en&region=us"
+                r = requests.get(url, headers=HTTP_HEADERS, timeout=6)
+                if r.status_code == 200:
+                    odds_list = r.json().get("items") or []
+            except requests.RequestException:
+                pass
+
+    for item in odds_list:
+        if not isinstance(item, dict):
+            continue
+        provider = (item.get("provider") or {}).get("name") or "ESPN/DK"
+        home_ml = parse_american_odds((item.get("homeTeamOdds") or {}).get("moneyLine"))
+        away_ml = parse_american_odds((item.get("awayTeamOdds") or {}).get("moneyLine"))
+        if home_ml is not None and away_ml is not None:
+            return home_ml, away_ml, provider
+    return None, None, None
+
+
+def _format_espn_score(competitors: list[dict]) -> str:
+    """Format ESPN linescores into readable set score (e.g., '6-4, 6-3')."""
+    if len(competitors) != 2:
+        return ""
+    ls0 = competitors[0].get("linescores") or []
+    ls1 = competitors[1].get("linescores") or []
+    sets = []
+    for a, b in zip(ls0, ls1):
+        va = a.get("value")
+        vb = b.get("value")
+        if va is None or vb is None:
+            continue
+        tb = a.get("tiebreak") or b.get("tiebreak")
+        if tb is not None:
+            sets.append(f"{int(va)}-{int(vb)}({int(tb)})")
+        else:
+            sets.append(f"{int(va)}-{int(vb)}")
+    return ", ".join(sets)
+
+
+def fetch_espn_slate(
+    tour: str,
+    slate_date: str | None = None,
+    days_ahead: int = 2,
+) -> list[dict[str, Any]]:
+    """
+    Fetch ATP or WTA singles matches from ESPN's public tennis scoreboard API
+    for [slate_date, slate_date + days_ahead].
+    """
+    tour = tour.lower()
+    if slate_date is None:
+        dt0 = datetime.now(PACIFIC_TZ).date()
+        dt1 = dt0 + timedelta(days=days_ahead)
+        url = f"{ESPN_TENNIS_BASE}/{tour}/scoreboard"
+    else:
+        dt0 = datetime.strptime(slate_date, "%Y-%m-%d").date()
+        dt1 = dt0 + timedelta(days=days_ahead)
+        # Include tournaments that started up to 14 days earlier (e.g. Week 2 of Grand Slams)
+        ev_start = dt0 - timedelta(days=14)
+        url = f"{ESPN_TENNIS_BASE}/{tour}/scoreboard?dates={ev_start.strftime('%Y%m%d')}-{dt1.strftime('%Y%m%d')}"
+    try:
+        resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
+        resp.raise_for_status()
+        payload = resp.json()
+    except Exception as exc:
+        print(f"[WARN] ESPN {tour.upper()} scoreboard fetch failed: {exc}")
+        return []
+
+    matches: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+
+    for ev in payload.get("events") or []:
+        event_id = str(ev.get("id") or "")
+        tourney_name = ev.get("name") or ev.get("shortName") or "Tournament"
+        surface = infer_surface(tourney_name, month=dt0.month)
+        indoor = infer_indoor(None, tourney_name, surface)
+        slam = is_grand_slam(tourney_name)
+
+        for grp in ev.get("groupings") or []:
+            gname = ((grp.get("grouping") or {}).get("displayName") or "").lower()
+            # Strictly singles only (skip Doubles / Mixed / Wheelchair / Junior)
+            if "singles" not in gname:
+                continue
+            if any(bad in gname for bad in ("doubles", "wheelchair", "junior", "boys", "girls", "legend")):
+                continue
+            if tour == "atp" and "women" in gname:
+                continue
+            if tour == "wta" and "men" in gname and "women" not in gname:
+                continue
+
+            for comp in grp.get("competitions") or []:
+                cid = str(comp.get("id") or "")
+                if not cid or cid in seen_ids:
+                    continue
+                comps = comp.get("competitors") or []
+                if len(comps) != 2:
+                    continue
+
+                p_a = (comps[0].get("athlete") or {}).get("displayName") or ""
+                p_b = (comps[1].get("athlete") or {}).get("displayName") or ""
+                if not p_a or not p_b or "TBD" in (p_a.upper(), p_b.upper()):
+                    continue
+
+                # Determine status
+                st_type = (comp.get("status") or {}).get("type") or {}
+                st_state = (st_type.get("state") or "pre").lower()
+                st_desc = st_type.get("shortDetail") or st_type.get("description") or "Scheduled"
+                if st_state == "post":
+                    status = "Final"
+                elif st_state == "in":
+                    status = "Live"
+                else:
+                    status = "Preview"
+
+                # Round & Best-of
+                rnd_name = (comp.get("round") or {}).get("displayName") or ""
+                is_qual = "qual" in rnd_name.lower()
+                best_of = 5 if (tour == "atp" and slam and not is_qual) else 3
+
+                # Winner if final
+                winner_side = None
+                if status == "Final":
+                    if comps[0].get("winner"):
+                        winner_side = "A"
+                    elif comps[1].get("winner"):
+                        winner_side = "B"
+
+                # Match date/time
+                start_iso = comp.get("startDate") or comp.get("date") or ""
+                match_date_str = start_iso[:10] if len(start_iso) >= 10 else dt0.strftime("%Y-%m-%d")
+
+                # Filter out matches outside our [dt0, dt1] window if event spans weeks
+                try:
+                    mdate = datetime.strptime(match_date_str, "%Y-%m-%d").date()
+                    if mdate < dt0 - timedelta(days=1) or mdate > dt1 + timedelta(days=1):
+                        continue
+                except ValueError:
+                    pass
+
+                # Odds (if available)
+                ml_a, ml_b, provider = _extract_espn_odds(comp, tour, event_id)
+
+                seen_ids.add(cid)
+                matches.append({
+                    "match_id": f"{tour}_{cid}",
+                    "tour": tour.upper(),
+                    "event_id": event_id,
+                    "tournament": tourney_name,
+                    "surface": surface,
+                    "indoor": bool(indoor),
+                    "round": rnd_name or "Main Draw",
+                    "best_of": best_of,
+                    "match_date": match_date_str,
+                    "start_time": start_iso,
+                    "status": status,
+                    "status_detail": st_desc,
+                    "player_a": p_a,
+                    "player_b": p_b,
+                    "score": _format_espn_score(comps),
+                    "winner_side": winner_side,
+                    "ml_a": ml_a,
+                    "ml_b": ml_b,
+                    "odds_provider": provider,
+                })
+
+    # Sort: Live first, then Preview by start_time, then Final
+    order = {"Live": 0, "Preview": 1, "Final": 2}
+    matches.sort(key=lambda m: (order.get(m["status"], 1), m["start_time"], m["tournament"], m["player_a"]))
+    return matches
