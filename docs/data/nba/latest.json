@@ -1,13 +1,13 @@
 {
   "slate_date": "2026-12-04",
-  "updated_at": "2026-12-04 06:35 PM PST",
+  "updated_at": "2026-12-04 07:05 PM PST",
   "model_mode": "FULL",
   "games": [
     {
       "espn_id": "401909450",
       "date": "2026-12-04",
       "tip_pt": "4:00 PM PT",
-      "status": "Live",
+      "status": "Final",
       "game_state": "Final",
       "status_detail": "Final",
       "lineup_status": "OFF",
@@ -22,10 +22,10 @@
       "spread": -1.5,
       "prediction": 2.21,
       "difference": 3.71,
-      "home_off_delta": 0.97,
-      "home_def_delta": 0.19,
-      "away_off_delta": 1.85,
-      "away_def_delta": 0.37,
+      "home_off_delta": 0.86,
+      "home_def_delta": 0.27,
+      "away_off_delta": 1.73,
+      "away_def_delta": 0.4,
       "home_injuries": [
         "CJ McCollum (Out)",
         "Luguentz Dort (Out)"
@@ -33,18 +33,15 @@
       "away_injuries": [
         "Jaylen Brown (Out)",
         "Dean Wade (Out)"
-      ],
-      "pick_result": "W",
-      "start_time_utc": "2026-12-05T00:00:00Z",
-      "start_time_pt": "4:00 PM PT"
+      ]
     },
     {
       "espn_id": "401909451",
       "date": "2026-12-04",
       "tip_pt": "6:30 PM PT",
-      "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/4 - 9:30 PM EST",
+      "status": "Live",
+      "game_state": "Live",
+      "status_detail": "2:56 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -52,8 +49,8 @@
       "home_abbr": "DAL",
       "away_name": "San Antonio Spurs",
       "home_name": "Dallas Mavericks",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 24,
+      "home_score": 24,
       "spread": -8.5,
       "prediction": -8.81,
       "difference": -0.31,
@@ -64,11 +61,7 @@
       "home_injuries": [
         "Caleb Martin (Out)"
       ],
-      "away_injuries": [],
-      "pick_result": null,
-      "start_time_utc": "2026-12-05T02:30:00Z",
-      "start_time_pt": "6:30 PM PT"
+      "away_injuries": []
     }
-  ],
-  "scores_updated_at": "2026-12-04 06:45 PM PST"
+  ]
 }
