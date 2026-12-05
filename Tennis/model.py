@@ -164,6 +164,7 @@ class TourStateEngine:
         self.h2h: dict[tuple[str, str], int] = {}
         self.player_rank: dict[str, float] = {}
         self.player_pts: dict[str, float] = {}
+        self.player_rank_date: dict[str, pd.Timestamp] = {}
         self.player_age: dict[str, tuple[float, pd.Timestamp]] = {}
         self.player_ht: dict[str, float] = {}
         self.player_hand: dict[str, str] = {}
@@ -335,11 +336,27 @@ class TourStateEngine:
         off_a, m3_a, m7_a, m14_a, c7_a, w10_a, main10_a, strans_a, vol_a, df2f_a, df2s_a, yips_a = get_sit(pa)
         off_b, m3_b, m7_b, m14_b, c7_b, w10_b, main10_b, strans_b, vol_b, df2f_b, df2s_b, yips_b = get_sit(pb)
 
-        # Fallback to latest known rank/points/age if not passed explicitly (live inference)
-        ra = float(rank_a) if pd.notna(rank_a) and float(rank_a) > 0 else self.player_rank.get(pa, 250.0)
-        rb = float(rank_b) if pd.notna(rank_b) and float(rank_b) > 0 else self.player_rank.get(pb, 250.0)
-        pa_pts = float(pts_a) if pd.notna(pts_a) and float(pts_a) > 0 else self.player_pts.get(pa, 150.0)
-        pb_pts = float(pts_b) if pd.notna(pts_b) and float(pts_b) > 0 else self.player_pts.get(pb, 150.0)
+        # Rank & points: use fresh rank if available (<120d old), otherwise impute smoothly from current Elo
+        # (prevents fake 10x ranking-point gaps when ESPN backfill has no rankings)
+        def get_rank_pts(p: str, elo_val: float, raw_r: Any, raw_p: Any) -> tuple[float, float, int | None]:
+            if pd.notna(raw_r) and float(raw_r) > 0:
+                rv = float(raw_r)
+                pv = float(raw_p) if (pd.notna(raw_p) and float(raw_p) > 0) else max(30.0, 11000.0 * (rv ** -0.78))
+                return rv, pv, int(round(rv))
+            stored_r = self.player_rank.get(p)
+            stored_dt = self.player_rank_date.get(p)
+            rank_fresh = (stored_r is not None) and (stored_dt is None or (dt - stored_dt).days <= 120)
+            if rank_fresh:
+                rv = float(stored_r)
+                pv = float(self.player_pts.get(p, max(30.0, 11000.0 * (rv ** -0.78))))
+                return rv, pv, int(round(rv))
+            # Elo-imputed rank/points (smooth inverse of 1650 - 85 * log(rank))
+            imp_r = min(max(math.exp((1650.0 - elo_val) / 85.0), 1.0), 500.0)
+            imp_p = min(max(11000.0 * (imp_r ** -0.78), 30.0), 12000.0)
+            return imp_r, imp_p, None
+
+        ra, pa_pts, disp_rank_a = get_rank_pts(pa, ea_all, rank_a, pts_a)
+        rb, pb_pts, disp_rank_b = get_rank_pts(pb, eb_all, rank_b, pts_b)
 
         def get_age(p: str, raw_age: Any) -> float:
             if pd.notna(raw_age):
@@ -422,8 +439,8 @@ class TourStateEngine:
             "elo_b": round(eb_all, 1),
             "surf_elo_a": round(ea_s, 1),
             "surf_elo_b": round(eb_s, 1),
-            "rank_a": int(round(ra)) if ra < 249 else None,
-            "rank_b": int(round(rb)) if rb < 249 else None,
+            "rank_a": disp_rank_a,
+            "rank_b": disp_rank_b,
             "markov_prob_a": round(p_mk_slow, 4),
             "spw_proj_a": round(pt_a * 100.0, 1),
             "spw_proj_b": round(pt_b * 100.0, 1),
@@ -434,6 +451,18 @@ class TourStateEngine:
             "flags_b": flags_b,
         }
         return feats, diag
+
+    def apply_live_rankings(self, rankings_map: dict[str, tuple[float, float]], as_of_date: Any) -> int:
+        """Overlay live ESPN Top-150 rankings & points onto player state."""
+        dt = pd.Timestamp(as_of_date)
+        updated = 0
+        for raw_k, (rk, pts) in rankings_map.items():
+            k, _ = self.resolve_player_key(raw_k)
+            self.player_rank[k] = rk
+            self.player_pts[k] = pts
+            self.player_rank_date[k] = dt
+            updated += 1
+        return updated
 
     def update_from_match(self, r: dict[str, Any]) -> None:
         """Update online state from a single completed match record."""
@@ -460,8 +489,10 @@ class TourStateEngine:
         # Update bio & rank snapshots
         if pd.notna(r.get("winner_rank")) and float(r["winner_rank"]) > 0:
             self.player_rank[w] = float(r["winner_rank"])
+            self.player_rank_date[w] = dt
         if pd.notna(r.get("loser_rank")) and float(r["loser_rank"]) > 0:
             self.player_rank[l] = float(r["loser_rank"])
+            self.player_rank_date[l] = dt
         if pd.notna(r.get("winner_rank_points")) and float(r["winner_rank_points"]) > 0:
             self.player_pts[w] = float(r["winner_rank_points"])
         if pd.notna(r.get("loser_rank_points")) and float(r["loser_rank_points"]) > 0:

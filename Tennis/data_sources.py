@@ -56,7 +56,9 @@ CLAY_KEYWORDS = (
     "marrakech", "houston", "charleston", "stuttgart", "strasbourg", "rabat", "bogota",
     "buenos aires", "cordoba", "rio", "santiago", "bastad", "gstaad", "kitzbuhel",
     "umag", "palermo", "budapest", "bucharest", "belgrade", "rouen", "parma", "lausanne",
-    "nordea open", "swiss open", "croatia open",
+    "nordea open", "swiss open", "croatia open", "quito", "colina", "montevideo",
+    "cali", "florianopolis", "lima", "guayaquil", "santa cruz", "tucuman", "barranquilla",
+    "san luis potosi", "valencia", "bari", "makarska", "contrexeville", "grand est",
 )
 
 GRASS_KEYWORDS = (
@@ -71,7 +73,9 @@ INDOOR_KEYWORDS = (
     "astana", "almaty", "moscow", "st. petersburg", "gijon", "florence",
     "luxembourg", "cluj", "stuttgart", "finals", "next gen", "laver cup",
     "indoor", "open sud de france", "open 13", "erste bank", "swiss indoors",
-    "rolex paris", "abn amro",
+    "rolex paris", "abn amro", "angers", "limoges", "andorra", "midland",
+    "bergamo", "orleans", "brest", "pau", "cherbourg", "lille", "bratislava",
+    "roanne", "rennes", "mouilleron", "helsinki",
 )
 
 
@@ -269,12 +273,13 @@ def load_tour_history(
         ["tourney_date", "main_sort", "tourney_id", "round_num", "match_num"]
     ).reset_index(drop=True)
 
-    # Self-sustaining ESPN live backfill: append all completed singles matches after latest CSV date
-    now_dt = datetime.now(PACIFIC_TZ).date()
-    if end_year >= now_dt.year:
+    # Self-sustaining ESPN live backfill: append completed matches strictly through YESTERDAY
+    # (prevents same-day lookahead during mid-day rebuilds)
+    yesterday_dt = datetime.now(PACIFIC_TZ).date() - timedelta(days=1)
+    if end_year >= yesterday_dt.year:
         max_csv_dt = df["tourney_date"].max().date()
-        if max_csv_dt < now_dt:
-            espn_df = fetch_espn_completed_matches(tour, start_date=max_csv_dt, end_date=now_dt)
+        if max_csv_dt < yesterday_dt:
+            espn_df = fetch_espn_completed_matches(tour, start_date=max_csv_dt, end_date=yesterday_dt)
             if not espn_df.empty:
                 df = pd.concat([df, espn_df], ignore_index=True)
                 df["_w_norm"] = df["winner_name"].map(normalize_name)
@@ -289,6 +294,30 @@ def load_tour_history(
                 ).reset_index(drop=True)
 
     return df
+
+
+def fetch_espn_rankings(tour: str) -> dict[str, tuple[float, float]]:
+    """Fetch live Top-150 ATP or WTA rankings & points from ESPN's public Tennis API."""
+    tour = tour.lower()
+    url = f"{ESPN_TENNIS_BASE}/{tour}/rankings"
+    out: dict[str, tuple[float, float]] = {}
+    try:
+        resp = requests.get(url, headers=HTTP_HEADERS, timeout=12)
+        if resp.status_code != 200:
+            return out
+        ranks = (resp.json().get("rankings") or [{}])[0].get("ranks") or []
+        for item in ranks:
+            name = (item.get("athlete") or {}).get("displayName") or ""
+            cur = item.get("current")
+            pts = item.get("points")
+            if name and cur is not None:
+                k = normalize_name(name)
+                r_val = float(cur)
+                p_val = float(pts) if pts is not None and float(pts) > 0 else max(30.0, 11000.0 * (r_val ** -0.78))
+                out[k] = (r_val, p_val)
+    except Exception:
+        pass
+    return out
 
 
 ESPN_ROUND_MAP = {

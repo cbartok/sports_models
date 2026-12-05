@@ -23,7 +23,7 @@ from datetime import datetime
 from typing import Any
 from zoneinfo import ZoneInfo
 
-from data_sources import fetch_espn_slate
+from data_sources import fetch_espn_rankings, fetch_espn_slate
 from markov import FastMarkov
 from model import TennisEnsembleModel
 from odds import calc_ev, calc_kelly_fraction, format_american, power_devig_pair
@@ -108,6 +108,13 @@ def run_daily(slate_date: str | None = None, days_ahead: int = 2, rebuild: bool 
         "ATP": load_or_build_model("atp", markov, rebuild=rebuild),
         "WTA": load_or_build_model("wta", markov, rebuild=rebuild),
     }
+
+    # Overlay live Top-150 ESPN rankings onto model state (zero API key)
+    if slate_date == now_pt.strftime("%Y-%m-%d"):
+        for tour_key in ("ATP", "WTA"):
+            ranks = fetch_espn_rankings(tour_key.lower())
+            if ranks and models[tour_key].state is not None:
+                models[tour_key].state.apply_live_rankings(ranks, slate_date)
 
     existing = load_existing_slate(slate_date)
     raw_matches = fetch_espn_slate("atp", slate_date=slate_date, days_ahead=days_ahead) + \
