@@ -21,9 +21,9 @@
         "J. Marshall (RB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "12:52 - 2nd",
-      "away_score": 0,
-      "home_score": 3,
+      "status_detail": "Halftime",
+      "away_score": 3,
+      "home_score": 10,
       "pick_result": null,
       "start_time_utc": "2026-12-04T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
@@ -48,10 +48,10 @@
         "Colin Alexander (OL, Out)",
         "Fabo Chaney (DB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/4 - 7:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:00 - 2nd",
+      "away_score": 7,
+      "home_score": 14,
       "pick_result": null,
       "start_time_utc": "2026-12-05T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
@@ -275,5 +275,5 @@
       "start_time_pt": "9:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-04 03:45 PM PST"
+  "scores_updated_at": "2026-12-04 04:45 PM PST"
 }
