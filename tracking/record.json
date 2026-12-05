@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 08:45 AM PST",
+  "updated_at": "2026-12-05 09:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1343,7 +1343,24 @@
         }
       }
     },
-    "nba": {},
+    "nba": {
+      "2026-12-05|Boston Celtics|Detroit Pistons": {
+        "game_date": "2026-12-05",
+        "away_name": "Boston Celtics",
+        "home_name": "Detroit Pistons",
+        "neutral": 0,
+        "spread": -5.5,
+        "prediction": -1.15
+      },
+      "2026-12-05|Memphis Grizzlies|Portland Trail Blazers": {
+        "game_date": "2026-12-05",
+        "away_name": "Memphis Grizzlies",
+        "home_name": "Portland Trail Blazers",
+        "neutral": 0,
+        "spread": 4.5,
+        "prediction": 0.29
+      }
+    },
     "tennis": {
       "wta_186876": {
         "match_date": "2026-12-05",
