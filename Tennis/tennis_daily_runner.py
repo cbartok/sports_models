@@ -143,13 +143,14 @@ def run_daily(slate_date: str | None = None, days_ahead: int = 2, rebuild: bool 
         seen_ids.add(mid)
         prev = existing.get(mid)
 
-        # Lock pregame predictions once Live or Final (only update status/score/winner)
-        if prev and prev.get("locked") and m["status"] in ("Live", "Final"):
+        # Lock pregame predictions & odds once Live or Final (only update status/score/winner)
+        if prev and m["status"] in ("Live", "Final"):
             rec = dict(prev)
             rec["status"] = m["status"]
             rec["status_detail"] = m["status_detail"]
             rec["score"] = m["score"]
             rec["winner_side"] = m["winner_side"]
+            rec["locked"] = True
             output_matches.append(rec)
             continue
 

@@ -82,10 +82,10 @@
       "flags_b": [
         "Serve Yips (23% DF/2nd)"
       ],
-      "ml_a": 262,
-      "ml_b": -311,
-      "ml_a_str": "+262",
-      "ml_b_str": "-311",
+      "ml_a": -154,
+      "ml_b": 132,
+      "ml_a_str": "-154",
+      "ml_b_str": "+132",
       "odds_provider": "Pinnacle",
       "mkt_prob_a": 0.2558,
       "mkt_prob_b": 0.7442,
@@ -93,9 +93,9 @@
       "ev_b": -0.2935,
       "kelly_a": 0.03,
       "kelly_b": 0.0,
-      "best_bet_side": "A",
-      "best_bet_player": "Zhang Shuai",
-      "best_ev": 0.6847,
+      "best_bet_side": "B",
+      "best_bet_player": "Aliona Falei",
+      "best_ev": 0.2403,
       "best_kelly": 0.03
     },
     {

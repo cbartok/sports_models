@@ -537,7 +537,7 @@ def fetch_pinnacle_tennis_odds() -> dict[tuple[str, str], tuple[int, int]]:
 
     for mu in matchups:
         mid = mu.get("id")
-        if mid not in ml_by_id:
+        if mid not in ml_by_id or mu.get("isLive"):
             continue
         lg = ((mu.get("league") or {}).get("name") or "").lower()
         if "doubles" in lg:
@@ -722,13 +722,13 @@ def fetch_espn_slate(
                 except ValueError:
                     pass
 
-                # Odds: Pinnacle Guest API first (sharpest lines), ESPN fallback
+                # Odds: Pinnacle Guest API pre-match ONLY (never Live in-play or Final)
                 ml_a, ml_b, provider = None, None, None
-                if pinnacle_map and status != "Final":
+                if pinnacle_map and status == "Preview":
                     ml_a, ml_b = _lookup_pinnacle_ml(pinnacle_map, p_a, p_b)
                     if ml_a is not None and ml_b is not None:
                         provider = "Pinnacle"
-                if ml_a is None:
+                if ml_a is None and status == "Preview":
                     ml_a, ml_b, provider = _extract_espn_odds(comp, tour, event_id)
 
                 seen_ids.add(cid)
