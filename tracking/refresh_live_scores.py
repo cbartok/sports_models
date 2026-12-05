@@ -325,8 +325,11 @@ def _refresh_golf_json(now_pt: datetime) -> int:
     comp = (target_ev.get("competitions") or [{}])[0]
     st_type = (comp.get("status") or {}).get("type") or {}
     raw_state = (st_type.get("state") or "pre").lower()
+    st_name = (st_type.get("name") or "").upper()
     detail = st_type.get("shortDetail") or st_type.get("description") or "Scheduled"
-    is_final = bool(st_type.get("completed")) or ("final" in detail.lower())
+    # ESPN sets state="post" and completed=True for "STATUS_PLAY_COMPLETE" between rounds (e.g. Round 2 - Play Complete).
+    # Only treat the tournament as Final when ESPN reports STATUS_FINAL (or "final" in detail).
+    is_final = (st_name == "STATUS_FINAL") or ("final" in detail.lower())
 
     if is_final:
         new_state = "post"
@@ -352,9 +355,8 @@ def _refresh_golf_json(now_pt: datetime) -> int:
         "state": new_state,
         "status_detail": detail,
         "odds_locked": payload.get("odds_locked", False) or (new_state in ("in", "post")),
+        "winner": winner_name if is_final else None,
     }
-    if is_final and winner_name:
-        top_updates["winner"] = winner_name
 
     for k, v in top_updates.items():
         if payload.get(k) != v:
