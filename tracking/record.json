@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-05 03:08 PM PST",
+  "updated_at": "2026-12-05 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 137,
-        "l": 109,
+        "w": 139,
+        "l": 113,
         "p": 0
       },
       "edge_1": {
-        "w": 88,
-        "l": 69,
+        "w": 89,
+        "l": 70,
         "p": 0
       },
       "edge_2": {
-        "w": 44,
+        "w": 45,
         "l": 39,
         "p": 0
       },
@@ -203,14 +203,6 @@
         "spread": 4.5,
         "prediction": 5.43
       },
-      "2026-12-05|Eastern Washington|Northern Colorado": {
-        "game_date": "2026-12-05",
-        "away_name": "Eastern Washington",
-        "home_name": "Northern Colorado",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -1.84
-      },
       "2026-12-05|Florida Gulf Coast|Pepperdine": {
         "game_date": "2026-12-05",
         "away_name": "Florida Gulf Coast",
@@ -323,22 +315,6 @@
         "spread": -6.5,
         "prediction": -8.33
       },
-      "2026-12-05|New Hampshire|Boston University": {
-        "game_date": "2026-12-05",
-        "away_name": "New Hampshire",
-        "home_name": "Boston University",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 6.31
-      },
-      "2026-12-05|North Dakota|UTEP": {
-        "game_date": "2026-12-05",
-        "away_name": "North Dakota",
-        "home_name": "UTEP",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 13.22
-      },
       "2026-12-05|Northwestern State|Lamar": {
         "game_date": "2026-12-05",
         "away_name": "Northwestern State",
@@ -363,14 +339,6 @@
         "spread": 7.5,
         "prediction": 8.48
       },
-      "2026-12-05|Sacramento State|Utah Valley": {
-        "game_date": "2026-12-05",
-        "away_name": "Sacramento State",
-        "home_name": "Utah Valley",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 7.5
-      },
       "2026-12-05|Samford|Tennessee Tech": {
         "game_date": "2026-12-05",
         "away_name": "Samford",
@@ -378,14 +346,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 9.99
-      },
-      "2026-12-05|San Diego|Wyoming": {
-        "game_date": "2026-12-05",
-        "away_name": "San Diego",
-        "home_name": "Wyoming",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 10.21
       },
       "2026-12-05|Santa Clara|Grand Canyon": {
         "game_date": "2026-12-05",
@@ -467,14 +427,6 @@
         "spread": 11.5,
         "prediction": 14.53
       },
-      "2026-12-05|Texas A&M-Corpus Christi|Nicholls State": {
-        "game_date": "2026-12-05",
-        "away_name": "Texas A&M-Corpus Christi",
-        "home_name": "Nicholls State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -1.81
-      },
       "2026-12-05|Texas State|Houston": {
         "game_date": "2026-12-05",
         "away_name": "Texas State",
@@ -522,14 +474,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 7.96
-      },
-      "2026-12-05|USC|Oregon": {
-        "game_date": "2026-12-05",
-        "away_name": "USC",
-        "home_name": "Oregon",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -2.51
       },
       "2026-12-05|Valparaiso|UNC Wilmington": {
         "game_date": "2026-12-05",
