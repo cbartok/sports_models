@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-05 01:35 PM PST",
+  "updated_at": "2026-12-05 01:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 132,
-        "l": 98,
+        "w": 133,
+        "l": 101,
         "p": 0
       },
       "edge_1": {
-        "w": 85,
-        "l": 62,
+        "w": 86,
+        "l": 64,
         "p": 0
       },
       "edge_2": {
@@ -211,14 +211,6 @@
         "spread": 1.5,
         "prediction": -1.55
       },
-      "2026-12-05|Drake|Michigan State": {
-        "game_date": "2026-12-05",
-        "away_name": "Drake",
-        "home_name": "Michigan State",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 25.02
-      },
       "2026-12-05|Eastern Washington|Northern Colorado": {
         "game_date": "2026-12-05",
         "away_name": "Eastern Washington",
@@ -339,14 +331,6 @@
         "spread": 4.5,
         "prediction": 5.41
       },
-      "2026-12-05|Monmouth|Lehigh": {
-        "game_date": "2026-12-05",
-        "away_name": "Monmouth",
-        "home_name": "Lehigh",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 0.34
-      },
       "2026-12-05|Montana|Utah State": {
         "game_date": "2026-12-05",
         "away_name": "Montana",
@@ -370,14 +354,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 6.31
-      },
-      "2026-12-05|New Mexico State|New Mexico": {
-        "game_date": "2026-12-05",
-        "away_name": "New Mexico State",
-        "home_name": "New Mexico",
-        "neutral": 0,
-        "spread": 18.5,
-        "prediction": 16.88
       },
       "2026-12-05|North Dakota|UTEP": {
         "game_date": "2026-12-05",
@@ -498,14 +474,6 @@
         "neutral": 0,
         "spread": 2.5,
         "prediction": 2.81
-      },
-      "2026-12-05|Southern|Fresno State": {
-        "game_date": "2026-12-05",
-        "away_name": "Southern",
-        "home_name": "Fresno State",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 10.92
       },
       "2026-12-05|Southern Miss|Oregon State": {
         "game_date": "2026-12-05",
