@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05 11:39 AM PST",
+  "updated_at": "2026-12-05 11:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 111,
-        "l": 75,
+        "w": 113,
+        "l": 79,
         "p": 0
       },
       "edge_1": {
         "w": 76,
-        "l": 46,
+        "l": 49,
         "p": 0
       },
       "edge_2": {
         "w": 38,
-        "l": 26,
+        "l": 27,
         "p": 0
       },
       "edge_3": {
         "w": 17,
-        "l": 7,
+        "l": 8,
         "p": 0
       }
     },
@@ -122,18 +122,18 @@
     "tennis": {
       "all_ev": {
         "w": 1,
-        "l": 2,
-        "units": -0.68
+        "l": 4,
+        "units": -2.68
       },
       "ev_2_5": {
         "w": 1,
-        "l": 2,
-        "units": -0.68
+        "l": 4,
+        "units": -2.68
       },
       "ev_5_0": {
         "w": 1,
-        "l": 2,
-        "units": -0.68
+        "l": 4,
+        "units": -2.68
       }
     }
   },
@@ -146,22 +146,6 @@
         "neutral": 0,
         "spread": 17.5,
         "prediction": 17.03
-      },
-      "2026-12-05|Arizona|St. John's (NY)": {
-        "game_date": "2026-12-05",
-        "away_name": "Arizona",
-        "home_name": "St. John's (NY)",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 2.07
-      },
-      "2026-12-05|Arizona State|Oklahoma": {
-        "game_date": "2026-12-05",
-        "away_name": "Arizona State",
-        "home_name": "Oklahoma",
-        "neutral": 1,
-        "spread": -1.5,
-        "prediction": 1.73
       },
       "2026-12-05|Army|Albany (NY)": {
         "game_date": "2026-12-05",
@@ -242,14 +226,6 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 4.77
-      },
-      "2026-12-05|Dayton|Florida State": {
-        "game_date": "2026-12-05",
-        "away_name": "Dayton",
-        "home_name": "Florida State",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 9.12
       },
       "2026-12-05|Denver|SIU-Edwardsville": {
         "game_date": "2026-12-05",
@@ -459,22 +435,6 @@
         "spread": 8.5,
         "prediction": 8.36
       },
-      "2026-12-05|Louisville|Michigan": {
-        "game_date": "2026-12-05",
-        "away_name": "Louisville",
-        "home_name": "Michigan",
-        "neutral": 1,
-        "spread": -5.5,
-        "prediction": -5.97
-      },
-      "2026-12-05|Memphis|Baylor": {
-        "game_date": "2026-12-05",
-        "away_name": "Memphis",
-        "home_name": "Baylor",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 8.92
-      },
       "2026-12-05|Mercyhurst|Morgan State": {
         "game_date": "2026-12-05",
         "away_name": "Mercyhurst",
@@ -642,14 +602,6 @@
         "neutral": 0,
         "spread": -3.5,
         "prediction": -5.32
-      },
-      "2026-12-05|Providence|Rhode Island": {
-        "game_date": "2026-12-05",
-        "away_name": "Providence",
-        "home_name": "Rhode Island",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -4.83
       },
       "2026-12-05|Purdue|Iowa State": {
         "game_date": "2026-12-05",
@@ -1361,29 +1313,6 @@
         "prediction": 0.87
       }
     },
-    "tennis": {
-      "wta_186876": {
-        "match_date": "2026-12-05",
-        "tour": "WTA",
-        "tournament": "Open Angers Loire Tr\u00e9laz\u00e9",
-        "player_a": "Teodora Kostovic",
-        "player_b": "Clara Burel",
-        "best_bet_side": "A",
-        "best_bet_player": "Teodora Kostovic",
-        "best_ml": 219,
-        "best_ev": 0.3711
-      },
-      "wta_186918": {
-        "match_date": "2026-12-05",
-        "tour": "WTA",
-        "tournament": "Quito Open",
-        "player_a": "Anastasia Zolotareva",
-        "player_b": "Darja Semenistaja",
-        "best_bet_side": "A",
-        "best_bet_player": "Anastasia Zolotareva",
-        "best_ml": 244,
-        "best_ev": 0.2752
-      }
-    }
+    "tennis": {}
   }
 }

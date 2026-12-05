@@ -116,3 +116,9 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-04,cfb,Texas Tech,Utah,1,2.5,6.17,3.67,33,34,1,L
 2026-12-04,nba,Philadelphia 76ers,Atlanta Hawks,0,-1.5,2.21,3.71,98,107,9,W
 2026-12-04,nba,San Antonio Spurs,Dallas Mavericks,0,-8.5,-8.81,-0.31,129,122,-7,L
+2026-12-05,cbb,Arizona,St. John's (NY),0,2.5,2.07,-0.43,62,64,2,W
+2026-12-05,cbb,Arizona State,Oklahoma,1,-1.5,1.73,3.23,59,54,-5,L
+2026-12-05,cbb,Dayton,Florida State,0,10.5,9.12,-1.38,81,95,14,L
+2026-12-05,cbb,Louisville,Michigan,1,-5.5,-5.97,-0.47,74,91,17,L
+2026-12-05,cbb,Memphis,Baylor,0,10.5,8.92,-1.58,76,90,14,L
+2026-12-05,cbb,Providence,Rhode Island,0,-5.5,-4.83,0.67,71,75,4,W
