@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 11:35 AM PST",
+  "updated_at": "2026-12-05 11:39 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -122,18 +122,18 @@
     "tennis": {
       "all_ev": {
         "w": 1,
-        "l": 1,
-        "units": 0.32
+        "l": 2,
+        "units": -0.68
       },
       "ev_2_5": {
         "w": 1,
-        "l": 1,
-        "units": 0.32
+        "l": 2,
+        "units": -0.68
       },
       "ev_5_0": {
         "w": 1,
-        "l": 1,
-        "units": 0.32
+        "l": 2,
+        "units": -0.68
       }
     }
   },
@@ -1381,8 +1381,8 @@
         "player_b": "Darja Semenistaja",
         "best_bet_side": "A",
         "best_bet_player": "Anastasia Zolotareva",
-        "best_ml": 246,
-        "best_ev": 0.2826
+        "best_ml": 244,
+        "best_ev": 0.2752
       }
     }
   }
