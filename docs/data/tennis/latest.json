@@ -109,10 +109,10 @@
       "match_date": "2026-12-05",
       "start_time": "2026-12-05T15:30Z",
       "status": "Live",
-      "status_detail": "1st",
+      "status_detail": "2nd",
       "player_a": "Teodora Kostovic",
       "player_b": "Clara Burel",
-      "score": "0-4",
+      "score": "7-5, 2-2",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Clara Burel",
@@ -166,12 +166,12 @@
       "best_of": 3,
       "match_date": "2026-12-05",
       "start_time": "2026-12-05T15:30Z",
-      "status": "Live",
-      "status_detail": "2nd",
+      "status": "Final",
+      "status_detail": "Final",
       "player_a": "Ipek Oz",
       "player_b": "Laura Pigossi",
-      "score": "6-3, 2-1",
-      "winner_side": null,
+      "score": "6-3, 6-2",
+      "winner_side": "A",
       "fav_side": "B",
       "fav_player": "Laura Pigossi",
       "fav_prob": 0.5142,
@@ -225,7 +225,7 @@
       "match_date": "2026-12-05",
       "start_time": "2026-12-05T17:00Z",
       "status": "Preview",
-      "status_detail": "12/5 - 12:00 PM EST",
+      "status_detail": "12/5 - 12:45 PM EST",
       "player_a": "Anastasia Zolotareva",
       "player_b": "Darja Semenistaja",
       "score": "",
@@ -273,5 +273,5 @@
       "best_kelly": 0.0282
     }
   ],
-  "scores_updated_at": "2026-12-05 08:45 AM PST"
+  "scores_updated_at": "2026-12-05 09:45 AM PST"
 }

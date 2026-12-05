@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 09:35 AM PST",
+  "updated_at": "2026-12-05 09:45 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -122,18 +122,18 @@
     "tennis": {
       "all_ev": {
         "w": 1,
-        "l": 0,
-        "units": 1.32
+        "l": 1,
+        "units": 0.32
       },
       "ev_2_5": {
         "w": 1,
-        "l": 0,
-        "units": 1.32
+        "l": 1,
+        "units": 0.32
       },
       "ev_5_0": {
         "w": 1,
-        "l": 0,
-        "units": 1.32
+        "l": 1,
+        "units": 0.32
       }
     }
   },
@@ -1372,17 +1372,6 @@
         "best_bet_player": "Teodora Kostovic",
         "best_ml": 219,
         "best_ev": 0.3711
-      },
-      "wta_186919": {
-        "match_date": "2026-12-05",
-        "tour": "WTA",
-        "tournament": "Quito Open",
-        "player_a": "Ipek Oz",
-        "player_b": "Laura Pigossi",
-        "best_bet_side": "B",
-        "best_bet_player": "Laura Pigossi",
-        "best_ml": 145,
-        "best_ev": 0.2598
       },
       "wta_186918": {
         "match_date": "2026-12-05",

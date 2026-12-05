@@ -73,10 +73,10 @@
         "B. Mays (WR, Out)",
         "T. Richards (WR, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/5 - 12:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "2:11 - 1st",
+      "away_score": 7,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-05T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -132,14 +132,14 @@
         "C. Brown (RB, Out)",
         "L. Gilbert (TE, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/5 - 12:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "14:47 - 2nd",
+      "away_score": 7,
+      "home_score": 7,
       "pick_result": null,
       "start_time_utc": "2026-12-05T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 07:45 AM PST"
+  "scores_updated_at": "2026-12-05 09:45 AM PST"
 }
