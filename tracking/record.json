@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 01:48 PM PST",
+  "updated_at": "2026-12-05 02:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -957,7 +957,7 @@
         "away_name": "Memphis Grizzlies",
         "home_name": "Portland Trail Blazers",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 3.5,
         "prediction": 1.9
       }
     },
