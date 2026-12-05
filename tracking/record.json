@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 05:02 AM PST",
+  "updated_at": "2026-12-05 05:04 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1123,7 +1123,7 @@
         "away_name": "Detroit",
         "home_name": "Atlanta",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -6.5,
         "prediction": -5.01
       },
       "2026-12-06|Green Bay|New Orleans": {
@@ -1139,7 +1139,7 @@
         "away_name": "Houston",
         "home_name": "Pittsburgh",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -1.5,
         "prediction": -0.79
       },
       "2026-12-06|Jacksonville|Chicago": {
@@ -1171,7 +1171,7 @@
         "away_name": "Philadelphia",
         "home_name": "Arizona",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -3.5,
         "prediction": -0.27
       },
       "2026-12-06|San Francisco|NY Giants": {
@@ -1179,7 +1179,7 @@
         "away_name": "San Francisco",
         "home_name": "NY Giants",
         "neutral": 0,
-        "spread": -7.0,
+        "spread": -6.5,
         "prediction": -7.5
       },
       "2026-12-06|Washington|Tennessee": {
