@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-05 02:08 PM PST",
+  "updated_at": "2026-12-05 02:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 134,
-        "l": 104,
+        "w": 136,
+        "l": 106,
         "p": 0
       },
       "edge_1": {
-        "w": 86,
-        "l": 65,
+        "w": 87,
+        "l": 66,
         "p": 0
       },
       "edge_2": {
-        "w": 42,
-        "l": 36,
+        "w": 43,
+        "l": 37,
         "p": 0
       },
       "edge_3": {
@@ -227,14 +227,6 @@
         "spread": 8.5,
         "prediction": 6.76
       },
-      "2026-12-05|Florida International|Jacksonville": {
-        "game_date": "2026-12-05",
-        "away_name": "Florida International",
-        "home_name": "Jacksonville",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -1.0
-      },
       "2026-12-05|Gonzaga|UCLA": {
         "game_date": "2026-12-05",
         "away_name": "Gonzaga",
@@ -402,14 +394,6 @@
         "neutral": 0,
         "spread": 7.5,
         "prediction": 7.5
-      },
-      "2026-12-05|Saint Mary's|Oklahoma State": {
-        "game_date": "2026-12-05",
-        "away_name": "Saint Mary's",
-        "home_name": "Oklahoma State",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 5.97
       },
       "2026-12-05|Samford|Tennessee Tech": {
         "game_date": "2026-12-05",
@@ -587,14 +571,6 @@
         "spread": 7.5,
         "prediction": 8.82
       },
-      "2026-12-05|Washington|Utah": {
-        "game_date": "2026-12-05",
-        "away_name": "Washington",
-        "home_name": "Utah",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.89
-      },
       "2026-12-05|Weber State|Southern Utah": {
         "game_date": "2026-12-05",
         "away_name": "Weber State",
@@ -602,14 +578,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 5.25
-      },
-      "2026-12-05|Winthrop|Coastal Carolina": {
-        "game_date": "2026-12-05",
-        "away_name": "Winthrop",
-        "home_name": "Coastal Carolina",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 3.71
       },
       "2026-12-05|Wofford|Mercer": {
         "game_date": "2026-12-05",
