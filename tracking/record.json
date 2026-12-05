@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-05 01:05 PM PST",
+  "updated_at": "2026-12-05 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 118,
-        "l": 85,
+        "w": 125,
+        "l": 93,
         "p": 0
       },
       "edge_1": {
-        "w": 77,
-        "l": 52,
+        "w": 82,
+        "l": 57,
         "p": 0
       },
       "edge_2": {
-        "w": 38,
-        "l": 29,
+        "w": 41,
+        "l": 32,
         "p": 0
       },
       "edge_3": {
@@ -195,14 +195,6 @@
         "spread": -1.5,
         "prediction": -2.39
       },
-      "2026-12-05|Cleveland State|Purdue-Fort Wayne": {
-        "game_date": "2026-12-05",
-        "away_name": "Cleveland State",
-        "home_name": "Purdue-Fort Wayne",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.01
-      },
       "2026-12-05|Colorado State|Colorado": {
         "game_date": "2026-12-05",
         "away_name": "Colorado State",
@@ -210,14 +202,6 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 5.43
-      },
-      "2026-12-05|Cornell|Colgate": {
-        "game_date": "2026-12-05",
-        "away_name": "Cornell",
-        "home_name": "Colgate",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 4.77
       },
       "2026-12-05|Denver|SIU-Edwardsville": {
         "game_date": "2026-12-05",
@@ -234,14 +218,6 @@
         "neutral": 0,
         "spread": 23.5,
         "prediction": 25.02
-      },
-      "2026-12-05|Eastern Illinois|Bellarmine": {
-        "game_date": "2026-12-05",
-        "away_name": "Eastern Illinois",
-        "home_name": "Bellarmine",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 13.39
       },
       "2026-12-05|Eastern Michigan|Ball State": {
         "game_date": "2026-12-05",
@@ -283,14 +259,6 @@
         "spread": -7.5,
         "prediction": -6.63
       },
-      "2026-12-05|Georgia State|Louisiana-Monroe": {
-        "game_date": "2026-12-05",
-        "away_name": "Georgia State",
-        "home_name": "Louisiana-Monroe",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -6.31
-      },
       "2026-12-05|Gonzaga|UCLA": {
         "game_date": "2026-12-05",
         "away_name": "Gonzaga",
@@ -306,14 +274,6 @@
         "neutral": 1,
         "spread": 7.5,
         "prediction": 8.82
-      },
-      "2026-12-05|Hofstra|LSU": {
-        "game_date": "2026-12-05",
-        "away_name": "Hofstra",
-        "home_name": "LSU",
-        "neutral": 0,
-        "spread": 25.5,
-        "prediction": 22.7
       },
       "2026-12-05|Houston Christian|McNeese State": {
         "game_date": "2026-12-05",
@@ -467,22 +427,6 @@
         "spread": 18.5,
         "prediction": 16.88
       },
-      "2026-12-05|Norfolk State|Campbell": {
-        "game_date": "2026-12-05",
-        "away_name": "Norfolk State",
-        "home_name": "Campbell",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 13.42
-      },
-      "2026-12-05|North Carolina A&T|Maryland-Eastern Shore": {
-        "game_date": "2026-12-05",
-        "away_name": "North Carolina A&T",
-        "home_name": "Maryland-Eastern Shore",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -4.55
-      },
       "2026-12-05|North Dakota|UTEP": {
         "game_date": "2026-12-05",
         "away_name": "North Dakota",
@@ -539,14 +483,6 @@
         "spread": 23.5,
         "prediction": 20.24
       },
-      "2026-12-05|Presbyterian|Morehead State": {
-        "game_date": "2026-12-05",
-        "away_name": "Presbyterian",
-        "home_name": "Morehead State",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -5.32
-      },
       "2026-12-05|Purdue|Iowa State": {
         "game_date": "2026-12-05",
         "away_name": "Purdue",
@@ -562,14 +498,6 @@
         "neutral": 0,
         "spread": 2.5,
         "prediction": 0.99
-      },
-      "2026-12-05|Richmond|Old Dominion": {
-        "game_date": "2026-12-05",
-        "away_name": "Richmond",
-        "home_name": "Old Dominion",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.19
       },
       "2026-12-05|SMU|DePaul": {
         "game_date": "2026-12-05",
@@ -667,14 +595,6 @@
         "spread": 10.5,
         "prediction": 12.78
       },
-      "2026-12-05|St. Thomas|Bucknell": {
-        "game_date": "2026-12-05",
-        "away_name": "St. Thomas",
-        "home_name": "Bucknell",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -11.22
-      },
       "2026-12-05|Stetson|Miami (FL)": {
         "game_date": "2026-12-05",
         "away_name": "Stetson",
@@ -763,14 +683,6 @@
         "spread": 7.5,
         "prediction": 8.94
       },
-      "2026-12-05|UMBC|Delaware State": {
-        "game_date": "2026-12-05",
-        "away_name": "UMBC",
-        "home_name": "Delaware State",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -1.19
-      },
       "2026-12-05|UMass-Lowell|Boston College": {
         "game_date": "2026-12-05",
         "away_name": "UMass-Lowell",
@@ -794,14 +706,6 @@
         "neutral": 0,
         "spread": -4.5,
         "prediction": -2.51
-      },
-      "2026-12-05|USC Upstate|North Carolina Central": {
-        "game_date": "2026-12-05",
-        "away_name": "USC Upstate",
-        "home_name": "North Carolina Central",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 4.49
       },
       "2026-12-05|UTSA|South Alabama": {
         "game_date": "2026-12-05",
@@ -843,14 +747,6 @@
         "spread": 3.5,
         "prediction": 5.25
       },
-      "2026-12-05|Western Kentucky|Evansville": {
-        "game_date": "2026-12-05",
-        "away_name": "Western Kentucky",
-        "home_name": "Evansville",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -6.92
-      },
       "2026-12-05|Western Michigan|Bowling Green State": {
         "game_date": "2026-12-05",
         "away_name": "Western Michigan",
@@ -866,14 +762,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 3.71
-      },
-      "2026-12-05|Wisconsin|Marquette": {
-        "game_date": "2026-12-05",
-        "away_name": "Wisconsin",
-        "home_name": "Marquette",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 8.66
       },
       "2026-12-05|Wofford|Mercer": {
         "game_date": "2026-12-05",
@@ -898,14 +786,6 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 5.33
-      },
-      "2026-12-05|Yale|Delaware": {
-        "game_date": "2026-12-05",
-        "away_name": "Yale",
-        "home_name": "Delaware",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.16
       }
     },
     "cfb": {
