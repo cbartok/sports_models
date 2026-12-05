@@ -43,8 +43,8 @@
       "date": "2026-12-04",
       "tip_pt": "6:30 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "End of 3rd",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -52,8 +52,8 @@
       "home_abbr": "DAL",
       "away_name": "San Antonio Spurs",
       "home_name": "Dallas Mavericks",
-      "away_score": 100,
-      "home_score": 86,
+      "away_score": 129,
+      "home_score": 122,
       "spread": -8.5,
       "prediction": -8.81,
       "difference": -0.31,
@@ -65,10 +65,10 @@
         "Caleb Martin (Out)"
       ],
       "away_injuries": [],
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-05T02:30:00Z",
       "start_time_pt": "6:30 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-04 08:45 PM PST"
+  "scores_updated_at": "2026-12-04 09:45 PM PST"
 }

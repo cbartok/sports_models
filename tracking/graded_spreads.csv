@@ -97,6 +97,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-04,cbb,Florida A&M,Norfolk State,1,6.5,4.08,-2.42,59,70,11,L
 2026-12-04,cbb,Grambling,Tennessee State,1,6.5,5.16,-1.34,56,64,8,L
 2026-12-04,cbb,Harvard,Duke,0,32.5,32.54,0.04,46,78,32,L
+2026-12-04,cbb,Hawaii,Loyola Marymount,0,3.5,4.32,0.82,61,56,-5,L
 2026-12-04,cbb,Kansas State,Seton Hall,0,8.5,10.71,2.21,57,72,15,W
 2026-12-04,cbb,Lafayette,Fairleigh Dickinson,0,-1.5,0.67,2.17,74,78,4,W
 2026-12-04,cbb,Manhattan,Fairfield,0,7.5,8.5,1.0,70,81,11,W
@@ -111,4 +112,6 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-04,cfb,Jacksonville State,Liberty,0,12.5,17.43,4.93,20,17,-3,L
 2026-12-04,cfb,Louisiana Tech,Georgia Southern,0,3.0,4.51,1.51,17,41,24,W
 2026-12-04,cfb,San Diego State,Boise State,0,17.5,19.29,1.79,17,28,11,L
+2026-12-04,cfb,Texas Tech,Utah,1,2.5,6.17,3.67,33,34,1,L
 2026-12-04,nba,Philadelphia 76ers,Atlanta Hawks,0,-1.5,2.21,3.71,98,107,9,W
+2026-12-04,nba,San Antonio Spurs,Dallas Mavericks,0,-8.5,-8.81,-0.31,129,122,-7,L
