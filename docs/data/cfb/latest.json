@@ -1,173 +1,32 @@
 {
-  "slate_date": "2026-12-04",
-  "updated_at": "2026-12-04 05:02 AM PST",
+  "slate_date": "2026-12-05",
+  "updated_at": "2026-12-05 05:02 AM PST",
   "games": [
-    {
-      "date": "Dec 4",
-      "away_name": "Jacksonville State",
-      "home_name": "Liberty",
-      "neutral": 0,
-      "spread": 12.5,
-      "prediction": 17.43,
-      "qb_out_adj": 0.0,
-      "qb_out_note": "",
-      "difference": 4.93,
-      "away_injuries": [
-        "F. Baret Jr. (WR, Out)",
-        "A. Watkins (WR, Out)",
-        "A. Paul (RB, Out)"
-      ],
-      "home_injuries": [
-        "J. Marshall (RB, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 20,
-      "home_score": 17,
-      "pick_result": "L",
-      "start_time_utc": "2026-12-04T23:00:00Z",
-      "start_time_pt": "3:00 PM PT"
-    },
-    {
-      "date": "Dec 4",
-      "away_name": "Louisiana Tech",
-      "home_name": "Georgia Southern",
-      "neutral": 0,
-      "spread": 3.0,
-      "prediction": 4.51,
-      "qb_out_adj": 0.0,
-      "qb_out_note": "",
-      "difference": 1.51,
-      "away_injuries": [
-        "Dane Benedix (WR, Out)",
-        "Za'Qwaun Nunn (DL, Out)"
-      ],
-      "home_injuries": [
-        "Ashton Hollins (WR, Out)",
-        "Caleb Ellis (DL, Out)",
-        "Colin Alexander (OL, Out)",
-        "Fabo Chaney (DB, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 17,
-      "home_score": 41,
-      "pick_result": "W",
-      "start_time_utc": "2026-12-05T00:00:00Z",
-      "start_time_pt": "4:00 PM PT"
-    },
-    {
-      "date": "Dec 4",
-      "away_name": "North Dakota State",
-      "home_name": "New Mexico",
-      "neutral": 0,
-      "spread": 9.5,
-      "prediction": 9.22,
-      "qb_out_adj": 0.0,
-      "qb_out_note": "",
-      "difference": -0.28,
-      "away_injuries": [
-        "Alijah Wayne (DT, Out)",
-        "Braylon Toliver (RB, Out)",
-        "Carter Appl (LB, Out)",
-        "Cash Danner (TE, Out)"
-      ],
-      "home_injuries": [
-        "Jack Layne (QB, Out)",
-        "James Laubstein (QB, Out)",
-        "Abraham Williams (WR, Out)",
-        "Cody Thumlert (DE, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 27,
-      "home_score": 30,
-      "pick_result": "W",
-      "start_time_utc": "2026-12-05T02:00:00Z",
-      "start_time_pt": "6:00 PM PT"
-    },
-    {
-      "date": "Dec 4",
-      "away_name": "San Diego State",
-      "home_name": "Boise State",
-      "neutral": 0,
-      "spread": 17.5,
-      "prediction": 19.29,
-      "qb_out_adj": 0.0,
-      "qb_out_note": "",
-      "difference": 1.79,
-      "away_injuries": [
-        "Bert Emanuel JR (WR, Out)",
-        "Charlie Stewart (ILB, Out)",
-        "Craig Walker (WR, Out)",
-        "DJ Overstreet (RB, Out)"
-      ],
-      "home_injuries": [
-        "Carson Rasmussen (OL, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 17,
-      "home_score": 28,
-      "pick_result": "L",
-      "start_time_utc": "2026-12-05T01:00:00Z",
-      "start_time_pt": "5:00 PM PT"
-    },
-    {
-      "date": "Dec 4",
-      "away_name": "Texas Tech",
-      "home_name": "Utah",
-      "neutral": 1,
-      "spread": 2.5,
-      "prediction": 6.17,
-      "qb_out_adj": 0.0,
-      "qb_out_note": "",
-      "difference": 3.67,
-      "away_injuries": [
-        "D. Lee Jr. (WR, Out)",
-        "C. Dickey (RB, Out)"
-      ],
-      "home_injuries": [],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 33,
-      "home_score": 34,
-      "pick_result": "L",
-      "start_time_utc": "2026-12-05T01:00:00Z",
-      "start_time_pt": "5:00 PM PT"
-    },
     {
       "date": "Dec 5",
       "away_name": "North Texas",
       "home_name": "UTSA",
       "neutral": 0,
       "spread": 4.5,
-      "prediction": 1.79,
+      "prediction": 1.8,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": -2.71,
+      "difference": -2.7,
       "away_injuries": [],
       "home_injuries": [
         "B. Donnell (RB, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/5 - 8:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-06T01:00:00Z",
-      "start_time_pt": "5:00 PM PT"
+      ]
     },
     {
       "date": "Dec 5",
       "away_name": "Texas",
       "home_name": "Georgia",
       "neutral": 1,
-      "spread": 7.5,
-      "prediction": 10.2,
+      "spread": 8.5,
+      "prediction": 10.22,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": 2.7,
+      "difference": 1.72,
       "away_injuries": [
         "Hero Kanu (DL, Out)",
         "Hollywood Smothers (RB, Out)",
@@ -178,14 +37,7 @@
         "AJ Kruah (ILB, Out)",
         "Amaris Williams (OLB, Out)",
         "Kyron Jones (DB, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/5 - 4:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-05T21:00:00Z",
-      "start_time_pt": "1:00 PM PT"
+      ]
     },
     {
       "date": "Dec 5",
@@ -193,10 +45,10 @@
       "home_name": "Buffalo",
       "neutral": 1,
       "spread": -7.5,
-      "prediction": -6.39,
+      "prediction": -6.41,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": 1.11,
+      "difference": 1.09,
       "away_injuries": [
         "T. Kelleher (TE, Out)",
         "K. Gilbert Jr. (WR, Out)",
@@ -206,14 +58,7 @@
         "E. Holmes (QB, Out)",
         "B. Mays (WR, Out)",
         "T. Richards (WR, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/5 - 12:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-05T17:00:00Z",
-      "start_time_pt": "9:00 AM PT"
+      ]
     },
     {
       "date": "Dec 5",
@@ -221,10 +66,10 @@
       "home_name": "Indiana",
       "neutral": 1,
       "spread": 14.0,
-      "prediction": 6.75,
+      "prediction": 6.71,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": -7.25,
+      "difference": -7.29,
       "away_injuries": [
         "Nico Iamaleava (QB, Out)",
         "Ashton Sanders (DL, Out)",
@@ -236,14 +81,7 @@
         "Drew Clausen (LS, Out)",
         "Joe Brunner (OL, Out)",
         "A.J. Harris (DB, Doubtful)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/5 - 8:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-06T01:00:00Z",
-      "start_time_pt": "5:00 PM PT"
+      ]
     },
     {
       "date": "Dec 5",
@@ -251,10 +89,10 @@
       "home_name": "Miami (FL)",
       "neutral": 1,
       "spread": 3.0,
-      "prediction": 0.5,
+      "prediction": 0.49,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": -2.5,
+      "difference": -2.51,
       "away_injuries": [
         "Dalton DeBoer (OL, Out)",
         "Devin Cook (DB, Out)",
@@ -265,15 +103,7 @@
         "J. Moore (WR, Out)",
         "C. Brown (RB, Out)",
         "L. Gilbert (TE, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/5 - 12:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-05T17:00:00Z",
-      "start_time_pt": "9:00 AM PT"
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-04 10:45 PM PST"
+  ]
 }

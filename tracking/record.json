@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 05:01 AM PST",
+  "updated_at": "2026-12-05 05:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1058,15 +1058,15 @@
         "home_name": "UTSA",
         "neutral": 0,
         "spread": 4.5,
-        "prediction": 1.79
+        "prediction": 1.8
       },
       "2026-12-05|Texas|Georgia": {
         "game_date": "2026-12-05",
         "away_name": "Texas",
         "home_name": "Georgia",
         "neutral": 1,
-        "spread": 7.5,
-        "prediction": 10.2
+        "spread": 8.5,
+        "prediction": 10.22
       },
       "2026-12-05|Toledo|Buffalo": {
         "game_date": "2026-12-05",
@@ -1074,7 +1074,7 @@
         "home_name": "Buffalo",
         "neutral": 1,
         "spread": -7.5,
-        "prediction": -6.39
+        "prediction": -6.41
       },
       "2026-12-05|Wake Forest|Miami (FL)": {
         "game_date": "2026-12-05",
@@ -1082,7 +1082,7 @@
         "home_name": "Miami (FL)",
         "neutral": 1,
         "spread": 3.0,
-        "prediction": 0.5
+        "prediction": 0.49
       },
       "2026-12-05|UCLA|Indiana": {
         "game_date": "2026-12-05",
@@ -1090,7 +1090,7 @@
         "home_name": "Indiana",
         "neutral": 1,
         "spread": 14.0,
-        "prediction": 6.75
+        "prediction": 6.71
       }
     },
     "nfl": {
