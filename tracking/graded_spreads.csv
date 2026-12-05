@@ -122,9 +122,14 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-05,cbb,Dayton,Florida State,0,10.5,9.12,-1.38,81,95,14,L
 2026-12-05,cbb,ETSU,VMI,0,-3.5,-2.96,0.54,70,68,-2,W
 2026-12-05,cbb,Florida Atlantic,St. Bonaventure,0,6.5,5.22,-1.28,72,77,5,W
+2026-12-05,cbb,Holy Cross,Stonehill,0,7.5,6.81,-0.69,68,70,2,W
 2026-12-05,cbb,Louisville,Michigan,1,-5.5,-5.97,-0.47,74,91,17,L
 2026-12-05,cbb,Memphis,Baylor,0,10.5,8.92,-1.58,76,90,14,L
 2026-12-05,cbb,Nebraska,Creighton,0,1.5,0.69,-0.81,78,73,-5,W
+2026-12-05,cbb,Northern Kentucky,Detroit,0,-4.5,-2.24,2.26,69,63,-6,L
 2026-12-05,cbb,Providence,Rhode Island,0,-5.5,-4.83,0.67,71,75,4,W
+2026-12-05,cbb,Queens (NC),Gardner-Webb,0,-9.5,-8.59,0.91,86,75,-11,L
 2026-12-05,cbb,Stony Brook,Maine,0,-5.5,-4.59,0.91,65,50,-15,L
+2026-12-05,cbb,The Citadel,Western Carolina,0,9.5,8.67,-0.83,48,69,21,L
 2026-12-05,cbb,Youngstown State,Robert Morris,0,1.5,3.07,1.57,69,59,-10,L
+2026-12-05,cfb,Wake Forest,Miami (FL),1,3.0,0.49,-2.51,34,31,-3,W
