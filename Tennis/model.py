@@ -256,6 +256,12 @@ class TourStateEngine:
         t_bias = self.t_speed_sum.get(tkey, 0.0) / (tn + 60.0) if tn > 0 else 0.0
         mu = mu_surf + t_bias
 
+        # Staleness guard: if upstream match CSV lags >14d behind match date,
+        # avoid injecting fake "rust", RD inflation, or surface-transition penalties.
+        data_lag = (dt - self.last_match_date).days if self.last_match_date is not None else 0
+        is_stale = data_lag > 14
+        ref_dt = self.last_match_date if (is_stale and self.last_match_date is not None) else dt
+
         ea_all = self.elo_all.get(pa, 1480.0)
         eb_all = self.elo_all.get(pb, 1480.0)
         ea_s = self.elo_surf.get(pa, {}).get(surf, ea_all)
@@ -266,8 +272,8 @@ class TourStateEngine:
         gb_all = self.gelo_all.get(pb, eb_all)
         ga_s = self.gelo_surf.get(pa, {}).get(surf, ga_all)
         gb_s = self.gelo_surf.get(pb, {}).get(surf, gb_all)
-        rd_a, _ = self._effective_rd(pa, surf, dt)
-        rd_b, _ = self._effective_rd(pb, surf, dt)
+        rd_a, _ = self._effective_rd(pa, surf, ref_dt)
+        rd_b, _ = self._effective_rd(pb, surf, ref_dt)
 
         def get_sr(p: str):
             na = self.stat_n.get(p, 0)
@@ -291,24 +297,27 @@ class TourStateEngine:
 
         def get_sit(p: str):
             ld = self.last_date.get(p)
-            off = max((dt - ld).days, 0) if ld is not None else 60
+            off = max((ref_dt - ld).days, 0) if ld is not None else 60
             m3 = m7 = m14 = c7 = 0.0
             rec = self.recent_matches.get(p, [])
-            for d, mins, won, mflag in rec:
-                dd = (dt - d).days
-                if 0 <= dd <= 3:
-                    m3 += mins
-                if 0 <= dd <= 7:
-                    m7 += mins
-                    c7 += 1
-                if 0 <= dd <= 14:
-                    m14 += mins
+            if not is_stale:
+                for d, mins, won, mflag in rec:
+                    dd = (dt - d).days
+                    if 0 <= dd <= 3:
+                        m3 += mins
+                    if 0 <= dd <= 7:
+                        m7 += mins
+                        c7 += 1
+                    if 0 <= dd <= 14:
+                        m14 += mins
             last10 = rec[-10:]
             w10 = (sum(x[2] for x in last10) + 2.5) / (len(last10) + 5.0)
             main10 = (sum(x[3] for x in last10) + 1.5) / (len(last10) + 3.0)
             lsd = self.last_surf_date.get(p, {}).get(surf)
-            surf_gap = (dt - lsd).days if lsd is not None else 60
-            surf_trans = 1.0 if (self.last_surf.get(p) is not None and self.last_surf.get(p) != surf and surf_gap >= 25) else 0.0
+            surf_gap = (ref_dt - lsd).days if lsd is not None else 60
+            surf_trans = 0.0 if is_stale else (
+                1.0 if (self.last_surf.get(p) is not None and self.last_surf.get(p) != surf and surf_gap >= 25) else 0.0
+            )
             hist = self.spw_hist.get(p, [])
             vol = float(np.std(hist)) if len(hist) >= 4 else 0.06
             df2_f = self.df2_fast.get(p, self.default_df2)
