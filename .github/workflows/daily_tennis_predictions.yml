@@ -30,15 +30,35 @@ jobs:
       - name: Install dependencies
         run: pip install -r "Tennis/requirements.txt"
 
+      - name: Download cached Tennis models from GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release download tennis-models-latest -D Tennis --clobber || echo "No cached release assets yet; will rebuild."
+
       - name: Run daily ATP & WTA Tennis model
         working-directory: "Tennis"
         run: |
           DOW=$(TZ='America/Los_Angeles' date +%u)
-          if [ "${{ github.event.inputs.rebuild }}" = "true" ] || [ "$DOW" = "7" ]; then
+          if [ "${{ github.event.inputs.rebuild }}" = "true" ] || [ "$DOW" = "7" ] || [ ! -f atp_model.pickle ] || [ ! -f wta_model.pickle ]; then
+            echo "REBUILT=true" >> "$GITHUB_ENV"
             python tennis_daily_runner.py --rebuild
           else
+            echo "REBUILT=false" >> "$GITHUB_ENV"
             python tennis_daily_runner.py
           fi
+
+      - name: Upload rebuilt Tennis models to GitHub Release (zero git bloat)
+        if: env.REBUILT == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! gh release view tennis-models-latest >/dev/null 2>&1; then
+            gh release create tennis-models-latest \
+              --title "Tennis Models (Latest Weekly Snapshot)" \
+              --notes "Auto-updated every Sunday by daily_tennis_predictions.yml (zero git history bloat)."
+          fi
+          gh release upload tennis-models-latest Tennis/atp_model.pickle Tennis/wta_model.pickle --clobber
 
       - name: Update Tennis +EV Ledger
         run: python tracking/update_record.py --sport tennis
@@ -47,7 +67,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/tennis/latest.json Tennis/atp_model.pickle Tennis/wta_model.pickle tracking/record.json tracking/RECORD.md
+          git add docs/data/tennis/latest.json tracking/record.json tracking/RECORD.md
           [ -f tracking/graded_tennis.csv ] && git add tracking/graded_tennis.csv
           if ! git diff --cached --quiet; then
             git commit -m "Update Tennis predictions ($(TZ='America/Los_Angeles' date +'%Y-%m-%d %H:%M %Z'))"
