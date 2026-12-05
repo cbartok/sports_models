@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 09:45 PM PST",
+  "updated_at": "2026-12-04 10:45 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -25,7 +25,7 @@
     },
     "cfb": {
       "all": {
-        "w": 1,
+        "w": 2,
         "l": 3,
         "p": 0
       },
@@ -123,14 +123,6 @@
   "pending": {
     "cbb": {},
     "cfb": {
-      "2026-12-04|North Dakota State|New Mexico": {
-        "game_date": "2026-12-04",
-        "away_name": "North Dakota State",
-        "home_name": "New Mexico",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 9.22
-      },
       "2026-12-05|Indiana|UCLA": {
         "game_date": "2026-12-05",
         "away_name": "Indiana",
