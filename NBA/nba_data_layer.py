@@ -792,8 +792,8 @@ class NbaDataLayer:
                     pm = float(rec.get("PLUS_MINUS") or 0.0)
 
                     tsa = fga + 0.44 * fta
-                    scoring_val = (pts - lg_pts_per_tsa * tsa) + 0.12 * fg3m
-                    raw_off = ((scoring_val + 0.58 * ast + 0.65 * oreb - 1.15 * tov) / p_poss) * 100.0
+                    scoring_val = (pts - 0.91 * lg_pts_per_tsa * tsa) + 0.15 * fg3m
+                    raw_off = ((scoring_val + 0.65 * ast + 0.45 * oreb - 0.90 * tov) / p_poss) * 100.0
                     raw_def = ((1.35 * stl + 0.85 * blk + 0.24 * dreb - 0.30 * pf) / p_poss) * 100.0
 
                     w_off_sum += p_min * raw_off
@@ -1591,7 +1591,7 @@ class NbaDataLayer:
                         p_min = rec["MIN"]
                         p_poss = max(1.0, (p_min / t_min_tot) * 5.0 * game_poss)
                         tsa = rec["FGA"] + 0.44 * rec["FTA"]
-                        raw_off = (((rec["PTS"] - state["lg_pts_per_tsa"] * tsa) + 0.12 * rec["FG3M"] + 0.58 * rec["AST"] + 0.65 * rec["OREB"] - 1.15 * rec["TOV"]) / p_poss) * 100.0
+                        raw_off = (((rec["PTS"] - 0.91 * state["lg_pts_per_tsa"] * tsa) + 0.15 * rec["FG3M"] + 0.65 * rec["AST"] + 0.45 * rec["OREB"] - 0.90 * rec["TOV"]) / p_poss) * 100.0
                         raw_def = ((1.35 * rec["STL"] + 0.85 * rec["BLK"] + 0.24 * rec["DREB"] - 0.30 * rec["PF"]) / p_poss) * 100.0
                         w_off += p_min * raw_off
                         w_def += p_min * raw_def
