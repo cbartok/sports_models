@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-04",
-  "updated_at": "2026-12-04 03:35 PM PST",
+  "updated_at": "2026-12-04 04:05 PM PST",
   "model_mode": "FULL",
   "games": [
     {
@@ -10,15 +10,15 @@
       "status": "Preview",
       "game_state": "Preview",
       "status_detail": "12/4 - 7:00 PM EST",
-      "lineup_status": "PROJ",
+      "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
       "away_abbr": "PHI",
       "home_abbr": "ATL",
       "away_name": "Philadelphia 76ers",
       "home_name": "Atlanta Hawks",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -1.5,
       "prediction": 2.21,
       "difference": 3.71,
@@ -32,10 +32,7 @@
       "away_injuries": [
         "Jaylen Brown (Out)",
         "Dean Wade (Out)"
-      ],
-      "pick_result": null,
-      "start_time_utc": "2026-12-05T00:00:00Z",
-      "start_time_pt": "4:00 PM PT"
+      ]
     },
     {
       "espn_id": "401909451",
@@ -51,8 +48,8 @@
       "home_abbr": "DAL",
       "away_name": "San Antonio Spurs",
       "home_name": "Dallas Mavericks",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -8.5,
       "prediction": -8.65,
       "difference": -0.15,
@@ -63,11 +60,7 @@
       "home_injuries": [
         "Caleb Martin (Q)"
       ],
-      "away_injuries": [],
-      "pick_result": null,
-      "start_time_utc": "2026-12-05T02:30:00Z",
-      "start_time_pt": "6:30 PM PT"
+      "away_injuries": []
     }
-  ],
-  "scores_updated_at": "2026-12-04 03:45 PM PST"
+  ]
 }
