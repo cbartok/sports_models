@@ -57,8 +57,14 @@ def load_existing_slate(slate_date: str) -> dict[str, dict[str, Any]]:
         return {}
 
 
+MAX_PICK_ML = 250          # Block Hail-Mary longshots (e.g. R1 Slam +800/+1400 dogs)
+MIN_PICK_PROB = 0.28       # Pick must have >= 28% model win probability
+MIN_PICK_PROB_EDGE = 0.03  # Model must beat Pinnacle devigged prob by >= 3.0%
+MIN_PICK_EV = 0.025        # Minimum +2.5% EV vs vigged Pinnacle line
+
+
 def attach_market_metrics(rec: dict[str, Any], ml_a: int | None, ml_b: int | None, provider: str | None) -> None:
-    """Compute power-devigged market probabilities, EV, and Quarter-Kelly when odds exist."""
+    """Compute power-devigged market probabilities, EV, and guardrail-filtered Best Pick."""
     rec["ml_a"] = ml_a
     rec["ml_b"] = ml_b
     rec["ml_a_str"] = format_american(ml_a)
@@ -71,22 +77,31 @@ def attach_market_metrics(rec: dict[str, Any], ml_a: int | None, ml_b: int | Non
         ev_b = calc_ev(rec["win_prob_b"], ml_b)
         kelly_a = calc_kelly_fraction(rec["win_prob_a"], ml_a)
         kelly_b = calc_kelly_fraction(rec["win_prob_b"], ml_b)
+        edge_a = (rec["win_prob_a"] - mkt_a) if mkt_a is not None else 0.0
+        edge_b = (rec["win_prob_b"] - mkt_b) if mkt_b is not None else 0.0
         rec["mkt_prob_a"] = round(mkt_a, 4) if mkt_a is not None else None
         rec["mkt_prob_b"] = round(mkt_b, 4) if mkt_b is not None else None
         rec["ev_a"] = round(ev_a, 4)
         rec["ev_b"] = round(ev_b, 4)
         rec["kelly_a"] = round(kelly_a, 4)
         rec["kelly_b"] = round(kelly_b, 4)
-        if ev_a >= ev_b and ev_a > 0:
-            rec["best_bet_side"] = "A"
-            rec["best_bet_player"] = rec["player_a"]
-            rec["best_ev"] = round(ev_a, 4)
-            rec["best_kelly"] = round(kelly_a, 4)
-        elif ev_b > ev_a and ev_b > 0:
-            rec["best_bet_side"] = "B"
-            rec["best_bet_player"] = rec["player_b"]
-            rec["best_ev"] = round(ev_b, 4)
-            rec["best_kelly"] = round(kelly_b, 4)
+
+        def _qualifies(ml: int, prob: float, edge: float, ev: float) -> bool:
+            return ml <= MAX_PICK_ML and prob >= MIN_PICK_PROB and edge >= MIN_PICK_PROB_EDGE and ev >= MIN_PICK_EV
+
+        cand = []
+        if _qualifies(ml_a, rec["win_prob_a"], edge_a, ev_a):
+            cand.append(("A", rec["player_a"], ev_a, kelly_a))
+        if _qualifies(ml_b, rec["win_prob_b"], edge_b, ev_b):
+            cand.append(("B", rec["player_b"], ev_b, kelly_b))
+
+        if cand:
+            cand.sort(key=lambda x: x[2], reverse=True)
+            side, player, ev_val, k_val = cand[0]
+            rec["best_bet_side"] = side
+            rec["best_bet_player"] = player
+            rec["best_ev"] = round(ev_val, 4)
+            rec["best_kelly"] = round(k_val, 4)
         else:
             rec["best_bet_side"] = None
             rec["best_bet_player"] = None
