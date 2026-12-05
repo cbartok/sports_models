@@ -301,7 +301,10 @@ class TourStateEngine:
 
         def get_sit(p: str):
             ld = self.last_date.get(p)
-            off = max((ref_dt - ld).days, 0) if ld is not None else 60
+            if is_stale:
+                off = 7
+            else:
+                off = max((dt - ld).days, 0) if ld is not None else 60
             m3 = m7 = m14 = c7 = 0.0
             rec = self.recent_matches.get(p, [])
             if not is_stale:
