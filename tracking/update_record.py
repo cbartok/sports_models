@@ -24,10 +24,12 @@ RECORD_MD = os.path.join(REPO_ROOT, "tracking", "RECORD.md")
 GRADED_SPREADS_CSV = os.path.join(REPO_ROOT, "tracking", "graded_spreads.csv")
 GRADED_MLB_CSV = os.path.join(REPO_ROOT, "tracking", "graded_mlb.csv")
 GRADED_GOLF_CSV = os.path.join(REPO_ROOT, "tracking", "graded_golf.csv")
+GRADED_TENNIS_CSV = os.path.join(REPO_ROOT, "tracking", "graded_tennis.csv")
 
 SPREAD_LOG_CAPS = {"cbb": 1500, "cfb": 800, "nfl": 600, "nba": 1500}
 MLB_LOG_CAP = 1500
 GOLF_LOG_CAP = 150
+TENNIS_LOG_CAP = 2000
 
 SPREAD_LOG_FIELDS = [
     "date", "sport", "away_name", "home_name", "neutral",
@@ -43,6 +45,10 @@ GOLF_LOG_FIELDS = [
     "disagreement_pairs", "disagreement_h2h_pct",
     "ev_picks", "ev_wins", "ev_expected_wins", "ev_units",
     "ev_avg_finish", "ev_top10", "ev_top20",
+]
+TENNIS_LOG_FIELDS = [
+    "date", "match_id", "tour", "tournament", "player_a", "player_b",
+    "best_bet_player", "best_ml", "best_ev", "score", "outcome", "units",
 ]
 
 
@@ -143,6 +149,7 @@ LATEST_PATHS = {
     "nba": os.path.join(REPO_ROOT, "docs", "data", "nba", "latest.json"),
     "mlb": os.path.join(REPO_ROOT, "docs", "data", "mlb", "latest.json"),
     "golf": os.path.join(REPO_ROOT, "docs", "data", "golf", "latest.json"),
+    "tennis": os.path.join(REPO_ROOT, "docs", "data", "tennis", "latest.json"),
 }
 
 NFL_ABBR_TO_NAME = {
@@ -169,6 +176,14 @@ def _empty_golf_totals():
     }
 
 
+def _empty_tennis_totals():
+    return {
+        "all_ev": {"w": 0, "l": 0, "units": 0.0},
+        "ev_2_5": {"w": 0, "l": 0, "units": 0.0},
+        "ev_5_0": {"w": 0, "l": 0, "units": 0.0},
+    }
+
+
 def _empty_spread_buckets():
     return {
         "all": {"w": 0, "l": 0, "p": 0},
@@ -191,8 +206,9 @@ def _empty_record():
                 "ev_2_5": {"w": 0, "l": 0, "units": 0.0},
             },
             "golf": _empty_golf_totals(),
+            "tennis": _empty_tennis_totals(),
         },
-        "pending": {"cbb": {}, "cfb": {}, "nfl": {}, "nba": {}, "mlb": {}, "golf": {}},
+        "pending": {"cbb": {}, "cfb": {}, "nfl": {}, "nba": {}, "mlb": {}, "golf": {}, "tennis": {}},
     }
 
 
@@ -204,6 +220,8 @@ def _load_record():
         rec.setdefault("pending", {}).setdefault("golf", {})
         rec.setdefault("totals", {}).setdefault("nba", _empty_spread_buckets())
         rec.setdefault("pending", {}).setdefault("nba", {})
+        rec.setdefault("totals", {}).setdefault("tennis", _empty_tennis_totals())
+        rec.setdefault("pending", {}).setdefault("tennis", {})
         return rec
     return _empty_record()
 
@@ -893,15 +911,190 @@ def _write_markdown(record: dict):
         f"| **Strong +EV Plays (≥ 10%)** | {_fmt_golf_wins(g['ev_10_plus'])} | {_fmt_golf_units(g['ev_10_plus'])} | {pending_10_picks} |",
         "",
         f"*Tournaments Graded: {ev_cnt} · Top-10 Winner Capture: {t10_str} · Top-20 Winner Capture: {t20_str} · Median Winner Rank: {med_str}*",
+    ]
+
+    tn = t.get("tennis", _empty_tennis_totals())
+    tn_pend = len(record["pending"].get("tennis", {}))
+
+    def _fmt_tennis(b):
+        dec = b["w"] + b["l"]
+        pct = f"{(b['w'] / dec) * 100:.1f}%" if dec > 0 else "—"
+        roi = f", {(b['units'] / dec) * 100:+.1f}% ROI" if dec > 0 else ""
+        return f"{b['w']}-{b['l']} ({pct}, {b['units']:+.2f}u{roi})"
+
+    lines += [
+        "",
+        "## ATP & WTA Tennis Moneyline (Pinnacle +EV Picks, Flat 1u)",
+        "",
+        "| Tier | Record & Units | Pending |",
+        "| :--- | :---: | :---: |",
+        f"| **All +EV Picks (> 0%)** | {_fmt_tennis(tn['all_ev'])} | {tn_pend} |",
+        f"| **+EV ≥ 2.5% Picks** | {_fmt_tennis(tn['ev_2_5'])} | — |",
+        f"| **+EV ≥ 5.0% Picks** | {_fmt_tennis(tn['ev_5_0'])} | — |",
         "",
     ]
     with open(RECORD_MD, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 
 
+def _append_tennis_log(new_rows: list[dict]) -> None:
+    if not new_rows:
+        return
+    existing: list[dict] = []
+    if os.path.exists(GRADED_TENNIS_CSV):
+        with open(GRADED_TENNIS_CSV, encoding="utf-8", newline="") as f:
+            existing = list(csv.DictReader(f))
+    seen = {str(r["match_id"]) for r in existing}
+    for r in new_rows:
+        mid = str(r["match_id"])
+        if mid not in seen:
+            existing.append({fld: r[fld] for fld in TENNIS_LOG_FIELDS})
+            seen.add(mid)
+    existing = existing[-TENNIS_LOG_CAP:]
+    os.makedirs(os.path.dirname(GRADED_TENNIS_CSV), exist_ok=True)
+    with open(GRADED_TENNIS_CSV, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=TENNIS_LOG_FIELDS)
+        w.writeheader()
+        w.writerows(existing)
+
+
+def _fetch_espn_tennis_finals() -> dict[str, dict]:
+    """Fetch completed ATP & WTA singles match winners and scores from ESPN's active scoreboards."""
+    out: dict[str, dict] = {}
+    for tour in ("atp", "wta"):
+        url = f"https://site.api.espn.com/apis/site/v2/sports/tennis/{tour}/scoreboard"
+        try:
+            resp = requests.get(url, timeout=15)
+            resp.raise_for_status()
+            events = resp.json().get("events") or []
+        except Exception:
+            continue
+        for ev in events:
+            for grp in ev.get("groupings") or []:
+                for comp in grp.get("competitions") or []:
+                    cid = str(comp.get("id") or "")
+                    comps = comp.get("competitors") or []
+                    if not cid or len(comps) != 2:
+                        continue
+                    st = (comp.get("status") or {}).get("type") or {}
+                    if (st.get("state") or "").lower() != "post":
+                        continue
+                    desc = (st.get("shortDetail") or st.get("description") or "").lower()
+                    if "walkover" in desc or "w/o" in desc:
+                        out[f"{tour}_{cid}"] = {"void": True}
+                        continue
+                    w_side = "A" if comps[0].get("winner") else ("B" if comps[1].get("winner") else None)
+                    if not w_side:
+                        continue
+                    ls0 = comps[0].get("linescores") or []
+                    ls1 = comps[1].get("linescores") or []
+                    sets = [f"{int(a['value'])}-{int(b['value'])}" for a, b in zip(ls0, ls1) if a.get("value") is not None and b.get("value") is not None]
+                    out[f"{tour}_{cid}"] = {"void": False, "winner_side": w_side, "score": ", ".join(sets)}
+    return out
+
+
+def _grade_tennis(record: dict, now_pt: datetime) -> tuple[int, int]:
+    """Grade finished Tennis +EV Pinnacle picks (flat 1u) and enqueue new Preview picks."""
+    pending = record["pending"].setdefault("tennis", {})
+    totals = record["totals"].setdefault("tennis", _empty_tennis_totals())
+    graded_count = 0
+    logged_rows = []
+
+    if pending:
+        finals_map = _fetch_espn_tennis_finals()
+        # Also check latest.json in case a match already went Final there
+        latest_path = LATEST_PATHS["tennis"]
+        if os.path.exists(latest_path):
+            try:
+                with open(latest_path, encoding="utf-8") as f:
+                    for m in json.load(f).get("matches", []):
+                        mid = m.get("match_id")
+                        if mid and m.get("status") == "Final" and m.get("winner_side") in ("A", "B") and mid not in finals_map:
+                            finals_map[mid] = {"void": False, "winner_side": m["winner_side"], "score": m.get("score", "")}
+            except Exception:
+                pass
+
+        to_remove = []
+        for mid, g in list(pending.items()):
+            try:
+                if (now_pt.date() - datetime.strptime(g["match_date"], "%Y-%m-%d").date()).days > 5:
+                    to_remove.append(mid)
+                    continue
+                res = finals_map.get(mid)
+                if not res:
+                    continue
+                if res.get("void"):
+                    to_remove.append(mid)
+                    continue
+                won = g["best_bet_side"] == res["winner_side"]
+                ml = float(g["best_ml"])
+                profit = (ml / 100.0 if ml > 0 else 100.0 / abs(ml)) if won else -1.0
+                ev = float(g["best_ev"])
+
+                for bucket, thresh in (("all_ev", 0.0), ("ev_2_5", 0.025), ("ev_5_0", 0.05)):
+                    if ev >= thresh:
+                        totals[bucket]["w" if won else "l"] += 1
+                        totals[bucket]["units"] = round(totals[bucket]["units"] + profit, 2)
+
+                logged_rows.append(
+                    {
+                        "date": g["match_date"],
+                        "match_id": mid,
+                        "tour": g["tour"],
+                        "tournament": g["tournament"],
+                        "player_a": g["player_a"],
+                        "player_b": g["player_b"],
+                        "best_bet_player": g["best_bet_player"],
+                        "best_ml": int(g["best_ml"]),
+                        "best_ev": round(ev, 4),
+                        "score": res.get("score", ""),
+                        "outcome": "W" if won else "L",
+                        "units": round(profit, 3),
+                    }
+                )
+                to_remove.append(mid)
+                graded_count += 1
+            except Exception:
+                continue
+
+        for k in to_remove:
+            pending.pop(k, None)
+        _append_tennis_log(logged_rows)
+
+    added = 0
+    latest_path = LATEST_PATHS["tennis"]
+    if os.path.exists(latest_path):
+        with open(latest_path, encoding="utf-8") as f:
+            payload = json.load(f)
+        for m in payload.get("matches", []):
+            if m.get("status") == "Final" or not m.get("best_bet_side") or not m.get("best_ev"):
+                continue
+            if float(m["best_ev"]) <= 0:
+                continue
+            pick_ml = m["ml_a"] if m["best_bet_side"] == "A" else m["ml_b"]
+            if pick_ml is None:
+                continue
+            mid = str(m["match_id"])
+            if mid not in pending:
+                pending[mid] = {
+                    "match_date": m.get("match_date", now_pt.strftime("%Y-%m-%d")),
+                    "tour": m.get("tour", ""),
+                    "tournament": m.get("tournament", ""),
+                    "player_a": m.get("player_a", ""),
+                    "player_b": m.get("player_b", ""),
+                    "best_bet_side": m["best_bet_side"],
+                    "best_bet_player": m["best_bet_player"],
+                    "best_ml": int(pick_ml),
+                    "best_ev": float(m["best_ev"]),
+                }
+                added += 1
+
+    return graded_count, added
+
+
 def main():
     parser = argparse.ArgumentParser(description="Update running W-L-P record for a sport.")
-    parser.add_argument("--sport", required=True, choices=["cbb", "cfb", "nfl", "nba", "mlb", "golf"])
+    parser.add_argument("--sport", required=True, choices=["cbb", "cfb", "nfl", "nba", "mlb", "golf", "tennis"])
     args = parser.parse_args()
 
     os.makedirs(os.path.dirname(RECORD_JSON), exist_ok=True)
@@ -912,6 +1105,8 @@ def main():
         graded, added = _grade_mlb(record, now_pt)
     elif args.sport == "golf":
         graded, added = _grade_golf(record, now_pt)
+    elif args.sport == "tennis":
+        graded, added = _grade_tennis(record, now_pt)
     else:
         graded, added = _grade_spread_sport(record, args.sport, now_pt)
 
@@ -920,7 +1115,7 @@ def main():
         json.dump(record, f, indent=2)
     _write_markdown(record)
 
-    unit_lbl = "tournaments" if args.sport == "golf" else "games"
+    unit_lbl = "tournaments" if args.sport == "golf" else ("matches" if args.sport == "tennis" else "games")
     print(
         f"[{args.sport.upper()}] Graded {graded} finished {unit_lbl} | "
         f"Tracking {len(record['pending'][args.sport])} pending {unit_lbl}."

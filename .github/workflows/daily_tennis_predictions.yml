@@ -40,11 +40,15 @@ jobs:
             python tennis_daily_runner.py
           fi
 
+      - name: Update Tennis +EV Ledger
+        run: python tracking/update_record.py --sport tennis
+
       - name: Publish updated Tennis predictions to GitHub Pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/tennis/latest.json Tennis/atp_model.pickle Tennis/wta_model.pickle
+          git add docs/data/tennis/latest.json Tennis/atp_model.pickle Tennis/wta_model.pickle tracking/record.json tracking/RECORD.md
+          [ -f tracking/graded_tennis.csv ] && git add tracking/graded_tennis.csv
           if ! git diff --cached --quiet; then
             git commit -m "Update Tennis predictions ($(TZ='America/Los_Angeles' date +'%Y-%m-%d %H:%M %Z'))"
             git pull --rebase origin master

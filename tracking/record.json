@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 10:45 PM PST",
+  "updated_at": "2026-12-05 12:20 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -117,6 +117,23 @@
         "w": 1,
         "l": 1,
         "p": 0
+      }
+    },
+    "tennis": {
+      "all_ev": {
+        "w": 0,
+        "l": 0,
+        "units": 0.0
+      },
+      "ev_2_5": {
+        "w": 0,
+        "l": 0,
+        "units": 0.0
+      },
+      "ev_5_0": {
+        "w": 0,
+        "l": 0,
+        "units": 0.0
       }
     }
   },
@@ -421,6 +438,52 @@
         }
       }
     },
-    "nba": {}
+    "nba": {},
+    "tennis": {
+      "wta_186875": {
+        "match_date": "2026-12-05",
+        "tour": "WTA",
+        "tournament": "Open Angers Loire Tr\u00e9laz\u00e9",
+        "player_a": "Zhang Shuai",
+        "player_b": "Aliona Falei",
+        "best_bet_side": "B",
+        "best_bet_player": "Aliona Falei",
+        "best_ml": 132,
+        "best_ev": 0.2403
+      },
+      "wta_186876": {
+        "match_date": "2026-12-05",
+        "tour": "WTA",
+        "tournament": "Open Angers Loire Tr\u00e9laz\u00e9",
+        "player_a": "Teodora Kostovic",
+        "player_b": "Clara Burel",
+        "best_bet_side": "A",
+        "best_bet_player": "Teodora Kostovic",
+        "best_ml": 219,
+        "best_ev": 0.3711
+      },
+      "wta_186919": {
+        "match_date": "2026-12-05",
+        "tour": "WTA",
+        "tournament": "Quito Open",
+        "player_a": "Ipek Oz",
+        "player_b": "Laura Pigossi",
+        "best_bet_side": "B",
+        "best_bet_player": "Laura Pigossi",
+        "best_ml": 145,
+        "best_ev": 0.2598
+      },
+      "wta_186918": {
+        "match_date": "2026-12-05",
+        "tour": "WTA",
+        "tournament": "Quito Open",
+        "player_a": "Anastasia Zolotareva",
+        "player_b": "Darja Semenistaja",
+        "best_bet_side": "A",
+        "best_bet_player": "Anastasia Zolotareva",
+        "best_ml": 246,
+        "best_ev": 0.2826
+      }
+    }
   }
 }

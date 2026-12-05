@@ -1,6 +1,6 @@
 # Live Out-of-Sample Performance Record
 
-*Last updated: 2026-12-04 10:45 PM PST*
+*Last updated: 2026-12-05 12:20 AM PST*
 
 ## Spread Models (ATS: Wins–Losses–Pushes)
 
@@ -26,3 +26,11 @@
 | **Strong +EV Plays (≥ 10%)** | 0-0 (0.00 exp) | +0.00u (—) | 2 |
 
 *Tournaments Graded: 0 · Top-10 Winner Capture: — · Top-20 Winner Capture: — · Median Winner Rank: —*
+
+## ATP & WTA Tennis Moneyline (Pinnacle +EV Picks, Flat 1u)
+
+| Tier | Record & Units | Pending |
+| :--- | :---: | :---: |
+| **All +EV Picks (> 0%)** | 0-0 (—, +0.00u) | 4 |
+| **+EV ≥ 2.5% Picks** | 0-0 (—, +0.00u) | — |
+| **+EV ≥ 5.0% Picks** | 0-0 (—, +0.00u) | — |

@@ -29,6 +29,7 @@ from update_record import (  # noqa: E402
     PACIFIC_TZ,
     RECORD_JSON,
     _grade_spread_sport,
+    _grade_tennis,
     _load_record,
     _names_match,
     _norm_key,
@@ -405,6 +406,11 @@ def main() -> None:
         total_graded += graded
         if graded > 0:
             print(f"[{sport.upper()}] Graded {graded} newly-finished picks in ledger.")
+
+    graded_tn, _ = _grade_tennis(record, now_pt)
+    total_graded += graded_tn
+    if graded_tn > 0:
+        print(f"[TENNIS] Graded {graded_tn} newly-finished picks in ledger.")
 
     if total_graded > 0:
         record["updated_at"] = now_pt.strftime("%Y-%m-%d %I:%M %p %Z")
