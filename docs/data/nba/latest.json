@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-04",
-  "updated_at": "2026-12-04 05:35 PM PST",
+  "updated_at": "2026-12-04 06:05 PM PST",
   "model_mode": "FULL",
   "games": [
     {
@@ -9,7 +9,7 @@
       "tip_pt": "4:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "6:21 - 3rd",
+      "status_detail": "11:00 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -17,26 +17,23 @@
       "home_abbr": "ATL",
       "away_name": "Philadelphia 76ers",
       "home_name": "Atlanta Hawks",
-      "away_score": 74,
-      "home_score": 62,
+      "away_score": 82,
+      "home_score": 79,
       "spread": -1.5,
       "prediction": 2.21,
       "difference": 3.71,
-      "home_off_delta": 0.54,
+      "home_off_delta": 0.97,
       "home_def_delta": 0.19,
       "away_off_delta": 1.85,
       "away_def_delta": 0.37,
       "home_injuries": [
         "CJ McCollum (Out)",
-        "Luguentz Dort (Q)"
+        "Luguentz Dort (Out)"
       ],
       "away_injuries": [
         "Jaylen Brown (Out)",
         "Dean Wade (Out)"
-      ],
-      "pick_result": null,
-      "start_time_utc": "2026-12-05T00:00:00Z",
-      "start_time_pt": "4:00 PM PT"
+      ]
     },
     {
       "espn_id": "401909451",
@@ -45,30 +42,26 @@
       "status": "Preview",
       "game_state": "Preview",
       "status_detail": "12/4 - 9:30 PM EST",
-      "lineup_status": "PROJ",
+      "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
       "away_abbr": "SAS",
       "home_abbr": "DAL",
       "away_name": "San Antonio Spurs",
       "home_name": "Dallas Mavericks",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -8.5,
-      "prediction": -8.65,
-      "difference": -0.15,
-      "home_off_delta": 0.29,
-      "home_def_delta": 0.6,
+      "prediction": -8.81,
+      "difference": -0.31,
+      "home_off_delta": 0.15,
+      "home_def_delta": 0.59,
       "away_off_delta": 0.75,
       "away_def_delta": 1.01,
       "home_injuries": [
-        "Caleb Martin (Q)"
+        "Caleb Martin (Out)"
       ],
-      "away_injuries": [],
-      "pick_result": null,
-      "start_time_utc": "2026-12-05T02:30:00Z",
-      "start_time_pt": "6:30 PM PT"
+      "away_injuries": []
     }
-  ],
-  "scores_updated_at": "2026-12-04 05:45 PM PST"
+  ]
 }
