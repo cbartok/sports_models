@@ -74,7 +74,7 @@
         "T. Richards (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "2:11 - 1st",
+      "status_detail": "Halftime",
       "away_score": 7,
       "home_score": 0,
       "pick_result": null,
@@ -133,13 +133,13 @@
         "L. Gilbert (TE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "14:47 - 2nd",
-      "away_score": 7,
-      "home_score": 7,
+      "status_detail": "Halftime",
+      "away_score": 17,
+      "home_score": 24,
       "pick_result": null,
       "start_time_utc": "2026-12-05T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 09:45 AM PST"
+  "scores_updated_at": "2026-12-05 10:45 AM PST"
 }
