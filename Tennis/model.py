@@ -202,8 +202,13 @@ class TourStateEngine:
         k = normalize_name(raw_name)
         if k in self.elo_all:
             return k, True
-        # Try last-name + first-initial match if exact normalized name misses
         parts = k.split()
+        # Handle reversed family/given name order (e.g., "Zhang Shuai" <-> "Shuai Zhang")
+        if len(parts) == 2:
+            rev = f"{parts[1]} {parts[0]}"
+            if rev in self.elo_all:
+                return rev, True
+        # Try last-name + first-initial match if exact normalized name misses
         if len(parts) >= 2:
             last = parts[-1]
             first_init = parts[0][0]
@@ -214,7 +219,6 @@ class TourStateEngine:
             if len(candidates) == 1:
                 return candidates[0], True
             if len(candidates) > 1:
-                # Pick most recently active candidate
                 candidates.sort(key=lambda c: self.last_date.get(c, pd.Timestamp("2000-01-01")), reverse=True)
                 return candidates[0], True
         return k, False
