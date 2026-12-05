@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-05 03:35 PM PST",
+  "updated_at": "2026-12-05 03:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 139,
-        "l": 113,
+        "w": 140,
+        "l": 114,
         "p": 0
       },
       "edge_1": {
-        "w": 89,
+        "w": 90,
         "l": 70,
         "p": 0
       },
       "edge_2": {
-        "w": 45,
+        "w": 46,
         "l": 39,
         "p": 0
       },
@@ -234,14 +234,6 @@
         "neutral": 0,
         "spread": 10.5,
         "prediction": 8.76
-      },
-      "2026-12-05|Idaho|Portland State": {
-        "game_date": "2026-12-05",
-        "away_name": "Idaho",
-        "home_name": "Portland State",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 8.93
       },
       "2026-12-05|Idaho State|Utah Tech": {
         "game_date": "2026-12-05",
@@ -466,14 +458,6 @@
         "neutral": 0,
         "spread": 17.5,
         "prediction": 12.39
-      },
-      "2026-12-05|UNLV|San Diego State": {
-        "game_date": "2026-12-05",
-        "away_name": "UNLV",
-        "home_name": "San Diego State",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 7.96
       },
       "2026-12-05|Valparaiso|UNC Wilmington": {
         "game_date": "2026-12-05",
