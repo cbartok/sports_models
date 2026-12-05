@@ -1,47 +1,47 @@
 {
-  "updated_at": "2026-12-04 06:35 PM PST",
+  "updated_at": "2026-12-04 06:45 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 103,
-        "l": 69,
+        "w": 108,
+        "l": 73,
         "p": 0
       },
       "edge_1": {
-        "w": 72,
-        "l": 42,
+        "w": 75,
+        "l": 45,
         "p": 0
       },
       "edge_2": {
-        "w": 35,
-        "l": 22,
+        "w": 37,
+        "l": 25,
         "p": 0
       },
       "edge_3": {
         "w": 17,
-        "l": 6,
+        "l": 7,
         "p": 0
       }
     },
     "cfb": {
       "all": {
         "w": 0,
-        "l": 0,
+        "l": 1,
         "p": 0
       },
       "edge_1": {
         "w": 0,
-        "l": 0,
+        "l": 1,
         "p": 0
       },
       "edge_2": {
         "w": 0,
-        "l": 0,
+        "l": 1,
         "p": 0
       },
       "edge_3": {
         "w": 0,
-        "l": 0,
+        "l": 1,
         "p": 0
       }
     },
@@ -99,22 +99,22 @@
     },
     "nba": {
       "all": {
-        "w": 0,
+        "w": 1,
         "l": 3,
         "p": 0
       },
       "edge_1": {
-        "w": 0,
+        "w": 1,
         "l": 3,
         "p": 0
       },
       "edge_2": {
-        "w": 0,
+        "w": 1,
         "l": 1,
         "p": 0
       },
       "edge_3": {
-        "w": 0,
+        "w": 1,
         "l": 1,
         "p": 0
       }
@@ -138,14 +138,6 @@
         "spread": 6.5,
         "prediction": 4.08
       },
-      "2026-12-04|Harvard|Duke": {
-        "game_date": "2026-12-04",
-        "away_name": "Harvard",
-        "home_name": "Duke",
-        "neutral": 0,
-        "spread": 32.5,
-        "prediction": 32.54
-      },
       "2026-12-04|Hawaii|Loyola Marymount": {
         "game_date": "2026-12-04",
         "away_name": "Hawaii",
@@ -153,38 +145,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 4.32
-      },
-      "2026-12-04|Kansas State|Seton Hall": {
-        "game_date": "2026-12-04",
-        "away_name": "Kansas State",
-        "home_name": "Seton Hall",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 10.71
-      },
-      "2026-12-04|Lafayette|Fairleigh Dickinson": {
-        "game_date": "2026-12-04",
-        "away_name": "Lafayette",
-        "home_name": "Fairleigh Dickinson",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.67
-      },
-      "2026-12-04|Manhattan|Fairfield": {
-        "game_date": "2026-12-04",
-        "away_name": "Manhattan",
-        "home_name": "Fairfield",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 8.5
-      },
-      "2026-12-04|Merrimack|Siena": {
-        "game_date": "2026-12-04",
-        "away_name": "Merrimack",
-        "home_name": "Siena",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 3.67
       },
       "2026-12-04|Quinnipiac|Iona": {
         "game_date": "2026-12-04",
@@ -194,22 +154,6 @@
         "spread": 3.5,
         "prediction": 4.15
       },
-      "2026-12-04|Rider|Canisius": {
-        "game_date": "2026-12-04",
-        "away_name": "Rider",
-        "home_name": "Canisius",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 6.18
-      },
-      "2026-12-04|Sacred Heart|Marist": {
-        "game_date": "2026-12-04",
-        "away_name": "Sacred Heart",
-        "home_name": "Marist",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 5.61
-      },
       "2026-12-04|Sam Houston State|Rice": {
         "game_date": "2026-12-04",
         "away_name": "Sam Houston State",
@@ -217,33 +161,9 @@
         "neutral": 0,
         "spread": -1.5,
         "prediction": -0.76
-      },
-      "2026-12-04|UConn|Illinois": {
-        "game_date": "2026-12-04",
-        "away_name": "UConn",
-        "home_name": "Illinois",
-        "neutral": 1,
-        "spread": 5.5,
-        "prediction": 5.8
-      },
-      "2026-12-04|Wagner|High Point": {
-        "game_date": "2026-12-04",
-        "away_name": "Wagner",
-        "home_name": "High Point",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 25.25
       }
     },
     "cfb": {
-      "2026-12-04|Jacksonville State|Liberty": {
-        "game_date": "2026-12-04",
-        "away_name": "Jacksonville State",
-        "home_name": "Liberty",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 17.43
-      },
       "2026-12-04|Louisiana Tech|Georgia Southern": {
         "game_date": "2026-12-04",
         "away_name": "Louisiana Tech",
@@ -575,14 +495,6 @@
       }
     },
     "nba": {
-      "2026-12-04|Philadelphia 76ers|Atlanta Hawks": {
-        "game_date": "2026-12-04",
-        "away_name": "Philadelphia 76ers",
-        "home_name": "Atlanta Hawks",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 2.21
-      },
       "2026-12-04|San Antonio Spurs|Dallas Mavericks": {
         "game_date": "2026-12-04",
         "away_name": "San Antonio Spurs",
