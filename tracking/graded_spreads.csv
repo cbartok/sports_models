@@ -124,28 +124,40 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-05,cbb,Dayton,Florida State,0,10.5,9.12,-1.38,81,95,14,L
 2026-12-05,cbb,ETSU,VMI,0,-3.5,-2.96,0.54,70,68,-2,W
 2026-12-05,cbb,Eastern Illinois,Bellarmine,0,10.5,13.39,2.89,71,79,8,L
+2026-12-05,cbb,Eastern Michigan,Ball State,0,-2.5,-1.86,0.64,83,87,4,W
 2026-12-05,cbb,Florida Atlantic,St. Bonaventure,0,6.5,5.22,-1.28,72,77,5,W
+2026-12-05,cbb,Furman,UNC Greensboro,0,-7.5,-6.63,0.87,78,73,-5,W
 2026-12-05,cbb,Georgia State,Louisiana-Monroe,0,-6.5,-6.31,0.19,80,75,-5,W
 2026-12-05,cbb,Hofstra,LSU,0,25.5,22.7,-2.8,63,86,23,W
 2026-12-05,cbb,Holy Cross,Stonehill,0,7.5,6.81,-0.69,68,70,2,W
+2026-12-05,cbb,Illinois State,Chicago State,0,-13.5,-12.45,1.05,54,63,9,W
+2026-12-05,cbb,Incarnate Word,Southeastern Louisiana,0,6.5,6.11,-0.39,63,68,5,W
 2026-12-05,cbb,LIU,George Washington,0,20.5,17.25,-3.25,57,88,31,L
+2026-12-05,cbb,La Salle,Drexel,0,-1.5,4.06,5.56,74,64,-10,L
 2026-12-05,cbb,Louisville,Michigan,1,-5.5,-5.97,-0.47,74,91,17,L
 2026-12-05,cbb,Memphis,Baylor,0,10.5,8.92,-1.58,76,90,14,L
+2026-12-05,cbb,Mercyhurst,Morgan State,0,-3.5,-2.28,1.22,71,69,-2,W
 2026-12-05,cbb,Nebraska,Creighton,0,1.5,0.69,-0.81,78,73,-5,W
 2026-12-05,cbb,Norfolk State,Campbell,0,11.5,13.42,1.92,72,84,12,W
 2026-12-05,cbb,North Carolina A&T,Maryland-Eastern Shore,0,-5.5,-4.55,0.95,72,41,-31,L
 2026-12-05,cbb,Northern Kentucky,Detroit,0,-4.5,-2.24,2.26,69,63,-6,L
+2026-12-05,cbb,Oakland,IUPUI,0,-1.5,2.54,4.04,101,104,3,W
+2026-12-05,cbb,Omaha,Lindenwood,0,1.5,5.05,3.55,84,71,-13,L
 2026-12-05,cbb,Presbyterian,Morehead State,0,-3.5,-5.32,-1.82,60,69,9,L
 2026-12-05,cbb,Providence,Rhode Island,0,-5.5,-4.83,0.67,71,75,4,W
 2026-12-05,cbb,Queens (NC),Gardner-Webb,0,-9.5,-8.59,0.91,86,75,-11,L
+2026-12-05,cbb,Radford,East Carolina,0,2.5,0.99,-1.51,79,85,6,L
 2026-12-05,cbb,Richmond,Old Dominion,0,1.5,1.19,-0.31,59,66,7,L
 2026-12-05,cbb,St. Thomas,Bucknell,0,-9.5,-11.22,-1.72,69,79,10,L
 2026-12-05,cbb,Stony Brook,Maine,0,-5.5,-4.59,0.91,65,50,-15,L
+2026-12-05,cbb,TCU,Notre Dame,0,-1.5,-1.62,-0.12,76,73,-3,W
 2026-12-05,cbb,The Citadel,Western Carolina,0,9.5,8.67,-0.83,48,69,21,L
 2026-12-05,cbb,UMBC,Delaware State,0,-3.5,-1.19,2.31,64,60,-4,L
 2026-12-05,cbb,USC Upstate,North Carolina Central,0,1.5,4.49,2.99,56,53,-3,L
 2026-12-05,cbb,Western Kentucky,Evansville,0,-9.5,-6.92,2.58,65,79,14,W
+2026-12-05,cbb,Western Michigan,Bowling Green State,0,1.5,-1.9,-3.4,64,84,20,L
 2026-12-05,cbb,Wisconsin,Marquette,0,6.5,8.66,2.16,52,85,33,W
+2026-12-05,cbb,Wright State,Green Bay,0,-5.5,-9.17,-3.67,75,83,8,L
 2026-12-05,cbb,Yale,Delaware,0,-1.5,-0.16,1.34,58,76,18,W
 2026-12-05,cbb,Youngstown State,Robert Morris,0,1.5,3.07,1.57,69,59,-10,L
 2026-12-05,cfb,Toledo,Buffalo,1,-7.5,-6.41,1.09,17,16,-1,W
