@@ -993,10 +993,21 @@ def _fetch_espn_tennis_finals() -> dict[str, dict]:
     return out
 
 
+def _load_graded_tennis_ids() -> set[str]:
+    if not os.path.exists(GRADED_TENNIS_CSV):
+        return set()
+    try:
+        with open(GRADED_TENNIS_CSV, encoding="utf-8", newline="") as f:
+            return {str(r["match_id"]) for r in csv.DictReader(f) if r.get("match_id")}
+    except Exception:
+        return set()
+
+
 def _grade_tennis(record: dict, now_pt: datetime) -> tuple[int, int]:
     """Grade finished Tennis +EV Pinnacle picks (flat 1u) and enqueue new Preview picks."""
     pending = record["pending"].setdefault("tennis", {})
     totals = record["totals"].setdefault("tennis", _empty_tennis_totals())
+    already_graded = _load_graded_tennis_ids()
     graded_count = 0
     logged_rows = []
 
@@ -1017,6 +1028,9 @@ def _grade_tennis(record: dict, now_pt: datetime) -> tuple[int, int]:
         to_remove = []
         for mid, g in list(pending.items()):
             try:
+                if str(mid) in already_graded:
+                    to_remove.append(mid)
+                    continue
                 if (now_pt.date() - datetime.strptime(g["match_date"], "%Y-%m-%d").date()).days > 5:
                     to_remove.append(mid)
                     continue
@@ -1052,6 +1066,7 @@ def _grade_tennis(record: dict, now_pt: datetime) -> tuple[int, int]:
                         "units": round(profit, 3),
                     }
                 )
+                already_graded.add(str(mid))
                 to_remove.append(mid)
                 graded_count += 1
             except Exception:
@@ -1075,7 +1090,7 @@ def _grade_tennis(record: dict, now_pt: datetime) -> tuple[int, int]:
             if pick_ml is None:
                 continue
             mid = str(m["match_id"])
-            if mid not in pending:
+            if mid not in pending and mid not in already_graded:
                 pending[mid] = {
                     "match_date": m.get("match_date", now_pt.strftime("%Y-%m-%d")),
                     "tour": m.get("tour", ""),
