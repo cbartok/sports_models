@@ -497,6 +497,79 @@ def fetch_espn_completed_matches(
     return pd.DataFrame(rows)
 
 
+PINNACLE_TENNIS_BASE = "https://guest.api.arcadia.pinnacle.com/0.1/sports/33"
+
+
+def _name_variants(raw_name: str) -> set[str]:
+    """Return normalized name variants (including reversed 2-word Asian name order)."""
+    k = normalize_name(raw_name)
+    out = {k} if k else set()
+    parts = k.split()
+    if len(parts) == 2:
+        out.add(f"{parts[1]} {parts[0]}")
+    return out
+
+
+def fetch_pinnacle_tennis_odds() -> dict[tuple[str, str], tuple[int, int]]:
+    """
+    Fetch live pre-match ATP & WTA singles American moneylines from Pinnacle's
+    public guest API (zero API key). Returns {(norm_a, norm_b): (ml_a, ml_b)}.
+    """
+    odds_map: dict[tuple[str, str], tuple[int, int]] = {}
+    try:
+        r_mu = requests.get(f"{PINNACLE_TENNIS_BASE}/matchups", headers=HTTP_HEADERS, timeout=12)
+        r_mk = requests.get(f"{PINNACLE_TENNIS_BASE}/markets/straight", headers=HTTP_HEADERS, timeout=12)
+        if r_mu.status_code != 200 or r_mk.status_code != 200:
+            return odds_map
+        matchups = r_mu.json() or []
+        markets = r_mk.json() or []
+    except Exception:
+        return odds_map
+
+    ml_by_id: dict[int, tuple[int, int]] = {}
+    for m in markets:
+        if m.get("type") == "moneyline" and m.get("period") == 0 and not m.get("isAlternate"):
+            prices = {p.get("designation"): p.get("price") for p in (m.get("prices") or [])}
+            h_ml = parse_american_odds(prices.get("home"))
+            a_ml = parse_american_odds(prices.get("away"))
+            if h_ml is not None and a_ml is not None:
+                ml_by_id[m["matchupId"]] = (h_ml, a_ml)
+
+    for mu in matchups:
+        mid = mu.get("id")
+        if mid not in ml_by_id:
+            continue
+        lg = ((mu.get("league") or {}).get("name") or "").lower()
+        if "doubles" in lg:
+            continue
+        parts = mu.get("participants") or []
+        if len(parts) != 2:
+            continue
+        names = {p.get("alignment"): (p.get("name") or "") for p in parts}
+        h_name, a_name = names.get("home", ""), names.get("away", "")
+        if not h_name or not a_name or "/" in h_name or "/" in a_name:
+            continue
+        h_ml, a_ml = ml_by_id[mid]
+        for hv in _name_variants(h_name):
+            for av in _name_variants(a_name):
+                odds_map[(hv, av)] = (h_ml, a_ml)
+                odds_map[(av, hv)] = (a_ml, h_ml)
+
+    return odds_map
+
+
+def _lookup_pinnacle_ml(
+    pinnacle_map: dict[tuple[str, str], tuple[int, int]],
+    player_a: str,
+    player_b: str,
+) -> tuple[int | None, int | None]:
+    for va in _name_variants(player_a):
+        for vb in _name_variants(player_b):
+            if (va, vb) in pinnacle_map:
+                return pinnacle_map[(va, vb)]
+    return None, None
+
+
 def _extract_espn_odds(comp: dict, tour: str, event_id: str) -> tuple[int | None, int | None, str | None]:
     """
     Extract pre-match American moneylines (player_a_ml, player_b_ml, provider) from
@@ -549,14 +622,16 @@ def fetch_espn_slate(
     tour: str,
     slate_date: str | None = None,
     days_ahead: int = 2,
+    pinnacle_map: dict[tuple[str, str], tuple[int, int]] | None = None,
 ) -> list[dict[str, Any]]:
     """
     Fetch ATP or WTA singles matches from ESPN's public tennis scoreboard API
     for [slate_date, slate_date + days_ahead].
     """
     tour = tour.lower()
+    today_pt = datetime.now(PACIFIC_TZ).date()
     if slate_date is None:
-        dt0 = datetime.now(PACIFIC_TZ).date()
+        dt0 = today_pt
         dt1 = dt0 + timedelta(days=days_ahead)
         url = f"{ESPN_TENNIS_BASE}/{tour}/scoreboard"
     else:
@@ -572,6 +647,9 @@ def fetch_espn_slate(
     except Exception as exc:
         print(f"[WARN] ESPN {tour.upper()} scoreboard fetch failed: {exc}")
         return []
+
+    if pinnacle_map is None and dt0 == today_pt:
+        pinnacle_map = fetch_pinnacle_tennis_odds()
 
     matches: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
@@ -644,8 +722,14 @@ def fetch_espn_slate(
                 except ValueError:
                     pass
 
-                # Odds (if available)
-                ml_a, ml_b, provider = _extract_espn_odds(comp, tour, event_id)
+                # Odds: Pinnacle Guest API first (sharpest lines), ESPN fallback
+                ml_a, ml_b, provider = None, None, None
+                if pinnacle_map and status != "Final":
+                    ml_a, ml_b = _lookup_pinnacle_ml(pinnacle_map, p_a, p_b)
+                    if ml_a is not None and ml_b is not None:
+                        provider = "Pinnacle"
+                if ml_a is None:
+                    ml_a, ml_b, provider = _extract_espn_odds(comp, tour, event_id)
 
                 seen_ids.add(cid)
                 matches.append({
