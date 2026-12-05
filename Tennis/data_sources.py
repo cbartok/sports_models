@@ -268,7 +268,204 @@ def load_tour_history(
     df = df.sort_values(
         ["tourney_date", "main_sort", "tourney_id", "round_num", "match_num"]
     ).reset_index(drop=True)
+
+    # Self-sustaining ESPN live backfill: append all completed singles matches after latest CSV date
+    now_dt = datetime.now(PACIFIC_TZ).date()
+    if end_year >= now_dt.year:
+        max_csv_dt = df["tourney_date"].max().date()
+        if max_csv_dt < now_dt:
+            espn_df = fetch_espn_completed_matches(tour, start_date=max_csv_dt, end_date=now_dt)
+            if not espn_df.empty:
+                df = pd.concat([df, espn_df], ignore_index=True)
+                df["_w_norm"] = df["winner_name"].map(normalize_name)
+                df["_l_norm"] = df["loser_name"].map(normalize_name)
+                df = df.drop_duplicates(
+                    subset=["tourney_date", "_w_norm", "_l_norm"],
+                    keep="first",
+                ).drop(columns=["_w_norm", "_l_norm"])
+                df["main_sort"] = df["is_main"].astype(int)
+                df = df.sort_values(
+                    ["tourney_date", "main_sort", "tourney_id", "round_num", "match_num"]
+                ).reset_index(drop=True)
+
     return df
+
+
+ESPN_ROUND_MAP = {
+    "final": "F",
+    "semifinal": "SF",
+    "quarterfinal": "QF",
+    "round of 16": "R16",
+    "4th round": "R16",
+    "round 4": "R16",
+    "round of 32": "R32",
+    "3rd round": "R32",
+    "round 3": "R32",
+    "round of 64": "R64",
+    "2nd round": "R64",
+    "round 2": "R64",
+    "round of 128": "R128",
+    "1st round": "R128",
+    "round 1": "R128",
+    "round robin": "RR",
+    "qualifying 3rd round": "Q3",
+    "qualifying 2nd round": "Q2",
+    "qualifying 1st round": "Q1",
+}
+
+
+def _map_espn_round(raw_round: str) -> str:
+    low = (raw_round or "").lower().strip()
+    if low in ESPN_ROUND_MAP:
+        return ESPN_ROUND_MAP[low]
+    if "qual" in low:
+        return "Q2"
+    if "final" in low and "semi" not in low and "quarter" not in low:
+        return "F"
+    if "semi" in low:
+        return "SF"
+    if "quarter" in low:
+        return "QF"
+    return "R32"
+
+
+def fetch_espn_completed_matches(
+    tour: str,
+    start_date: Any,
+    end_date: Any,
+) -> pd.DataFrame:
+    """
+    Fetch completed ATP or WTA singles matches from ESPN's public Tennis API
+    between start_date and end_date (in monthly windows) in the same schema as load_tour_history.
+    """
+    tour = tour.lower()
+    if isinstance(start_date, str):
+        start_date = datetime.strptime(start_date, "%Y-%m-%d").date()
+    if isinstance(end_date, str):
+        end_date = datetime.strptime(end_date, "%Y-%m-%d").date()
+
+    # Build monthly date windows
+    windows: list[tuple[str, str]] = []
+    cur_y, cur_m = start_date.year, start_date.month
+    while (cur_y, cur_m) <= (end_date.year, end_date.month):
+        s_dt = max(start_date, datetime(cur_y, cur_m, 1).date())
+        next_y, next_m = (cur_y + 1, 1) if cur_m == 12 else (cur_y, cur_m + 1)
+        e_dt = min(end_date, datetime(next_y, next_m, 1).date() - timedelta(days=1))
+        windows.append((s_dt.strftime("%Y%m%d"), e_dt.strftime("%Y%m%d")))
+        cur_y, cur_m = next_y, next_m
+
+    def _fetch_window(win: tuple[str, str]):
+        url = f"{ESPN_TENNIS_BASE}/{tour}/scoreboard?dates={win[0]}-{win[1]}"
+        try:
+            r = requests.get(url, headers=HTTP_HEADERS, timeout=15)
+            if r.status_code == 200:
+                return r.json().get("events") or []
+        except requests.RequestException:
+            pass
+        return []
+
+    seen_cids: set[str] = set()
+    rows: list[dict[str, Any]] = []
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        for events in ex.map(_fetch_window, windows):
+            for ev in events:
+                ev_id = str(ev.get("id") or "")
+                tname = ev.get("name") or ev.get("shortName") or "Tournament"
+                slam = is_grand_slam(tname)
+                ev_date_str = (ev.get("date") or "")[:10]
+                try:
+                    ev_month = int(ev_date_str[5:7])
+                except Exception:
+                    ev_month = None
+                surf = infer_surface(tname, month=ev_month)
+                ind = "I" if infer_indoor(None, tname, surf) else "O"
+
+                for grp in ev.get("groupings") or []:
+                    gname = ((grp.get("grouping") or {}).get("displayName") or "").lower()
+                    if "singles" not in gname:
+                        continue
+                    if any(b in gname for b in ("doubles", "wheelchair", "junior", "boys", "girls", "legend")):
+                        continue
+                    if tour == "atp" and "women" in gname:
+                        continue
+                    if tour == "wta" and "men" in gname and "women" not in gname:
+                        continue
+
+                    for comp in grp.get("competitions") or []:
+                        cid = str(comp.get("id") or "")
+                        if not cid or cid in seen_cids:
+                            continue
+                        st_type = (comp.get("status") or {}).get("type") or {}
+                        if (st_type.get("state") or "").lower() != "post":
+                            continue
+                        comps = comp.get("competitors") or []
+                        if len(comps) != 2:
+                            continue
+                        if comps[0].get("winner"):
+                            w_c, l_c = comps[0], comps[1]
+                        elif comps[1].get("winner"):
+                            w_c, l_c = comps[1], comps[0]
+                        else:
+                            continue
+
+                        w_name = (w_c.get("athlete") or {}).get("displayName") or ""
+                        l_name = (l_c.get("athlete") or {}).get("displayName") or ""
+                        if not w_name or not l_name or "TBD" in (w_name.upper(), l_name.upper()):
+                            continue
+
+                        st_desc = (st_type.get("shortDetail") or st_type.get("description") or "").lower()
+                        if "walkover" in st_desc or "w/o" in st_desc:
+                            continue
+                        is_ret = ("ret" in st_desc) or ("retired" in st_desc)
+
+                        # Format score in winner-loser order
+                        score_str = _format_espn_score([w_c, l_c]).replace(",", "")
+                        raw_dt = (comp.get("startDate") or comp.get("date") or ev_date_str)[:10]
+                        dt_val = pd.to_datetime(raw_dt, errors="coerce")
+                        if pd.isna(dt_val) or dt_val.date() < start_date or dt_val.date() > end_date:
+                            continue
+
+                        rnd_raw = (comp.get("round") or {}).get("displayName") or ""
+                        rnd_code = _map_espn_round(rnd_raw)
+                        is_qual = rnd_code.startswith("Q")
+                        lvl = "G" if slam else ("M" if any(k in tname.lower() for k in ("1000", "masters", "indian wells", "miami", "madrid", "rome", "cincinnati", "canada", "montreal", "toronto", "shanghai", "paris", "beijing", "wuhan", "doha", "dubai")) else "A")
+                        bo = 5 if (tour == "atp" and slam and not is_qual) else 3
+
+                        seen_cids.add(cid)
+                        rows.append({
+                            "season": int(dt_val.year),
+                            "is_main": not is_qual,
+                            "tourney_id": f"espn_{ev_id}",
+                            "tourney_name": tname,
+                            "surface": surf,
+                            "indoor": ind,
+                            "tourney_level": lvl,
+                            "tourney_date": dt_val,
+                            "tourney_key": f"{tname.lower().strip()}_{surf.lower()}",
+                            "match_num": int(cid) if cid.isdigit() else 0,
+                            "round": rnd_code,
+                            "round_num": ROUND_ORDER.get(rnd_code, 6),
+                            "best_of": bo,
+                            "winner_name": w_name,
+                            "loser_name": l_name,
+                            "score": score_str,
+                            "is_wo": False,
+                            "is_ret": is_ret,
+                            "winner_rank": np.nan, "loser_rank": np.nan,
+                            "winner_rank_points": np.nan, "loser_rank_points": np.nan,
+                            "winner_age": np.nan, "loser_age": np.nan,
+                            "winner_ht": np.nan, "loser_ht": np.nan,
+                            "winner_hand": "", "loser_hand": "",
+                            "winner_ioc": "", "loser_ioc": "",
+                            "minutes": np.nan,
+                            "w_ace": np.nan, "w_df": np.nan, "w_svpt": np.nan, "w_1stIn": np.nan, "w_1stWon": np.nan, "w_2ndWon": np.nan,
+                            "l_ace": np.nan, "l_df": np.nan, "l_svpt": np.nan, "l_1stIn": np.nan, "l_1stWon": np.nan, "l_2ndWon": np.nan,
+                        })
+
+    if not rows:
+        return pd.DataFrame()
+    return pd.DataFrame(rows)
 
 
 def _extract_espn_odds(comp: dict, tour: str, event_id: str) -> tuple[int | None, int | None, str | None]:
