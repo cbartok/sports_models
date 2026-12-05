@@ -203,6 +203,182 @@ def _refresh_sport_json(sport: str, now_pt: datetime) -> int:
     return changed
 
 
+TENNIS_LATEST = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "data", "tennis", "latest.json"
+)
+GOLF_LATEST = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "data", "golf", "latest.json"
+)
+
+
+def _format_tennis_score(competitors: list[dict]) -> str:
+    if len(competitors) != 2:
+        return ""
+    ls0 = competitors[0].get("linescores") or []
+    ls1 = competitors[1].get("linescores") or []
+    sets = []
+    for a, b in zip(ls0, ls1):
+        va, vb = a.get("value"), b.get("value")
+        if va is None or vb is None:
+            continue
+        tb = a.get("tiebreak") or b.get("tiebreak")
+        sets.append(f"{int(va)}-{int(vb)}({int(tb)})" if tb is not None else f"{int(va)}-{int(vb)}")
+    return ", ".join(sets)
+
+
+def _refresh_tennis_json(now_pt: datetime) -> int:
+    """Patch live/final set scores, status, and winner in-place in docs/data/tennis/latest.json."""
+    if not os.path.exists(TENNIS_LATEST):
+        return 0
+    with open(TENNIS_LATEST, encoding="utf-8") as f:
+        payload = json.load(f)
+
+    matches = payload.get("matches") or []
+    if not matches:
+        return 0
+
+    live_map: dict[str, dict] = {}
+    for tour in ("atp", "wta"):
+        url = f"https://site.api.espn.com/apis/site/v2/sports/tennis/{tour}/scoreboard"
+        try:
+            resp = requests.get(url, timeout=15)
+            resp.raise_for_status()
+            events = resp.json().get("events") or []
+        except Exception:
+            continue
+
+        for ev in events:
+            for grp in ev.get("groupings") or []:
+                for comp in grp.get("competitions") or []:
+                    cid = str(comp.get("id") or "")
+                    comps = comp.get("competitors") or []
+                    if not cid or len(comps) != 2:
+                        continue
+                    st_type = (comp.get("status") or {}).get("type") or {}
+                    st_state = (st_type.get("state") or "pre").lower()
+                    st_desc = st_type.get("shortDetail") or st_type.get("description") or "Scheduled"
+                    if st_state == "post":
+                        status = "Final"
+                    elif st_state == "in":
+                        status = "Live"
+                    else:
+                        status = "Preview"
+
+                    winner_side = None
+                    if status == "Final":
+                        if comps[0].get("winner"):
+                            winner_side = "A"
+                        elif comps[1].get("winner"):
+                            winner_side = "B"
+
+                    live_map[f"{tour}_{cid}"] = {
+                        "status": status,
+                        "status_detail": st_desc,
+                        "score": _format_tennis_score(comps),
+                        "winner_side": winner_side,
+                        "locked": status in ("Live", "Final"),
+                    }
+
+    changed = 0
+    for m in matches:
+        upd = live_map.get(m.get("match_id", ""))
+        if not upd:
+            continue
+        # Never unlock an already-locked match
+        if m.get("locked"):
+            upd["locked"] = True
+        if any(m.get(k) != v for k, v in upd.items()):
+            m.update(upd)
+            changed += 1
+
+    if changed > 0:
+        payload["scores_updated_at"] = now_pt.strftime("%Y-%m-%d %I:%M %p %Z")
+        with open(TENNIS_LATEST, "w", encoding="utf-8") as f:
+            json.dump(payload, f, indent=2)
+
+    return changed
+
+
+def _refresh_golf_json(now_pt: datetime) -> int:
+    """Patch live leaderboard positions & to-par scores in-place in docs/data/golf/latest.json."""
+    if not os.path.exists(GOLF_LATEST):
+        return 0
+    with open(GOLF_LATEST, encoding="utf-8") as f:
+        payload = json.load(f)
+
+    event_id = str(payload.get("event_id") or "")
+    players = payload.get("players") or []
+    if not event_id or not players:
+        return 0
+
+    try:
+        resp = requests.get("https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard", timeout=15)
+        resp.raise_for_status()
+        events = resp.json().get("events") or []
+    except Exception:
+        return 0
+
+    target_ev = next((ev for ev in events if str(ev.get("id") or "") == event_id), None)
+    if not target_ev:
+        return 0
+
+    comp = (target_ev.get("competitions") or [{}])[0]
+    st_type = (comp.get("status") or {}).get("type") or {}
+    raw_state = (st_type.get("state") or "pre").lower()
+    detail = st_type.get("shortDetail") or st_type.get("description") or "Scheduled"
+    is_final = bool(st_type.get("completed")) or ("final" in detail.lower())
+
+    if is_final:
+        new_state = "post"
+    elif raw_state in ("in", "post") or "round" in detail.lower():
+        new_state = "in"
+    else:
+        new_state = "pre"
+
+    board: dict[str, tuple[int | None, str | None]] = {}
+    winner_name = None
+    for c in comp.get("competitors") or []:
+        name = (c.get("athlete") or {}).get("displayName") or ""
+        if not name:
+            continue
+        order = c.get("order")
+        score = c.get("score")
+        board[_norm_key(name)] = (int(order) if order is not None else None, str(score) if score is not None else None)
+        if is_final and order == 1 and winner_name is None:
+            winner_name = name
+
+    changed = 0
+    top_updates = {
+        "state": new_state,
+        "status_detail": detail,
+        "odds_locked": payload.get("odds_locked", False) or (new_state in ("in", "post")),
+    }
+    if is_final and winner_name:
+        top_updates["winner"] = winner_name
+
+    for k, v in top_updates.items():
+        if payload.get(k) != v:
+            payload[k] = v
+            changed += 1
+
+    for p in players:
+        key = _norm_key(p.get("norm_name") or p.get("name") or "")
+        if key not in board:
+            continue
+        order, score = board[key]
+        if p.get("live_order") != order or p.get("live_score") != score:
+            p["live_order"] = order
+            p["live_score"] = score
+            changed += 1
+
+    if changed > 0:
+        payload["scores_updated_at"] = now_pt.strftime("%Y-%m-%d %I:%M %p %Z")
+        with open(GOLF_LATEST, "w", encoding="utf-8") as f:
+            json.dump(payload, f, indent=2)
+
+    return changed
+
+
 def main() -> None:
     now_pt = datetime.now(PACIFIC_TZ)
     total_score_updates = 0
@@ -210,6 +386,14 @@ def main() -> None:
         n_upd = _refresh_sport_json(sport, now_pt)
         total_score_updates += n_upd
         print(f"[{sport.upper()}] Updated live/final scores for {n_upd} games.")
+
+    n_tennis = _refresh_tennis_json(now_pt)
+    total_score_updates += n_tennis
+    print(f"[TENNIS] Updated live/final scores for {n_tennis} matches.")
+
+    n_golf = _refresh_golf_json(now_pt)
+    total_score_updates += n_golf
+    print(f"[GOLF] Updated live leaderboard fields ({n_golf} updates).")
 
     # Grade any newly-finished games into tracking/record.json & tracking/RECORD.md
     record = _load_record()
