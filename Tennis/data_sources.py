@@ -714,10 +714,10 @@ def fetch_espn_slate(
                 start_iso = comp.get("startDate") or comp.get("date") or ""
                 match_date_str = start_iso[:10] if len(start_iso) >= 10 else dt0.strftime("%Y-%m-%d")
 
-                # Filter out matches outside our [dt0, dt1] window if event spans weeks
+                # Keep only today + upcoming matches (drop previous days' finals)
                 try:
                     mdate = datetime.strptime(match_date_str, "%Y-%m-%d").date()
-                    if mdate < dt0 - timedelta(days=1) or mdate > dt1 + timedelta(days=1):
+                    if mdate < dt0 or mdate > dt1 + timedelta(days=1):
                         continue
                 except ValueError:
                     pass
