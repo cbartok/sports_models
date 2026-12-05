@@ -29,7 +29,7 @@ Each workflow updates a single `latest.json` file under `docs/data/`, which powe
 
 ---
 
-## How Each Model Works (In Plain English)
+## How Each Model Works
 
 ### Spread Models — College Basketball, College Football & NFL
 All three football and basketball spread models follow the same core playbook:
