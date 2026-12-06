@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05 05:05 PM PST",
+  "updated_at": "2026-12-05 05:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 142,
-        "l": 122,
+        "w": 143,
+        "l": 125,
         "p": 0
       },
       "edge_1": {
-        "w": 91,
-        "l": 76,
+        "w": 92,
+        "l": 79,
         "p": 0
       },
       "edge_2": {
-        "w": 46,
-        "l": 41,
+        "w": 47,
+        "l": 42,
         "p": 0
       },
       "edge_3": {
         "w": 19,
-        "l": 16,
+        "l": 17,
         "p": 0
       }
     },
@@ -235,22 +235,6 @@
         "spread": 10.5,
         "prediction": 8.4
       },
-      "2026-12-05|Kennesaw State|Austin Peay": {
-        "game_date": "2026-12-05",
-        "away_name": "Kennesaw State",
-        "home_name": "Austin Peay",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.74
-      },
-      "2026-12-05|Kent State|Toledo": {
-        "game_date": "2026-12-05",
-        "away_name": "Kent State",
-        "home_name": "Toledo",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 4.39
-      },
       "2026-12-05|Long Beach State|Cal State Fullerton": {
         "game_date": "2026-12-05",
         "away_name": "Long Beach State",
@@ -347,14 +331,6 @@
         "spread": 10.5,
         "prediction": 12.78
       },
-      "2026-12-05|Tennessee State|Florida A&M": {
-        "game_date": "2026-12-05",
-        "away_name": "Tennessee State",
-        "home_name": "Florida A&M",
-        "neutral": 1,
-        "spread": -19.5,
-        "prediction": -16.04
-      },
       "2026-12-05|Texas A&M-Commerce|Stephen F. Austin": {
         "game_date": "2026-12-05",
         "away_name": "Texas A&M-Commerce",
@@ -362,14 +338,6 @@
         "neutral": 0,
         "spread": 11.5,
         "prediction": 14.53
-      },
-      "2026-12-05|Texas-Rio Grande Valley|LSU New Orleans": {
-        "game_date": "2026-12-05",
-        "away_name": "Texas-Rio Grande Valley",
-        "home_name": "LSU New Orleans",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -2.43
       },
       "2026-12-05|UC-San Diego|UC-Irvine": {
         "game_date": "2026-12-05",
