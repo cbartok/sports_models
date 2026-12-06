@@ -170,20 +170,28 @@ def _refresh_sport_json(sport: str, now_pt: datetime) -> int:
             continue
 
         matched = None
+        swapped = False
         for row in board_by_date[gdate]:
             if _names_match(g.get("away_name", ""), row["away_keys"]) and _names_match(g.get("home_name", ""), row["home_keys"]):
                 matched = row
                 break
+            if _names_match(g.get("away_name", ""), row["home_keys"]) and _names_match(g.get("home_name", ""), row["away_keys"]):
+                matched = row
+                swapped = True
+                break
         if matched is None:
             continue
+
+        away_sc = matched["home_score"] if swapped else matched["away_score"]
+        home_sc = matched["away_score"] if swapped else matched["home_score"]
 
         new_fields = {
             "game_state": matched["game_state"],
             "status_detail": matched["status_detail"],
-            "away_score": matched["away_score"],
-            "home_score": matched["home_score"],
+            "away_score": away_sc,
+            "home_score": home_sc,
             "pick_result": (
-                _compute_pick_result(g, matched["away_score"], matched["home_score"])
+                _compute_pick_result(g, away_sc, home_sc)
                 if matched["game_state"] == "Final"
                 else None
             ),
