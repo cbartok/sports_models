@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-06 01:08 PM PST",
+  "updated_at": "2026-12-06 01:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 163,
-        "l": 149,
+        "w": 165,
+        "l": 152,
         "p": 0
       },
       "edge_1": {
-        "w": 102,
-        "l": 93,
+        "w": 104,
+        "l": 95,
         "p": 0
       },
       "edge_2": {
         "w": 52,
-        "l": 45,
+        "l": 46,
         "p": 0
       },
       "edge_3": {
         "w": 22,
-        "l": 18,
+        "l": 19,
         "p": 0
       }
     },
@@ -47,23 +47,23 @@
     },
     "nfl": {
       "all": {
-        "w": 2,
-        "l": 3,
+        "w": 3,
+        "l": 6,
         "p": 0
       },
       "edge_1": {
-        "w": 0,
-        "l": 2,
+        "w": 1,
+        "l": 4,
         "p": 0
       },
       "edge_2": {
         "w": 0,
-        "l": 1,
+        "l": 2,
         "p": 0
       },
       "edge_3": {
         "w": 0,
-        "l": 0,
+        "l": 1,
         "p": 0
       }
     },
@@ -195,14 +195,6 @@
         "spread": 9.5,
         "prediction": 11.33
       },
-      "2026-12-06|Louisiana|Tulane": {
-        "game_date": "2026-12-06",
-        "away_name": "Louisiana",
-        "home_name": "Tulane",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 7.97
-      },
       "2026-12-06|Louisiana Tech|Jacksonville State": {
         "game_date": "2026-12-06",
         "away_name": "Louisiana Tech",
@@ -235,22 +227,6 @@
         "spread": 5.5,
         "prediction": 6.39
       },
-      "2026-12-06|Navy|Air Force": {
-        "game_date": "2026-12-06",
-        "away_name": "Navy",
-        "home_name": "Air Force",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.73
-      },
-      "2026-12-06|North Alabama|Charlotte": {
-        "game_date": "2026-12-06",
-        "away_name": "North Alabama",
-        "home_name": "Charlotte",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 17.95
-      },
       "2026-12-06|North Dakota State|Washington State": {
         "game_date": "2026-12-06",
         "away_name": "North Dakota State",
@@ -266,22 +242,6 @@
         "neutral": 0,
         "spread": 11.5,
         "prediction": 10.83
-      },
-      "2026-12-06|Rider|Niagara": {
-        "game_date": "2026-12-06",
-        "away_name": "Rider",
-        "home_name": "Niagara",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.56
-      },
-      "2026-12-06|Sacred Heart|St. Peter's": {
-        "game_date": "2026-12-06",
-        "away_name": "Sacred Heart",
-        "home_name": "St. Peter's",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.27
       },
       "2026-12-06|Tulsa|Missouri State": {
         "game_date": "2026-12-06",
@@ -327,30 +287,6 @@
         "spread": 7.0,
         "prediction": 3.37
       },
-      "2026-12-06|Cincinnati|Cleveland": {
-        "game_date": "2026-12-06",
-        "away_name": "Cincinnati",
-        "home_name": "Cleveland",
-        "neutral": 0,
-        "spread": -7.0,
-        "prediction": -5.63
-      },
-      "2026-12-06|Detroit|Atlanta": {
-        "game_date": "2026-12-06",
-        "away_name": "Detroit",
-        "home_name": "Atlanta",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -5.01
-      },
-      "2026-12-06|Green Bay|New Orleans": {
-        "game_date": "2026-12-06",
-        "away_name": "Green Bay",
-        "home_name": "New Orleans",
-        "neutral": 0,
-        "spread": -6.0,
-        "prediction": -5.23
-      },
       "2026-12-06|Houston|Pittsburgh": {
         "game_date": "2026-12-06",
         "away_name": "Houston",
@@ -358,14 +294,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": -0.79
-      },
-      "2026-12-06|Jacksonville|Chicago": {
-        "game_date": "2026-12-06",
-        "away_name": "Jacksonville",
-        "home_name": "Chicago",
-        "neutral": 0,
-        "spread": 3.0,
-        "prediction": -3.07
       },
       "2026-12-06|Miami|Denver": {
         "game_date": "2026-12-06",

@@ -47,10 +47,10 @@
         "C. Barmore (DT, Out)",
         "C. Davis III (CB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/6 - 4:25 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "14:06 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-06T21:25:00Z",
       "start_time_pt": "1:25 PM PT"
@@ -71,10 +71,10 @@
         "I. Rodgers (CB, Out)",
         "B. Cashman (LB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/6 - 4:25 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "14:32 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-06T21:25:00Z",
       "start_time_pt": "1:25 PM PT"
@@ -97,11 +97,11 @@
         "M. Corley (WR, Out)",
         "D. Barnett (DE, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "5:29 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 10,
-      "home_score": 24,
-      "pick_result": null,
+      "home_score": 27,
+      "pick_result": "W",
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
     },
@@ -123,11 +123,11 @@
         "B. Bowman Jr. (CB, Out)",
         "J. Dotson (WR, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "2:25 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 20,
       "home_score": 12,
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
     },
@@ -146,11 +146,11 @@
       "home_injuries": [
         "T. Shough (QB, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "2:00 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 33,
       "home_score": 20,
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
     },
@@ -201,11 +201,11 @@
       "home_injuries": [
         "C. Loveland (TE, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "2:00 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 9,
       "home_score": 27,
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
     },
@@ -254,9 +254,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "13:55 - 1st",
-      "away_score": 0,
-      "home_score": 0,
+      "status_detail": "4:12 - 1st",
+      "away_score": 3,
+      "home_score": 3,
       "pick_result": null,
       "start_time_utc": "2026-12-06T21:05:00Z",
       "start_time_pt": "1:05 PM PT"
@@ -283,9 +283,9 @@
         "C. Simon (LB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "13:39 - 1st",
-      "away_score": 0,
-      "home_score": 0,
+      "status_detail": "4:52 - 1st",
+      "away_score": 7,
+      "home_score": 7,
       "pick_result": null,
       "start_time_utc": "2026-12-06T21:05:00Z",
       "start_time_pt": "1:05 PM PT"
@@ -374,5 +374,5 @@
       "start_time_pt": "5:15 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-06 01:08 PM PST"
+  "scores_updated_at": "2026-12-06 01:28 PM PST"
 }

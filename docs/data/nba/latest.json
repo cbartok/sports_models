@@ -9,7 +9,7 @@
       "tip_pt": "12:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "0.0 - 1st",
+      "status_detail": "4:18 - 2nd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -17,8 +17,8 @@
       "home_abbr": "HOU",
       "away_name": "Phoenix Suns",
       "home_name": "Houston Rockets",
-      "away_score": 25,
-      "home_score": 31,
+      "away_score": 38,
+      "home_score": 51,
       "spread": 9.5,
       "prediction": 11.34,
       "difference": 1.84,
@@ -234,5 +234,5 @@
       "start_time_pt": "6:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-06 01:08 PM PST"
+  "scores_updated_at": "2026-12-06 01:28 PM PST"
 }
