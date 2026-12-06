@@ -1,13 +1,13 @@
 {
   "slate_date": "2026-12-05",
-  "updated_at": "2026-12-05 07:05 PM PST",
+  "updated_at": "2026-12-05 07:35 PM PST",
   "model_mode": "FULL",
   "games": [
     {
       "espn_id": "401909452",
       "date": "2026-12-05",
       "tip_pt": "4:30 PM PT",
-      "status": "Live",
+      "status": "Final",
       "game_state": "Final",
       "status_detail": "Final",
       "lineup_status": "OFF",
@@ -22,28 +22,24 @@
       "spread": -5.5,
       "prediction": -1.29,
       "difference": 4.21,
-      "home_off_delta": -1.18,
-      "home_def_delta": -0.89,
-      "away_off_delta": -0.32,
-      "away_def_delta": 0.81,
+      "home_off_delta": -0.88,
+      "home_def_delta": -0.98,
+      "away_off_delta": -0.18,
+      "away_def_delta": 0.79,
       "home_injuries": [
         "Jalen Duren (Out)",
         "Cade Cunningham (Out)",
-        "Paul Reed (Q)",
-        "Javonte Green (Out)"
+        "Paul Reed (Q)"
       ],
-      "away_injuries": [],
-      "pick_result": "L",
-      "start_time_utc": "2026-12-06T00:30:00Z",
-      "start_time_pt": "4:30 PM PT"
+      "away_injuries": []
     },
     {
       "espn_id": "401909453",
       "date": "2026-12-05",
       "tip_pt": "7:00 PM PT",
-      "status": "Preview",
+      "status": "Live",
       "game_state": "Live",
-      "status_detail": "3:06 - 1st",
+      "status_detail": "17.4 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -51,8 +47,8 @@
       "home_abbr": "POR",
       "away_name": "Memphis Grizzlies",
       "home_name": "Portland Trail Blazers",
-      "away_score": 13,
-      "home_score": 19,
+      "away_score": 17,
+      "home_score": 23,
       "spread": 3.5,
       "prediction": 1.9,
       "difference": -1.6,
@@ -67,11 +63,7 @@
       "away_injuries": [
         "Jerami Grant (Out)",
         "Cameron Boozer (Out)"
-      ],
-      "pick_result": null,
-      "start_time_utc": "2026-12-06T03:00:00Z",
-      "start_time_pt": "7:00 PM PT"
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-05 07:28 PM PST"
+  ]
 }
