@@ -1,145 +1,25 @@
 {
-  "slate_date": "2026-12-05",
-  "updated_at": "2026-12-05 05:02 AM PST",
+  "slate_date": "2026-12-06",
+  "updated_at": "2026-12-06 05:02 AM PST",
   "games": [
     {
-      "date": "Dec 5",
-      "away_name": "North Texas",
-      "home_name": "UTSA",
-      "neutral": 0,
-      "spread": 4.5,
-      "prediction": 1.8,
-      "qb_out_adj": 0.0,
-      "qb_out_note": "",
-      "difference": -2.7,
-      "away_injuries": [],
-      "home_injuries": [
-        "B. Donnell (RB, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final/OT",
-      "away_score": 38,
-      "home_score": 39,
-      "pick_result": "W",
-      "start_time_utc": "2026-12-06T01:00:00Z",
-      "start_time_pt": "5:00 PM PT"
-    },
-    {
-      "date": "Dec 5",
-      "away_name": "Texas",
-      "home_name": "Georgia",
+      "date": "Dec 12",
+      "away_name": "Navy",
+      "home_name": "Army",
       "neutral": 1,
-      "spread": 8.5,
-      "prediction": 10.22,
+      "spread": 1.5,
+      "prediction": 0.86,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": 1.72,
+      "difference": -0.64,
       "away_injuries": [
-        "Hero Kanu (DL, Out)",
-        "Hollywood Smothers (RB, Out)",
-        "Kobe Black (DB, Out)",
-        "Nick Townsend (TE, Out)"
+        "L. Walker (RB, Out)",
+        "J. Chalmers (RB, Out)",
+        "M. Barlow (TE, Out)"
       ],
       "home_injuries": [
-        "AJ Kruah (ILB, Out)",
-        "Amaris Williams (OLB, Out)",
-        "Kyron Jones (DB, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 17,
-      "home_score": 34,
-      "pick_result": "W",
-      "start_time_utc": "2026-12-05T21:00:00Z",
-      "start_time_pt": "1:00 PM PT"
-    },
-    {
-      "date": "Dec 5",
-      "away_name": "Toledo",
-      "home_name": "Buffalo",
-      "neutral": 1,
-      "spread": -7.5,
-      "prediction": -6.41,
-      "qb_out_adj": 0.0,
-      "qb_out_note": "",
-      "difference": 1.09,
-      "away_injuries": [
-        "T. Kelleher (TE, Out)",
-        "K. Gilbert Jr. (WR, Out)",
-        "T. Jones (WR, Out)"
-      ],
-      "home_injuries": [
-        "E. Holmes (QB, Out)",
-        "B. Mays (WR, Out)",
-        "T. Richards (WR, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 17,
-      "home_score": 16,
-      "pick_result": "W",
-      "start_time_utc": "2026-12-05T17:00:00Z",
-      "start_time_pt": "9:00 AM PT"
-    },
-    {
-      "date": "Dec 5",
-      "away_name": "UCLA",
-      "home_name": "Indiana",
-      "neutral": 1,
-      "spread": 14.0,
-      "prediction": 6.71,
-      "qb_out_adj": 0.0,
-      "qb_out_note": "",
-      "difference": -7.29,
-      "away_injuries": [
-        "Nico Iamaleava (QB, Out)",
-        "Ashton Sanders (DL, Out)",
-        "Hall Schmidt (OL, Out)",
-        "Jalen Saint Paul (WR, Out)"
-      ],
-      "home_injuries": [
-        "Bray Lynch (OL, Out)",
-        "Drew Clausen (LS, Out)",
-        "Joe Brunner (OL, Out)",
-        "A.J. Harris (DB, Doubtful)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 21,
-      "home_score": 31,
-      "pick_result": "W",
-      "start_time_utc": "2026-12-06T01:00:00Z",
-      "start_time_pt": "5:00 PM PT"
-    },
-    {
-      "date": "Dec 5",
-      "away_name": "Wake Forest",
-      "home_name": "Miami (FL)",
-      "neutral": 1,
-      "spread": 3.0,
-      "prediction": 0.49,
-      "qb_out_adj": 0.0,
-      "qb_out_note": "",
-      "difference": -2.51,
-      "away_injuries": [
-        "Dalton DeBoer (OL, Out)",
-        "Devin Cook (DB, Out)",
-        "Dylan Durbin (OL, Out)",
-        "Landon Morris (TE, Out)"
-      ],
-      "home_injuries": [
-        "J. Moore (WR, Out)",
-        "C. Brown (RB, Out)",
-        "L. Gilbert (TE, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 34,
-      "home_score": 31,
-      "pick_result": "W",
-      "start_time_utc": "2026-12-05T17:00:00Z",
-      "start_time_pt": "9:00 AM PT"
+        "B. Mott (WR, Out)"
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-05 09:08 PM PST"
+  ]
 }
