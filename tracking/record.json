@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 02:48 PM PST",
+  "updated_at": "2026-12-06 03:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -99,12 +99,12 @@
     },
     "nba": {
       "all": {
-        "w": 2,
+        "w": 3,
         "l": 5,
         "p": 0
       },
       "edge_1": {
-        "w": 2,
+        "w": 3,
         "l": 4,
         "p": 0
       },
@@ -441,14 +441,6 @@
       }
     },
     "nba": {
-      "2026-12-06|Phoenix Suns|Houston Rockets": {
-        "game_date": "2026-12-06",
-        "away_name": "Phoenix Suns",
-        "home_name": "Houston Rockets",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 11.34
-      },
       "2026-12-06|Milwaukee Bucks|Utah Jazz": {
         "game_date": "2026-12-06",
         "away_name": "Milwaukee Bucks",
@@ -471,7 +463,7 @@
         "home_name": "New York Knicks",
         "neutral": 0,
         "spread": 9.5,
-        "prediction": 9.67
+        "prediction": 9.66
       },
       "2026-12-06|LA Clippers|Minnesota Timberwolves": {
         "game_date": "2026-12-06",
@@ -479,7 +471,7 @@
         "home_name": "Minnesota Timberwolves",
         "neutral": 0,
         "spread": 6.5,
-        "prediction": 9.28
+        "prediction": 9.29
       },
       "2026-12-06|Los Angeles Lakers|Oklahoma City Thunder": {
         "game_date": "2026-12-06",
@@ -495,7 +487,7 @@
         "home_name": "Denver Nuggets",
         "neutral": 0,
         "spread": 14.5,
-        "prediction": 14.14
+        "prediction": 14.16
       }
     },
     "tennis": {}

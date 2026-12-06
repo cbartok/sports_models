@@ -258,6 +258,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-06,cbb,UT-Martin,South Carolina,0,14.5,14.92,0.42,57,64,7,L
 2026-12-06,cbb,Vermont,Florida,0,32.5,31.76,-0.74,47,87,40,L
 2026-12-06,cbb,Wake Forest,UMass,1,-11.5,-9.78,1.72,88,59,-29,L
+2026-12-06,nba,Phoenix Suns,Houston Rockets,0,9.5,11.34,1.84,110,121,11,W
 2026-12-06,nfl,Cincinnati,Cleveland,0,-7.0,-5.63,1.37,10,27,17,W
 2026-12-06,nfl,Detroit,Atlanta,0,-6.5,-5.01,1.49,20,12,-8,L
 2026-12-06,nfl,Green Bay,New Orleans,0,-6.0,-5.23,0.77,33,20,-13,L
