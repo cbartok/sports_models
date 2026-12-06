@@ -16,11 +16,11 @@
       "home_injuries": [
         "B. Donnell (RB, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "0:17 - 4th",
-      "away_score": 31,
-      "home_score": 28,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final/OT",
+      "away_score": 38,
+      "home_score": 39,
+      "pick_result": "W",
       "start_time_utc": "2026-12-06T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
     },
@@ -141,5 +141,5 @@
       "start_time_pt": "9:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 08:48 PM PST"
+  "scores_updated_at": "2026-12-05 09:08 PM PST"
 }

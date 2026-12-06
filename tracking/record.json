@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-05 08:48 PM PST",
+  "updated_at": "2026-12-05 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 156,
+        "w": 157,
         "l": 139,
         "p": 0
       },
       "edge_1": {
-        "w": 98,
+        "w": 99,
         "l": 87,
         "p": 0
       },
@@ -25,17 +25,17 @@
     },
     "cfb": {
       "all": {
-        "w": 7,
+        "w": 8,
         "l": 3,
         "p": 0
       },
       "edge_1": {
-        "w": 6,
+        "w": 7,
         "l": 3,
         "p": 0
       },
       "edge_2": {
-        "w": 3,
+        "w": 4,
         "l": 2,
         "p": 0
       },
@@ -154,26 +154,9 @@
         "neutral": 1,
         "spread": 1.5,
         "prediction": 0.14
-      },
-      "2026-12-05|UC-San Diego|UC-Irvine": {
-        "game_date": "2026-12-05",
-        "away_name": "UC-San Diego",
-        "home_name": "UC-Irvine",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 8.94
       }
     },
-    "cfb": {
-      "2026-12-05|North Texas|UTSA": {
-        "game_date": "2026-12-05",
-        "away_name": "North Texas",
-        "home_name": "UTSA",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 1.8
-      }
-    },
+    "cfb": {},
     "nfl": {
       "2026-12-06|Buffalo|New England": {
         "game_date": "2026-12-06",

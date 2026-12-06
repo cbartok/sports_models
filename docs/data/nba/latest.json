@@ -42,7 +42,7 @@
       "tip_pt": "7:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "26.0 - 3rd",
+      "status_detail": "7:34 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -50,8 +50,8 @@
       "home_abbr": "POR",
       "away_name": "Memphis Grizzlies",
       "home_name": "Portland Trail Blazers",
-      "away_score": 72,
-      "home_score": 60,
+      "away_score": 86,
+      "home_score": 70,
       "spread": 3.5,
       "prediction": 1.9,
       "difference": -1.6,
@@ -72,5 +72,5 @@
       "start_time_pt": "7:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 08:48 PM PST"
+  "scores_updated_at": "2026-12-05 09:08 PM PST"
 }
