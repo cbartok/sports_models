@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 10:05 AM PST",
+  "updated_at": "2026-12-06 10:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -121,14 +121,14 @@
     },
     "tennis": {
       "all_ev": {
-        "w": 1,
+        "w": 2,
         "l": 3,
-        "units": -1.68
+        "units": -0.89
       },
       "ev_2_5": {
-        "w": 1,
+        "w": 2,
         "l": 3,
-        "units": -1.68
+        "units": -0.89
       },
       "ev_5_0": {
         "w": 1,
@@ -730,18 +730,6 @@
         "prediction": 14.14
       }
     },
-    "tennis": {
-      "wta_186881": {
-        "match_date": "2026-12-06",
-        "tour": "WTA",
-        "tournament": "Open Angers Loire Tr\u00e9laz\u00e9",
-        "player_a": "Aliona Falei",
-        "player_b": "Clara Burel",
-        "best_bet_side": "B",
-        "best_bet_player": "Clara Burel",
-        "best_ml": -127,
-        "best_ev": 0.0483
-      }
-    }
+    "tennis": {}
   }
 }

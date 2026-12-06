@@ -48,12 +48,12 @@
       "best_of": 3,
       "match_date": "2026-12-06",
       "start_time": "2026-12-06T14:00Z",
-      "status": "Live",
-      "status_detail": "3rd",
+      "status": "Final",
+      "status_detail": "Final",
       "player_a": "Aliona Falei",
       "player_b": "Clara Burel",
-      "score": "7-6(7), 6-7(2), 4-5",
-      "winner_side": null,
+      "score": "7-6(7), 6-7(2), 4-6",
+      "winner_side": "B",
       "fav_side": "B",
       "fav_player": "Clara Burel",
       "fav_prob": 0.5865,
@@ -157,5 +157,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-06 09:48 AM PST"
+  "scores_updated_at": "2026-12-06 10:08 AM PST"
 }

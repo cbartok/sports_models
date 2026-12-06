@@ -97,10 +97,10 @@
         "M. Corley (WR, Out)",
         "D. Barnett (DE, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/6 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "13:10 - 1st",
+      "away_score": 0,
+      "home_score": 7,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -123,10 +123,10 @@
         "B. Bowman Jr. (CB, Out)",
         "J. Dotson (WR, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/6 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "13:21 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -146,10 +146,10 @@
       "home_injuries": [
         "T. Shough (QB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/6 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "14:50 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -201,10 +201,10 @@
       "home_injuries": [
         "C. Loveland (TE, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/6 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:38 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -228,10 +228,10 @@
       "home_injuries": [
         "A. Winfield Jr. (S, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/6 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:12 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -308,10 +308,10 @@
         "T. Thomas (S, Out)",
         "C. Skattebo (RB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/6 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "12:35 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -336,10 +336,10 @@
         "D. Moore Jr. (OT, Out)",
         "C. Zavala (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/6 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "14:37 - 1st",
+      "away_score": 0,
+      "home_score": 7,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -374,5 +374,5 @@
       "start_time_pt": "5:15 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-06 08:08 AM PST"
+  "scores_updated_at": "2026-12-06 10:08 AM PST"
 }
