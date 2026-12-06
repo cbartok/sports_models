@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-06 03:08 PM PST",
+  "updated_at": "2026-12-06 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 166,
-        "l": 157,
+        "w": 167,
+        "l": 160,
         "p": 0
       },
       "edge_1": {
-        "w": 105,
-        "l": 97,
+        "w": 106,
+        "l": 100,
         "p": 0
       },
       "edge_2": {
         "w": 53,
-        "l": 46,
+        "l": 47,
         "p": 0
       },
       "edge_3": {
         "w": 23,
-        "l": 19,
+        "l": 20,
         "p": 0
       }
     },
@@ -139,14 +139,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-06|Arkansas-Pine Bluff|Texas A&M": {
-        "game_date": "2026-12-06",
-        "away_name": "Arkansas-Pine Bluff",
-        "home_name": "Texas A&M",
-        "neutral": 0,
-        "spread": 47.5,
-        "prediction": 42.34
-      },
       "2026-12-06|Eastern Kentucky|Auburn": {
         "game_date": "2026-12-06",
         "away_name": "Eastern Kentucky",
@@ -163,22 +155,6 @@
         "spread": -6.5,
         "prediction": -7.75
       },
-      "2026-12-06|Longwood|James Madison": {
-        "game_date": "2026-12-06",
-        "away_name": "Longwood",
-        "home_name": "James Madison",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 11.33
-      },
-      "2026-12-06|Murray State|Georgia Tech": {
-        "game_date": "2026-12-06",
-        "away_name": "Murray State",
-        "home_name": "Georgia Tech",
-        "neutral": 1,
-        "spread": -8.5,
-        "prediction": -9.77
-      },
       "2026-12-06|NC State|Tennessee": {
         "game_date": "2026-12-06",
         "away_name": "NC State",
@@ -186,14 +162,6 @@
         "neutral": 1,
         "spread": 5.5,
         "prediction": 6.39
-      },
-      "2026-12-06|North Dakota State|Washington State": {
-        "game_date": "2026-12-06",
-        "away_name": "North Dakota State",
-        "home_name": "Washington State",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 12.0
       },
       "2026-12-06|Tulsa|Missouri State": {
         "game_date": "2026-12-06",

@@ -237,20 +237,24 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-05,nba,Boston Celtics,Detroit Pistons,0,-5.5,-1.29,4.21,117,103,-14,L
 2026-12-05,nba,Memphis Grizzlies,Portland Trail Blazers,0,3.5,1.9,-1.6,102,88,-14,W
 2026-12-06,cbb,American,UCF,0,14.5,14.19,-0.31,58,86,28,L
+2026-12-06,cbb,Arkansas-Pine Bluff,Texas A&M,0,47.5,42.34,-5.16,42,120,78,L
 2026-12-06,cbb,Brown,Central Connecticut,1,-4.5,-4.82,-0.32,65,76,11,L
 2026-12-06,cbb,Butler,UNC,0,6.5,8.15,1.65,80,84,4,L
 2026-12-06,cbb,Davidson,College of Charleston,0,-1.5,-1.52,-0.02,98,79,-19,W
 2026-12-06,cbb,Fairfield,Merrimack,0,7.5,5.21,-2.29,60,67,7,W
 2026-12-06,cbb,Le Moyne,Clemson,0,26.5,21.88,-4.62,40,64,24,W
 2026-12-06,cbb,Little Rock,Arkansas State,0,10.5,9.51,-0.99,77,88,11,L
+2026-12-06,cbb,Longwood,James Madison,0,9.5,11.33,1.83,81,79,-2,L
 2026-12-06,cbb,Louisiana,Tulane,0,4.5,7.97,3.47,78,73,-5,L
 2026-12-06,cbb,Louisiana Tech,Jacksonville State,0,2.5,3.5,1.0,74,55,-19,L
 2026-12-06,cbb,Marist,Iona,0,4.5,6.25,1.75,55,57,2,L
 2026-12-06,cbb,Maryland,Ohio State,0,7.5,9.08,1.58,66,65,-1,L
 2026-12-06,cbb,Mississippi Valley State,North Texas,0,25.5,20.19,-5.31,60,67,7,W
 2026-12-06,cbb,Mount St. Mary's,Canisius,0,-4.5,-0.5,4.0,68,65,-3,W
+2026-12-06,cbb,Murray State,Georgia Tech,1,-8.5,-9.77,-1.27,88,77,-11,W
 2026-12-06,cbb,Navy,Air Force,0,5.5,6.73,1.23,74,88,14,W
 2026-12-06,cbb,North Alabama,Charlotte,0,17.5,17.95,0.45,78,89,11,L
+2026-12-06,cbb,North Dakota State,Washington State,0,10.5,12.0,1.5,95,86,-9,L
 2026-12-06,cbb,Pacific,Stanford,0,11.5,10.83,-0.67,49,62,13,L
 2026-12-06,cbb,Princeton,Northeastern,0,-1.5,-2.53,-1.03,72,77,5,L
 2026-12-06,cbb,Rider,Niagara,0,5.5,6.56,1.06,75,80,5,L
