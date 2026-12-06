@@ -8,8 +8,8 @@
       "date": "2026-12-05",
       "tip_pt": "4:30 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/5 - 7:30 PM EST",
+      "game_state": "Live",
+      "status_detail": "8:54 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -17,8 +17,8 @@
       "home_abbr": "DET",
       "away_name": "Boston Celtics",
       "home_name": "Detroit Pistons",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": 8,
+      "home_score": 4,
       "spread": -5.5,
       "prediction": -1.29,
       "difference": 4.21,
@@ -30,7 +30,10 @@
         "Jalen Duren (Out)",
         "Cade Cunningham (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null,
+      "start_time_utc": "2026-12-06T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "espn_id": "401909453",
@@ -46,8 +49,8 @@
       "home_abbr": "POR",
       "away_name": "Memphis Grizzlies",
       "home_name": "Portland Trail Blazers",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 3.5,
       "prediction": 1.9,
       "difference": -1.6,
@@ -62,7 +65,11 @@
       "away_injuries": [
         "Jerami Grant (Out)",
         "Cameron Boozer (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-06T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-05 04:48 PM PST"
 }
