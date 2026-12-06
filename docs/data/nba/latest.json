@@ -31,7 +31,10 @@
         "Cade Cunningham (Out)",
         "Paul Reed (Q)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": "L",
+      "start_time_utc": "2026-12-06T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "espn_id": "401909453",
@@ -39,7 +42,7 @@
       "tip_pt": "7:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "17.4 - 1st",
+      "status_detail": "9:42 - 2nd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -47,8 +50,8 @@
       "home_abbr": "POR",
       "away_name": "Memphis Grizzlies",
       "home_name": "Portland Trail Blazers",
-      "away_score": 17,
-      "home_score": 23,
+      "away_score": 29,
+      "home_score": 28,
       "spread": 3.5,
       "prediction": 1.9,
       "difference": -1.6,
@@ -63,7 +66,11 @@
       "away_injuries": [
         "Jerami Grant (Out)",
         "Cameron Boozer (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-06T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-05 07:48 PM PST"
 }

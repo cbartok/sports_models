@@ -182,6 +182,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-05,cbb,Saint Mary's,Oklahoma State,0,6.5,5.97,-0.53,65,87,22,L
 2026-12-05,cbb,Samford,Tennessee Tech,0,8.5,9.99,1.49,101,108,7,L
 2026-12-05,cbb,San Diego,Wyoming,0,9.5,10.21,0.71,62,65,3,L
+2026-12-05,cbb,Santa Clara,Grand Canyon,0,7.5,7.76,0.26,78,83,5,L
 2026-12-05,cbb,South Dakota,San Francisco,0,8.5,8.38,-0.12,58,79,21,L
 2026-12-05,cbb,South Dakota State,Abilene Christian,0,2.5,2.81,0.31,75,58,-17,L
 2026-12-05,cbb,Southern,Fresno State,0,11.5,10.92,-0.58,69,87,18,L
@@ -208,6 +209,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-05,cbb,Valparaiso,UNC Wilmington,0,5.5,6.17,0.67,77,87,10,W
 2026-12-05,cbb,Virginia Tech,West Virginia,0,7.5,8.82,1.32,59,64,5,L
 2026-12-05,cbb,Washington,Utah,0,1.5,-0.89,-2.39,67,76,9,L
+2026-12-05,cbb,Weber State,Southern Utah,0,3.5,5.25,1.75,78,77,-1,L
 2026-12-05,cbb,Western Kentucky,Evansville,0,-9.5,-6.92,2.58,65,79,14,W
 2026-12-05,cbb,Western Michigan,Bowling Green State,0,1.5,-1.9,-3.4,64,84,20,L
 2026-12-05,cbb,Winthrop,Coastal Carolina,0,3.5,3.71,0.21,80,88,8,W

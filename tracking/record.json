@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-05 07:35 PM PST",
+  "updated_at": "2026-12-05 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 153,
-        "l": 134,
+        "l": 136,
         "p": 0
       },
       "edge_1": {
         "w": 97,
-        "l": 83,
+        "l": 84,
         "p": 0
       },
       "edge_2": {
@@ -187,14 +187,6 @@
         "spread": 2.5,
         "prediction": 3.02
       },
-      "2026-12-05|Santa Clara|Grand Canyon": {
-        "game_date": "2026-12-05",
-        "away_name": "Santa Clara",
-        "home_name": "Grand Canyon",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 7.76
-      },
       "2026-12-05|Seattle|San Jose State": {
         "game_date": "2026-12-05",
         "away_name": "Seattle",
@@ -218,14 +210,6 @@
         "neutral": 0,
         "spread": 7.5,
         "prediction": 8.94
-      },
-      "2026-12-05|Weber State|Southern Utah": {
-        "game_date": "2026-12-05",
-        "away_name": "Weber State",
-        "home_name": "Southern Utah",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 5.25
       }
     },
     "cfb": {
