@@ -98,9 +98,9 @@
         "D. Barnett (DE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "8:29 - 3rd",
+      "status_detail": "1:21 - 3rd",
       "away_score": 10,
-      "home_score": 21,
+      "home_score": 24,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -124,8 +124,8 @@
         "J. Dotson (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:36 - 3rd",
-      "away_score": 7,
+      "status_detail": "15:00 - 4th",
+      "away_score": 14,
       "home_score": 2,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
@@ -147,9 +147,9 @@
         "T. Shough (QB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "4:50 - 3rd",
-      "away_score": 20,
-      "home_score": 13,
+      "status_detail": "12:59 - 4th",
+      "away_score": 27,
+      "home_score": 20,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -202,7 +202,7 @@
         "C. Loveland (TE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:27 - 3rd",
+      "status_detail": "3:03 - 3rd",
       "away_score": 9,
       "home_score": 17,
       "pick_result": null,
@@ -229,8 +229,8 @@
         "A. Winfield Jr. (S, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "0:25 - 3rd",
-      "away_score": 6,
+      "status_detail": "6:58 - 4th",
+      "away_score": 9,
       "home_score": 13,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
@@ -309,8 +309,8 @@
         "C. Skattebo (RB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "5:13 - 3rd",
-      "away_score": 20,
+      "status_detail": "15:00 - 4th",
+      "away_score": 23,
       "home_score": 16,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
@@ -337,8 +337,8 @@
         "C. Zavala (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "0:23 - 3rd",
-      "away_score": 10,
+      "status_detail": "9:34 - 4th",
+      "away_score": 17,
       "home_score": 20,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
@@ -374,5 +374,5 @@
       "start_time_pt": "5:15 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-06 12:08 PM PST"
+  "scores_updated_at": "2026-12-06 12:28 PM PST"
 }

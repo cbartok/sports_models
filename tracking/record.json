@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-06 12:08 PM PST",
+  "updated_at": "2026-12-06 12:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 160,
-        "l": 147,
+        "w": 161,
+        "l": 148,
         "p": 0
       },
       "edge_1": {
-        "w": 101,
-        "l": 91,
+        "w": 102,
+        "l": 92,
         "p": 0
       },
       "edge_2": {
-        "w": 51,
+        "w": 52,
         "l": 45,
         "p": 0
       },
       "edge_3": {
-        "w": 21,
+        "w": 22,
         "l": 18,
         "p": 0
       }
@@ -227,14 +227,6 @@
         "spread": 25.5,
         "prediction": 20.19
       },
-      "2026-12-06|Mount St. Mary's|Canisius": {
-        "game_date": "2026-12-06",
-        "away_name": "Mount St. Mary's",
-        "home_name": "Canisius",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -0.5
-      },
       "2026-12-06|Murray State|Georgia Tech": {
         "game_date": "2026-12-06",
         "away_name": "Murray State",
@@ -330,14 +322,6 @@
         "neutral": 0,
         "spread": -9.5,
         "prediction": -10.99
-      },
-      "2026-12-06|Wake Forest|UMass": {
-        "game_date": "2026-12-06",
-        "away_name": "Wake Forest",
-        "home_name": "UMass",
-        "neutral": 1,
-        "spread": -11.5,
-        "prediction": -9.78
       }
     },
     "cfb": {

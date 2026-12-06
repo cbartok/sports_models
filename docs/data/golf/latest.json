@@ -45,7 +45,7 @@
       "ev_pct": -1.94,
       "quarter_kelly_pct": 0.0,
       "live_order": 1,
-      "live_score": "-19",
+      "live_score": "-20",
       "open_book_odds": 210,
       "odds_move": 10
     },
@@ -69,8 +69,8 @@
       "market_devig_prob": 0.0496,
       "ev_pct": 28.31,
       "quarter_kelly_pct": 0.472,
-      "live_order": 9,
-      "live_score": "-11",
+      "live_order": 5,
+      "live_score": "-13",
       "open_book_odds": 1500,
       "odds_move": 0
     },
@@ -95,7 +95,7 @@
       "ev_pct": 10.55,
       "quarter_kelly_pct": 0.165,
       "live_order": 3,
-      "live_score": "-14",
+      "live_score": "-15",
       "open_book_odds": 1600,
       "odds_move": 0
     },
@@ -119,8 +119,8 @@
       "market_devig_prob": 0.05732,
       "ev_pct": -23.15,
       "quarter_kelly_pct": 0.0,
-      "live_order": 5,
-      "live_score": "-13",
+      "live_order": 4,
+      "live_score": "-14",
       "open_book_odds": 1300,
       "odds_move": 0
     },
@@ -169,7 +169,7 @@
       "market_devig_prob": 0.07443,
       "ev_pct": -43.69,
       "quarter_kelly_pct": 0.0,
-      "live_order": 4,
+      "live_order": 6,
       "live_score": "-13",
       "open_book_odds": 1000,
       "odds_move": 0
@@ -195,7 +195,7 @@
       "ev_pct": 4.71,
       "quarter_kelly_pct": 0.059,
       "live_order": 7,
-      "live_score": "-11",
+      "live_score": "-12",
       "open_book_odds": 2200,
       "odds_move": -200
     },
@@ -220,7 +220,7 @@
       "ev_pct": -37.15,
       "quarter_kelly_pct": 0.0,
       "live_order": 2,
-      "live_score": "-15",
+      "live_score": "-18",
       "open_book_odds": 1300,
       "odds_move": 0
     },
@@ -245,7 +245,7 @@
       "ev_pct": -32.67,
       "quarter_kelly_pct": 0.0,
       "live_order": 8,
-      "live_score": "-11",
+      "live_score": "-12",
       "open_book_odds": 1500,
       "odds_move": 0
     },
@@ -294,8 +294,8 @@
       "market_devig_prob": 0.03694,
       "ev_pct": -20.74,
       "quarter_kelly_pct": 0.0,
-      "live_order": 6,
-      "live_score": "-11",
+      "live_order": 10,
+      "live_score": "-10",
       "open_book_odds": 2000,
       "odds_move": 0
     },
@@ -369,8 +369,8 @@
       "market_devig_prob": 0.02931,
       "ev_pct": -35.06,
       "quarter_kelly_pct": 0.0,
-      "live_order": 10,
-      "live_score": "-9",
+      "live_order": 9,
+      "live_score": "-10",
       "open_book_odds": 2500,
       "odds_move": 0
     },
@@ -394,8 +394,8 @@
       "market_devig_prob": 0.04117,
       "ev_pct": -56.33,
       "quarter_kelly_pct": 0.0,
-      "live_order": 12,
-      "live_score": "-7",
+      "live_order": 13,
+      "live_score": "-5",
       "open_book_odds": 2000,
       "odds_move": -200
     },
@@ -444,7 +444,7 @@
       "market_devig_prob": 0.02192,
       "ev_pct": -51.7,
       "quarter_kelly_pct": 0.0,
-      "live_order": 13,
+      "live_order": 12,
       "live_score": "-6",
       "open_book_odds": 3500,
       "odds_move": -200
@@ -525,5 +525,5 @@
       "odds_move": -2500
     }
   ],
-  "scores_updated_at": "2026-12-06 12:08 PM PST"
+  "scores_updated_at": "2026-12-06 12:28 PM PST"
 }
