@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-05 04:05 PM PST",
+  "updated_at": "2026-12-05 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 140,
-        "l": 114,
+        "w": 141,
+        "l": 117,
         "p": 0
       },
       "edge_1": {
-        "w": 90,
-        "l": 70,
+        "w": 91,
+        "l": 73,
         "p": 0
       },
       "edge_2": {
@@ -227,14 +227,6 @@
         "spread": 7.5,
         "prediction": 8.82
       },
-      "2026-12-05|Houston Christian|McNeese State": {
-        "game_date": "2026-12-05",
-        "away_name": "Houston Christian",
-        "home_name": "McNeese State",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 8.76
-      },
       "2026-12-05|Idaho State|Utah Tech": {
         "game_date": "2026-12-05",
         "away_name": "Idaho State",
@@ -387,22 +379,6 @@
         "spread": 10.5,
         "prediction": 12.78
       },
-      "2026-12-05|Stetson|Miami (FL)": {
-        "game_date": "2026-12-05",
-        "away_name": "Stetson",
-        "home_name": "Miami (FL)",
-        "neutral": 0,
-        "spread": 36.5,
-        "prediction": 34.74
-      },
-      "2026-12-05|Temple|Penn": {
-        "game_date": "2026-12-05",
-        "away_name": "Temple",
-        "home_name": "Penn",
-        "neutral": 1,
-        "spread": -1.5,
-        "prediction": 0.3
-      },
       "2026-12-05|Tennessee State|Florida A&M": {
         "game_date": "2026-12-05",
         "away_name": "Tennessee State",
@@ -466,14 +442,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 6.17
-      },
-      "2026-12-05|Virginia Tech|West Virginia": {
-        "game_date": "2026-12-05",
-        "away_name": "Virginia Tech",
-        "home_name": "West Virginia",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 8.82
       },
       "2026-12-05|Weber State|Southern Utah": {
         "game_date": "2026-12-05",

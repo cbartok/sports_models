@@ -134,6 +134,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-05,cbb,Georgia State,Louisiana-Monroe,0,-6.5,-6.31,0.19,80,75,-5,W
 2026-12-05,cbb,Hofstra,LSU,0,25.5,22.7,-2.8,63,86,23,W
 2026-12-05,cbb,Holy Cross,Stonehill,0,7.5,6.81,-0.69,68,70,2,W
+2026-12-05,cbb,Houston Christian,McNeese State,0,10.5,8.76,-1.74,72,92,20,L
 2026-12-05,cbb,Idaho,Portland State,0,6.5,8.93,2.43,71,78,7,W
 2026-12-05,cbb,Illinois State,Chicago State,0,-13.5,-12.45,1.05,54,63,9,W
 2026-12-05,cbb,Incarnate Word,Southeastern Louisiana,0,6.5,6.11,-0.39,63,68,5,W
@@ -165,9 +166,11 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-05,cbb,San Diego,Wyoming,0,9.5,10.21,0.71,62,65,3,L
 2026-12-05,cbb,Southern,Fresno State,0,11.5,10.92,-0.58,69,87,18,L
 2026-12-05,cbb,St. Thomas,Bucknell,0,-9.5,-11.22,-1.72,69,79,10,L
+2026-12-05,cbb,Stetson,Miami (FL),0,36.5,34.74,-1.76,61,102,41,L
 2026-12-05,cbb,Stony Brook,Maine,0,-5.5,-4.59,0.91,65,50,-15,L
 2026-12-05,cbb,TCU,Notre Dame,0,-1.5,-1.62,-0.12,76,73,-3,W
 2026-12-05,cbb,Tarleton State,Pitt,0,22.5,23.84,1.34,50,70,20,L
+2026-12-05,cbb,Temple,Penn,1,-1.5,0.3,1.8,88,94,6,W
 2026-12-05,cbb,Texas A&M-Corpus Christi,Nicholls State,0,-1.5,-1.81,-0.31,86,66,-20,W
 2026-12-05,cbb,The Citadel,Western Carolina,0,9.5,8.67,-0.83,48,69,21,L
 2026-12-05,cbb,UMBC,Delaware State,0,-3.5,-1.19,2.31,64,60,-4,L
@@ -175,6 +178,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-05,cbb,USC,Oregon,0,-4.5,-2.51,1.99,81,75,-6,L
 2026-12-05,cbb,USC Upstate,North Carolina Central,0,1.5,4.49,2.99,56,53,-3,L
 2026-12-05,cbb,UTSA,South Alabama,0,5.5,5.4,-0.1,65,75,10,L
+2026-12-05,cbb,Virginia Tech,West Virginia,0,7.5,8.82,1.32,59,64,5,L
 2026-12-05,cbb,Washington,Utah,0,1.5,-0.89,-2.39,67,76,9,L
 2026-12-05,cbb,Western Kentucky,Evansville,0,-9.5,-6.92,2.58,65,79,14,W
 2026-12-05,cbb,Western Michigan,Bowling Green State,0,1.5,-1.9,-3.4,64,84,20,L
