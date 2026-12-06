@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 02:28 PM PST",
+  "updated_at": "2026-12-06 02:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -471,7 +471,7 @@
         "home_name": "Cleveland Cavaliers",
         "neutral": 0,
         "spread": 1.5,
-        "prediction": -0.87
+        "prediction": 0.23
       },
       "2026-12-06|Washington Wizards|New York Knicks": {
         "game_date": "2026-12-06",
@@ -486,8 +486,8 @@
         "away_name": "LA Clippers",
         "home_name": "Minnesota Timberwolves",
         "neutral": 0,
-        "spread": 7.5,
-        "prediction": 9.37
+        "spread": 6.5,
+        "prediction": 9.28
       },
       "2026-12-06|Los Angeles Lakers|Oklahoma City Thunder": {
         "game_date": "2026-12-06",
