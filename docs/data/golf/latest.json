@@ -4,7 +4,7 @@
   "start_date": "2026-12-03",
   "end_date": "2026-12-06",
   "state": "in",
-  "status_detail": "Round 3 - Play Complete",
+  "status_detail": "Round 4 - In Progress",
   "winner": null,
   "odds_book": "FanDuel",
   "market_hold_pct": 22.7,
@@ -144,7 +144,7 @@
       "market_devig_prob": 0.04645,
       "ev_pct": -8.11,
       "quarter_kelly_pct": 0.0,
-      "live_order": 17,
+      "live_order": 16,
       "live_score": "E",
       "open_book_odds": 1600,
       "odds_move": 0
@@ -419,7 +419,7 @@
       "market_devig_prob": 0.0179,
       "ev_pct": -5.93,
       "quarter_kelly_pct": 0.0,
-      "live_order": 16,
+      "live_order": 17,
       "live_score": "E",
       "open_book_odds": 4000,
       "odds_move": 0
@@ -525,5 +525,5 @@
       "odds_move": -2500
     }
   ],
-  "scores_updated_at": "2026-12-05 02:08 PM PST"
+  "scores_updated_at": "2026-12-06 08:08 AM PST"
 }
