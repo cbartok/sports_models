@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06 02:35 PM PST",
+  "updated_at": "2026-12-06 02:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 165,
-        "l": 154,
+        "l": 155,
         "p": 0
       },
       "edge_1": {
@@ -146,14 +146,6 @@
         "neutral": 0,
         "spread": 47.5,
         "prediction": 42.34
-      },
-      "2026-12-06|Brown|Central Connecticut": {
-        "game_date": "2026-12-06",
-        "away_name": "Brown",
-        "home_name": "Central Connecticut",
-        "neutral": 1,
-        "spread": -4.5,
-        "prediction": -4.82
       },
       "2026-12-06|Eastern Kentucky|Auburn": {
         "game_date": "2026-12-06",
