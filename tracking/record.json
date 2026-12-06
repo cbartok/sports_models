@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05 06:35 PM PST",
+  "updated_at": "2026-12-05 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 147,
+        "w": 148,
         "l": 131,
         "p": 0
       },
@@ -274,14 +274,6 @@
         "neutral": 0,
         "spread": 7.5,
         "prediction": 8.94
-      },
-      "2026-12-05|Valparaiso|UNC Wilmington": {
-        "game_date": "2026-12-05",
-        "away_name": "Valparaiso",
-        "home_name": "UNC Wilmington",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.17
       },
       "2026-12-05|Weber State|Southern Utah": {
         "game_date": "2026-12-05",

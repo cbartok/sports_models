@@ -17,7 +17,7 @@
         "B. Donnell (RB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "2:55 - 2nd",
+      "status_detail": "Halftime",
       "away_score": 10,
       "home_score": 14,
       "pick_result": null,
@@ -104,7 +104,7 @@
         "A.J. Harris (DB, Doubtful)"
       ],
       "game_state": "Live",
-      "status_detail": "3:57 - 2nd",
+      "status_detail": "Halftime",
       "away_score": 14,
       "home_score": 17,
       "pick_result": null,
@@ -141,5 +141,5 @@
       "start_time_pt": "9:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 06:28 PM PST"
+  "scores_updated_at": "2026-12-05 06:48 PM PST"
 }
