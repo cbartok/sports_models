@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-05 06:05 PM PST",
+  "updated_at": "2026-12-05 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 143,
-        "l": 126,
+        "w": 146,
+        "l": 128,
         "p": 0
       },
       "edge_1": {
-        "w": 92,
+        "w": 94,
         "l": 79,
         "p": 0
       },
       "edge_2": {
-        "w": 47,
+        "w": 49,
         "l": 42,
         "p": 0
       },
       "edge_3": {
-        "w": 19,
+        "w": 20,
         "l": 17,
         "p": 0
       }
@@ -155,14 +155,6 @@
         "spread": 6.5,
         "prediction": 4.93
       },
-      "2026-12-05|Boise State|Wichita State": {
-        "game_date": "2026-12-05",
-        "away_name": "Boise State",
-        "home_name": "Wichita State",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 5.18
-      },
       "2026-12-05|Cal Poly|UCSB": {
         "game_date": "2026-12-05",
         "away_name": "Cal Poly",
@@ -227,22 +219,6 @@
         "spread": 2.5,
         "prediction": 3.02
       },
-      "2026-12-05|Kansas City|Duquesne": {
-        "game_date": "2026-12-05",
-        "away_name": "Kansas City",
-        "home_name": "Duquesne",
-        "neutral": 1,
-        "spread": 10.5,
-        "prediction": 8.4
-      },
-      "2026-12-05|Long Beach State|Cal State Fullerton": {
-        "game_date": "2026-12-05",
-        "away_name": "Long Beach State",
-        "home_name": "Cal State Fullerton",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 8.36
-      },
       "2026-12-05|Middle Tennessee|Belmont": {
         "game_date": "2026-12-05",
         "away_name": "Middle Tennessee",
@@ -299,14 +275,6 @@
         "spread": 8.5,
         "prediction": 8.38
       },
-      "2026-12-05|South Dakota State|Abilene Christian": {
-        "game_date": "2026-12-05",
-        "away_name": "South Dakota State",
-        "home_name": "Abilene Christian",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 2.81
-      },
       "2026-12-05|Southern Miss|Oregon State": {
         "game_date": "2026-12-05",
         "away_name": "Southern Miss",
@@ -338,14 +306,6 @@
         "neutral": 0,
         "spread": 7.5,
         "prediction": 8.94
-      },
-      "2026-12-05|UMass-Lowell|Boston College": {
-        "game_date": "2026-12-05",
-        "away_name": "UMass-Lowell",
-        "home_name": "Boston College",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 12.39
       },
       "2026-12-05|Valparaiso|UNC Wilmington": {
         "game_date": "2026-12-05",
