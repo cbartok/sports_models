@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-05 07:08 PM PST",
+  "updated_at": "2026-12-05 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 151,
+        "w": 153,
         "l": 134,
         "p": 0
       },
       "edge_1": {
-        "w": 96,
+        "w": 97,
         "l": 83,
         "p": 0
       },
@@ -100,22 +100,22 @@
     "nba": {
       "all": {
         "w": 1,
-        "l": 4,
+        "l": 5,
         "p": 0
       },
       "edge_1": {
         "w": 1,
-        "l": 3,
+        "l": 4,
         "p": 0
       },
       "edge_2": {
         "w": 1,
-        "l": 1,
+        "l": 2,
         "p": 0
       },
       "edge_3": {
         "w": 1,
-        "l": 1,
+        "l": 2,
         "p": 0
       }
     },
@@ -162,14 +162,6 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 5.43
-      },
-      "2026-12-05|Florida Gulf Coast|Pepperdine": {
-        "game_date": "2026-12-05",
-        "away_name": "Florida Gulf Coast",
-        "home_name": "Pepperdine",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 6.76
       },
       "2026-12-05|Gonzaga|UCLA": {
         "game_date": "2026-12-05",
@@ -234,14 +226,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 5.25
-      },
-      "2026-12-05|Xavier|Cincinnati": {
-        "game_date": "2026-12-05",
-        "away_name": "Xavier",
-        "home_name": "Cincinnati",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 5.33
       }
     },
     "cfb": {
@@ -520,14 +504,6 @@
       }
     },
     "nba": {
-      "2026-12-05|Boston Celtics|Detroit Pistons": {
-        "game_date": "2026-12-05",
-        "away_name": "Boston Celtics",
-        "home_name": "Detroit Pistons",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -1.29
-      },
       "2026-12-05|Memphis Grizzlies|Portland Trail Blazers": {
         "game_date": "2026-12-05",
         "away_name": "Memphis Grizzlies",

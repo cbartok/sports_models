@@ -8,8 +8,8 @@
       "date": "2026-12-05",
       "tip_pt": "4:30 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "30.7 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -33,7 +33,7 @@
         "Javonte Green (Out)"
       ],
       "away_injuries": [],
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-06T00:30:00Z",
       "start_time_pt": "4:30 PM PT"
     },
@@ -42,8 +42,8 @@
       "date": "2026-12-05",
       "tip_pt": "7:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/5 - 10:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "3:06 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -51,8 +51,8 @@
       "home_abbr": "POR",
       "away_name": "Memphis Grizzlies",
       "home_name": "Portland Trail Blazers",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 13,
+      "home_score": 19,
       "spread": 3.5,
       "prediction": 1.9,
       "difference": -1.6,
@@ -73,5 +73,5 @@
       "start_time_pt": "7:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 07:08 PM PST"
+  "scores_updated_at": "2026-12-05 07:28 PM PST"
 }
