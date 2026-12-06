@@ -48,8 +48,8 @@
         "C. Davis III (CB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "1:27 - 2nd",
-      "away_score": 7,
+      "status_detail": "Halftime",
+      "away_score": 10,
       "home_score": 20,
       "pick_result": null,
       "start_time_utc": "2026-12-06T21:25:00Z",
@@ -72,9 +72,9 @@
         "B. Cashman (LB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "0:39 - 2nd",
+      "status_detail": "13:16 - 3rd",
       "away_score": 0,
-      "home_score": 17,
+      "home_score": 20,
       "pick_result": null,
       "start_time_utc": "2026-12-06T21:25:00Z",
       "start_time_pt": "1:25 PM PT"
@@ -254,9 +254,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "13:14 - 3rd",
+      "status_detail": "5:32 - 3rd",
       "away_score": 3,
-      "home_score": 20,
+      "home_score": 34,
       "pick_result": null,
       "start_time_utc": "2026-12-06T21:05:00Z",
       "start_time_pt": "1:05 PM PT"
@@ -283,9 +283,9 @@
         "C. Simon (LB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "12:44 - 3rd",
-      "away_score": 28,
-      "home_score": 17,
+      "status_detail": "4:57 - 3rd",
+      "away_score": 35,
+      "home_score": 20,
       "pick_result": null,
       "start_time_utc": "2026-12-06T21:05:00Z",
       "start_time_pt": "1:05 PM PT"
@@ -374,5 +374,5 @@
       "start_time_pt": "5:15 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-06 02:48 PM PST"
+  "scores_updated_at": "2026-12-06 03:08 PM PST"
 }

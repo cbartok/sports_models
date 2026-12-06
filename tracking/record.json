@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-06 03:05 PM PST",
+  "updated_at": "2026-12-06 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 165,
-        "l": 155,
+        "w": 166,
+        "l": 157,
         "p": 0
       },
       "edge_1": {
-        "w": 104,
-        "l": 96,
+        "w": 105,
+        "l": 97,
         "p": 0
       },
       "edge_2": {
-        "w": 52,
+        "w": 53,
         "l": 46,
         "p": 0
       },
       "edge_3": {
-        "w": 22,
+        "w": 23,
         "l": 19,
         "p": 0
       }
@@ -171,22 +171,6 @@
         "spread": 9.5,
         "prediction": 11.33
       },
-      "2026-12-06|Louisiana Tech|Jacksonville State": {
-        "game_date": "2026-12-06",
-        "away_name": "Louisiana Tech",
-        "home_name": "Jacksonville State",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 3.5
-      },
-      "2026-12-06|Mississippi Valley State|North Texas": {
-        "game_date": "2026-12-06",
-        "away_name": "Mississippi Valley State",
-        "home_name": "North Texas",
-        "neutral": 0,
-        "spread": 25.5,
-        "prediction": 20.19
-      },
       "2026-12-06|Murray State|Georgia Tech": {
         "game_date": "2026-12-06",
         "away_name": "Murray State",
@@ -210,14 +194,6 @@
         "neutral": 0,
         "spread": 10.5,
         "prediction": 12.0
-      },
-      "2026-12-06|Pacific|Stanford": {
-        "game_date": "2026-12-06",
-        "away_name": "Pacific",
-        "home_name": "Stanford",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 10.83
       },
       "2026-12-06|Tulsa|Missouri State": {
         "game_date": "2026-12-06",
