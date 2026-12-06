@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-05 09:28 PM PST",
+  "updated_at": "2026-12-05 11:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 158,
-        "l": 139,
+        "l": 140,
         "p": 0
       },
       "edge_1": {
         "w": 99,
-        "l": 87,
+        "l": 88,
         "p": 0
       },
       "edge_2": {
@@ -138,16 +138,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-05|Gonzaga|UCLA": {
-        "game_date": "2026-12-05",
-        "away_name": "Gonzaga",
-        "home_name": "UCLA",
-        "neutral": 1,
-        "spread": 1.5,
-        "prediction": 0.14
-      }
-    },
+    "cbb": {},
     "cfb": {},
     "nfl": {
       "2026-12-06|Buffalo|New England": {

@@ -484,11 +484,11 @@
       "home_injuries": [
         "E. Freeny (G, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "0:17 - 2nd",
-      "away_score": 72,
-      "home_score": 73,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final/OT",
+      "away_score": 81,
+      "home_score": 89,
+      "pick_result": "L",
       "start_time_utc": "2026-12-06T04:30:00Z",
       "start_time_pt": "8:30 PM PT"
     },
@@ -2115,5 +2115,5 @@
       "start_time_pt": "10:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 10:48 PM PST"
+  "scores_updated_at": "2026-12-05 11:08 PM PST"
 }
