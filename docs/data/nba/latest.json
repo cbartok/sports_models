@@ -17,8 +17,8 @@
       "home_abbr": "HOU",
       "away_name": "Phoenix Suns",
       "home_name": "Houston Rockets",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 9.5,
       "prediction": 11.32,
       "difference": 1.82,
@@ -29,7 +29,10 @@
       "home_injuries": [
         "Tari Eason (Q)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null,
+      "start_time_utc": "2026-12-06T20:30:00Z",
+      "start_time_pt": "12:30 PM PT"
     },
     {
       "espn_id": "401937097",
@@ -45,8 +48,8 @@
       "home_abbr": "UTA",
       "away_name": "Milwaukee Bucks",
       "home_name": "Utah Jazz",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 2.5,
       "prediction": 2.92,
       "difference": 0.42,
@@ -62,7 +65,10 @@
       ],
       "away_injuries": [
         "Myles Turner (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-06T22:00:00Z",
+      "start_time_pt": "2:00 PM PT"
     },
     {
       "espn_id": "401937098",
@@ -78,8 +84,8 @@
       "home_abbr": "CLE",
       "away_name": "Orlando Magic",
       "home_name": "Cleveland Cavaliers",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 1.5,
       "prediction": -0.87,
       "difference": -2.37,
@@ -94,7 +100,10 @@
       ],
       "away_injuries": [
         "Paolo Banchero (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-06T23:00:00Z",
+      "start_time_pt": "3:00 PM PT"
     },
     {
       "espn_id": "401937099",
@@ -110,8 +119,8 @@
       "home_abbr": "NYK",
       "away_name": "Washington Wizards",
       "home_name": "New York Knicks",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 10.5,
       "prediction": 10.93,
       "difference": 0.43,
@@ -124,7 +133,10 @@
       ],
       "away_injuries": [
         "Justin Champagnie (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-06T23:00:00Z",
+      "start_time_pt": "3:00 PM PT"
     },
     {
       "espn_id": "401937100",
@@ -140,8 +152,8 @@
       "home_abbr": "MIN",
       "away_name": "LA Clippers",
       "home_name": "Minnesota Timberwolves",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 7.5,
       "prediction": 9.37,
       "difference": 1.87,
@@ -154,7 +166,10 @@
         "Anthony Edwards (Out)",
         "LaMelo Ball (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null,
+      "start_time_utc": "2026-12-07T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "espn_id": "401937101",
@@ -170,8 +185,8 @@
       "home_abbr": "OKC",
       "away_name": "Los Angeles Lakers",
       "home_name": "Oklahoma City Thunder",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 1.5,
       "prediction": -1.45,
       "difference": -2.95,
@@ -184,7 +199,10 @@
         "Jalen Williams (Out)",
         "Cason Wallace (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null,
+      "start_time_utc": "2026-12-07T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "espn_id": "401937102",
@@ -200,8 +218,8 @@
       "home_abbr": "DEN",
       "away_name": "Sacramento Kings",
       "home_name": "Denver Nuggets",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 14.5,
       "prediction": 14.14,
       "difference": -0.36,
@@ -212,7 +230,11 @@
       "home_injuries": [],
       "away_injuries": [
         "Zach LaVine (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-07T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-06 11:48 AM PST"
 }
