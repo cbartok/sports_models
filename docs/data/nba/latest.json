@@ -9,7 +9,7 @@
       "tip_pt": "12:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "5:58 - 3rd",
+      "status_detail": "8:41 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -17,8 +17,8 @@
       "home_abbr": "HOU",
       "away_name": "Phoenix Suns",
       "home_name": "Houston Rockets",
-      "away_score": 66,
-      "home_score": 84,
+      "away_score": 83,
+      "home_score": 105,
       "spread": 9.5,
       "prediction": 11.34,
       "difference": 1.84,
@@ -37,8 +37,8 @@
       "date": "2026-12-06",
       "tip_pt": "2:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/6 - 5:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "4:04 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -46,8 +46,8 @@
       "home_abbr": "UTA",
       "away_name": "Milwaukee Bucks",
       "home_name": "Utah Jazz",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 22,
+      "home_score": 17,
       "spread": 2.5,
       "prediction": 2.92,
       "difference": 0.42,
@@ -234,5 +234,5 @@
       "start_time_pt": "6:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-06 02:08 PM PST"
+  "scores_updated_at": "2026-12-06 02:28 PM PST"
 }

@@ -237,9 +237,11 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-05,nba,Boston Celtics,Detroit Pistons,0,-5.5,-1.29,4.21,117,103,-14,L
 2026-12-05,nba,Memphis Grizzlies,Portland Trail Blazers,0,3.5,1.9,-1.6,102,88,-14,W
 2026-12-06,cbb,American,UCF,0,14.5,14.19,-0.31,58,86,28,L
+2026-12-06,cbb,Butler,UNC,0,6.5,8.15,1.65,80,84,4,L
 2026-12-06,cbb,Davidson,College of Charleston,0,-1.5,-1.52,-0.02,98,79,-19,W
 2026-12-06,cbb,Fairfield,Merrimack,0,7.5,5.21,-2.29,60,67,7,W
 2026-12-06,cbb,Le Moyne,Clemson,0,26.5,21.88,-4.62,40,64,24,W
+2026-12-06,cbb,Little Rock,Arkansas State,0,10.5,9.51,-0.99,77,88,11,L
 2026-12-06,cbb,Louisiana,Tulane,0,4.5,7.97,3.47,78,73,-5,L
 2026-12-06,cbb,Marist,Iona,0,4.5,6.25,1.75,55,57,2,L
 2026-12-06,cbb,Maryland,Ohio State,0,7.5,9.08,1.58,66,65,-1,L
