@@ -3,9 +3,9 @@
   "tournament": "Hero World Challenge",
   "start_date": "2026-12-03",
   "end_date": "2026-12-06",
-  "state": "in",
-  "status_detail": "Round 4 - Play Complete",
-  "winner": null,
+  "state": "post",
+  "status_detail": "Complete",
+  "winner": "Scottie Scheffler",
   "odds_book": "FanDuel",
   "market_hold_pct": 22.7,
   "odds_locked": true,
@@ -525,5 +525,5 @@
       "odds_move": -2500
     }
   ],
-  "scores_updated_at": "2026-12-06 01:28 PM PST"
+  "scores_updated_at": "2026-12-06 01:48 PM PST"
 }
