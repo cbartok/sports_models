@@ -397,14 +397,21 @@ def _grade_spread_sport(record: dict, sport: str, now_pt: datetime) -> tuple[int
             pass
 
         matched = None
+        swapped = False
         for f in finals_by_date.get(gdate, []):
             if _names_match(g["away_name"], f["away_keys"]) and _names_match(g["home_name"], f["home_keys"]):
                 matched = f
                 break
+            if _names_match(g["away_name"], f["home_keys"]) and _names_match(g["home_name"], f["away_keys"]):
+                matched = f
+                swapped = True
+                break
         if matched is None:
             continue
 
-        margin = matched["home_score"] - matched["away_score"]
+        home_sc = matched["away_score"] if swapped else matched["home_score"]
+        away_sc = matched["home_score"] if swapped else matched["away_score"]
+        margin = home_sc - away_sc
         spread = float(g["spread"])
         pred = float(g["prediction"])
         diff = pred - spread
@@ -439,8 +446,8 @@ def _grade_spread_sport(record: dict, sport: str, now_pt: datetime) -> tuple[int
                 "spread": round(spread, 2),
                 "prediction": round(pred, 2),
                 "edge": round(diff, 2),
-                "away_score": int(round(matched["away_score"])),
-                "home_score": int(round(matched["home_score"])),
+                "away_score": int(round(away_sc)),
+                "home_score": int(round(home_sc)),
                 "actual_margin": int(round(margin)),
                 "outcome": outcome.upper(),
             }
