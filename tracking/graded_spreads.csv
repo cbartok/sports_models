@@ -237,13 +237,19 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-05,nba,Boston Celtics,Detroit Pistons,0,-5.5,-1.29,4.21,117,103,-14,L
 2026-12-05,nba,Memphis Grizzlies,Portland Trail Blazers,0,3.5,1.9,-1.6,102,88,-14,W
 2026-12-06,cbb,American,UCF,0,14.5,14.19,-0.31,58,86,28,L
+2026-12-06,cbb,Davidson,College of Charleston,0,-1.5,-1.52,-0.02,98,79,-19,W
 2026-12-06,cbb,Fairfield,Merrimack,0,7.5,5.21,-2.29,60,67,7,W
 2026-12-06,cbb,Le Moyne,Clemson,0,26.5,21.88,-4.62,40,64,24,W
 2026-12-06,cbb,Marist,Iona,0,4.5,6.25,1.75,55,57,2,L
 2026-12-06,cbb,Maryland,Ohio State,0,7.5,9.08,1.58,66,65,-1,L
 2026-12-06,cbb,Mount St. Mary's,Canisius,0,-4.5,-0.5,4.0,68,65,-3,W
 2026-12-06,cbb,Princeton,Northeastern,0,-1.5,-2.53,-1.03,72,77,5,L
+2026-12-06,cbb,Siena,Quinnipiac,0,-3.5,-2.37,1.13,99,78,-21,L
+2026-12-06,cbb,Southeast Missouri State,Saint Louis,0,24.5,24.79,0.29,73,98,25,W
 2026-12-06,cbb,Southern Indiana,Indiana State,0,11.5,11.74,0.24,65,64,-1,L
 2026-12-06,cbb,UT-Martin,South Carolina,0,14.5,14.92,0.42,57,64,7,L
 2026-12-06,cbb,Vermont,Florida,0,32.5,31.76,-0.74,47,87,40,L
 2026-12-06,cbb,Wake Forest,UMass,1,-11.5,-9.78,1.72,88,59,-29,L
+2026-12-06,nfl,LA Chargers,Tampa Bay,0,6.0,6.93,0.93,12,20,8,W
+2026-12-06,nfl,San Francisco,NY Giants,0,-7.0,-7.5,-0.5,33,23,-10,W
+2026-12-06,nfl,Washington,Tennessee,0,-3.5,-3.89,-0.39,20,27,7,L

@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-06 01:05 PM PST",
+  "updated_at": "2026-12-06 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 161,
-        "l": 148,
+        "w": 163,
+        "l": 149,
         "p": 0
       },
       "edge_1": {
         "w": 102,
-        "l": 92,
+        "l": 93,
         "p": 0
       },
       "edge_2": {
@@ -47,8 +47,8 @@
     },
     "nfl": {
       "all": {
-        "w": 0,
-        "l": 2,
+        "w": 2,
+        "l": 3,
         "p": 0
       },
       "edge_1": {
@@ -162,14 +162,6 @@
         "neutral": 0,
         "spread": 6.5,
         "prediction": 8.15
-      },
-      "2026-12-06|Davidson|College of Charleston": {
-        "game_date": "2026-12-06",
-        "away_name": "Davidson",
-        "home_name": "College of Charleston",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -1.52
       },
       "2026-12-06|Eastern Kentucky|Auburn": {
         "game_date": "2026-12-06",
@@ -291,22 +283,6 @@
         "spread": -1.5,
         "prediction": 0.27
       },
-      "2026-12-06|Siena|Quinnipiac": {
-        "game_date": "2026-12-06",
-        "away_name": "Siena",
-        "home_name": "Quinnipiac",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -2.37
-      },
-      "2026-12-06|Southeast Missouri State|Saint Louis": {
-        "game_date": "2026-12-06",
-        "away_name": "Southeast Missouri State",
-        "home_name": "Saint Louis",
-        "neutral": 0,
-        "spread": 24.5,
-        "prediction": 24.79
-      },
       "2026-12-06|Tulsa|Missouri State": {
         "game_date": "2026-12-06",
         "away_name": "Tulsa",
@@ -391,14 +367,6 @@
         "spread": 3.0,
         "prediction": -3.07
       },
-      "2026-12-06|LA Chargers|Tampa Bay": {
-        "game_date": "2026-12-06",
-        "away_name": "LA Chargers",
-        "home_name": "Tampa Bay",
-        "neutral": 0,
-        "spread": 6.0,
-        "prediction": 6.93
-      },
       "2026-12-06|Miami|Denver": {
         "game_date": "2026-12-06",
         "away_name": "Miami",
@@ -414,22 +382,6 @@
         "neutral": 0,
         "spread": -3.5,
         "prediction": -0.27
-      },
-      "2026-12-06|San Francisco|NY Giants": {
-        "game_date": "2026-12-06",
-        "away_name": "San Francisco",
-        "home_name": "NY Giants",
-        "neutral": 0,
-        "spread": -7.0,
-        "prediction": -7.5
-      },
-      "2026-12-06|Washington|Tennessee": {
-        "game_date": "2026-12-06",
-        "away_name": "Washington",
-        "home_name": "Tennessee",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -3.89
       },
       "2026-12-07|Dallas|Seattle": {
         "game_date": "2026-12-07",
