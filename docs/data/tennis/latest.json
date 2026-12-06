@@ -52,7 +52,7 @@
       "status_detail": "2nd",
       "player_a": "Aliona Falei",
       "player_b": "Clara Burel",
-      "score": "7-6(7), 1-4",
+      "score": "7-6(7), 3-5",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Clara Burel",
@@ -108,18 +108,18 @@
       "best_of": 3,
       "match_date": "2026-12-06",
       "start_time": "2026-12-06T16:00Z",
-      "status": "Preview",
-      "status_detail": "12/6 - 11:10 AM EST",
+      "status": "Live",
+      "status_detail": "1st",
       "player_a": "Darja Semenistaja",
       "player_b": "Ipek Oz",
-      "score": "",
+      "score": "0-4",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Darja Semenistaja",
       "fav_prob": 0.6792,
       "fair_ml_a_str": "-212",
       "fair_ml_b_str": "+212",
-      "locked": false,
+      "locked": true,
       "win_prob_a": 0.6792,
       "win_prob_b": 0.3208,
       "fair_ml_a": -212,
@@ -157,5 +157,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-06 08:08 AM PST"
+  "scores_updated_at": "2026-12-06 08:28 AM PST"
 }
