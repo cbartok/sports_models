@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05 07:05 PM PST",
+  "updated_at": "2026-12-05 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 148,
-        "l": 131,
+        "w": 151,
+        "l": 134,
         "p": 0
       },
       "edge_1": {
-        "w": 95,
-        "l": 80,
+        "w": 96,
+        "l": 83,
         "p": 0
       },
       "edge_2": {
         "w": 49,
-        "l": 42,
+        "l": 44,
         "p": 0
       },
       "edge_3": {
         "w": 20,
-        "l": 17,
+        "l": 18,
         "p": 0
       }
     },
@@ -139,14 +139,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-05|Army|Albany (NY)": {
-        "game_date": "2026-12-05",
-        "away_name": "Army",
-        "home_name": "Albany (NY)",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 1.85
-      },
       "2026-12-05|Cal Poly|UCSB": {
         "game_date": "2026-12-05",
         "away_name": "Cal Poly",
@@ -203,30 +195,6 @@
         "spread": 2.5,
         "prediction": 3.02
       },
-      "2026-12-05|Middle Tennessee|Belmont": {
-        "game_date": "2026-12-05",
-        "away_name": "Middle Tennessee",
-        "home_name": "Belmont",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 4.61
-      },
-      "2026-12-05|Montana State|Northern Arizona": {
-        "game_date": "2026-12-05",
-        "away_name": "Montana State",
-        "home_name": "Northern Arizona",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -8.33
-      },
-      "2026-12-05|Purdue|Iowa State": {
-        "game_date": "2026-12-05",
-        "away_name": "Purdue",
-        "home_name": "Iowa State",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 8.7
-      },
       "2026-12-05|Santa Clara|Grand Canyon": {
         "game_date": "2026-12-05",
         "away_name": "Santa Clara",
@@ -250,22 +218,6 @@
         "neutral": 0,
         "spread": 17.5,
         "prediction": 19.71
-      },
-      "2026-12-05|St. Joseph's|Villanova": {
-        "game_date": "2026-12-05",
-        "away_name": "St. Joseph's",
-        "home_name": "Villanova",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 12.78
-      },
-      "2026-12-05|Texas A&M-Commerce|Stephen F. Austin": {
-        "game_date": "2026-12-05",
-        "away_name": "Texas A&M-Commerce",
-        "home_name": "Stephen F. Austin",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 14.53
       },
       "2026-12-05|UC-San Diego|UC-Irvine": {
         "game_date": "2026-12-05",
