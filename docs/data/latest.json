@@ -222,9 +222,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:16 - 2nd",
-      "away_score": 35,
-      "home_score": 48,
+      "status_detail": "4:24 - 2nd",
+      "away_score": 49,
+      "home_score": 64,
       "pick_result": null,
       "start_time_utc": "2026-12-06T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -484,10 +484,10 @@
       "home_injuries": [
         "E. Freeny (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/5 - 11:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "18:01 - 1st",
+      "away_score": 5,
+      "home_score": 4,
       "pick_result": null,
       "start_time_utc": "2026-12-06T04:30:00Z",
       "start_time_pt": "8:30 PM PT"
@@ -1745,9 +1745,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "14:24 - 2nd",
-      "away_score": 34,
-      "home_score": 52,
+      "status_detail": "6:19 - 2nd",
+      "away_score": 45,
+      "home_score": 64,
       "pick_result": null,
       "start_time_utc": "2026-12-06T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -2115,5 +2115,5 @@
       "start_time_pt": "10:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 08:28 PM PST"
+  "scores_updated_at": "2026-12-05 08:48 PM PST"
 }
