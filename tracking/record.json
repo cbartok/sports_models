@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 11:28 AM PST",
+  "updated_at": "2026-12-06 11:35 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -686,7 +686,7 @@
         "away_name": "LA Clippers",
         "home_name": "Minnesota Timberwolves",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 7.5,
         "prediction": 9.37
       },
       "2026-12-06|Los Angeles Lakers|Oklahoma City Thunder": {
