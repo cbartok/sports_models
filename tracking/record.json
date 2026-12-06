@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-05 06:08 PM PST",
+  "updated_at": "2026-12-05 06:19 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 146,
-        "l": 128,
+        "l": 129,
         "p": 0
       },
       "edge_1": {
         "w": 94,
-        "l": 79,
+        "l": 80,
         "p": 0
       },
       "edge_2": {
@@ -146,14 +146,6 @@
         "neutral": 0,
         "spread": 2.5,
         "prediction": 1.85
-      },
-      "2026-12-05|Bethune-Cookman|Marshall": {
-        "game_date": "2026-12-05",
-        "away_name": "Bethune-Cookman",
-        "home_name": "Marshall",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 4.93
       },
       "2026-12-05|Cal Poly|UCSB": {
         "game_date": "2026-12-05",

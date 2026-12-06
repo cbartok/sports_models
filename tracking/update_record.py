@@ -250,6 +250,7 @@ def _norm_key(s: str) -> str:
 
 
 TEAM_ALIAS_GROUPS = [
+    {"texasamcommerce", "easttexasam", "tamucommerce"},
     {"liu", "longisland", "longislanduniversity"},
     {"iupui", "iuindy", "iuindianapolis"},
     {"louisianamonroe", "ulmonroe", "ulm"},
