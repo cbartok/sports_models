@@ -105,7 +105,7 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "4:05 - 2nd",
+      "status_detail": "Delayed",
       "away_score": 60,
       "home_score": 95,
       "pick_result": null,
@@ -153,9 +153,9 @@
         "A. Boateng (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "13:42 - 2nd",
-      "away_score": 61,
-      "home_score": 47,
+      "status_detail": "6:43 - 2nd",
+      "away_score": 74,
+      "home_score": 54,
       "pick_result": null,
       "start_time_utc": "2026-12-06T22:00:00Z",
       "start_time_pt": "2:00 PM PT"
@@ -641,5 +641,5 @@
       "start_time_pt": "10:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-06 03:28 PM PST"
+  "scores_updated_at": "2026-12-06 03:48 PM PST"
 }
