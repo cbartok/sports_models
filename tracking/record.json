@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05 04:08 PM PST",
+  "updated_at": "2026-12-05 04:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 141,
-        "l": 117,
+        "l": 118,
         "p": 0
       },
       "edge_1": {
@@ -266,14 +266,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 8.36
-      },
-      "2026-12-05|Miami (OH)|Buffalo": {
-        "game_date": "2026-12-05",
-        "away_name": "Miami (OH)",
-        "home_name": "Buffalo",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -6.76
       },
       "2026-12-05|Middle Tennessee|Belmont": {
         "game_date": "2026-12-05",

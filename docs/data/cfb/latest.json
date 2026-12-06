@@ -46,9 +46,9 @@
         "Kyron Jones (DB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "12:04 - 4th",
-      "away_score": 10,
-      "home_score": 24,
+      "status_detail": "3:53 - 4th",
+      "away_score": 17,
+      "home_score": 27,
       "pick_result": null,
       "start_time_utc": "2026-12-05T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -141,5 +141,5 @@
       "start_time_pt": "9:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 04:08 PM PST"
+  "scores_updated_at": "2026-12-05 04:28 PM PST"
 }
