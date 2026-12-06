@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06 10:35 AM PST",
+  "updated_at": "2026-12-06 10:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 158,
-        "l": 140,
+        "l": 141,
         "p": 0
       },
       "edge_1": {
@@ -394,14 +394,6 @@
         "neutral": 0,
         "spread": -9.5,
         "prediction": -10.99
-      },
-      "2026-12-06|Vermont|Florida": {
-        "game_date": "2026-12-06",
-        "away_name": "Vermont",
-        "home_name": "Florida",
-        "neutral": 0,
-        "spread": 32.5,
-        "prediction": 31.76
       },
       "2026-12-06|Wake Forest|UMass": {
         "game_date": "2026-12-06",
