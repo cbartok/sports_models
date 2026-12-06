@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06 11:05 AM PST",
+  "updated_at": "2026-12-06 11:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 158,
-        "l": 141,
+        "l": 142,
         "p": 0
       },
       "edge_1": {
@@ -378,14 +378,6 @@
         "neutral": 0,
         "spread": -11.5,
         "prediction": -11.43
-      },
-      "2026-12-06|UT-Martin|South Carolina": {
-        "game_date": "2026-12-06",
-        "away_name": "UT-Martin",
-        "home_name": "South Carolina",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 14.92
       },
       "2026-12-06|Vanderbilt|California": {
         "game_date": "2026-12-06",
