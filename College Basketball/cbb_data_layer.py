@@ -425,6 +425,22 @@ class CbbDataLayer:
         resp.raise_for_status()
         events = resp.json().get("events", [])
 
+        # Detect neutral-site venues hosting 2+ distinct home teams on the same day
+        # (catches ESPN neutralSite=False bugs like Big 5 Classic without affecting
+        # higher-seed campus conference tournament games or campus rivalries).
+        venue_homes = {}
+        for ev in events:
+            c0 = ev["competitions"][0]
+            vid = str((c0.get("venue") or {}).get("id") or (c0.get("venue") or {}).get("fullName") or "")
+            h0 = next((c for c in c0.get("competitors", []) if c.get("homeAway") == "home"), None)
+            if vid and h0:
+                venue_homes.setdefault(vid, set()).add(str(h0["team"]["id"]))
+
+        strict_neutral_notes = (
+            "third place", "fifth place", "seventh place", "consolation",
+            "first four", "sweet 16", "elite eight", "final four", "ncaa tournament",
+        )
+
         games = []
         for ev in events:
             comp = ev["competitions"][0]
@@ -436,6 +452,14 @@ class CbbDataLayer:
             away = competitors["away"]
             game_dt = pd.to_datetime(ev["date"], utc=True).tz_convert("US/Eastern")
             completed = comp.get("status", {}).get("type", {}).get("completed", False)
+
+            vid = str((comp.get("venue") or {}).get("id") or (comp.get("venue") or {}).get("fullName") or "")
+            notes_txt = " ".join((n.get("headline") or "") for n in (comp.get("notes") or [])).lower()
+            is_neutral = (
+                bool(comp.get("neutralSite", False))
+                or (bool(vid) and len(venue_homes.get(vid, ())) >= 2)
+                or any(kw in notes_txt for kw in strict_neutral_notes)
+            )
 
             spread = np.nan
             odds_list = comp.get("odds") or []
@@ -451,7 +475,7 @@ class CbbDataLayer:
                     "datetime": game_dt.tz_localize(None),
                     "date": _format_short_date(game_dt),
                     "completed": completed,
-                    "neutral": int(bool(comp.get("neutralSite", False))),
+                    "neutral": int(is_neutral),
                     "away_id": str(away["team"]["id"]),
                     "away_abbr": away["team"].get("abbreviation", "").lower(),
                     "away_name": away["team"].get("location")
