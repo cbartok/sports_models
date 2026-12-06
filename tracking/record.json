@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05 09:08 PM PST",
+  "updated_at": "2026-12-05 09:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 157,
+        "w": 158,
         "l": 139,
         "p": 0
       },
@@ -99,12 +99,12 @@
     },
     "nba": {
       "all": {
-        "w": 1,
+        "w": 2,
         "l": 5,
         "p": 0
       },
       "edge_1": {
-        "w": 1,
+        "w": 2,
         "l": 4,
         "p": 0
       },
@@ -139,14 +139,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-05|Colorado State|Colorado": {
-        "game_date": "2026-12-05",
-        "away_name": "Colorado State",
-        "home_name": "Colorado",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 5.43
-      },
       "2026-12-05|Gonzaga|UCLA": {
         "game_date": "2026-12-05",
         "away_name": "Gonzaga",
@@ -407,16 +399,7 @@
         }
       }
     },
-    "nba": {
-      "2026-12-05|Memphis Grizzlies|Portland Trail Blazers": {
-        "game_date": "2026-12-05",
-        "away_name": "Memphis Grizzlies",
-        "home_name": "Portland Trail Blazers",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 1.9
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }

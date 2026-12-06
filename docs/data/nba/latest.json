@@ -41,8 +41,8 @@
       "date": "2026-12-05",
       "tip_pt": "7:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "7:34 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -50,8 +50,8 @@
       "home_abbr": "POR",
       "away_name": "Memphis Grizzlies",
       "home_name": "Portland Trail Blazers",
-      "away_score": 86,
-      "home_score": 70,
+      "away_score": 102,
+      "home_score": 88,
       "spread": 3.5,
       "prediction": 1.9,
       "difference": -1.6,
@@ -67,10 +67,10 @@
         "Jerami Grant (Out)",
         "Cameron Boozer (Out)"
       ],
-      "pick_result": null,
+      "pick_result": "W",
       "start_time_utc": "2026-12-06T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 09:08 PM PST"
+  "scores_updated_at": "2026-12-05 09:28 PM PST"
 }

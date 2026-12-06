@@ -221,11 +221,11 @@
       "difference": 0.93,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "0:31 - 2nd",
-      "away_score": 57,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 60,
       "home_score": 75,
-      "pick_result": null,
+      "pick_result": "W",
       "start_time_utc": "2026-12-06T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
     },
@@ -485,9 +485,9 @@
         "E. Freeny (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "10:23 - 1st",
-      "away_score": 11,
-      "home_score": 20,
+      "status_detail": "3:28 - 1st",
+      "away_score": 20,
+      "home_score": 27,
       "pick_result": null,
       "start_time_utc": "2026-12-06T04:30:00Z",
       "start_time_pt": "8:30 PM PT"
@@ -2115,5 +2115,5 @@
       "start_time_pt": "10:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 09:08 PM PST"
+  "scores_updated_at": "2026-12-05 09:28 PM PST"
 }

@@ -127,6 +127,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-05,cbb,California Baptist,UC-Riverside,0,7.5,9.44,1.94,73,62,-11,L
 2026-12-05,cbb,Charleston Southern,South Carolina State,0,-1.5,-2.39,-0.89,54,59,5,L
 2026-12-05,cbb,Cleveland State,Purdue-Fort Wayne,0,5.5,6.01,0.51,68,67,-1,L
+2026-12-05,cbb,Colorado State,Colorado,0,4.5,5.43,0.93,60,75,15,W
 2026-12-05,cbb,Cornell,Colgate,0,4.5,4.77,0.27,74,82,8,W
 2026-12-05,cbb,Dayton,Florida State,0,10.5,9.12,-1.38,81,95,14,L
 2026-12-05,cbb,Denver,SIU-Edwardsville,0,1.5,-1.55,-3.05,56,58,2,L
@@ -233,3 +234,4 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-05,cfb,UCLA,Indiana,1,14.0,6.71,-7.29,21,31,10,W
 2026-12-05,cfb,Wake Forest,Miami (FL),1,3.0,0.49,-2.51,34,31,-3,W
 2026-12-05,nba,Boston Celtics,Detroit Pistons,0,-5.5,-1.29,4.21,117,103,-14,L
+2026-12-05,nba,Memphis Grizzlies,Portland Trail Blazers,0,3.5,1.9,-1.6,102,88,-14,W
