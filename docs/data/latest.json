@@ -15,9 +15,9 @@
         "I. Malone (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "14:56 - 1st",
-      "away_score": 8,
-      "home_score": 9,
+      "status_detail": "7:28 - 1st",
+      "away_score": 20,
+      "home_score": 25,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -127,9 +127,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:42 - 1st",
-      "away_score": 2,
-      "home_score": 12,
+      "status_detail": "6:36 - 1st",
+      "away_score": 13,
+      "home_score": 27,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -175,9 +175,9 @@
         "C. Welling (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "16:00 - 1st",
-      "away_score": 0,
-      "home_score": 8,
+      "status_detail": "7:56 - 1st",
+      "away_score": 10,
+      "home_score": 16,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -265,9 +265,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:23 - 1st",
-      "away_score": 2,
-      "home_score": 4,
+      "status_detail": "7:07 - 1st",
+      "away_score": 9,
+      "home_score": 13,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -283,9 +283,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 33,
-      "home_score": 38,
+      "status_detail": "12:02 - 2nd",
+      "away_score": 43,
+      "home_score": 44,
       "pick_result": null,
       "start_time_utc": "2026-12-06T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -319,9 +319,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "18:01 - 1st",
-      "away_score": 5,
-      "home_score": 0,
+      "status_detail": "8:57 - 1st",
+      "away_score": 17,
+      "home_score": 8,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -445,9 +445,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "18:20 - 1st",
-      "away_score": 4,
-      "home_score": 2,
+      "status_detail": "7:55 - 1st",
+      "away_score": 16,
+      "home_score": 20,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -537,9 +537,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:05 - 1st",
-      "away_score": 1,
-      "home_score": 7,
+      "status_detail": "8:25 - 1st",
+      "away_score": 18,
+      "home_score": 19,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -575,9 +575,9 @@
         "M. Alessanco (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "18:03 - 2nd",
-      "away_score": 33,
-      "home_score": 31,
+      "status_detail": "11:00 - 2nd",
+      "away_score": 39,
+      "home_score": 43,
       "pick_result": null,
       "start_time_utc": "2026-12-06T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -615,9 +615,9 @@
         "B. Fland (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "17:00 - 2nd",
-      "away_score": 23,
-      "home_score": 52,
+      "status_detail": "7:23 - 2nd",
+      "away_score": 41,
+      "home_score": 71,
       "pick_result": null,
       "start_time_utc": "2026-12-06T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -633,13 +633,13 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "14:56 - 1st",
-      "away_score": 14,
-      "home_score": 10,
+      "status_detail": "7:43 - 1st",
+      "away_score": 36,
+      "home_score": 14,
       "pick_result": null,
       "start_time_utc": "2026-12-06T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-06 10:08 AM PST"
+  "scores_updated_at": "2026-12-06 10:28 AM PST"
 }
