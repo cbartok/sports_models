@@ -283,9 +283,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:42 - 1st",
-      "away_score": 10,
-      "home_score": 20,
+      "status_detail": "3:08 - 1st",
+      "away_score": 24,
+      "home_score": 28,
       "pick_result": null,
       "start_time_utc": "2026-12-06T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -575,9 +575,9 @@
         "M. Alessanco (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:53 - 1st",
-      "away_score": 12,
-      "home_score": 18,
+      "status_detail": "Halftime",
+      "away_score": 30,
+      "home_score": 31,
       "pick_result": null,
       "start_time_utc": "2026-12-06T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -615,9 +615,9 @@
         "B. Fland (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:29 - 1st",
-      "away_score": 14,
-      "home_score": 28,
+      "status_detail": "Halftime",
+      "away_score": 20,
+      "home_score": 47,
       "pick_result": null,
       "start_time_utc": "2026-12-06T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -641,5 +641,5 @@
       "start_time_pt": "10:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-06 09:28 AM PST"
+  "scores_updated_at": "2026-12-06 09:48 AM PST"
 }
