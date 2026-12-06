@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-05 07:48 PM PST",
+  "updated_at": "2026-12-05 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 153,
-        "l": 136,
+        "w": 156,
+        "l": 137,
         "p": 0
       },
       "edge_1": {
-        "w": 97,
-        "l": 84,
+        "w": 98,
+        "l": 85,
         "p": 0
       },
       "edge_2": {
@@ -139,14 +139,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-05|Cal Poly|UCSB": {
-        "game_date": "2026-12-05",
-        "away_name": "Cal Poly",
-        "home_name": "UCSB",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 13.68
-      },
       "2026-12-05|California Baptist|UC-Riverside": {
         "game_date": "2026-12-05",
         "away_name": "California Baptist",
@@ -170,30 +162,6 @@
         "neutral": 1,
         "spread": 1.5,
         "prediction": 0.14
-      },
-      "2026-12-05|Hampton|Howard": {
-        "game_date": "2026-12-05",
-        "away_name": "Hampton",
-        "home_name": "Howard",
-        "neutral": 1,
-        "spread": 7.5,
-        "prediction": 8.82
-      },
-      "2026-12-05|Idaho State|Utah Tech": {
-        "game_date": "2026-12-05",
-        "away_name": "Idaho State",
-        "home_name": "Utah Tech",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 3.02
-      },
-      "2026-12-05|Seattle|San Jose State": {
-        "game_date": "2026-12-05",
-        "away_name": "Seattle",
-        "home_name": "San Jose State",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -2.96
       },
       "2026-12-05|Southern Miss|Oregon State": {
         "game_date": "2026-12-05",
