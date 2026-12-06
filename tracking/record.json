@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-06 12:05 PM PST",
+  "updated_at": "2026-12-06 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 158,
-        "l": 143,
+        "w": 160,
+        "l": 147,
         "p": 0
       },
       "edge_1": {
-        "w": 99,
-        "l": 89,
+        "w": 101,
+        "l": 91,
         "p": 0
       },
       "edge_2": {
-        "w": 49,
+        "w": 51,
         "l": 45,
         "p": 0
       },
       "edge_3": {
-        "w": 20,
+        "w": 21,
         "l": 18,
         "p": 0
       }
@@ -139,14 +139,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-06|American|UCF": {
-        "game_date": "2026-12-06",
-        "away_name": "American",
-        "home_name": "UCF",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 14.19
-      },
       "2026-12-06|Arkansas-Pine Bluff|Texas A&M": {
         "game_date": "2026-12-06",
         "away_name": "Arkansas-Pine Bluff",
@@ -187,14 +179,6 @@
         "spread": 30.5,
         "prediction": 29.68
       },
-      "2026-12-06|Fairfield|Merrimack": {
-        "game_date": "2026-12-06",
-        "away_name": "Fairfield",
-        "home_name": "Merrimack",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 5.21
-      },
       "2026-12-06|Kansas|Missouri": {
         "game_date": "2026-12-06",
         "away_name": "Kansas",
@@ -202,14 +186,6 @@
         "neutral": 1,
         "spread": -6.5,
         "prediction": -7.75
-      },
-      "2026-12-06|Le Moyne|Clemson": {
-        "game_date": "2026-12-06",
-        "away_name": "Le Moyne",
-        "home_name": "Clemson",
-        "neutral": 0,
-        "spread": 26.5,
-        "prediction": 21.88
       },
       "2026-12-06|Little Rock|Arkansas State": {
         "game_date": "2026-12-06",
@@ -242,14 +218,6 @@
         "neutral": 0,
         "spread": 2.5,
         "prediction": 3.5
-      },
-      "2026-12-06|Marist|Iona": {
-        "game_date": "2026-12-06",
-        "away_name": "Marist",
-        "home_name": "Iona",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 6.25
       },
       "2026-12-06|Mississippi Valley State|North Texas": {
         "game_date": "2026-12-06",
@@ -315,14 +283,6 @@
         "spread": 11.5,
         "prediction": 10.83
       },
-      "2026-12-06|Princeton|Northeastern": {
-        "game_date": "2026-12-06",
-        "away_name": "Princeton",
-        "home_name": "Northeastern",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -2.53
-      },
       "2026-12-06|Rider|Niagara": {
         "game_date": "2026-12-06",
         "away_name": "Rider",
@@ -354,14 +314,6 @@
         "neutral": 0,
         "spread": 24.5,
         "prediction": 24.79
-      },
-      "2026-12-06|Southern Indiana|Indiana State": {
-        "game_date": "2026-12-06",
-        "away_name": "Southern Indiana",
-        "home_name": "Indiana State",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 11.74
       },
       "2026-12-06|Tulsa|Missouri State": {
         "game_date": "2026-12-06",
