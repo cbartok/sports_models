@@ -485,9 +485,9 @@
         "E. Freeny (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 25,
-      "home_score": 39,
+      "status_detail": "15:54 - 2nd",
+      "away_score": 40,
+      "home_score": 42,
       "pick_result": null,
       "start_time_utc": "2026-12-06T04:30:00Z",
       "start_time_pt": "8:30 PM PT"
@@ -2115,5 +2115,5 @@
       "start_time_pt": "10:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-05 09:48 PM PST"
+  "scores_updated_at": "2026-12-05 10:08 PM PST"
 }
