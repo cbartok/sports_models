@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-05 06:19 PM PST",
+  "updated_at": "2026-12-05 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 146,
-        "l": 129,
+        "w": 147,
+        "l": 131,
         "p": 0
       },
       "edge_1": {
-        "w": 94,
+        "w": 95,
         "l": 80,
         "p": 0
       },
@@ -163,14 +163,6 @@
         "spread": 7.5,
         "prediction": 9.44
       },
-      "2026-12-05|Charleston Southern|South Carolina State": {
-        "game_date": "2026-12-05",
-        "away_name": "Charleston Southern",
-        "home_name": "South Carolina State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -2.39
-      },
       "2026-12-05|Colorado State|Colorado": {
         "game_date": "2026-12-05",
         "away_name": "Colorado State",
@@ -227,14 +219,6 @@
         "spread": -6.5,
         "prediction": -8.33
       },
-      "2026-12-05|Northwestern State|Lamar": {
-        "game_date": "2026-12-05",
-        "away_name": "Northwestern State",
-        "home_name": "Lamar",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 11.67
-      },
       "2026-12-05|Purdue|Iowa State": {
         "game_date": "2026-12-05",
         "away_name": "Purdue",
@@ -258,14 +242,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": -2.96
-      },
-      "2026-12-05|South Dakota|San Francisco": {
-        "game_date": "2026-12-05",
-        "away_name": "South Dakota",
-        "home_name": "San Francisco",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 8.38
       },
       "2026-12-05|Southern Miss|Oregon State": {
         "game_date": "2026-12-05",
