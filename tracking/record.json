@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 05:04 AM PST",
+  "updated_at": "2026-12-06 09:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -672,7 +672,64 @@
         }
       }
     },
-    "nba": {},
+    "nba": {
+      "2026-12-06|Phoenix Suns|Houston Rockets": {
+        "game_date": "2026-12-06",
+        "away_name": "Phoenix Suns",
+        "home_name": "Houston Rockets",
+        "neutral": 0,
+        "spread": 9.5,
+        "prediction": 11.32
+      },
+      "2026-12-06|Milwaukee Bucks|Utah Jazz": {
+        "game_date": "2026-12-06",
+        "away_name": "Milwaukee Bucks",
+        "home_name": "Utah Jazz",
+        "neutral": 0,
+        "spread": 3.5,
+        "prediction": 2.92
+      },
+      "2026-12-06|Orlando Magic|Cleveland Cavaliers": {
+        "game_date": "2026-12-06",
+        "away_name": "Orlando Magic",
+        "home_name": "Cleveland Cavaliers",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": -0.72
+      },
+      "2026-12-06|Washington Wizards|New York Knicks": {
+        "game_date": "2026-12-06",
+        "away_name": "Washington Wizards",
+        "home_name": "New York Knicks",
+        "neutral": 0,
+        "spread": 10.5,
+        "prediction": 10.84
+      },
+      "2026-12-06|LA Clippers|Minnesota Timberwolves": {
+        "game_date": "2026-12-06",
+        "away_name": "LA Clippers",
+        "home_name": "Minnesota Timberwolves",
+        "neutral": 0,
+        "spread": 8.5,
+        "prediction": 9.69
+      },
+      "2026-12-06|Los Angeles Lakers|Oklahoma City Thunder": {
+        "game_date": "2026-12-06",
+        "away_name": "Los Angeles Lakers",
+        "home_name": "Oklahoma City Thunder",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": -1.45
+      },
+      "2026-12-06|Sacramento Kings|Denver Nuggets": {
+        "game_date": "2026-12-06",
+        "away_name": "Sacramento Kings",
+        "home_name": "Denver Nuggets",
+        "neutral": 0,
+        "spread": 14.5,
+        "prediction": 14.14
+      }
+    },
     "tennis": {
       "wta_186881": {
         "match_date": "2026-12-06",
