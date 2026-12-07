@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 05:04 AM PST",
+  "updated_at": "2026-12-07 09:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -388,7 +388,40 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {},
+    "nba": {
+      "2026-12-07|Miami Heat|Indiana Pacers": {
+        "game_date": "2026-12-07",
+        "away_name": "Miami Heat",
+        "home_name": "Indiana Pacers",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": 0.56
+      },
+      "2026-12-07|Charlotte Hornets|Toronto Raptors": {
+        "game_date": "2026-12-07",
+        "away_name": "Charlotte Hornets",
+        "home_name": "Toronto Raptors",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 8.31
+      },
+      "2026-12-07|Brooklyn Nets|Chicago Bulls": {
+        "game_date": "2026-12-07",
+        "away_name": "Brooklyn Nets",
+        "home_name": "Chicago Bulls",
+        "neutral": 0,
+        "spread": 3.5,
+        "prediction": 4.9
+      },
+      "2026-12-07|Golden State Warriors|New Orleans Pelicans": {
+        "game_date": "2026-12-07",
+        "away_name": "Golden State Warriors",
+        "home_name": "New Orleans Pelicans",
+        "neutral": 0,
+        "spread": -2.5,
+        "prediction": 2.84
+      }
+    },
     "tennis": {}
   }
 }
