@@ -4,7 +4,7 @@
   "start_date": "2026-12-03",
   "end_date": "2026-12-06",
   "state": "post",
-  "status_detail": "Final",
+  "status_detail": "Complete",
   "winner": "Scottie Scheffler",
   "odds_book": "FanDuel",
   "market_hold_pct": 22.7,
@@ -525,5 +525,5 @@
       "odds_move": -2500
     }
   ],
-  "scores_updated_at": "2026-12-06 01:48 PM PST"
+  "scores_updated_at": "2026-12-07 08:08 AM PST"
 }

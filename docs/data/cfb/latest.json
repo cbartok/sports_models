@@ -19,7 +19,15 @@
       ],
       "home_injuries": [
         "B. Mott (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/12 - 3:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-12T20:00:00Z",
+      "start_time_pt": "12:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-07 08:08 AM PST"
 }
