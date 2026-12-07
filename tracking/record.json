@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 05:35 PM PST",
+  "updated_at": "2026-12-06 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -100,7 +100,7 @@
     "nba": {
       "all": {
         "w": 5,
-        "l": 5,
+        "l": 6,
         "p": 0
       },
       "edge_1": {
@@ -337,14 +337,6 @@
       }
     },
     "nba": {
-      "2026-12-06|Washington Wizards|New York Knicks": {
-        "game_date": "2026-12-06",
-        "away_name": "Washington Wizards",
-        "home_name": "New York Knicks",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 9.66
-      },
       "2026-12-06|LA Clippers|Minnesota Timberwolves": {
         "game_date": "2026-12-06",
         "away_name": "LA Clippers",
