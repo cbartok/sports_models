@@ -128,6 +128,18 @@ def is_grand_slam(tourney_name: str) -> bool:
     return any(kw in low for kw in GRAND_SLAM_KEYWORDS)
 
 
+EXCLUDED_TOURNEY_KEYWORDS = (
+    "next gen",
+    "nextgen",
+)
+
+
+def is_excluded_tournament(tourney_name: str) -> bool:
+    """Return True for non-standard scoring events (e.g., Next Gen ATP Finals Fast4 4-game sets)."""
+    low = (tourney_name or "").lower()
+    return any(kw in low for kw in EXCLUDED_TOURNEY_KEYWORDS)
+
+
 def _download_cached(url: str, cache_path: str, max_age_hours: float | None = None) -> str | None:
     """Download URL to cache_path if missing or stale; return path or None on 404/error."""
     os.makedirs(os.path.dirname(cache_path), exist_ok=True)
@@ -230,6 +242,8 @@ def load_tour_history(
         subset=["tourney_date", "winner_name", "loser_name", "round", "is_main"],
         keep="first",
     )
+    if "tourney_name" in df.columns:
+        df = df[~df["tourney_name"].fillna("").map(is_excluded_tournament)].copy()
 
     df["round_num"] = df["round"].map(ROUND_ORDER).fillna(5)
     df["match_num"] = pd.to_numeric(df.get("match_num", 0), errors="coerce").fillna(0)
@@ -401,6 +415,8 @@ def fetch_espn_completed_matches(
             for ev in events:
                 ev_id = str(ev.get("id") or "")
                 tname = ev.get("name") or ev.get("shortName") or "Tournament"
+                if is_excluded_tournament(tname):
+                    continue
                 slam = is_grand_slam(tname)
                 ev_date_str = (ev.get("date") or "")[:10]
                 try:
@@ -657,6 +673,8 @@ def fetch_espn_slate(
     for ev in payload.get("events") or []:
         event_id = str(ev.get("id") or "")
         tourney_name = ev.get("name") or ev.get("shortName") or "Tournament"
+        if is_excluded_tournament(tourney_name):
+            continue
         surface = infer_surface(tourney_name, month=dt0.month)
         indoor = infer_indoor(None, tourney_name, surface)
         slam = is_grand_slam(tourney_name)

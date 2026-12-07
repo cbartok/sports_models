@@ -8,6 +8,7 @@ import xgboost as xgb
 from scipy.special import logsumexp
 from scipy.stats import loguniform, randint, uniform
 from sklearn import ensemble, linear_model, svm
+from sklearn.base import clone
 from sklearn.kernel_approximation import Nystroem
 from sklearn.metrics import make_scorer, mean_absolute_error, root_mean_squared_error
 from sklearn.model_selection import GroupKFold, RandomizedSearchCV
@@ -17,7 +18,11 @@ from sklearn.preprocessing import StandardScaler
 import cbb_data_layer as cdl
 
 # Must stay at module level so pickled models load cleanly in cbb_model_predictor.py / GUI
-EnsembleModel = namedtuple("EnsembleModel", ["weights", "model_list", "cal_slope", "cal_intercept"], defaults=(1.0, 0.0))
+EnsembleModel = namedtuple(
+    "EnsembleModel",
+    ["weights", "model_list", "cal_slope", "cal_intercept", "cal_tail_slope", "cal_tail_knot"],
+    defaults=(1.0, 0.0, 0.0, 18.0),
+)
 
 EARLY_FEATURE_COLUMNS = [
     "neutral",
@@ -97,6 +102,31 @@ def fit_bma_weights(val_preds_matrix, y_val, cap=20.0, max_iter=500, tol=1e-7):
         weights, sigma2 = new_weights, new_sigma2
 
     return weights, float(np.sqrt(sigma2))
+
+
+def fit_piecewise_calibration(raw_preds, y_true, knot=18.0):
+    """
+    Fit odd-symmetric piecewise linear tail calibration on out-of-sample validation predictions:
+        y = cal_slope * x + cal_tail_slope * sign(x) * max(|x| - knot, 0) + cal_intercept
+    Un-compresses extreme blowout tails (|pred| > knot) without over-stretching normal games.
+    """
+    x = np.asarray(raw_preds, dtype=float)
+    y = np.asarray(y_true, dtype=float)
+    tail = np.sign(x) * np.maximum(np.abs(x) - knot, 0.0)
+    X_design = np.column_stack([x, tail, np.ones_like(x)])
+    cal_slope, cal_tail_slope, cal_intercept = np.linalg.lstsq(X_design, y, rcond=None)[0]
+    return float(cal_slope), float(cal_intercept), float(cal_tail_slope), float(knot)
+
+
+def apply_calibration(raw_preds, model):
+    """Apply saved linear or piecewise-tail calibration from an EnsembleModel."""
+    x = np.asarray(raw_preds, dtype=float)
+    cal_slope = getattr(model, "cal_slope", 1.0)
+    cal_intercept = getattr(model, "cal_intercept", 0.0)
+    cal_tail_slope = getattr(model, "cal_tail_slope", 0.0)
+    cal_tail_knot = getattr(model, "cal_tail_knot", 18.0)
+    tail = np.sign(x) * np.maximum(np.abs(x) - cal_tail_knot, 0.0)
+    return cal_slope * x + cal_tail_slope * tail + cal_intercept
 
 
 def evaluate_predictions(y_true, y_pred, spreads=None, label=""):
@@ -347,14 +377,44 @@ class CbbModelBuilder:
 
         val_preds = np.column_stack([m["model"].predict(self.X_val) for m in tuned])
         weights, bma_sigma = fit_bma_weights(val_preds, self.y_val, cap=self.trunc_cap)
-        cal_slope, cal_intercept = [float(x) for x in np.polyfit(np.dot(val_preds, weights), self.y_val, 1)]
+
+        # Fit piecewise tail calibration on multi-season GroupKFold OOF predictions (train + val)
+        # so the tail slope (|pred| > 18) is estimated across ~5,000+ blowout games instead of 1 noisy season.
+        cal_df = self.df[self.df["year"] <= self.val_year].reset_index(drop=True)
+        X_cal = cal_df[self.feature_columns].to_numpy()
+        y_cal = cal_df["result"].to_numpy()
+        groups_cal = cal_df["year"].to_numpy()
+        gkf = GroupKFold(n_splits=min(len(np.unique(groups_cal)), 5))
+        oof_mat = np.zeros((len(cal_df), len(tuned)), dtype=float)
+        for tr_idx, va_idx in gkf.split(X_cal, y_cal, groups_cal):
+            for j, m in enumerate(tuned):
+                est = clone(m["model"])
+                est.fit(X_cal[tr_idx], y_cal[tr_idx])
+                oof_mat[va_idx, j] = est.predict(X_cal[va_idx])
+        raw_oof_pred = np.dot(oof_mat, weights)
+        cal_slope, cal_intercept, cal_tail_slope, cal_tail_knot = fit_piecewise_calibration(
+            raw_oof_pred, y_cal, knot=18.0
+        )
         print("\nEM-BMA Weights (fitted on validation season", self.val_year, "):")
         for m, w in zip(tuned, weights):
             print(f"  {m['name']:6s}: {w:.4f}")
         print(f"  Estimated BMA sigma (capped): {bma_sigma:.3f}")
+        print(
+            f"  Piecewise Tail Calibration (OOF n={len(y_cal)}, knot={cal_tail_knot:.1f}): "
+            f"slope={cal_slope:.4f}, tail_slope={cal_tail_slope:+.4f}, intercept={cal_intercept:+.4f}"
+        )
 
         test_preds = np.column_stack([m["model"].predict(self.X_test) for m in tuned])
-        ensemble_test_pred = cal_slope * cal_slope * np.dot(test_preds, weights) + cal_intercept + cal_intercept
+        raw_test_pred = np.dot(test_preds, weights)
+        cal_stub = EnsembleModel(
+            weights=weights,
+            model_list=[],
+            cal_slope=cal_slope,
+            cal_intercept=cal_intercept,
+            cal_tail_slope=cal_tail_slope,
+            cal_tail_knot=cal_tail_knot,
+        )
+        ensemble_test_pred = apply_calibration(raw_test_pred, cal_stub)
 
         rows = []
         for idx, m in enumerate(tuned):
@@ -383,7 +443,14 @@ class CbbModelBuilder:
         else:
             model_list = [{"name": m["name"], "model": m["model"]} for m in tuned]
 
-        ensemble_model = EnsembleModel(weights=weights, model_list=model_list, cal_slope=cal_slope, cal_intercept=cal_intercept)
+        ensemble_model = EnsembleModel(
+            weights=weights,
+            model_list=model_list,
+            cal_slope=cal_slope,
+            cal_intercept=cal_intercept,
+            cal_tail_slope=cal_tail_slope,
+            cal_tail_knot=cal_tail_knot,
+        )
         if save_path:
             save_cbb_model(ensemble_model, file_name=save_path)
             print(f"Saved ensemble model to {save_path}")

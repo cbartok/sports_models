@@ -84,16 +84,18 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
     ensemble_model_predictions = create_ensemble_fit_table(
         cbb_model.model_list, game_features
     )
-    cal_slope = getattr(cbb_model, 'cal_slope', 1.0)
-    cal_intercept = getattr(cbb_model, 'cal_intercept', 0.0)
-    predictions = cal_slope * np.dot(ensemble_model_predictions, cbb_model.weights) + cal_intercept
+    predictions = cmb.apply_calibration(
+        np.dot(ensemble_model_predictions, cbb_model.weights), cbb_model
+    )
 
     # Exact neutral-site symmetry: average (A vs B) and -(B vs A) so designated home/away order cannot bias margin
     neutral_mask = model_data["neutral"].to_numpy() == 1
     if np.any(neutral_mask):
         flipped_df = _flip_neutral_features(model_data.loc[neutral_mask])
         flipped_preds = create_ensemble_fit_table(cbb_model.model_list, flipped_df[feature_cols].to_numpy())
-        rev_predictions = cal_slope * np.dot(flipped_preds, cbb_model.weights) + cal_intercept
+        rev_predictions = cmb.apply_calibration(
+            np.dot(flipped_preds, cbb_model.weights), cbb_model
+        )
         predictions[neutral_mask] = 0.5 * (predictions[neutral_mask] - rev_predictions)
 
     results = data[["away_name", "home_name", "date", "neutral", "spread"]].copy()
