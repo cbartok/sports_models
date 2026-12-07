@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-06 07:05 PM PST",
+  "updated_at": "2026-12-06 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 168,
+        "w": 169,
         "l": 163,
         "p": 0
       },
       "edge_1": {
-        "w": 107,
+        "w": 108,
         "l": 100,
         "p": 0
       },
@@ -138,16 +138,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-06|Vanderbilt|California": {
-        "game_date": "2026-12-06",
-        "away_name": "Vanderbilt",
-        "home_name": "California",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -10.99
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-12|Navy|Army": {
         "game_date": "2026-12-12",
