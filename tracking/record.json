@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 04:08 PM PST",
+  "updated_at": "2026-12-06 04:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,22 +47,22 @@
     },
     "nfl": {
       "all": {
-        "w": 3,
+        "w": 4,
         "l": 7,
         "p": 0
       },
       "edge_1": {
-        "w": 1,
+        "w": 2,
         "l": 5,
         "p": 0
       },
       "edge_2": {
-        "w": 0,
+        "w": 1,
         "l": 3,
         "p": 0
       },
       "edge_3": {
-        "w": 0,
+        "w": 1,
         "l": 2,
         "p": 0
       }
@@ -99,7 +99,7 @@
     },
     "nba": {
       "all": {
-        "w": 3,
+        "w": 4,
         "l": 5,
         "p": 0
       },
@@ -198,14 +198,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": -0.79
-      },
-      "2026-12-06|Philadelphia|Arizona": {
-        "game_date": "2026-12-06",
-        "away_name": "Philadelphia",
-        "home_name": "Arizona",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -0.27
       },
       "2026-12-07|Dallas|Seattle": {
         "game_date": "2026-12-07",
@@ -361,14 +353,6 @@
       }
     },
     "nba": {
-      "2026-12-06|Milwaukee Bucks|Utah Jazz": {
-        "game_date": "2026-12-06",
-        "away_name": "Milwaukee Bucks",
-        "home_name": "Utah Jazz",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 2.92
-      },
       "2026-12-06|Orlando Magic|Cleveland Cavaliers": {
         "game_date": "2026-12-06",
         "away_name": "Orlando Magic",
