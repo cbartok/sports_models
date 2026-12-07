@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 03:00 PM PST",
+  "updated_at": "2026-12-07 03:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -394,15 +394,15 @@
         "away_name": "Miami Heat",
         "home_name": "Indiana Pacers",
         "neutral": 0,
-        "spread": 2.5,
-        "prediction": 0.32
+        "spread": 4.5,
+        "prediction": 2.51
       },
       "2026-12-07|Charlotte Hornets|Toronto Raptors": {
         "game_date": "2026-12-07",
         "away_name": "Charlotte Hornets",
         "home_name": "Toronto Raptors",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 5.5,
         "prediction": 8.28
       },
       "2026-12-07|Brooklyn Nets|Chicago Bulls": {
@@ -418,7 +418,7 @@
         "away_name": "Golden State Warriors",
         "home_name": "New Orleans Pelicans",
         "neutral": 0,
-        "spread": -3.5,
+        "spread": -2.5,
         "prediction": 2.46
       }
     },
