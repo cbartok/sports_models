@@ -23,7 +23,14 @@
         "D. Maye (QB, Out)",
         "C. Davis III (CB, Out)",
         "C. Barmore (DT, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/10 - 8:15 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-11T01:15:00Z",
+      "start_time_pt": "5:15 PM PT"
     },
     {
       "date": "Dec 13",
@@ -46,7 +53,14 @@
         "M. Corley (WR, Out)",
         "D. Barnett (DE, Out)",
         "C. Schwesinger (LB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 1:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T18:00:00Z",
+      "start_time_pt": "10:00 AM PT"
     },
     {
       "date": "Dec 13",
@@ -65,7 +79,14 @@
       ],
       "home_injuries": [
         "K. Zeitler (G, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 8:20 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-14T01:20:00Z",
+      "start_time_pt": "5:20 PM PT"
     },
     {
       "date": "Dec 13",
@@ -87,7 +108,14 @@
         "S. Traore (TE, Out)",
         "J. Wayne (WR, Out)",
         "B. Pinion (P, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 1:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T18:00:00Z",
+      "start_time_pt": "10:00 AM PT"
     },
     {
       "date": "Dec 13",
@@ -104,7 +132,14 @@
       "away_injuries": [],
       "home_injuries": [
         "O. Cooper Jr. (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 1:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T18:00:00Z",
+      "start_time_pt": "10:00 AM PT"
     },
     {
       "date": "Dec 13",
@@ -127,7 +162,14 @@
         "A. Williams (WR, Out)",
         "L. McCaffrey (WR, Out)",
         "A. Robertson (CB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 1:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T18:00:00Z",
+      "start_time_pt": "10:00 AM PT"
     },
     {
       "date": "Dec 13",
@@ -150,7 +192,14 @@
         "M. Epps (S, Out)",
         "D. Goedert (TE, Out)",
         "J. Jones (CB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 1:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T18:00:00Z",
+      "start_time_pt": "10:00 AM PT"
     },
     {
       "date": "Dec 13",
@@ -172,7 +221,14 @@
       "home_injuries": [
         "T. Higgins (WR, Out)",
         "D. Knight Jr. (LB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 1:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T18:00:00Z",
+      "start_time_pt": "10:00 AM PT"
     },
     {
       "date": "Dec 13",
@@ -195,7 +251,14 @@
         "D. Luter Jr. (CB, Out)",
         "J. Pegues (DT, Out)",
         "T. Hemingway (DT, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 4:05 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T21:05:00Z",
+      "start_time_pt": "1:05 PM PT"
     },
     {
       "date": "Dec 13",
@@ -218,7 +281,14 @@
         "D. Samuel Sr. (WR, Out)",
         "M. Mustapha (S, Out)",
         "D. Puni (G, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 4:25 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T21:25:00Z",
+      "start_time_pt": "1:25 PM PT"
     },
     {
       "date": "Dec 13",
@@ -241,7 +311,14 @@
         "A. Bradford (G, Out)",
         "J. Reed (DT, Out)",
         "A. Lucas (OT, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 4:25 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T21:25:00Z",
+      "start_time_pt": "1:25 PM PT"
     },
     {
       "date": "Dec 13",
@@ -260,7 +337,14 @@
         "Q. Riley (CB, Out)",
         "M. Emerson Jr. (CB, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 1:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T18:00:00Z",
+      "start_time_pt": "10:00 AM PT"
     },
     {
       "date": "Dec 13",
@@ -281,7 +365,14 @@
         "N. Madubuike (DT, Out)",
         "O. Ioane (G, Out)",
         "J. Hawkins (S, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 1:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T18:00:00Z",
+      "start_time_pt": "10:00 AM PT"
     },
     {
       "date": "Dec 13",
@@ -304,7 +395,14 @@
         "P. Sewell (OT, Out)",
         "D. Moore (DE, Out)",
         "E. Rakestraw Jr. (CB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/13 - 1:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T18:00:00Z",
+      "start_time_pt": "10:00 AM PT"
     },
     {
       "date": "Dec 7",
@@ -327,7 +425,15 @@
         "A. Bradford (G, Out)",
         "J. Reed (DT, Out)",
         "A. Lucas (OT, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/7 - 8:15 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T01:15:00Z",
+      "start_time_pt": "5:15 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-07 03:08 PM PST"
 }
