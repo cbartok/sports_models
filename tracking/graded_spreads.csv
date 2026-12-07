@@ -269,6 +269,8 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-06,cbb,Wake Forest,UMass,1,-11.5,-9.78,1.72,88,59,-29,L
 2026-12-06,nba,Milwaukee Bucks,Utah Jazz,0,2.5,2.92,0.42,109,136,27,W
 2026-12-06,nba,Phoenix Suns,Houston Rockets,0,9.5,11.34,1.84,110,121,11,W
+2026-12-06,nfl,Buffalo,New England,0,-8.5,-7.85,0.65,24,26,2,W
+2026-12-06,nfl,Carolina,Minnesota,0,7.0,3.37,-3.63,17,30,13,L
 2026-12-06,nfl,Cincinnati,Cleveland,0,-7.0,-5.63,1.37,10,27,17,W
 2026-12-06,nfl,Detroit,Atlanta,0,-6.5,-5.01,1.49,20,12,-8,L
 2026-12-06,nfl,Green Bay,New Orleans,0,-6.0,-5.23,0.77,33,20,-13,L

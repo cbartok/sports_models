@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 04:35 PM PST",
+  "updated_at": "2026-12-06 04:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,23 +47,23 @@
     },
     "nfl": {
       "all": {
-        "w": 4,
-        "l": 7,
+        "w": 5,
+        "l": 8,
         "p": 0
       },
       "edge_1": {
         "w": 2,
-        "l": 5,
+        "l": 6,
         "p": 0
       },
       "edge_2": {
         "w": 1,
-        "l": 3,
+        "l": 4,
         "p": 0
       },
       "edge_3": {
         "w": 1,
-        "l": 2,
+        "l": 3,
         "p": 0
       }
     },
@@ -175,22 +175,6 @@
       }
     },
     "nfl": {
-      "2026-12-06|Buffalo|New England": {
-        "game_date": "2026-12-06",
-        "away_name": "Buffalo",
-        "home_name": "New England",
-        "neutral": 0,
-        "spread": -8.5,
-        "prediction": -7.85
-      },
-      "2026-12-06|Carolina|Minnesota": {
-        "game_date": "2026-12-06",
-        "away_name": "Carolina",
-        "home_name": "Minnesota",
-        "neutral": 0,
-        "spread": 7.0,
-        "prediction": 3.37
-      },
       "2026-12-06|Houston|Pittsburgh": {
         "game_date": "2026-12-06",
         "away_name": "Houston",
