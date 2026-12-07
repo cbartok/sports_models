@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06 06:05 PM PST",
+  "updated_at": "2026-12-06 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 168,
-        "l": 161,
+        "l": 162,
         "p": 0
       },
       "edge_1": {
@@ -146,14 +146,6 @@
         "neutral": 1,
         "spread": 5.5,
         "prediction": 6.39
-      },
-      "2026-12-06|Tulsa|Missouri State": {
-        "game_date": "2026-12-06",
-        "away_name": "Tulsa",
-        "home_name": "Missouri State",
-        "neutral": 0,
-        "spread": -11.5,
-        "prediction": -11.43
       },
       "2026-12-06|Vanderbilt|California": {
         "game_date": "2026-12-06",
