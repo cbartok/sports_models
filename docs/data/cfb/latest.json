@@ -1,6 +1,6 @@
 {
-  "slate_date": "2026-12-06",
-  "updated_at": "2026-12-06 05:02 AM PST",
+  "slate_date": "2026-12-07",
+  "updated_at": "2026-12-07 05:02 AM PST",
   "games": [
     {
       "date": "Dec 12",
@@ -8,10 +8,10 @@
       "home_name": "Army",
       "neutral": 1,
       "spread": 1.5,
-      "prediction": 0.86,
+      "prediction": 0.71,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": -0.64,
+      "difference": -0.79,
       "away_injuries": [
         "L. Walker (RB, Out)",
         "J. Chalmers (RB, Out)",
@@ -19,15 +19,7 @@
       ],
       "home_injuries": [
         "B. Mott (WR, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 3:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-12T20:00:00Z",
-      "start_time_pt": "12:00 PM PT"
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-06 08:08 AM PST"
+  ]
 }
