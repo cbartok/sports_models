@@ -88,7 +88,20 @@ def predict_week(start_date=None, end_date=None, output_csv="nfl_predictions.csv
 
     cols = ["date", "away_name", "home_name", "neutral", "spread"] + [c for c in ("away_qb", "home_qb", "starter_qb_out") if c in data.columns]
     results = data[cols].copy()
-    results["prediction"] = np.round(predictions, 2)
+
+    # Empirically backtested (2014-2024, n=3,010) non-QB Fresh Starter Out adjustment (+0.79 pts/unit):
+    # weights Out (1.0) / Doubtful (0.5) non-QB players with >=40% snap share who played in the last 3 weeks.
+    season_yr = ref_date.year if ref_date.month >= 8 else ref_date.year - 1
+    fresh_scores = _compute_nfl_fresh_starter_inj_scores(season_yr)
+    away_inj_sc = [round(fresh_scores.get(an, 0.0), 3) for an in results["away_name"]]
+    home_inj_sc = [round(fresh_scores.get(hn, 0.0), 3) for hn in results["home_name"]]
+    non_qb_adjs = [
+        round(float(np.clip(0.79 * (a_sc - h_sc), -3.5, 3.5)), 2)
+        for a_sc, h_sc in zip(away_inj_sc, home_inj_sc)
+    ]
+
+    results["non_qb_inj_adj"] = non_qb_adjs
+    results["prediction"] = np.round(predictions + np.asarray(non_qb_adjs), 2)
     results["difference"] = np.round(results["prediction"] - results["spread"], 2)
 
     try:
@@ -102,6 +115,9 @@ def predict_week(start_date=None, end_date=None, output_csv="nfl_predictions.csv
             c for c in nmb.FULL_FEATURE_COLUMNS if c in model_data.columns and c != "neutral"
         ]
         pit_df = model_data[pit_cols].copy()
+        pit_df["away_fresh_starter_out"] = away_inj_sc
+        pit_df["home_fresh_starter_out"] = home_inj_sc
+        pit_df["non_qb_inj_adj"] = non_qb_adjs
         pit_df["prediction"] = results["prediction"].values
         pit_df["difference"] = results["difference"].values
         pit_df = pit_df.drop_duplicates(subset=["away_name", "home_name"])
@@ -114,6 +130,89 @@ def predict_week(start_date=None, end_date=None, output_csv="nfl_predictions.csv
     )
     results.to_csv(output_csv, index=False)
     return results
+
+
+_NFL_NON_QB_POS_WEIGHTS = {
+    "WR": 1.0, "T": 1.0, "OT": 1.0, "CB": 1.0, "DE": 1.0, "OLB": 0.9, "EDGE": 1.0,
+    "G": 0.6, "OG": 0.6, "C": 0.6, "DT": 0.6, "NT": 0.6, "LB": 0.6, "ILB": 0.6, "MLB": 0.6,
+    "S": 0.6, "FS": 0.6, "SS": 0.6, "DB": 0.6, "TE": 0.6, "RB": 0.5, "FB": 0.2,
+    "K": 0.2, "P": 0.1, "LS": 0.1,
+}
+
+
+def _norm_player_key(name):
+    return "".join(ch for ch in str(name).lower() if ch.isalnum())
+
+
+def _compute_nfl_fresh_starter_inj_scores(season_yr):
+    """
+    Return {canonical_team_name: fresh_starter_out_score} using live ESPN NFL injuries
+    filtered by nflverse current-season snap counts (>=40% avg snap share and played in last 3 weeks).
+    Best-effort: returns {} on Week 1 or if either feed is unavailable.
+    """
+    try:
+        import requests
+        snaps_url = f"https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_{season_yr}.csv"
+        snaps = pd.read_csv(
+            snaps_url,
+            usecols=["team", "week", "player", "offense_pct", "defense_pct"],
+        )
+        if snaps.empty:
+            return {}
+        snaps["canon_team"] = snaps["team"].map(ndl.ABBR_TO_CANONICAL).fillna(snaps["team"])
+        snaps["pkey"] = snaps["player"].map(_norm_player_key)
+        snaps["max_pct"] = snaps[["offense_pct", "defense_pct"]].fillna(0.0).max(axis=1)
+        max_wk = int(snaps["week"].max())
+
+        snap_hist = {}
+        for r in snaps.itertuples(index=False):
+            if r.max_pct > 0:
+                snap_hist.setdefault((r.canon_team, r.pkey), []).append((int(r.week), float(r.max_pct)))
+
+        inj_json = requests.get(
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+            timeout=15,
+        ).json()
+
+        # Map ESPN displayName (e.g. "Los Angeles Rams") -> canonical name (e.g. "LA Rams")
+        espn_to_canon = {}
+        for canon in set(ndl.ABBR_TO_CANONICAL.values()):
+            espn_to_canon[canon.lower().replace("la ", "los angeles ").replace("ny ", "new york ")] = canon
+
+        scores = {}
+        for grp in inj_json.get("injuries", []):
+            dn = str(grp.get("displayName", "")).lower().strip()
+            canon = None
+            for k, v in espn_to_canon.items():
+                if dn.startswith(k) or k in dn:
+                    canon = v
+                    break
+            if not canon:
+                continue
+            total = 0.0
+            for inj in grp.get("injuries", []):
+                st = str(inj.get("status", ""))
+                if st not in ("Out", "Doubtful"):
+                    continue
+                ath = inj.get("athlete", {})
+                pos = str(ath.get("position", {}).get("abbreviation", "")).upper()
+                if pos == "QB":
+                    continue
+                pname = ath.get("displayName") or ath.get("shortName") or ""
+                sh = snap_hist.get((canon, _norm_player_key(pname)), [])
+                if not sh:
+                    continue
+                avg_pct = float(np.mean([p for _, p in sh]))
+                played_recent3 = any(w >= max_wk - 2 for w, _ in sh)
+                if avg_pct >= 0.40 and played_recent3:
+                    st_w = 1.0 if st == "Out" else 0.5
+                    total += st_w * _NFL_NON_QB_POS_WEIGHTS.get(pos, 0.4) * avg_pct
+            if total > 0:
+                scores[canon] = total
+        return scores
+    except Exception as exc:
+        print(f"Skipping NFL fresh-starter injury adjustment ({exc})")
+        return {}
 
 
 

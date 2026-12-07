@@ -134,6 +134,8 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
         from pit_logger import append_pit_features
 
         pit_df = model_data[["date", "away_name", "home_name", "neutral", "spread"] + [c for c in cmb.FULL_FEATURE_COLUMNS if c in model_data.columns and c != "neutral"]].copy()
+        pit_df["away_out_count"] = [len(_match_covers_team(an, gw_map)) for an in results["away_name"]]
+        pit_df["home_out_count"] = [len(_match_covers_team(hn, gw_map)) for hn in results["home_name"]]
         pit_df["qb_out_adj"] = results["qb_out_adj"].values
         pit_df["prediction"] = results["prediction"].values
         pit_df["difference"] = results["difference"].values
