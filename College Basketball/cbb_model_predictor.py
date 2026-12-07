@@ -30,7 +30,14 @@ def _flip_neutral_features(df):
     for a_col, h_col in (("away_short_rest", "home_short_rest"), ("away_long_rest", "home_long_rest")):
         if a_col in flipped.columns and h_col in flipped.columns:
             flipped[a_col], flipped[h_col] = df[h_col].values, df[a_col].values
-    for col in ("team_rankings_rating", "strength_of_schedule"):
+    for col in (
+        "team_rankings_rating",
+        "strength_of_schedule",
+        "pit_tr_raw",
+        "pit_sos_raw",
+        "prior_tr_raw",
+        "prior_decay",
+    ):
         if col in flipped.columns:
             flipped[col] = -df[col].values
     swap_neg_pairs = (
@@ -46,6 +53,65 @@ def _flip_neutral_features(df):
     return flipped
 
 
+def _predict_with_symmetry(cbb_model, model_data, feature_cols):
+    """Run BMA ensemble + piecewise calibration with exact neutral-site home/away symmetry."""
+    game_features = model_data[feature_cols].to_numpy()
+    ensemble_preds = create_ensemble_fit_table(cbb_model.model_list, game_features)
+    predictions = cmb.apply_calibration(
+        np.dot(ensemble_preds, cbb_model.weights), cbb_model
+    )
+
+    neutral_mask = model_data["neutral"].to_numpy() == 1
+    if np.any(neutral_mask):
+        flipped_df = _flip_neutral_features(model_data.loc[neutral_mask])
+        flipped_preds = create_ensemble_fit_table(
+            cbb_model.model_list, flipped_df[feature_cols].to_numpy()
+        )
+        rev_predictions = cmb.apply_calibration(
+            np.dot(flipped_preds, cbb_model.weights), cbb_model
+        )
+        predictions[neutral_mask] = 0.5 * (predictions[neutral_mask] - rev_predictions)
+    return predictions
+
+
+def _log_cbb_pit_features(model_data, results_df, todays_date):
+    """Persist pre-game CBB features (including live KenPom + TeamRankings) for future PIT training."""
+    try:
+        import sys
+        tracking_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "tracking"))
+        if tracking_dir not in sys.path:
+            sys.path.insert(0, tracking_dir)
+        from pit_logger import append_pit_features
+
+        feature_cols = [
+            c for c in (
+                ["date", "away_name", "home_name", "neutral", "spread"]
+                + cmb.FEATURE_COLUMNS
+                + [c for c in cmb.EARLY_FEATURE_COLUMNS if c not in cmb.FEATURE_COLUMNS]
+                + ["pred_full", "pred_early", "prediction", "difference"]
+            )
+            if c in model_data.columns or c in results_df.columns
+        ]
+        # De-duplicate preserving order
+        seen = set()
+        ordered_cols = []
+        for c in feature_cols:
+            if c not in seen:
+                seen.add(c)
+                ordered_cols.append(c)
+
+        merged = model_data.copy()
+        for col in ("pred_full", "pred_early", "prediction", "difference"):
+            if col in results_df.columns:
+                merged[col] = results_df[col].values
+        merged = merged[merged["date"] == f"{todays_date.strftime('%b')} {todays_date.day}"].drop_duplicates(
+            subset=["away_name", "home_name"]
+        )
+        append_pit_features("cbb", merged[[c for c in ordered_cols if c in merged.columns]], slate_date=todays_date.strftime("%Y-%m-%d"))
+    except Exception as exc:
+        print(f"[WARN] Could not log CBB PIT features: {exc}")
+
+
 def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions.csv", force_full=None):
     """Fetch games + features + current spreads for target_date (Pacific) and run the BMA ensemble."""
     if target_date is None:
@@ -56,19 +122,23 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
 
     date_label = f"{todays_date.strftime('%b')} {todays_date.day}"
 
-    if force_full is not None:
-        use_full = force_full
-    else:
-        use_full = not (todays_date.month == 11 and todays_date.day <= 25)
+    is_early_window = (
+        todays_date.month in (11, 12)
+        or (todays_date.month == 1 and todays_date.day <= 15)
+    )
+    use_blend = (model_path is None) and (force_full is None) and is_early_window
+    use_full = True if force_full is True else (False if force_full is False else not is_early_window)
 
-    resolved_model = model_path or ("cbb_model.pickle" if use_full else "cbb_early_model.pickle")
-    feature_cols = cmb.FEATURE_COLUMNS if use_full else cmb.EARLY_FEATURE_COLUMNS
-    print(f"Using {'FULL' if use_full else 'EARLY-SEASON'} CBB model ({resolved_model}) for {date_label}")
-
-    cbb_model = cmb.import_cbb_model(file_name=resolved_model)
     cbb_data = cdl.CbbDataLayer()
 
-    data = cbb_data.create_dataframe(todays_date, todays_date, early_season=not use_full)
+    if use_blend:
+        print(f"Using 50/50 BLEND (Full KenPom+TR + PIT Early-Season) CBB models for {date_label}")
+        data = cbb_data.create_dataframe(todays_date, todays_date, early_season=False)
+    else:
+        resolved_model = model_path or ("cbb_model.pickle" if use_full else "cbb_early_model.pickle")
+        print(f"Using {'FULL' if use_full else 'EARLY-SEASON'} CBB model ({resolved_model}) for {date_label}")
+        data = cbb_data.create_dataframe(todays_date, todays_date, early_season=not use_full)
+
     if data.empty:
         print(f"No upcoming D1 games found for {date_label}.")
         empty_df = pd.DataFrame(
@@ -79,28 +149,44 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
 
     model_data = data.copy()
     model_data["neutral"] = np.where(model_data["neutral"] == 1, 1, 0)
-    game_features = model_data[feature_cols].to_numpy()
 
-    ensemble_model_predictions = create_ensemble_fit_table(
-        cbb_model.model_list, game_features
-    )
-    predictions = cmb.apply_calibration(
-        np.dot(ensemble_model_predictions, cbb_model.weights), cbb_model
-    )
+    pred_full = None
+    pred_early = None
+    if use_blend:
+        full_model = cmb.import_cbb_model(file_name="cbb_model.pickle")
+        early_model = cmb.import_cbb_model(file_name="cbb_early_model.pickle")
+        pred_full = _predict_with_symmetry(full_model, model_data, cmb.FEATURE_COLUMNS)
 
-    # Exact neutral-site symmetry: average (A vs B) and -(B vs A) so designated home/away order cannot bias margin
-    neutral_mask = model_data["neutral"].to_numpy() == 1
-    if np.any(neutral_mask):
-        flipped_df = _flip_neutral_features(model_data.loc[neutral_mask])
-        flipped_preds = create_ensemble_fit_table(cbb_model.model_list, flipped_df[feature_cols].to_numpy())
-        rev_predictions = cmb.apply_calibration(
-            np.dot(flipped_preds, cbb_model.weights), cbb_model
-        )
-        predictions[neutral_mask] = 0.5 * (predictions[neutral_mask] - rev_predictions)
+        # Attach PIT early features onto the same full-feature rows (retaining live KenPom for logging)
+        model_data = cbb_data._merge_early_pit_features(model_data, target_date=todays_date)
+        pit_valid = model_data[cmb.EARLY_FEATURE_COLUMNS].notna().all(axis=1).to_numpy()
+        pred_early = pred_full.copy()
+        if np.any(pit_valid):
+            pred_early[pit_valid] = _predict_with_symmetry(
+                early_model, model_data.loc[pit_valid], cmb.EARLY_FEATURE_COLUMNS
+            )
+        predictions = 0.5 * pred_full + 0.5 * pred_early
+    else:
+        resolved_model = model_path or ("cbb_model.pickle" if use_full else "cbb_early_model.pickle")
+        feature_cols = cmb.FEATURE_COLUMNS if use_full else cmb.EARLY_FEATURE_COLUMNS
+        cbb_model = cmb.import_cbb_model(file_name=resolved_model)
+        predictions = _predict_with_symmetry(cbb_model, model_data, feature_cols)
+        if use_full:
+            pred_full = predictions
+        else:
+            pred_early = predictions
 
     results = data[["away_name", "home_name", "date", "neutral", "spread"]].copy()
     results["prediction"] = np.round(predictions, 2)
     results["difference"] = np.round(results["prediction"] - results["spread"], 2)
+
+    log_results = results.copy()
+    if pred_full is not None:
+        log_results["pred_full"] = np.round(pred_full, 2)
+    if pred_early is not None:
+        log_results["pred_early"] = np.round(pred_early, 2)
+    _log_cbb_pit_features(model_data, log_results, todays_date)
+
     results = results[results["date"] == date_label].drop_duplicates(
         subset=["away_name", "home_name"]
     )

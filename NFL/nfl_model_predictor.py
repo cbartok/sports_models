@@ -90,6 +90,25 @@ def predict_week(start_date=None, end_date=None, output_csv="nfl_predictions.csv
     results = data[cols].copy()
     results["prediction"] = np.round(predictions, 2)
     results["difference"] = np.round(results["prediction"] - results["spread"], 2)
+
+    try:
+        import sys
+        tracking_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "tracking"))
+        if tracking_dir not in sys.path:
+            sys.path.insert(0, tracking_dir)
+        from pit_logger import append_pit_features
+
+        pit_cols = ["date", "away_name", "home_name", "neutral", "spread"] + [
+            c for c in nmb.FULL_FEATURE_COLUMNS if c in model_data.columns and c != "neutral"
+        ]
+        pit_df = model_data[pit_cols].copy()
+        pit_df["prediction"] = results["prediction"].values
+        pit_df["difference"] = results["difference"].values
+        pit_df = pit_df.drop_duplicates(subset=["away_name", "home_name"])
+        append_pit_features("nfl", pit_df, slate_date=ref_date.strftime("%Y-%m-%d"))
+    except Exception as exc:
+        print(f"[WARN] Could not log NFL PIT features: {exc}")
+
     results = results.drop_duplicates(subset=["away_name", "home_name"]).sort_values(
         ["date", "away_name"]
     )

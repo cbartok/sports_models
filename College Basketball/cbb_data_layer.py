@@ -1178,18 +1178,103 @@ class CbbDataLayer:
         data.dropna(inplace=True)
         return self.create_opponent_adjusted_stats(data, 7)
 
+    def pull_team_rankings_pit_snapshot(self, slug, date_str=None):
+        """
+        Fetch a raw (un-z-scored) TeamRankings table + games played parsed from `(W-L)`.
+        When `date_str` (YYYY-MM-DD) is provided, pulls that historical snapshot.
+        """
+        url = f"https://www.teamrankings.com/ncaa-basketball/{slug}"
+        if date_str:
+            url = f"{url}?date={date_str}"
+        resp = self.session.get(url, timeout=20)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "lxml")
+
+        rows = []
+        for tr in soup.select("table tbody tr"):
+            tds = [td.get_text(strip=True) for td in tr.find_all("td")]
+            if len(tds) < 3:
+                continue
+            raw_team = tds[1]
+            m = re.match(r"^(.*?)\((\d+)-(\d+)\)\s*$", raw_team)
+            if m:
+                tname = m.group(1).strip()
+                gp = int(m.group(2)) + int(m.group(3))
+            else:
+                tname = raw_team.strip()
+                gp = np.nan
+            try:
+                val = float(tds[2])
+            except (TypeError, ValueError):
+                continue
+            rows.append((tname, val, gp))
+
+        df = pd.DataFrame(rows, columns=["raw_team", "val", "gp"])
+        if df.empty:
+            return pd.DataFrame(columns=["name", "val", "gp"])
+        df["name"] = self.normalize_team_name(df["raw_team"])
+        return df[["name", "val", "gp"]].drop_duplicates(subset=["name"], keep="first").reset_index(drop=True)
+
+    def _merge_early_pit_features(self, games_df, target_date):
+        """
+        Attach raw point-in-time TeamRankings predictive rating, schedule strength,
+        prior-season final rating, games-played decay, and days_nov1 for early-season inference.
+        """
+        target_dt = pd.to_datetime(target_date)
+        season_yr = _cbb_season_for_date(target_dt)
+        prior_date_str = f"{season_yr - 1}-04-08"
+
+        tr_live = self.pull_team_rankings_pit_snapshot("ranking/predictive-by-other")
+        sos_live = self.pull_team_rankings_pit_snapshot("ranking/schedule-strength-by-other")
+        tr_prior = self.pull_team_rankings_pit_snapshot(
+            "ranking/predictive-by-other", date_str=prior_date_str
+        )
+
+        tr_map = dict(zip(tr_live["name"], tr_live["val"]))
+        gp_map = dict(zip(tr_live["name"], tr_live["gp"]))
+        sos_map = dict(zip(sos_live["name"], sos_live["val"]))
+        prior_map = dict(zip(tr_prior["name"], tr_prior["val"]))
+
+        data = games_df.copy()
+        h_tr = data["home_name"].map(tr_map)
+        a_tr = data["away_name"].map(tr_map)
+        h_sos = data["home_name"].map(sos_map)
+        a_sos = data["away_name"].map(sos_map)
+        h_gp = data["home_name"].map(gp_map)
+        a_gp = data["away_name"].map(gp_map)
+        # Fallback to current rating for brand-new D1 transition teams absent in prior season
+        h_prior = data["home_name"].map(prior_map).fillna(h_tr)
+        a_prior = data["away_name"].map(prior_map).fillna(a_tr)
+
+        data["pit_tr_raw"] = h_tr - a_tr
+        data["pit_sos_raw"] = h_sos - a_sos
+        data["prior_tr_raw"] = h_prior - a_prior
+        data["gp_min"] = np.minimum(h_gp.fillna(0.0), a_gp.fillna(0.0))
+        data["prior_decay"] = data["prior_tr_raw"] * np.exp(-np.maximum(data["gp_min"], 0.0) / 6.0)
+        nov1 = pd.Timestamp(year=season_yr - 1, month=11, day=1)
+        data["days_nov1"] = float((target_dt - nov1).days)
+        return data
+
     def create_dataframe(self, start_date, end_date, early_season=False):
         data = self.pull_schedule(start_date, end_date)
         if data.empty:
             return data
 
-        data = self._merge_team_features(data, year=None, early_season=early_season)
-        missing = data.loc[data.isna().any(axis=1), ["home_name", "away_name"]]
-        if not missing.empty:
-            print("Dropped due to missing team stats:\n", missing)
-        data.dropna(inplace=True)
+        if early_season:
+            data = self._merge_early_pit_features(data, target_date=start_date)
+            req_cols = ["pit_tr_raw", "pit_sos_raw", "prior_tr_raw"]
+            missing = data.loc[data[req_cols].isna().any(axis=1), ["home_name", "away_name"]]
+            if not missing.empty:
+                print("Dropped due to missing team stats:\n", missing)
+            data = data.dropna(subset=req_cols).reset_index(drop=True)
+        else:
+            data = self._merge_team_features(data, year=None, early_season=False)
+            missing = data.loc[data.isna().any(axis=1), ["home_name", "away_name"]]
+            if not missing.empty:
+                print("Dropped due to missing team stats:\n", missing)
+            data.dropna(inplace=True)
+            data = self.create_opponent_adjusted_stats(data, 10)
 
-        data = self.create_opponent_adjusted_stats(data, 10)
         hca_map = self.load_team_hca_map()
         data["team_hca"] = np.where(
             data["neutral"] == 1,

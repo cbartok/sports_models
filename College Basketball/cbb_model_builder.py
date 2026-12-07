@@ -31,10 +31,11 @@ EARLY_FEATURE_COLUMNS = [
     "away_long_rest",
     "home_short_rest",
     "home_long_rest",
-    "team_rankings_rating",
-    "strength_of_schedule",
-    "home_ken_pom",
-    "away_ken_pom",
+    "pit_tr_raw",
+    "pit_sos_raw",
+    "prior_decay",
+    "gp_min",
+    "days_nov1",
 ]
 
 FEATURE_COLUMNS = [
@@ -469,7 +470,7 @@ if __name__ == "__main__":
         data_path="historical_cbb_data.csv", feature_columns=FEATURE_COLUMNS
     ).build_ensemble(save_path="cbb_model.pickle")
 
-    print("\n=== Building Early-Season CBB Model (9 features) ===")
+    print("\n=== Building Early-Season Point-in-Time CBB Model (12 features) ===")
     CbbModelBuilder(
-        data_path="historical_cbb_data.csv", feature_columns=EARLY_FEATURE_COLUMNS
+        data_path="historical_cbb_early_pit.csv", feature_columns=EARLY_FEATURE_COLUMNS
     ).build_ensemble(save_path="cbb_early_model.pickle")

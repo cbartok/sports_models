@@ -125,6 +125,23 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
     results["qb_out_note"] = qb_notes
     results["prediction"] = np.round(results["prediction"] + results["qb_out_adj"], 2)
     results["difference"] = np.round(results["prediction"] - results["spread"], 2)
+
+    try:
+        import sys
+        tracking_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "tracking"))
+        if tracking_dir not in sys.path:
+            sys.path.insert(0, tracking_dir)
+        from pit_logger import append_pit_features
+
+        pit_df = model_data[["date", "away_name", "home_name", "neutral", "spread"] + [c for c in cmb.FULL_FEATURE_COLUMNS if c in model_data.columns and c != "neutral"]].copy()
+        pit_df["qb_out_adj"] = results["qb_out_adj"].values
+        pit_df["prediction"] = results["prediction"].values
+        pit_df["difference"] = results["difference"].values
+        pit_df = pit_df.drop_duplicates(subset=["away_name", "home_name"])
+        append_pit_features("cfb", pit_df, slate_date=ref_date.strftime("%Y-%m-%d"))
+    except Exception as exc:
+        print(f"[WARN] Could not log CFB PIT features: {exc}")
+
     results = results.drop_duplicates(subset=["away_name", "home_name"]).sort_values(["date", "away_name"])
     results.to_csv(output_csv, index=False)
     return results
