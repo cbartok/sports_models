@@ -207,7 +207,7 @@
       "tip_pt": "6:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "6:26 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -215,8 +215,8 @@
       "home_abbr": "DEN",
       "away_name": "Sacramento Kings",
       "home_name": "Denver Nuggets",
-      "away_score": 38,
-      "home_score": 58,
+      "away_score": 49,
+      "home_score": 65,
       "spread": 14.5,
       "prediction": 14.22,
       "difference": -0.28,
@@ -233,5 +233,5 @@
       "start_time_pt": "6:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-06 07:08 PM PST"
+  "scores_updated_at": "2026-12-06 07:28 PM PST"
 }
