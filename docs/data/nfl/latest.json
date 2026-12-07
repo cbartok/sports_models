@@ -174,11 +174,11 @@
         "J. Sawyer (LB, Out)",
         "B. Echols (CB, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "0:23 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 10,
-      "home_score": 10,
-      "pick_result": null,
+      "home_score": 13,
+      "pick_result": "W",
       "start_time_utc": "2026-12-07T01:20:00Z",
       "start_time_pt": "5:20 PM PT"
     },
@@ -374,5 +374,5 @@
       "start_time_pt": "5:15 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-06 08:08 PM PST"
+  "scores_updated_at": "2026-12-06 08:28 PM PST"
 }

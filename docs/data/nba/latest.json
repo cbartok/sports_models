@@ -206,8 +206,8 @@
       "date": "2026-12-06",
       "tip_pt": "6:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "2:09 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -215,8 +215,8 @@
       "home_abbr": "DEN",
       "away_name": "Sacramento Kings",
       "home_name": "Denver Nuggets",
-      "away_score": 95,
-      "home_score": 110,
+      "away_score": 102,
+      "home_score": 115,
       "spread": 14.5,
       "prediction": 14.22,
       "difference": -0.28,
@@ -228,10 +228,10 @@
       "away_injuries": [
         "Zach LaVine (Out)"
       ],
-      "pick_result": null,
+      "pick_result": "W",
       "start_time_utc": "2026-12-07T02:00:00Z",
       "start_time_pt": "6:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-06 08:08 PM PST"
+  "scores_updated_at": "2026-12-06 08:28 PM PST"
 }

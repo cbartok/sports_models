@@ -275,12 +275,14 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-06,nba,Milwaukee Bucks,Utah Jazz,0,2.5,2.92,0.42,109,136,27,W
 2026-12-06,nba,Orlando Magic,Cleveland Cavaliers,0,1.5,0.23,-1.27,118,105,-13,W
 2026-12-06,nba,Phoenix Suns,Houston Rockets,0,9.5,11.34,1.84,110,121,11,W
+2026-12-06,nba,Sacramento Kings,Denver Nuggets,0,14.5,14.22,-0.28,102,115,13,W
 2026-12-06,nba,Washington Wizards,New York Knicks,0,9.5,9.66,0.16,115,112,-3,L
 2026-12-06,nfl,Buffalo,New England,0,-8.5,-7.85,0.65,24,26,2,W
 2026-12-06,nfl,Carolina,Minnesota,0,7.0,3.37,-3.63,17,30,13,L
 2026-12-06,nfl,Cincinnati,Cleveland,0,-7.0,-5.63,1.37,10,27,17,W
 2026-12-06,nfl,Detroit,Atlanta,0,-6.5,-5.01,1.49,20,12,-8,L
 2026-12-06,nfl,Green Bay,New Orleans,0,-6.0,-5.23,0.77,33,20,-13,L
+2026-12-06,nfl,Houston,Pittsburgh,0,-2.5,-0.79,1.71,10,13,3,W
 2026-12-06,nfl,Jacksonville,Chicago,0,3.0,-3.07,-6.07,9,27,18,L
 2026-12-06,nfl,LA Chargers,Tampa Bay,0,6.0,6.93,0.93,12,20,8,W
 2026-12-06,nfl,Miami,Denver,0,17.5,11.67,-5.83,10,41,31,L
