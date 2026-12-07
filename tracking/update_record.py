@@ -61,9 +61,12 @@ def _append_spread_log(new_rows: list[dict]) -> None:
         with open(GRADED_SPREADS_CSV, encoding="utf-8", newline="") as f:
             existing = list(csv.DictReader(f))
 
-    seen = {(r["date"], r["sport"], r["away_name"], r["home_name"]) for r in existing}
+    seen = {
+        (str(r["date"]), str(r["sport"]), *sorted([str(r["away_name"]), str(r["home_name"])]))
+        for r in existing
+    }
     for r in new_rows:
-        k = (str(r["date"]), str(r["sport"]), str(r["away_name"]), str(r["home_name"]))
+        k = (str(r["date"]), str(r["sport"]), *sorted([str(r["away_name"]), str(r["home_name"])]))
         if k not in seen:
             existing.append({fld: r[fld] for fld in SPREAD_LOG_FIELDS})
             seen.add(k)
@@ -475,9 +478,15 @@ def _grade_spread_sport(record: dict, sport: str, now_pt: datetime) -> tuple[int
             if gdate <= today_iso and gdate not in finals_by_date:
                 finals_by_date[gdate] = _fetch_espn_finals(sport, gdate)
             key = f"{gdate}|{g['away_name']}|{g['home_name']}"
+            rev_key = f"{gdate}|{g['home_name']}|{g['away_name']}"
             if gdate in finals_by_date:
-                if any(_names_match(g["away_name"], f["away_keys"]) and _names_match(g["home_name"], f["home_keys"]) for f in finals_by_date[gdate]):
+                if any(
+                    (_names_match(g["away_name"], f["away_keys"]) and _names_match(g["home_name"], f["home_keys"]))
+                    or (_names_match(g["away_name"], f["home_keys"]) and _names_match(g["home_name"], f["away_keys"]))
+                    for f in finals_by_date[gdate]
+                ):
                     continue
+            pending.pop(rev_key, None)
             pending[key] = {
                 "game_date": gdate,
                 "away_name": g["away_name"],
