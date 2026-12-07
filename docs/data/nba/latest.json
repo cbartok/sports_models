@@ -17,8 +17,8 @@
       "home_abbr": "IND",
       "away_name": "Miami Heat",
       "home_name": "Indiana Pacers",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 2.5,
       "prediction": 0.32,
       "difference": -2.18,
@@ -34,7 +34,10 @@
       "away_injuries": [
         "Pelle Larsson (Q)",
         "Giannis Antetokounmpo (Q)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "espn_id": "401937104",
@@ -50,8 +53,8 @@
       "home_abbr": "TOR",
       "away_name": "Charlotte Hornets",
       "home_name": "Toronto Raptors",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 6.5,
       "prediction": 8.28,
       "difference": 1.78,
@@ -68,7 +71,10 @@
       "away_injuries": [
         "Kon Knueppel (Out)",
         "Coby White (Q)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "espn_id": "401937105",
@@ -84,8 +90,8 @@
       "home_abbr": "CHI",
       "away_name": "Brooklyn Nets",
       "home_name": "Chicago Bulls",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 3.5,
       "prediction": 4.83,
       "difference": 1.33,
@@ -101,7 +107,10 @@
       ],
       "away_injuries": [
         "Nolan Traore (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "espn_id": "401937106",
@@ -117,8 +126,8 @@
       "home_abbr": "NOP",
       "away_name": "Golden State Warriors",
       "home_name": "New Orleans Pelicans",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -3.5,
       "prediction": 2.46,
       "difference": 5.96,
@@ -131,7 +140,11 @@
       "home_injuries": [],
       "away_injuries": [
         "Stephen Curry (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-07 01:48 PM PST"
 }
