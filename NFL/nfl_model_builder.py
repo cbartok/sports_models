@@ -8,6 +8,7 @@ import xgboost as xgb
 from scipy.special import logsumexp
 from scipy.stats import loguniform, randint, uniform
 from sklearn import ensemble, linear_model, svm
+from sklearn.base import clone
 from sklearn.kernel_approximation import Nystroem
 from sklearn.metrics import make_scorer, mean_absolute_error, root_mean_squared_error
 from sklearn.model_selection import GroupKFold, RandomizedSearchCV
@@ -281,11 +282,27 @@ class NflModelBuilder:
 
         val_preds = np.column_stack([m["model"].predict(self.X_val) for m in tuned])
         weights, bma_sigma = fit_bma_weights(val_preds, self.y_val, cap=self.trunc_cap)
-        cal_slope, cal_intercept = 1.0, 0.0
+
+        # Fit linear calibration on 5-fold season-grouped OOF predictions (train + val)
+        # to eliminate ensemble compression without overfitting to a single season.
+        cal_df = self.df[self.df["year"] <= self.val_year].reset_index(drop=True)
+        X_cal = cal_df[self.feature_columns].to_numpy()
+        y_cal = cal_df["result"].to_numpy()
+        groups_cal = cal_df["year"].to_numpy()
+        gkf = GroupKFold(n_splits=min(len(np.unique(groups_cal)), 5))
+        oof_mat = np.zeros((len(cal_df), len(tuned)), dtype=float)
+        for tr_idx, va_idx in gkf.split(X_cal, y_cal, groups_cal):
+            for j, m in enumerate(tuned):
+                est = clone(m["model"])
+                est.fit(X_cal[tr_idx], y_cal[tr_idx])
+                oof_mat[va_idx, j] = est.predict(X_cal[va_idx])
+        cal_slope, cal_intercept = [float(v) for v in np.polyfit(np.dot(oof_mat, weights), y_cal, 1)]
+
         print(f"\nEM-BMA Weights (validation season {self.val_year}):")
         for m, w in zip(tuned, weights):
             print(f"  {m['name']:6s}: {w:.4f}")
         print(f"  Estimated BMA sigma (capped): {bma_sigma:.3f}")
+        print(f"  OOF Calibration (n={len(y_cal)}): slope={cal_slope:.4f}, intercept={cal_intercept:+.4f}")
 
         test_preds = np.column_stack([m["model"].predict(self.X_test) for m in tuned])
         rows = [
