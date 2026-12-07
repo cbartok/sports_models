@@ -143,6 +143,8 @@ def run_daily_slate(
             "home_def_delta": round(float(row["home_def_delta"]), 2),
             "away_off_delta": round(float(row["away_off_delta"]), 2),
             "away_def_delta": round(float(row["away_def_delta"]), 2),
+            "home_inj_delta": round(float(row.get("home_inj_delta", 0.0)), 2),
+            "away_inj_delta": round(float(row.get("away_inj_delta", 0.0)), 2),
             "home_injuries": row.get("home_injuries", []),
             "away_injuries": row.get("away_injuries", []),
         })

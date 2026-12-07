@@ -1070,6 +1070,39 @@ class NbaDataLayer:
 
         nba_confirmed_all = self.fetch_nba_confirmed_starters(gdate.strftime("%Y-%m-%d"))
         abbr_to_tid = {ts["abbr"]: tid for tid, ts in team_state.items() if ts.get("abbr")}
+        cur_season = current_nba_season_end_year(gdate.to_pydatetime())
+
+        # Compute 30-team median live PROJ healthy-roster offset vs season-average box-score lineups
+        # (in live PROJ, all ~15 non-injured players have p_play=1.0 vs ~10 active in box scores,
+        # which otherwise inflates every healthy team by ~+1.1 off / +0.6 def relative to training).
+        _off_gaps, _def_gaps = [], []
+        for _tid, _ts in team_state.items():
+            if _ts.get("talent_w", 0.0) < 4.0:
+                continue
+            _allow_prior = _ts.get("gp", 0.0) < 3.0
+            _f_entries = []
+            for _pid, _pmpg in team_roster_hist.get(_tid, {}).items():
+                if _pmpg < 6.0:
+                    continue
+                _ps = player_state.get(_pid, {})
+                if _ps.get("team_id") != _tid:
+                    continue
+                if not _allow_prior and _ps.get("last_season") != cur_season:
+                    continue
+                _oi, _di, _u, _rr, _rl = self._get_player_ratings(_ps)
+                _f_entries.append({
+                    "pid": _pid, "base_min": _pmpg, "p_play": 1.0,
+                    "off_imp": _oi, "def_imp": _di, "usg": _u, "reb_rate": _rr, "role": _rl,
+                })
+            if not _f_entries:
+                continue
+            _f_alloc = self.project_rotation_minutes(_f_entries, is_playoffs=False)
+            _fo, _fd, _, _, _ = self.aggregate_lineup_talent(_f_alloc, season_avg_usg=_ts["avg_usg"])
+            _off_gaps.append(_fo - _ts["avg_off_talent"])
+            _def_gaps.append(_fd - _ts["avg_def_talent"])
+        proj_bias_off = max(0.0, float(np.median(_off_gaps))) if _off_gaps else 0.0
+        proj_bias_def = max(0.0, float(np.median(_def_gaps))) if _def_gaps else 0.0
+
         rows = []
 
         for g in games:
@@ -1179,17 +1212,26 @@ class NbaDataLayer:
 
                 allocated = self.project_rotation_minutes(entries, is_playoffs=bool(is_po))
                 o_t, d_t, r_f, u_a, u_gap = self.aggregate_lineup_talent(allocated, season_avg_usg=ts["avg_usg"])
-                return o_t, d_t, r_f, u_gap, notable_out[:4]
 
-            h_off_tal, h_def_tal, h_reb_foot, h_usg_gap, h_inj_notes = _eval_live_team(h_tid, h_abbr, h_ts, h_b2b)
-            a_off_tal, a_def_tal, a_reb_foot, a_usg_gap, a_inj_notes = _eval_live_team(a_tid, a_abbr, a_ts, a_b2b)
+                # Full-strength baseline (same roster with all players active) for pure injury delta
+                full_entries = [{**e, "p_play": 1.0} for e in entries]
+                full_alloc = self.project_rotation_minutes(full_entries, is_playoffs=bool(is_po))
+                full_o_t, full_d_t, _, _, _ = self.aggregate_lineup_talent(full_alloc, season_avg_usg=ts["avg_usg"])
+
+                return o_t, d_t, r_f, u_gap, notable_out[:4], full_o_t, full_d_t
+
+            h_off_tal, h_def_tal, h_reb_foot, h_usg_gap, h_inj_notes, h_full_off, h_full_def = _eval_live_team(h_tid, h_abbr, h_ts, h_b2b)
+            a_off_tal, a_def_tal, a_reb_foot, a_usg_gap, a_inj_notes, a_full_off, a_full_def = _eval_live_team(a_tid, a_abbr, a_ts, a_b2b)
 
             h_dscale = min(1.0, h_ts["talent_w"] / 4.0)
             a_dscale = min(1.0, a_ts["talent_w"] / 4.0)
-            h_off_delta = h_dscale * (h_off_tal - h_ts["avg_off_talent"])
-            h_def_delta = h_dscale * (h_def_tal - h_ts["avg_def_talent"])
-            a_off_delta = a_dscale * (a_off_tal - a_ts["avg_off_talent"])
-            a_def_delta = a_dscale * (a_def_tal - a_ts["avg_def_talent"])
+            h_off_delta = h_dscale * ((h_off_tal - h_ts["avg_off_talent"]) - proj_bias_off)
+            h_def_delta = h_dscale * ((h_def_tal - h_ts["avg_def_talent"]) - proj_bias_def)
+            a_off_delta = a_dscale * ((a_off_tal - a_ts["avg_off_talent"]) - proj_bias_off)
+            a_def_delta = a_dscale * ((a_def_tal - a_ts["avg_def_talent"]) - proj_bias_def)
+
+            h_inj_delta = (h_off_tal - h_full_off) + (h_def_tal - h_full_def)
+            a_inj_delta = (a_off_tal - a_full_off) + (a_def_tal - a_full_def)
 
             net_talent_diff = (h_off_tal + h_def_tal) - (a_off_tal + a_def_tal)
             net_avail_delta_diff = (h_off_delta + h_def_delta) - (a_off_delta + a_def_delta)
@@ -1210,6 +1252,8 @@ class NbaDataLayer:
                 "both_official": both_official,
                 "home_injuries": h_inj_notes,
                 "away_injuries": a_inj_notes,
+                "home_inj_delta": round(h_inj_delta, 4),
+                "away_inj_delta": round(a_inj_delta, 4),
                 "home_gp": int(h_ts["gp"]),
                 "away_gp": int(a_ts["gp"]),
                 "altitude_hca": round(alt_hca, 3),
