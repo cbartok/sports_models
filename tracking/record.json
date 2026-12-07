@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 02:35 PM PST",
+  "updated_at": "2026-12-07 03:00 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -270,8 +270,8 @@
         "away_name": "Dallas",
         "home_name": "Seattle",
         "neutral": 0,
-        "spread": 6.5,
-        "prediction": 2.66
+        "spread": 6.0,
+        "prediction": 2.27
       },
       "2026-12-10|Minnesota|New England": {
         "game_date": "2026-12-10",
@@ -279,15 +279,15 @@
         "home_name": "New England",
         "neutral": 0,
         "spread": -5.5,
-        "prediction": -2.08
+        "prediction": -2.22
       },
       "2026-12-13|Atlanta|Cleveland": {
         "game_date": "2026-12-13",
         "away_name": "Atlanta",
         "home_name": "Cleveland",
         "neutral": 0,
-        "spread": 3.5,
-        "prediction": 2.93
+        "spread": 4.5,
+        "prediction": 5.92
       },
       "2026-12-13|Buffalo|Green Bay": {
         "game_date": "2026-12-13",
@@ -295,47 +295,47 @@
         "home_name": "Green Bay",
         "neutral": 0,
         "spread": -2.5,
-        "prediction": -1.41
+        "prediction": -1.72
       },
       "2026-12-13|Chicago|Miami": {
         "game_date": "2026-12-13",
         "away_name": "Chicago",
         "home_name": "Miami",
         "neutral": 0,
-        "spread": -17.5,
-        "prediction": -10.03
+        "spread": -16.5,
+        "prediction": -11.69
       },
       "2026-12-13|Denver|NY Jets": {
         "game_date": "2026-12-13",
         "away_name": "Denver",
         "home_name": "NY Jets",
         "neutral": 0,
-        "spread": -3.5,
-        "prediction": -1.6
+        "spread": -3.0,
+        "prediction": -1.92
       },
       "2026-12-13|Houston|Washington": {
         "game_date": "2026-12-13",
         "away_name": "Houston",
         "home_name": "Washington",
         "neutral": 0,
-        "spread": -3.5,
-        "prediction": -1.12
+        "spread": -2.5,
+        "prediction": -1.2
       },
       "2026-12-13|Indianapolis|Philadelphia": {
         "game_date": "2026-12-13",
         "away_name": "Indianapolis",
         "home_name": "Philadelphia",
         "neutral": 0,
-        "spread": 3.5,
-        "prediction": 2.01
+        "spread": 3.0,
+        "prediction": 1.42
       },
       "2026-12-13|Kansas City|Cincinnati": {
         "game_date": "2026-12-13",
         "away_name": "Kansas City",
         "home_name": "Cincinnati",
         "neutral": 0,
-        "spread": -1.5,
-        "prediction": -1.56
+        "spread": -2.5,
+        "prediction": -1.84
       },
       "2026-12-13|LA Chargers|Las Vegas": {
         "game_date": "2026-12-13",
@@ -343,23 +343,23 @@
         "home_name": "Las Vegas",
         "neutral": 0,
         "spread": 3.5,
-        "prediction": 0.82
+        "prediction": 0.88
       },
       "2026-12-13|LA Rams|San Francisco": {
         "game_date": "2026-12-13",
         "away_name": "LA Rams",
         "home_name": "San Francisco",
         "neutral": 0,
-        "spread": 4.5,
-        "prediction": 4.96
+        "spread": 6.0,
+        "prediction": 4.51
       },
       "2026-12-13|NY Giants|Seattle": {
         "game_date": "2026-12-13",
         "away_name": "NY Giants",
         "home_name": "Seattle",
         "neutral": 0,
-        "spread": 7.0,
-        "prediction": 6.93
+        "spread": 6.5,
+        "prediction": 8.37
       },
       "2026-12-13|New Orleans|Carolina": {
         "game_date": "2026-12-13",
@@ -367,7 +367,7 @@
         "home_name": "Carolina",
         "neutral": 0,
         "spread": 5.5,
-        "prediction": 6.0
+        "prediction": 6.86
       },
       "2026-12-13|Tampa Bay|Baltimore": {
         "game_date": "2026-12-13",
@@ -375,15 +375,15 @@
         "home_name": "Baltimore",
         "neutral": 0,
         "spread": 2.5,
-        "prediction": -0.45
+        "prediction": -1.08
       },
       "2026-12-13|Tennessee|Detroit": {
         "game_date": "2026-12-13",
         "away_name": "Tennessee",
         "home_name": "Detroit",
         "neutral": 0,
-        "spread": 10.0,
-        "prediction": 10.86
+        "spread": 8.5,
+        "prediction": 12.06
       }
     },
     "mlb": {},
