@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-06 04:05 PM PST",
+  "updated_at": "2026-12-06 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 167,
-        "l": 160,
+        "w": 168,
+        "l": 161,
         "p": 0
       },
       "edge_1": {
-        "w": 106,
+        "w": 107,
         "l": 100,
         "p": 0
       },
@@ -48,22 +48,22 @@
     "nfl": {
       "all": {
         "w": 3,
-        "l": 6,
+        "l": 7,
         "p": 0
       },
       "edge_1": {
         "w": 1,
-        "l": 4,
+        "l": 5,
         "p": 0
       },
       "edge_2": {
         "w": 0,
-        "l": 2,
+        "l": 3,
         "p": 0
       },
       "edge_3": {
         "w": 0,
-        "l": 1,
+        "l": 2,
         "p": 0
       }
     },
@@ -139,22 +139,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-06|Eastern Kentucky|Auburn": {
-        "game_date": "2026-12-06",
-        "away_name": "Eastern Kentucky",
-        "home_name": "Auburn",
-        "neutral": 0,
-        "spread": 30.5,
-        "prediction": 29.68
-      },
-      "2026-12-06|Kansas|Missouri": {
-        "game_date": "2026-12-06",
-        "away_name": "Kansas",
-        "home_name": "Missouri",
-        "neutral": 1,
-        "spread": -6.5,
-        "prediction": -7.75
-      },
       "2026-12-06|NC State|Tennessee": {
         "game_date": "2026-12-06",
         "away_name": "NC State",
@@ -214,14 +198,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": -0.79
-      },
-      "2026-12-06|Miami|Denver": {
-        "game_date": "2026-12-06",
-        "away_name": "Miami",
-        "home_name": "Denver",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 11.67
       },
       "2026-12-06|Philadelphia|Arizona": {
         "game_date": "2026-12-06",

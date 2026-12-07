@@ -241,7 +241,9 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-06,cbb,Brown,Central Connecticut,1,-4.5,-4.82,-0.32,65,76,11,L
 2026-12-06,cbb,Butler,UNC,0,6.5,8.15,1.65,80,84,4,L
 2026-12-06,cbb,Davidson,College of Charleston,0,-1.5,-1.52,-0.02,98,79,-19,W
+2026-12-06,cbb,Eastern Kentucky,Auburn,0,30.5,29.68,-0.82,60,95,35,L
 2026-12-06,cbb,Fairfield,Merrimack,0,7.5,5.21,-2.29,60,67,7,W
+2026-12-06,cbb,Kansas,Missouri,1,-6.5,-7.75,-1.25,97,64,-33,W
 2026-12-06,cbb,Le Moyne,Clemson,0,26.5,21.88,-4.62,40,64,24,W
 2026-12-06,cbb,Little Rock,Arkansas State,0,10.5,9.51,-0.99,77,88,11,L
 2026-12-06,cbb,Longwood,James Madison,0,9.5,11.33,1.83,81,79,-2,L
@@ -271,5 +273,6 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-06,nfl,Green Bay,New Orleans,0,-6.0,-5.23,0.77,33,20,-13,L
 2026-12-06,nfl,Jacksonville,Chicago,0,3.0,-3.07,-6.07,9,27,18,L
 2026-12-06,nfl,LA Chargers,Tampa Bay,0,6.0,6.93,0.93,12,20,8,W
+2026-12-06,nfl,Miami,Denver,0,17.5,11.67,-5.83,10,41,31,L
 2026-12-06,nfl,San Francisco,NY Giants,0,-7.0,-7.5,-0.5,33,23,-10,W
 2026-12-06,nfl,Washington,Tennessee,0,-3.5,-3.89,-0.39,20,27,7,L
