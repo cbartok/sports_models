@@ -254,6 +254,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-06,cbb,Mississippi Valley State,North Texas,0,25.5,20.19,-5.31,60,67,7,W
 2026-12-06,cbb,Mount St. Mary's,Canisius,0,-4.5,-0.5,4.0,68,65,-3,W
 2026-12-06,cbb,Murray State,Georgia Tech,1,-8.5,-9.77,-1.27,88,77,-11,W
+2026-12-06,cbb,NC State,Tennessee,1,5.5,6.39,0.89,79,78,-1,L
 2026-12-06,cbb,Navy,Air Force,0,5.5,6.73,1.23,74,88,14,W
 2026-12-06,cbb,North Alabama,Charlotte,0,17.5,17.95,0.45,78,89,11,L
 2026-12-06,cbb,North Dakota State,Washington State,0,10.5,12.0,1.5,95,86,-9,L
@@ -268,6 +269,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-06,cbb,UT-Martin,South Carolina,0,14.5,14.92,0.42,57,64,7,L
 2026-12-06,cbb,Vermont,Florida,0,32.5,31.76,-0.74,47,87,40,L
 2026-12-06,cbb,Wake Forest,UMass,1,-11.5,-9.78,1.72,88,59,-29,L
+2026-12-06,nba,Los Angeles Lakers,Oklahoma City Thunder,0,1.5,-1.45,-2.95,117,113,-4,W
 2026-12-06,nba,Milwaukee Bucks,Utah Jazz,0,2.5,2.92,0.42,109,136,27,W
 2026-12-06,nba,Orlando Magic,Cleveland Cavaliers,0,1.5,0.23,-1.27,118,105,-13,W
 2026-12-06,nba,Phoenix Suns,Houston Rockets,0,9.5,11.34,1.84,110,121,11,W
