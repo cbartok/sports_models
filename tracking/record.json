@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 06:35 PM PST",
+  "updated_at": "2026-12-06 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -100,22 +100,22 @@
     "nba": {
       "all": {
         "w": 6,
-        "l": 6,
+        "l": 7,
         "p": 0
       },
       "edge_1": {
         "w": 5,
-        "l": 4,
+        "l": 5,
         "p": 0
       },
       "edge_2": {
         "w": 2,
-        "l": 2,
+        "l": 3,
         "p": 0
       },
       "edge_3": {
         "w": 1,
-        "l": 2,
+        "l": 3,
         "p": 0
       }
     },
@@ -321,14 +321,6 @@
       }
     },
     "nba": {
-      "2026-12-06|LA Clippers|Minnesota Timberwolves": {
-        "game_date": "2026-12-06",
-        "away_name": "LA Clippers",
-        "home_name": "Minnesota Timberwolves",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 9.29
-      },
       "2026-12-06|Sacramento Kings|Denver Nuggets": {
         "game_date": "2026-12-06",
         "away_name": "Sacramento Kings",
