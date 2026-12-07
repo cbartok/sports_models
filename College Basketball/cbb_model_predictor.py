@@ -122,12 +122,14 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
 
     date_label = f"{todays_date.strftime('%b')} {todays_date.day}"
 
-    is_early_window = (
-        todays_date.month in (11, 12)
+    is_pure_early = todays_date.month == 11 and todays_date.day <= 25
+    is_blend_window = (
+        (todays_date.month == 11 and todays_date.day > 25)
+        or todays_date.month == 12
         or (todays_date.month == 1 and todays_date.day <= 15)
     )
-    use_blend = (model_path is None) and (force_full is None) and is_early_window
-    use_full = True if force_full is True else (False if force_full is False else not is_early_window)
+    use_blend = (model_path is None) and (force_full is None) and is_blend_window
+    use_full = True if force_full is True else (False if force_full is False else not (is_pure_early or is_blend_window))
 
     cbb_data = cdl.CbbDataLayer()
 
@@ -136,7 +138,7 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
         data = cbb_data.create_dataframe(todays_date, todays_date, early_season=False)
     else:
         resolved_model = model_path or ("cbb_model.pickle" if use_full else "cbb_early_model.pickle")
-        print(f"Using {'FULL' if use_full else 'EARLY-SEASON'} CBB model ({resolved_model}) for {date_label}")
+        print(f"Using {'FULL' if use_full else 'EARLY-SEASON (PIT)'} CBB model ({resolved_model}) for {date_label}")
         data = cbb_data.create_dataframe(todays_date, todays_date, early_season=not use_full)
 
     if data.empty:
@@ -175,6 +177,15 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
             pred_full = predictions
         else:
             pred_early = predictions
+            # Best-effort live KenPom capture during Nov 1-25 so opening-week PIT logs include KenPom too
+            try:
+                kp = cbb_data.pull_ken_pom_data(year=None)
+                kp_o = dict(zip(kp["name"], kp["ken_pom_offense"]))
+                kp_d = dict(zip(kp["name"], kp["ken_pom_defense"]))
+                model_data["home_ken_pom"] = model_data["home_name"].map(kp_o) + model_data["away_name"].map(kp_d)
+                model_data["away_ken_pom"] = -model_data["away_name"].map(kp_o) - model_data["home_name"].map(kp_d)
+            except Exception as exc:
+                print(f"[WARN] Optional opening-week KenPom log skipped: {exc}")
 
     results = data[["away_name", "home_name", "date", "neutral", "spread"]].copy()
     results["prediction"] = np.round(predictions, 2)
