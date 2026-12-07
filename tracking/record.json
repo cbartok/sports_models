@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 12:02 AM PST",
+  "updated_at": "2026-12-07 01:00 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -80,22 +80,24 @@
       }
     },
     "golf": {
-      "events": 0,
+      "events": 1,
       "ev_plays": {
         "w": 0,
-        "l": 0,
-        "units": 0.0,
-        "expected_wins": 0.0
+        "l": 3,
+        "units": -3.0,
+        "expected_wins": 0.195
       },
       "ev_10_plus": {
         "w": 0,
-        "l": 0,
-        "units": 0.0,
-        "expected_wins": 0.0
+        "l": 2,
+        "units": -2.0,
+        "expected_wins": 0.145
       },
-      "top_10_winner": 0,
-      "top_20_winner": 0,
-      "winner_ranks": []
+      "top_10_winner": 1,
+      "top_20_winner": 1,
+      "winner_ranks": [
+        1
+      ]
     },
     "nba": {
       "all": {
@@ -168,141 +170,7 @@
       }
     },
     "mlb": {},
-    "golf": {
-      "401850982": {
-        "tournament": "Hero World Challenge",
-        "start_date": "2026-12-03",
-        "end_date": "2026-12-06",
-        "odds_locked": false,
-        "picks": [
-          {
-            "name": "Matt Fitzpatrick",
-            "norm_name": "matt fitzpatrick",
-            "book_odds": 1500,
-            "model_win_prob": 0.08019,
-            "ev_pct": 28.31
-          },
-          {
-            "name": "Si Woo Kim",
-            "norm_name": "si woo kim",
-            "book_odds": 1600,
-            "model_win_prob": 0.06503,
-            "ev_pct": 10.55
-          },
-          {
-            "name": "Jacob Bridgeman",
-            "norm_name": "jacob bridgeman",
-            "book_odds": 2000,
-            "model_win_prob": 0.04986,
-            "ev_pct": 4.71
-          }
-        ],
-        "player_ranks": {
-          "scottie scheffler": 1,
-          "matt fitzpatrick": 2,
-          "si woo kim": 3,
-          "sam burns": 4,
-          "chris gotterup": 5,
-          "xander schauffele": 6,
-          "jacob bridgeman": 7,
-          "cameron young": 8,
-          "j j spaun": 9,
-          "hideki matsuyama": 10,
-          "ryan gerard": 11,
-          "justin thomas": 12,
-          "robert macintyre": 13,
-          "michael brennan": 14,
-          "tom kim": 15,
-          "akshay bhatia": 16,
-          "keegan bradley": 17,
-          "sepp straka": 18,
-          "rickie fowler": 19,
-          "tiger woods": 20
-        },
-        "player_probs": {
-          "scottie scheffler": [
-            0.30644,
-            0.28361
-          ],
-          "matt fitzpatrick": [
-            0.08019,
-            0.0496
-          ],
-          "si woo kim": [
-            0.06503,
-            0.04645
-          ],
-          "sam burns": [
-            0.05489,
-            0.05732
-          ],
-          "chris gotterup": [
-            0.05405,
-            0.04645
-          ],
-          "xander schauffele": [
-            0.05119,
-            0.07443
-          ],
-          "jacob bridgeman": [
-            0.04986,
-            0.03694
-          ],
-          "cameron young": [
-            0.04489,
-            0.05732
-          ],
-          "j j spaun": [
-            0.04208,
-            0.0496
-          ],
-          "hideki matsuyama": [
-            0.04023,
-            0.03694
-          ],
-          "ryan gerard": [
-            0.03774,
-            0.03694
-          ],
-          "justin thomas": [
-            0.03576,
-            0.04645
-          ],
-          "robert macintyre": [
-            0.03362,
-            0.03348
-          ],
-          "michael brennan": [
-            0.02498,
-            0.02931
-          ],
-          "tom kim": [
-            0.02298,
-            0.04117
-          ],
-          "akshay bhatia": [
-            0.02294,
-            0.0179
-          ],
-          "keegan bradley": [
-            0.01421,
-            0.02192
-          ],
-          "sepp straka": [
-            0.00934,
-            0.0158
-          ],
-          "rickie fowler": [
-            0.00907,
-            0.01164
-          ],
-          "tiger woods": [
-            0.00049,
-            0.00674
-          ]
-        }
-      }
-    },
+    "golf": {},
     "nba": {},
     "tennis": {}
   }

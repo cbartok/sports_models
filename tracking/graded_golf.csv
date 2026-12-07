@@ -1,1 +1,2 @@
 date,event_id,tournament,field_size,winner,winner_model_rank,winner_market_rank,model_ll,market_novig_ll,disagreement_pairs,disagreement_h2h_pct,ev_picks,ev_wins,ev_expected_wins,ev_units,ev_avg_finish,ev_top10,ev_top20
+2026-12-03,401850982,Hero World Challenge,20,Scottie Scheffler,1,1,1.1827,1.2602,22,40.91,3,0,0.195,-3.0,6.0,3,3
