@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 05:01 AM PST",
+  "updated_at": "2026-12-08 05:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -492,8 +492,8 @@
         "away_name": "Navy",
         "home_name": "Army",
         "neutral": 1,
-        "spread": 1.5,
-        "prediction": 0.71
+        "spread": -2.5,
+        "prediction": 0.72
       }
     },
     "nfl": {
