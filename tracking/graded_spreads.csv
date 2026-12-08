@@ -289,6 +289,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-06,nfl,San Francisco,NY Giants,0,-7.0,-7.5,-0.5,33,23,-10,W
 2026-12-06,nfl,Washington,Tennessee,0,-3.5,-3.89,-0.39,20,27,7,L
 2026-12-07,cbb,Alabama A&M,Mississippi State,0,25.5,20.71,-4.79,57,89,32,L
+2026-12-07,cbb,Alabama State,Oklahoma,0,24.5,25.43,0.93,45,86,41,W
 2026-12-07,cbb,Fairleigh Dickinson,Fordham,0,17.5,14.43,-3.07,88,89,1,W
 2026-12-07,cbb,Florida Gulf Coast,Loyola Marymount,0,7.5,7.63,0.13,69,73,4,L
 2026-12-07,cbb,Houston Christian,Southeastern Louisiana,0,-1.5,-0.9,0.6,77,84,7,W

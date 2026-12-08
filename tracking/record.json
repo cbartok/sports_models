@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07 08:08 PM PST",
+  "updated_at": "2026-12-07 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 178,
+        "w": 179,
         "l": 167,
         "p": 0
       },
@@ -140,16 +140,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-07|Alabama State|Oklahoma": {
-        "game_date": "2026-12-07",
-        "away_name": "Alabama State",
-        "home_name": "Oklahoma",
-        "neutral": 0,
-        "spread": 24.5,
-        "prediction": 25.43
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-12|Navy|Army": {
         "game_date": "2026-12-12",
