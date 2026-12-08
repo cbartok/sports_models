@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-07 06:08 PM PST",
+  "updated_at": "2026-12-07 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 174,
+        "w": 175,
         "l": 165,
         "p": 0
       },
       "edge_1": {
-        "w": 112,
+        "w": 113,
         "l": 102,
         "p": 0
       },
       "edge_2": {
-        "w": 54,
+        "w": 55,
         "l": 49,
         "p": 0
       },
       "edge_3": {
-        "w": 23,
+        "w": 24,
         "l": 21,
         "p": 0
       }
@@ -148,14 +148,6 @@
         "neutral": 0,
         "spread": 24.5,
         "prediction": 25.43
-      },
-      "2026-12-07|Fairleigh Dickinson|Fordham": {
-        "game_date": "2026-12-07",
-        "away_name": "Fairleigh Dickinson",
-        "home_name": "Fordham",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 14.43
       },
       "2026-12-07|Florida Gulf Coast|Loyola Marymount": {
         "game_date": "2026-12-07",
