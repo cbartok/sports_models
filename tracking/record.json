@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 10:05 AM PST",
+  "updated_at": "2026-12-08 10:35 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -635,7 +635,7 @@
         "home_name": "Memphis Grizzlies",
         "neutral": 0,
         "spread": -9.5,
-        "prediction": -8.86
+        "prediction": -8.59
       }
     },
     "tennis": {}
