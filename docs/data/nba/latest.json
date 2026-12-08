@@ -17,8 +17,8 @@
       "home_abbr": "ATL",
       "away_name": "Boston Celtics",
       "home_name": "Atlanta Hawks",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -5.5,
       "prediction": -2.77,
       "difference": 2.73,
@@ -32,7 +32,10 @@
         "CJ McCollum (Out)",
         "Luguentz Dort (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "espn_id": "401937080",
@@ -48,8 +51,8 @@
       "home_abbr": "MEM",
       "away_name": "San Antonio Spurs",
       "home_name": "Memphis Grizzlies",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -9.5,
       "prediction": -8.59,
       "difference": 0.91,
@@ -65,7 +68,11 @@
         "Jerami Grant (Out)",
         "Cameron Boozer (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T02:30:00Z",
+      "start_time_pt": "6:30 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-08 02:48 PM PST"
 }
