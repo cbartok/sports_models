@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-07 07:05 PM PST",
+  "updated_at": "2026-12-07 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 178,
-        "l": 166,
+        "l": 167,
         "p": 0
       },
       "edge_1": {
         "w": 114,
-        "l": 102,
+        "l": 103,
         "p": 0
       },
       "edge_2": {
@@ -101,17 +101,17 @@
     },
     "nba": {
       "all": {
-        "w": 7,
-        "l": 8,
+        "w": 8,
+        "l": 9,
         "p": 0
       },
       "edge_1": {
-        "w": 5,
-        "l": 5,
+        "w": 6,
+        "l": 6,
         "p": 0
       },
       "edge_2": {
-        "w": 2,
+        "w": 3,
         "l": 3,
         "p": 0
       },
@@ -148,14 +148,6 @@
         "neutral": 0,
         "spread": 24.5,
         "prediction": 25.43
-      },
-      "2026-12-07|William & Mary|Ole Miss": {
-        "game_date": "2026-12-07",
-        "away_name": "William & Mary",
-        "home_name": "Ole Miss",
-        "neutral": 0,
-        "spread": 21.5,
-        "prediction": 22.59
       }
     },
     "cfb": {
@@ -293,22 +285,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-07|Charlotte Hornets|Toronto Raptors": {
-        "game_date": "2026-12-07",
-        "away_name": "Charlotte Hornets",
-        "home_name": "Toronto Raptors",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 8.4
-      },
-      "2026-12-07|Brooklyn Nets|Chicago Bulls": {
-        "game_date": "2026-12-07",
-        "away_name": "Brooklyn Nets",
-        "home_name": "Chicago Bulls",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.8
-      },
       "2026-12-07|Golden State Warriors|New Orleans Pelicans": {
         "game_date": "2026-12-07",
         "away_name": "Golden State Warriors",

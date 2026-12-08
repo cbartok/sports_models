@@ -33,9 +33,9 @@
         "D. Brennan (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 24,
-      "home_score": 41,
+      "status_detail": "15:26 - 2nd",
+      "away_score": 28,
+      "home_score": 50,
       "pick_result": null,
       "start_time_utc": "2026-12-08T02:00:00Z",
       "start_time_pt": "6:00 PM PT"
@@ -250,14 +250,14 @@
       "difference": 1.09,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "3:39 - 2nd",
-      "away_score": 67,
-      "home_score": 88,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 72,
+      "home_score": 93,
+      "pick_result": "L",
       "start_time_utc": "2026-12-08T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-07 07:08 PM PST"
+  "scores_updated_at": "2026-12-07 07:28 PM PST"
 }
