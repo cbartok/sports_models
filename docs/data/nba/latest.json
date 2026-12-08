@@ -34,7 +34,10 @@
       "away_injuries": [
         "Giannis Antetokounmpo (Q)",
         "Klay Thompson (Q)"
-      ]
+      ],
+      "pick_result": "L",
+      "start_time_utc": "2026-12-08T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "espn_id": "401937104",
@@ -67,7 +70,10 @@
       ],
       "away_injuries": [
         "Kon Knueppel (Out)"
-      ]
+      ],
+      "pick_result": "W",
+      "start_time_utc": "2026-12-08T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "espn_id": "401937105",
@@ -101,15 +107,18 @@
       ],
       "away_injuries": [
         "Nolan Traore (Out)"
-      ]
+      ],
+      "pick_result": "L",
+      "start_time_utc": "2026-12-08T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "espn_id": "401937106",
       "date": "2026-12-07",
       "tip_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "1:37 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -117,8 +126,8 @@
       "home_abbr": "NOP",
       "away_name": "Golden State Warriors",
       "home_name": "New Orleans Pelicans",
-      "away_score": 116,
-      "home_score": 115,
+      "away_score": 120,
+      "home_score": 119,
       "spread": -2.5,
       "prediction": 0.46,
       "difference": 2.96,
@@ -129,7 +138,11 @@
       "home_inj_delta": 0.0,
       "away_inj_delta": -0.45,
       "home_injuries": [],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": "W",
+      "start_time_utc": "2026-12-08T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-07 07:48 PM PST"
 }

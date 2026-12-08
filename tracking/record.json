@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 07:35 PM PST",
+  "updated_at": "2026-12-07 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -101,17 +101,17 @@
     },
     "nba": {
       "all": {
-        "w": 8,
+        "w": 9,
         "l": 9,
         "p": 0
       },
       "edge_1": {
-        "w": 6,
+        "w": 7,
         "l": 6,
         "p": 0
       },
       "edge_2": {
-        "w": 3,
+        "w": 4,
         "l": 3,
         "p": 0
       },
@@ -284,16 +284,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-07|Golden State Warriors|New Orleans Pelicans": {
-        "game_date": "2026-12-07",
-        "away_name": "Golden State Warriors",
-        "home_name": "New Orleans Pelicans",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": 0.46
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }
