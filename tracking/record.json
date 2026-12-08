@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-07 06:05 PM PST",
+  "updated_at": "2026-12-07 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 169,
-        "l": 163,
+        "w": 174,
+        "l": 165,
         "p": 0
       },
       "edge_1": {
-        "w": 108,
-        "l": 100,
+        "w": 112,
+        "l": 102,
         "p": 0
       },
       "edge_2": {
-        "w": 53,
-        "l": 47,
+        "w": 54,
+        "l": 49,
         "p": 0
       },
       "edge_3": {
         "w": 23,
-        "l": 20,
+        "l": 21,
         "p": 0
       }
     },
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-07|Alabama A&M|Mississippi State": {
-        "game_date": "2026-12-07",
-        "away_name": "Alabama A&M",
-        "home_name": "Mississippi State",
-        "neutral": 0,
-        "spread": 25.5,
-        "prediction": 20.71
-      },
       "2026-12-07|Alabama State|Oklahoma": {
         "game_date": "2026-12-07",
         "away_name": "Alabama State",
@@ -173,14 +165,6 @@
         "spread": 7.5,
         "prediction": 7.63
       },
-      "2026-12-07|Houston Christian|Southeastern Louisiana": {
-        "game_date": "2026-12-07",
-        "away_name": "Houston Christian",
-        "home_name": "Southeastern Louisiana",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.9
-      },
       "2026-12-07|Incarnate Word|McNeese State": {
         "game_date": "2026-12-07",
         "away_name": "Incarnate Word",
@@ -189,14 +173,6 @@
         "spread": 17.5,
         "prediction": 16.56
       },
-      "2026-12-07|Indiana|Iowa": {
-        "game_date": "2026-12-07",
-        "away_name": "Indiana",
-        "home_name": "Iowa",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 3.65
-      },
       "2026-12-07|Mercyhurst|Coppin State": {
         "game_date": "2026-12-07",
         "away_name": "Mercyhurst",
@@ -204,38 +180,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": 0.46
-      },
-      "2026-12-07|NJIT|Seton Hall": {
-        "game_date": "2026-12-07",
-        "away_name": "NJIT",
-        "home_name": "Seton Hall",
-        "neutral": 0,
-        "spread": 25.5,
-        "prediction": 27.21
-      },
-      "2026-12-07|North Carolina Central|VCU": {
-        "game_date": "2026-12-07",
-        "away_name": "North Carolina Central",
-        "home_name": "VCU",
-        "neutral": 0,
-        "spread": 30.5,
-        "prediction": 27.75
-      },
-      "2026-12-07|Penn|Lafayette": {
-        "game_date": "2026-12-07",
-        "away_name": "Penn",
-        "home_name": "Lafayette",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -5.66
-      },
-      "2026-12-07|Texas A&M-Commerce|Lamar": {
-        "game_date": "2026-12-07",
-        "away_name": "Texas A&M-Commerce",
-        "home_name": "Lamar",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 11.94
       },
       "2026-12-07|Texas A&M-Corpus Christi|LSU New Orleans": {
         "game_date": "2026-12-07",

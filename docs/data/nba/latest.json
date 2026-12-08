@@ -9,7 +9,7 @@
       "tip_pt": "4:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "9:18 - 4th",
+      "status_detail": "9:03 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -18,7 +18,7 @@
       "away_name": "Miami Heat",
       "home_name": "Indiana Pacers",
       "away_score": 99,
-      "home_score": 118,
+      "home_score": 120,
       "spread": 3.5,
       "prediction": 2.51,
       "difference": -0.99,
@@ -34,7 +34,10 @@
       "away_injuries": [
         "Giannis Antetokounmpo (Out)",
         "Klay Thompson (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "espn_id": "401937104",
@@ -42,7 +45,7 @@
       "tip_pt": "4:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "9:36 - 3rd",
+      "status_detail": "7:46 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -50,8 +53,8 @@
       "home_abbr": "TOR",
       "away_name": "Charlotte Hornets",
       "home_name": "Toronto Raptors",
-      "away_score": 58,
-      "home_score": 65,
+      "away_score": 60,
+      "home_score": 69,
       "spread": 5.5,
       "prediction": 8.4,
       "difference": 2.9,
@@ -67,7 +70,10 @@
       ],
       "away_injuries": [
         "Kon Knueppel (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "espn_id": "401937105",
@@ -75,7 +81,7 @@
       "tip_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "27.5 - 2nd",
+      "status_detail": "Halftime",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -101,7 +107,10 @@
       ],
       "away_injuries": [
         "Nolan Traore (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "espn_id": "401937106",
@@ -109,7 +118,7 @@
       "tip_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "5:05 - 2nd",
+      "status_detail": "4:11 - 2nd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -117,7 +126,7 @@
       "home_abbr": "NOP",
       "away_name": "Golden State Warriors",
       "home_name": "New Orleans Pelicans",
-      "away_score": 41,
+      "away_score": 44,
       "home_score": 40,
       "spread": -2.5,
       "prediction": 0.46,
@@ -129,7 +138,11 @@
       "home_inj_delta": 0.0,
       "away_inj_delta": -0.45,
       "home_injuries": [],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-07 06:08 PM PST"
 }
