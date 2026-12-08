@@ -33,9 +33,9 @@
         "D. Brennan (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "9:59 - 2nd",
-      "away_score": 36,
-      "home_score": 62,
+      "status_detail": "2:38 - 2nd",
+      "away_score": 44,
+      "home_score": 81,
       "pick_result": null,
       "start_time_utc": "2026-12-08T02:00:00Z",
       "start_time_pt": "6:00 PM PT"
@@ -259,5 +259,5 @@
       "start_time_pt": "5:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-07 07:48 PM PST"
+  "scores_updated_at": "2026-12-07 08:08 PM PST"
 }

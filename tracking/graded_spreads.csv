@@ -305,3 +305,4 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-07,nba,Charlotte Hornets,Toronto Raptors,0,5.5,8.4,2.9,111,117,6,W
 2026-12-07,nba,Golden State Warriors,New Orleans Pelicans,0,-2.5,0.46,2.96,120,119,-1,W
 2026-12-07,nba,Miami Heat,Indiana Pacers,0,3.5,2.51,-0.99,110,138,28,L
+2026-12-07,nfl,Dallas,Seattle,0,6.0,2.27,-3.73,10,36,26,L
