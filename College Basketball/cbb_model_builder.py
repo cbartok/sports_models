@@ -379,29 +379,34 @@ class CbbModelBuilder:
         val_preds = np.column_stack([m["model"].predict(self.X_val) for m in tuned])
         weights, bma_sigma = fit_bma_weights(val_preds, self.y_val, cap=self.trunc_cap)
 
-        # Fit piecewise tail calibration on multi-season GroupKFold OOF predictions (train + val)
-        # so the tail slope (|pred| > 18) is estimated across ~5,000+ blowout games instead of 1 noisy season.
+        # Fit piecewise tail calibration on out-of-fold predictions from the most recent 3 seasons
+        # so the overall slope and tail slope (|pred| > 18) reflect the modern post-NIL/portal era
+        # instead of being drowned out by pre-2022 seasons.
         cal_df = self.df[self.df["year"] <= self.val_year].reset_index(drop=True)
         X_cal = cal_df[self.feature_columns].to_numpy()
         y_cal = cal_df["result"].to_numpy()
         groups_cal = cal_df["year"].to_numpy()
-        gkf = GroupKFold(n_splits=min(len(np.unique(groups_cal)), 5))
-        oof_mat = np.zeros((len(cal_df), len(tuned)), dtype=float)
-        for tr_idx, va_idx in gkf.split(X_cal, y_cal, groups_cal):
-            for j, m in enumerate(tuned):
-                est = clone(m["model"])
-                est.fit(X_cal[tr_idx], y_cal[tr_idx])
-                oof_mat[va_idx, j] = est.predict(X_cal[va_idx])
-        raw_oof_pred = np.dot(oof_mat, weights)
+        recent_cal_years = sorted(np.unique(groups_cal))[-3:]
+        oof_raw_parts, oof_y_parts = [], []
+        for yr in recent_cal_years:
+            va_mask = groups_cal == yr
+            tr_mask = ~va_mask
+            fold_preds = np.column_stack(
+                [clone(m["model"]).fit(X_cal[tr_mask], y_cal[tr_mask]).predict(X_cal[va_mask]) for m in tuned]
+            )
+            oof_raw_parts.append(np.dot(fold_preds, weights))
+            oof_y_parts.append(y_cal[va_mask])
+        raw_oof_pred = np.concatenate(oof_raw_parts)
+        y_oof_cal = np.concatenate(oof_y_parts)
         cal_slope, cal_intercept, cal_tail_slope, cal_tail_knot = fit_piecewise_calibration(
-            raw_oof_pred, y_cal, knot=18.0
+            raw_oof_pred, y_oof_cal, knot=18.0
         )
         print("\nEM-BMA Weights (fitted on validation season", self.val_year, "):")
         for m, w in zip(tuned, weights):
             print(f"  {m['name']:6s}: {w:.4f}")
         print(f"  Estimated BMA sigma (capped): {bma_sigma:.3f}")
         print(
-            f"  Piecewise Tail Calibration (OOF n={len(y_cal)}, knot={cal_tail_knot:.1f}): "
+            f"  Piecewise Tail Calibration (OOF years={recent_cal_years}, n={len(y_oof_cal)}, knot={cal_tail_knot:.1f}): "
             f"slope={cal_slope:.4f}, tail_slope={cal_tail_slope:+.4f}, intercept={cal_intercept:+.4f}"
         )
 
