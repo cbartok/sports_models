@@ -11,7 +11,14 @@
       "prediction": 9.71,
       "difference": -1.79,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 6:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T23:30:00Z",
+      "start_time_pt": "3:30 PM PT"
     },
     {
       "date": "Dec 8",
@@ -24,7 +31,14 @@
       "away_injuries": [],
       "home_injuries": [
         "L. Bamgboye (F, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -35,7 +49,14 @@
       "prediction": 13.88,
       "difference": 3.38,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -46,7 +67,14 @@
       "prediction": 3.04,
       "difference": -3.46,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -57,7 +85,14 @@
       "prediction": 27.19,
       "difference": -5.31,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -68,7 +103,14 @@
       "prediction": -0.89,
       "difference": 0.61,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "date": "Dec 8",
@@ -79,7 +121,14 @@
       "prediction": 11.05,
       "difference": 2.55,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -92,7 +141,14 @@
       "away_injuries": [],
       "home_injuries": [
         "T. Noah (F, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "date": "Dec 8",
@@ -103,7 +159,14 @@
       "prediction": 3.36,
       "difference": -1.14,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 6:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T23:00:00Z",
+      "start_time_pt": "3:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -114,7 +177,14 @@
       "prediction": 13.51,
       "difference": 1.01,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -125,7 +195,14 @@
       "prediction": 0.95,
       "difference": -1.55,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 6:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T23:30:00Z",
+      "start_time_pt": "3:30 PM PT"
     },
     {
       "date": "Dec 8",
@@ -136,7 +213,14 @@
       "prediction": 2.26,
       "difference": -1.24,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -153,7 +237,14 @@
       ],
       "home_injuries": [
         "C. Walters (F, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -164,7 +255,14 @@
       "prediction": 12.5,
       "difference": 0.0,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -178,7 +276,14 @@
         "J. Overway (F, Out)",
         "J. Edwards (G, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -189,7 +294,14 @@
       "prediction": 22.71,
       "difference": -0.79,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -202,7 +314,14 @@
       "away_injuries": [],
       "home_injuries": [
         "M. Franklin (G, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -215,7 +334,14 @@
       "away_injuries": [],
       "home_injuries": [
         "M. Gilhool (F, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -226,7 +352,14 @@
       "prediction": -12.79,
       "difference": -1.29,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -240,7 +373,14 @@
       "home_injuries": [
         "J. Clark (F, Out)",
         "M. Lewis (G, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -253,7 +393,14 @@
       "away_injuries": [],
       "home_injuries": [
         "T. Ahneman (C, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -264,7 +411,14 @@
       "prediction": 3.14,
       "difference": 4.64,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -275,7 +429,14 @@
       "prediction": 7.71,
       "difference": -0.79,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 10:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -289,7 +450,14 @@
       "home_injuries": [
         "L. McChesney (F, Out)",
         "O. Stankovic (F, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -302,7 +470,14 @@
       "away_injuries": [],
       "home_injuries": [
         "A. Delalic (G, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -313,7 +488,14 @@
       "prediction": 16.64,
       "difference": -2.86,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 10:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -324,7 +506,14 @@
       "prediction": 6.28,
       "difference": 0.78,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -337,7 +526,14 @@
       "away_injuries": [],
       "home_injuries": [
         "N. Khamenia (F, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -348,7 +544,14 @@
       "prediction": 26.52,
       "difference": -1.98,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -363,7 +566,14 @@
       ],
       "home_injuries": [
         "R. Blums (G, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -374,7 +584,14 @@
       "prediction": 2.59,
       "difference": 1.09,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -385,7 +602,14 @@
       "prediction": 22.83,
       "difference": -1.67,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -396,7 +620,14 @@
       "prediction": 26.39,
       "difference": 1.89,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -409,7 +640,14 @@
       "away_injuries": [],
       "home_injuries": [
         "J. Toppin (F, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "date": "Dec 8",
@@ -420,7 +658,14 @@
       "prediction": 5.85,
       "difference": -0.65,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -435,7 +680,14 @@
         "J. Ball (G, Out)",
         "J. Janicki (G, Out)",
         "L. Fenderson (G, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -448,7 +700,14 @@
       "away_injuries": [],
       "home_injuries": [
         "J. Ghoreishi (F, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -459,7 +718,14 @@
       "prediction": 7.02,
       "difference": 2.52,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -470,7 +736,14 @@
       "prediction": 18.1,
       "difference": -1.4,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 10:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -481,7 +754,14 @@
       "prediction": 15.85,
       "difference": 3.35,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -494,7 +774,14 @@
       "away_injuries": [
         "E. Reibe (C, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 9:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T02:30:00Z",
+      "start_time_pt": "6:30 PM PT"
     },
     {
       "date": "Dec 8",
@@ -505,7 +792,14 @@
       "prediction": 21.2,
       "difference": 3.7,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-09T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 8",
@@ -516,7 +810,15 @@
       "prediction": 35.91,
       "difference": -3.59,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/8 - 6:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-08T23:30:00Z",
+      "start_time_pt": "3:30 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-08 08:08 AM PST"
 }
