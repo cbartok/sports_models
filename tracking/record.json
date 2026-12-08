@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 09:35 AM PST",
+  "updated_at": "2026-12-08 10:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -634,8 +634,8 @@
         "away_name": "San Antonio Spurs",
         "home_name": "Memphis Grizzlies",
         "neutral": 0,
-        "spread": -8.5,
-        "prediction": -6.83
+        "spread": -9.5,
+        "prediction": -8.86
       }
     },
     "tennis": {}
