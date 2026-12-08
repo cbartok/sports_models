@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 05:04 AM PST",
+  "updated_at": "2026-12-08 09:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -620,7 +620,24 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {},
+    "nba": {
+      "2026-12-08|Boston Celtics|Atlanta Hawks": {
+        "game_date": "2026-12-08",
+        "away_name": "Boston Celtics",
+        "home_name": "Atlanta Hawks",
+        "neutral": 0,
+        "spread": -5.5,
+        "prediction": -2.77
+      },
+      "2026-12-08|San Antonio Spurs|Memphis Grizzlies": {
+        "game_date": "2026-12-08",
+        "away_name": "San Antonio Spurs",
+        "home_name": "Memphis Grizzlies",
+        "neutral": 0,
+        "spread": -8.5,
+        "prediction": -6.83
+      }
+    },
     "tennis": {}
   }
 }
