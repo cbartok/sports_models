@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-08 06:08 PM PST",
+  "updated_at": "2026-12-08 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 191,
+        "w": 194,
         "l": 173,
         "p": 0
       },
       "edge_1": {
-        "w": 126,
+        "w": 128,
         "l": 107,
         "p": 0
       },
       "edge_2": {
-        "w": 61,
+        "w": 63,
         "l": 50,
         "p": 0
       },
       "edge_3": {
-        "w": 29,
+        "w": 30,
         "l": 22,
         "p": 0
       }
@@ -157,22 +157,6 @@
         "spread": -1.5,
         "prediction": -0.89
       },
-      "2026-12-08|Boston University|St. Joseph's": {
-        "game_date": "2026-12-08",
-        "away_name": "Boston University",
-        "home_name": "St. Joseph's",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 11.05
-      },
-      "2026-12-08|Bryant|Kentucky": {
-        "game_date": "2026-12-08",
-        "away_name": "Bryant",
-        "home_name": "Kentucky",
-        "neutral": 0,
-        "spread": 24.5,
-        "prediction": 27.6
-      },
       "2026-12-08|Georgia|Duke": {
         "game_date": "2026-12-08",
         "away_name": "Georgia",
@@ -276,14 +260,6 @@
         "neutral": 0,
         "spread": 32.5,
         "prediction": 34.08
-      },
-      "2026-12-08|Presbyterian|ETSU": {
-        "game_date": "2026-12-08",
-        "away_name": "Presbyterian",
-        "home_name": "ETSU",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 5.85
       },
       "2026-12-08|Purdue|Wisconsin": {
         "game_date": "2026-12-08",
