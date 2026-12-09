@@ -328,6 +328,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-08,cbb,Jackson State,Texas,0,38.5,36.25,-2.25,41,83,42,L
 2026-12-08,cbb,LIU,Notre Dame,0,23.5,22.38,-1.12,46,80,34,L
 2026-12-08,cbb,La Salle,Monmouth,0,-1.5,3.14,4.64,73,68,-5,L
+2026-12-08,cbb,Long Beach State,San Jose State,0,8.5,7.71,-0.79,71,80,9,L
 2026-12-08,cbb,Loyola (MD),Manhattan,0,5.5,6.74,1.24,63,74,11,W
 2026-12-08,cbb,Maine,DePaul,0,30.5,27.38,-3.12,52,74,22,W
 2026-12-08,cbb,Mercer,Arizona State,0,19.5,16.64,-2.86,63,88,25,L
@@ -349,3 +350,4 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-08,cbb,UTSA,SMU,0,17.5,21.2,3.7,46,103,57,W
 2026-12-08,cbb,Wagner,St. John's (NY),0,39.5,35.91,-3.59,55,85,30,W
 2026-12-08,nba,Boston Celtics,Atlanta Hawks,0,-5.5,-2.77,2.73,111,97,-14,L
+2026-12-08,nba,San Antonio Spurs,Memphis Grizzlies,0,-9.5,-6.75,2.75,109,91,-18,L

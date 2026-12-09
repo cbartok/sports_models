@@ -42,8 +42,8 @@
       "date": "2026-12-08",
       "tip_pt": "6:30 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "4:47 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -51,8 +51,8 @@
       "home_abbr": "MEM",
       "away_name": "San Antonio Spurs",
       "home_name": "Memphis Grizzlies",
-      "away_score": 98,
-      "home_score": 87,
+      "away_score": 109,
+      "home_score": 91,
       "spread": -9.5,
       "prediction": -6.75,
       "difference": 2.75,
@@ -70,10 +70,10 @@
       "away_injuries": [
         "Dylan Harper (Q)"
       ],
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-09T02:30:00Z",
       "start_time_pt": "6:30 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-08 09:08 PM PST"
+  "scores_updated_at": "2026-12-08 09:28 PM PST"
 }

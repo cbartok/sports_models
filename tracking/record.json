@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08 09:08 PM PST",
+  "updated_at": "2026-12-08 09:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 205,
-        "l": 182,
+        "l": 183,
         "p": 0
       },
       "edge_1": {
@@ -102,17 +102,17 @@
     "nba": {
       "all": {
         "w": 9,
-        "l": 10,
+        "l": 11,
         "p": 0
       },
       "edge_1": {
         "w": 7,
-        "l": 7,
+        "l": 8,
         "p": 0
       },
       "edge_2": {
         "w": 4,
-        "l": 4,
+        "l": 5,
         "p": 0
       },
       "edge_3": {
@@ -140,16 +140,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-08|Long Beach State|San Jose State": {
-        "game_date": "2026-12-08",
-        "away_name": "Long Beach State",
-        "home_name": "San Jose State",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 7.71
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-12|Navy|Army": {
         "game_date": "2026-12-12",
@@ -284,16 +275,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-08|San Antonio Spurs|Memphis Grizzlies": {
-        "game_date": "2026-12-08",
-        "away_name": "San Antonio Spurs",
-        "home_name": "Memphis Grizzlies",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -6.75
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }
