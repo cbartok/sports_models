@@ -431,9 +431,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:16 - 2nd",
-      "away_score": 51,
-      "home_score": 58,
+      "status_detail": "3:58 - 2nd",
+      "away_score": 59,
+      "home_score": 72,
       "pick_result": null,
       "start_time_utc": "2026-12-09T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -490,9 +490,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:31 - 2nd",
-      "away_score": 48,
-      "home_score": 59,
+      "status_detail": "3:30 - 2nd",
+      "away_score": 58,
+      "home_score": 81,
       "pick_result": null,
       "start_time_utc": "2026-12-09T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -738,9 +738,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:57 - 2nd",
-      "away_score": 42,
-      "home_score": 61,
+      "status_detail": "4:34 - 2nd",
+      "away_score": 52,
+      "home_score": 80,
       "pick_result": null,
       "start_time_utc": "2026-12-09T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -775,11 +775,11 @@
         "E. Reibe (C, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "1:01 - 2nd",
-      "away_score": 61,
-      "home_score": 57,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 66,
+      "home_score": 59,
+      "pick_result": "L",
       "start_time_utc": "2026-12-09T02:30:00Z",
       "start_time_pt": "6:30 PM PT"
     },
@@ -820,5 +820,5 @@
       "start_time_pt": "3:30 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-08 08:28 PM PST"
+  "scores_updated_at": "2026-12-08 08:48 PM PST"
 }
