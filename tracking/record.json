@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09 01:05 PM PST",
+  "updated_at": "2026-12-09 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 205,
+        "w": 206,
         "l": 184,
         "p": 0
       },
@@ -412,14 +412,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 3.44
-      },
-      "2026-12-09|Washington State|Weber State": {
-        "game_date": "2026-12-09",
-        "away_name": "Washington State",
-        "home_name": "Weber State",
-        "neutral": 0,
-        "spread": -7.5,
-        "prediction": -7.49
       },
       "2026-12-09|West Virginia|Pitt": {
         "game_date": "2026-12-09",

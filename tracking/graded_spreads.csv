@@ -352,3 +352,4 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-08,nba,Boston Celtics,Atlanta Hawks,0,-5.5,-2.77,2.73,111,97,-14,L
 2026-12-08,nba,San Antonio Spurs,Memphis Grizzlies,0,-9.5,-6.75,2.75,109,91,-18,L
 2026-12-09,cbb,UMass-Lowell,Sacred Heart,0,-2.5,-3.17,-0.67,63,62,-1,L
+2026-12-09,cbb,Washington State,Weber State,0,-7.5,-7.49,0.01,75,76,1,W
