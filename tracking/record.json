@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08 06:05 PM PST",
+  "updated_at": "2026-12-08 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 183,
-        "l": 167,
+        "w": 191,
+        "l": 173,
         "p": 0
       },
       "edge_1": {
-        "w": 118,
-        "l": 103,
+        "w": 126,
+        "l": 107,
         "p": 0
       },
       "edge_2": {
-        "w": 57,
-        "l": 49,
+        "w": 61,
+        "l": 50,
         "p": 0
       },
       "edge_3": {
-        "w": 25,
-        "l": 21,
+        "w": 29,
+        "l": 22,
         "p": 0
       }
     },
@@ -149,30 +149,6 @@
         "spread": 31.5,
         "prediction": 34.22
       },
-      "2026-12-08|Albany (NY)|Cornell": {
-        "game_date": "2026-12-08",
-        "away_name": "Albany (NY)",
-        "home_name": "Cornell",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 13.88
-      },
-      "2026-12-08|Belmont|UAB": {
-        "game_date": "2026-12-08",
-        "away_name": "Belmont",
-        "home_name": "UAB",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 3.04
-      },
-      "2026-12-08|Bethune-Cookman|Virginia": {
-        "game_date": "2026-12-08",
-        "away_name": "Bethune-Cookman",
-        "home_name": "Virginia",
-        "neutral": 0,
-        "spread": 32.5,
-        "prediction": 27.19
-      },
       "2026-12-08|Binghamton|Delaware State": {
         "game_date": "2026-12-08",
         "away_name": "Binghamton",
@@ -197,30 +173,6 @@
         "spread": 24.5,
         "prediction": 27.6
       },
-      "2026-12-08|Colgate|Syracuse": {
-        "game_date": "2026-12-08",
-        "away_name": "Colgate",
-        "home_name": "Syracuse",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 13.51
-      },
-      "2026-12-08|Evansville|Ball State": {
-        "game_date": "2026-12-08",
-        "away_name": "Evansville",
-        "home_name": "Ball State",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 2.26
-      },
-      "2026-12-08|Fairfield|Providence": {
-        "game_date": "2026-12-08",
-        "away_name": "Fairfield",
-        "home_name": "Providence",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 21.56
-      },
       "2026-12-08|Georgia|Duke": {
         "game_date": "2026-12-08",
         "away_name": "Georgia",
@@ -237,22 +189,6 @@
         "spread": 1.5,
         "prediction": 2.13
       },
-      "2026-12-08|Hampton|Wake Forest": {
-        "game_date": "2026-12-08",
-        "away_name": "Hampton",
-        "home_name": "Wake Forest",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 22.71
-      },
-      "2026-12-08|Hofstra|Columbia": {
-        "game_date": "2026-12-08",
-        "away_name": "Hofstra",
-        "home_name": "Columbia",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 5.9
-      },
       "2026-12-08|IUPUI|Kansas State": {
         "game_date": "2026-12-08",
         "away_name": "IUPUI",
@@ -260,14 +196,6 @@
         "neutral": 0,
         "spread": 14.5,
         "prediction": 13.84
-      },
-      "2026-12-08|Illinois|Minnesota": {
-        "game_date": "2026-12-08",
-        "away_name": "Illinois",
-        "home_name": "Minnesota",
-        "neutral": 0,
-        "spread": -11.5,
-        "prediction": -12.79
       },
       "2026-12-08|Jackson State|Texas": {
         "game_date": "2026-12-08",
@@ -277,22 +205,6 @@
         "spread": 38.5,
         "prediction": 36.25
       },
-      "2026-12-08|LIU|Notre Dame": {
-        "game_date": "2026-12-08",
-        "away_name": "LIU",
-        "home_name": "Notre Dame",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 22.38
-      },
-      "2026-12-08|La Salle|Monmouth": {
-        "game_date": "2026-12-08",
-        "away_name": "La Salle",
-        "home_name": "Monmouth",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 3.14
-      },
       "2026-12-08|Long Beach State|San Jose State": {
         "game_date": "2026-12-08",
         "away_name": "Long Beach State",
@@ -300,14 +212,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 7.71
-      },
-      "2026-12-08|Loyola (MD)|Manhattan": {
-        "game_date": "2026-12-08",
-        "away_name": "Loyola (MD)",
-        "home_name": "Manhattan",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.74
       },
       "2026-12-08|Maine|DePaul": {
         "game_date": "2026-12-08",
@@ -332,22 +236,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 6.28
-      },
-      "2026-12-08|Mississippi Valley State|UConn": {
-        "game_date": "2026-12-08",
-        "away_name": "Mississippi Valley State",
-        "home_name": "UConn",
-        "neutral": 0,
-        "spread": 43.5,
-        "prediction": 38.5
-      },
-      "2026-12-08|Morgan State|George Mason": {
-        "game_date": "2026-12-08",
-        "away_name": "Morgan State",
-        "home_name": "George Mason",
-        "neutral": 0,
-        "spread": 28.5,
-        "prediction": 26.52
       },
       "2026-12-08|Nebraska|Penn State": {
         "game_date": "2026-12-08",
