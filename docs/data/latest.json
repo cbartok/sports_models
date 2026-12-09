@@ -140,10 +140,10 @@
       "difference": -2.03,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/9 - 6:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:50 - 1st",
+      "away_score": 2,
+      "home_score": 11,
       "pick_result": null,
       "start_time_utc": "2026-12-09T23:30:00Z",
       "start_time_pt": "3:30 PM PT"
@@ -177,9 +177,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:38 - 1st",
-      "away_score": 20,
-      "home_score": 20,
+      "status_detail": "0:36 - 1st",
+      "away_score": 34,
+      "home_score": 36,
       "pick_result": null,
       "start_time_utc": "2026-12-09T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
@@ -310,10 +310,10 @@
         "B. McCoy Jr. (G, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/9 - 6:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "13:10 - 1st",
+      "away_score": 15,
+      "home_score": 9,
       "pick_result": null,
       "start_time_utc": "2026-12-09T23:30:00Z",
       "start_time_pt": "3:30 PM PT"
@@ -496,10 +496,10 @@
       "difference": 2.72,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/9 - 6:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:19 - 1st",
+      "away_score": 17,
+      "home_score": 26,
       "pick_result": null,
       "start_time_utc": "2026-12-09T23:30:00Z",
       "start_time_pt": "3:30 PM PT"
@@ -684,9 +684,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:49 - 1st",
-      "away_score": 27,
-      "home_score": 2,
+      "status_detail": "3:04 - 1st",
+      "away_score": 38,
+      "home_score": 12,
       "pick_result": null,
       "start_time_utc": "2026-12-09T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
@@ -710,5 +710,5 @@
       "start_time_pt": "4:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-09 03:28 PM PST"
+  "scores_updated_at": "2026-12-09 03:48 PM PST"
 }
