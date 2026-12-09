@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 05:02 AM PST",
+  "updated_at": "2026-12-09 05:04 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -478,16 +478,16 @@
         "away_name": "Minnesota",
         "home_name": "New England",
         "neutral": 0,
-        "spread": -5.5,
-        "prediction": -2.45
+        "spread": -4.5,
+        "prediction": -2.09
       },
       "2026-12-13|Atlanta|Cleveland": {
         "game_date": "2026-12-13",
         "away_name": "Atlanta",
         "home_name": "Cleveland",
         "neutral": 0,
-        "spread": 4.5,
-        "prediction": 5.92
+        "spread": 3.5,
+        "prediction": 6.38
       },
       "2026-12-13|Buffalo|Green Bay": {
         "game_date": "2026-12-13",
@@ -518,7 +518,7 @@
         "away_name": "Houston",
         "home_name": "Washington",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -3.0,
         "prediction": -1.92
       },
       "2026-12-13|Indianapolis|Philadelphia": {
@@ -526,7 +526,7 @@
         "away_name": "Indianapolis",
         "home_name": "Philadelphia",
         "neutral": 0,
-        "spread": 3.0,
+        "spread": 2.5,
         "prediction": 2.02
       },
       "2026-12-13|Kansas City|Cincinnati": {
@@ -534,7 +534,7 @@
         "away_name": "Kansas City",
         "home_name": "Cincinnati",
         "neutral": 0,
-        "spread": -3.0,
+        "spread": -2.5,
         "prediction": -1.88
       },
       "2026-12-13|LA Chargers|Las Vegas": {
@@ -542,7 +542,7 @@
         "away_name": "LA Chargers",
         "home_name": "Las Vegas",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 3.0,
         "prediction": 0.72
       },
       "2026-12-13|LA Rams|San Francisco": {
@@ -551,7 +551,7 @@
         "home_name": "San Francisco",
         "neutral": 0,
         "spread": 5.5,
-        "prediction": 4.97
+        "prediction": 5.24
       },
       "2026-12-13|NY Giants|Seattle": {
         "game_date": "2026-12-13",
@@ -582,7 +582,7 @@
         "away_name": "Tennessee",
         "home_name": "Detroit",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 7.5,
         "prediction": 10.94
       },
       "2026-12-14|Pittsburgh|Jacksonville": {
