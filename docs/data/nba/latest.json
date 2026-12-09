@@ -43,7 +43,7 @@
       "tip_pt": "6:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "End of 3rd",
+      "status_detail": "4:47 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -51,8 +51,8 @@
       "home_abbr": "MEM",
       "away_name": "San Antonio Spurs",
       "home_name": "Memphis Grizzlies",
-      "away_score": 88,
-      "home_score": 70,
+      "away_score": 98,
+      "home_score": 87,
       "spread": -9.5,
       "prediction": -6.75,
       "difference": 2.75,
@@ -75,5 +75,5 @@
       "start_time_pt": "6:30 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-08 08:48 PM PST"
+  "scores_updated_at": "2026-12-08 09:08 PM PST"
 }

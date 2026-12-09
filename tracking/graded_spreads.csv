@@ -330,6 +330,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-08,cbb,La Salle,Monmouth,0,-1.5,3.14,4.64,73,68,-5,L
 2026-12-08,cbb,Loyola (MD),Manhattan,0,5.5,6.74,1.24,63,74,11,W
 2026-12-08,cbb,Maine,DePaul,0,30.5,27.38,-3.12,52,74,22,W
+2026-12-08,cbb,Mercer,Arizona State,0,19.5,16.64,-2.86,63,88,25,L
 2026-12-08,cbb,Milwaukee,South Dakota State,0,5.5,6.28,0.78,76,84,8,W
 2026-12-08,cbb,Mississippi Valley State,UConn,0,43.5,38.5,-5.0,50,86,36,W
 2026-12-08,cbb,Morgan State,George Mason,0,28.5,26.52,-1.98,64,93,29,L
@@ -342,6 +343,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-08,cbb,Purdue,Wisconsin,0,2.5,1.78,-0.72,65,62,-3,W
 2026-12-08,cbb,Queens (NC),Colorado State,0,10.5,11.82,1.32,85,88,3,L
 2026-12-08,cbb,South Dakota,Montana,0,4.5,7.02,2.52,65,58,-7,L
+2026-12-08,cbb,Southern Utah,Washington,0,19.5,18.1,-1.4,63,87,24,L
 2026-12-08,cbb,Texas-Rio Grande Valley,Texas State,0,12.5,15.85,3.35,51,57,6,L
 2026-12-08,cbb,USC,San Diego,0,-10.5,-11.24,-0.74,66,59,-7,L
 2026-12-08,cbb,UTSA,SMU,0,17.5,21.2,3.7,46,103,57,W
