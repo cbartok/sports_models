@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-08 07:35 PM PST",
+  "updated_at": "2026-12-08 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 200,
-        "l": 176,
+        "w": 204,
+        "l": 179,
         "p": 0
       },
       "edge_1": {
-        "w": 131,
-        "l": 109,
+        "w": 135,
+        "l": 111,
         "p": 0
       },
       "edge_2": {
-        "w": 65,
-        "l": 52,
+        "w": 66,
+        "l": 53,
         "p": 0
       },
       "edge_3": {
-        "w": 31,
+        "w": 32,
         "l": 23,
         "p": 0
       }
@@ -149,14 +149,6 @@
         "spread": 12.5,
         "prediction": 12.5
       },
-      "2026-12-08|IUPUI|Kansas State": {
-        "game_date": "2026-12-08",
-        "away_name": "IUPUI",
-        "home_name": "Kansas State",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 13.84
-      },
       "2026-12-08|Long Beach State|San Jose State": {
         "game_date": "2026-12-08",
         "away_name": "Long Beach State",
@@ -164,14 +156,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 7.71
-      },
-      "2026-12-08|Maine|DePaul": {
-        "game_date": "2026-12-08",
-        "away_name": "Maine",
-        "home_name": "DePaul",
-        "neutral": 0,
-        "spread": 30.5,
-        "prediction": 27.38
       },
       "2026-12-08|Mercer|Arizona State": {
         "game_date": "2026-12-08",
@@ -181,30 +165,6 @@
         "spread": 19.5,
         "prediction": 16.64
       },
-      "2026-12-08|North Dakota State|Idaho": {
-        "game_date": "2026-12-08",
-        "away_name": "North Dakota State",
-        "home_name": "Idaho",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.59
-      },
-      "2026-12-08|Northwestern State|Grand Canyon": {
-        "game_date": "2026-12-08",
-        "away_name": "Northwestern State",
-        "home_name": "Grand Canyon",
-        "neutral": 0,
-        "spread": 24.5,
-        "prediction": 22.83
-      },
-      "2026-12-08|Oakland|Arkansas": {
-        "game_date": "2026-12-08",
-        "away_name": "Oakland",
-        "home_name": "Arkansas",
-        "neutral": 0,
-        "spread": 24.5,
-        "prediction": 26.39
-      },
       "2026-12-08|Purdue|Wisconsin": {
         "game_date": "2026-12-08",
         "away_name": "Purdue",
@@ -212,22 +172,6 @@
         "neutral": 0,
         "spread": 2.5,
         "prediction": 1.78
-      },
-      "2026-12-08|Queens (NC)|Colorado State": {
-        "game_date": "2026-12-08",
-        "away_name": "Queens (NC)",
-        "home_name": "Colorado State",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 11.82
-      },
-      "2026-12-08|South Dakota|Montana": {
-        "game_date": "2026-12-08",
-        "away_name": "South Dakota",
-        "home_name": "Montana",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 7.02
       },
       "2026-12-08|Southern Utah|Washington": {
         "game_date": "2026-12-08",
