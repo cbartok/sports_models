@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08 07:08 PM PST",
+  "updated_at": "2026-12-08 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 200,
-        "l": 175,
+        "l": 176,
         "p": 0
       },
       "edge_1": {
         "w": 131,
-        "l": 108,
+        "l": 109,
         "p": 0
       },
       "edge_2": {
         "w": 65,
-        "l": 51,
+        "l": 52,
         "p": 0
       },
       "edge_3": {
         "w": 31,
-        "l": 22,
+        "l": 23,
         "p": 0
       }
     },
@@ -236,14 +236,6 @@
         "neutral": 0,
         "spread": 19.5,
         "prediction": 18.1
-      },
-      "2026-12-08|Texas-Rio Grande Valley|Texas State": {
-        "game_date": "2026-12-08",
-        "away_name": "Texas-Rio Grande Valley",
-        "home_name": "Texas State",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 15.85
       },
       "2026-12-08|USC|San Diego": {
         "game_date": "2026-12-08",
