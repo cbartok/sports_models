@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-08",
-  "updated_at": "2026-12-08 06:35 PM PST",
+  "updated_at": "2026-12-08 07:05 PM PST",
   "model_mode": "FULL",
   "games": [
     {
@@ -24,26 +24,23 @@
       "difference": 2.73,
       "home_off_delta": -0.62,
       "home_def_delta": -0.42,
-      "away_off_delta": -1.19,
-      "away_def_delta": 0.13,
+      "away_off_delta": -1.25,
+      "away_def_delta": 0.28,
       "home_inj_delta": 0.27,
       "away_inj_delta": 0.0,
       "home_injuries": [
         "CJ McCollum (Out)",
         "Luguentz Dort (Out)"
       ],
-      "away_injuries": [],
-      "pick_result": "L",
-      "start_time_utc": "2026-12-09T00:00:00Z",
-      "start_time_pt": "4:00 PM PT"
+      "away_injuries": []
     },
     {
       "espn_id": "401937080",
       "date": "2026-12-08",
       "tip_pt": "6:30 PM PT",
-      "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/8 - 9:30 PM EST",
+      "status": "Live",
+      "game_state": "Live",
+      "status_detail": "4:24 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -51,8 +48,8 @@
       "home_abbr": "MEM",
       "away_name": "San Antonio Spurs",
       "home_name": "Memphis Grizzlies",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 19,
+      "home_score": 7,
       "spread": -9.5,
       "prediction": -6.75,
       "difference": 2.75,
@@ -67,11 +64,7 @@
         "Jerami Grant (Out)",
         "Cameron Boozer (Out)"
       ],
-      "away_injuries": [],
-      "pick_result": null,
-      "start_time_utc": "2026-12-09T02:30:00Z",
-      "start_time_pt": "6:30 PM PT"
+      "away_injuries": []
     }
-  ],
-  "scores_updated_at": "2026-12-08 06:48 PM PST"
+  ]
 }
