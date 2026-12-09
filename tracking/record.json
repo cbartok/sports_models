@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-08 06:35 PM PST",
+  "updated_at": "2026-12-08 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 194,
+        "w": 196,
         "l": 173,
         "p": 0
       },
       "edge_1": {
-        "w": 128,
+        "w": 129,
         "l": 107,
         "p": 0
       },
@@ -149,14 +149,6 @@
         "spread": 31.5,
         "prediction": 34.22
       },
-      "2026-12-08|Binghamton|Delaware State": {
-        "game_date": "2026-12-08",
-        "away_name": "Binghamton",
-        "home_name": "Delaware State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.89
-      },
       "2026-12-08|Georgia|Duke": {
         "game_date": "2026-12-08",
         "away_name": "Georgia",
@@ -252,14 +244,6 @@
         "neutral": 0,
         "spread": 24.5,
         "prediction": 26.39
-      },
-      "2026-12-08|Omaha|Texas Tech": {
-        "game_date": "2026-12-08",
-        "away_name": "Omaha",
-        "home_name": "Texas Tech",
-        "neutral": 0,
-        "spread": 32.5,
-        "prediction": 34.08
       },
       "2026-12-08|Purdue|Wisconsin": {
         "game_date": "2026-12-08",
