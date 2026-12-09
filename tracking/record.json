@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-08 07:05 PM PST",
+  "updated_at": "2026-12-08 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 196,
-        "l": 173,
+        "w": 200,
+        "l": 175,
         "p": 0
       },
       "edge_1": {
-        "w": 129,
-        "l": 107,
+        "w": 131,
+        "l": 108,
         "p": 0
       },
       "edge_2": {
-        "w": 63,
-        "l": 50,
+        "w": 65,
+        "l": 51,
         "p": 0
       },
       "edge_3": {
-        "w": 30,
+        "w": 31,
         "l": 22,
         "p": 0
       }
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-08|Alabama State|TCU": {
-        "game_date": "2026-12-08",
-        "away_name": "Alabama State",
-        "home_name": "TCU",
-        "neutral": 0,
-        "spread": 31.5,
-        "prediction": 34.22
-      },
       "2026-12-08|Georgia|Duke": {
         "game_date": "2026-12-08",
         "away_name": "Georgia",
@@ -157,14 +149,6 @@
         "spread": 12.5,
         "prediction": 12.5
       },
-      "2026-12-08|Green Bay|Bradley": {
-        "game_date": "2026-12-08",
-        "away_name": "Green Bay",
-        "home_name": "Bradley",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.13
-      },
       "2026-12-08|IUPUI|Kansas State": {
         "game_date": "2026-12-08",
         "away_name": "IUPUI",
@@ -172,14 +156,6 @@
         "neutral": 0,
         "spread": 14.5,
         "prediction": 13.84
-      },
-      "2026-12-08|Jackson State|Texas": {
-        "game_date": "2026-12-08",
-        "away_name": "Jackson State",
-        "home_name": "Texas",
-        "neutral": 0,
-        "spread": 38.5,
-        "prediction": 36.25
       },
       "2026-12-08|Long Beach State|San Jose State": {
         "game_date": "2026-12-08",
@@ -204,22 +180,6 @@
         "neutral": 0,
         "spread": 19.5,
         "prediction": 16.64
-      },
-      "2026-12-08|Milwaukee|South Dakota State": {
-        "game_date": "2026-12-08",
-        "away_name": "Milwaukee",
-        "home_name": "South Dakota State",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.28
-      },
-      "2026-12-08|Nebraska|Penn State": {
-        "game_date": "2026-12-08",
-        "away_name": "Nebraska",
-        "home_name": "Penn State",
-        "neutral": 0,
-        "spread": -7.5,
-        "prediction": -7.74
       },
       "2026-12-08|North Dakota State|Idaho": {
         "game_date": "2026-12-08",
@@ -292,14 +252,6 @@
         "neutral": 0,
         "spread": -10.5,
         "prediction": -11.24
-      },
-      "2026-12-08|UTSA|SMU": {
-        "game_date": "2026-12-08",
-        "away_name": "UTSA",
-        "home_name": "SMU",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 21.2
       }
     },
     "cfb": {
