@@ -588,11 +588,11 @@
       "difference": -0.67,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "0:31 - 2nd",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 63,
       "home_score": 62,
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-09T16:00:00Z",
       "start_time_pt": "8:00 AM PT"
     },
@@ -710,5 +710,5 @@
       "start_time_pt": "4:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-09 10:08 AM PST"
+  "scores_updated_at": "2026-12-09 10:28 AM PST"
 }
