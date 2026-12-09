@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08 08:08 PM PST",
+  "updated_at": "2026-12-08 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 204,
+        "w": 205,
         "l": 179,
         "p": 0
       },
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-08|Georgia|Duke": {
-        "game_date": "2026-12-08",
-        "away_name": "Georgia",
-        "home_name": "Duke",
-        "neutral": 1,
-        "spread": 12.5,
-        "prediction": 12.5
-      },
       "2026-12-08|Long Beach State|San Jose State": {
         "game_date": "2026-12-08",
         "away_name": "Long Beach State",
@@ -164,14 +156,6 @@
         "neutral": 0,
         "spread": 19.5,
         "prediction": 16.64
-      },
-      "2026-12-08|Purdue|Wisconsin": {
-        "game_date": "2026-12-08",
-        "away_name": "Purdue",
-        "home_name": "Wisconsin",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 1.78
       },
       "2026-12-08|Southern Utah|Washington": {
         "game_date": "2026-12-08",
