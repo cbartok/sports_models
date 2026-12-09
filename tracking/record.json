@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 06:28 PM PST",
+  "updated_at": "2026-12-08 06:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,17 +102,17 @@
     "nba": {
       "all": {
         "w": 9,
-        "l": 9,
+        "l": 10,
         "p": 0
       },
       "edge_1": {
         "w": 7,
-        "l": 6,
+        "l": 7,
         "p": 0
       },
       "edge_2": {
         "w": 4,
-        "l": 3,
+        "l": 4,
         "p": 0
       },
       "edge_3": {
@@ -453,21 +453,13 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-08|Boston Celtics|Atlanta Hawks": {
-        "game_date": "2026-12-08",
-        "away_name": "Boston Celtics",
-        "home_name": "Atlanta Hawks",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -2.77
-      },
       "2026-12-08|San Antonio Spurs|Memphis Grizzlies": {
         "game_date": "2026-12-08",
         "away_name": "San Antonio Spurs",
         "home_name": "Memphis Grizzlies",
         "neutral": 0,
         "spread": -9.5,
-        "prediction": -6.73
+        "prediction": -6.75
       }
     },
     "tennis": {}

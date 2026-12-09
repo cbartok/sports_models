@@ -1,15 +1,15 @@
 {
   "slate_date": "2026-12-08",
-  "updated_at": "2026-12-08 06:05 PM PST",
+  "updated_at": "2026-12-08 06:35 PM PST",
   "model_mode": "FULL",
   "games": [
     {
       "espn_id": "401937079",
       "date": "2026-12-08",
       "tip_pt": "4:00 PM PT",
-      "status": "Live",
-      "game_state": "Live",
-      "status_detail": "1:11 - 4th",
+      "status": "Final",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -22,20 +22,17 @@
       "spread": -5.5,
       "prediction": -2.77,
       "difference": 2.73,
-      "home_off_delta": -0.36,
-      "home_def_delta": -0.35,
-      "away_off_delta": -1.28,
-      "away_def_delta": 0.2,
-      "home_inj_delta": 0.38,
+      "home_off_delta": -0.62,
+      "home_def_delta": -0.42,
+      "away_off_delta": -1.19,
+      "away_def_delta": 0.13,
+      "home_inj_delta": 0.27,
       "away_inj_delta": 0.0,
       "home_injuries": [
         "CJ McCollum (Out)",
         "Luguentz Dort (Out)"
       ],
-      "away_injuries": [],
-      "pick_result": null,
-      "start_time_utc": "2026-12-09T00:00:00Z",
-      "start_time_pt": "4:00 PM PT"
+      "away_injuries": []
     },
     {
       "espn_id": "401937080",
@@ -44,22 +41,22 @@
       "status": "Preview",
       "game_state": "Preview",
       "status_detail": "12/8 - 9:30 PM EST",
-      "lineup_status": "PROJ",
+      "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
       "away_abbr": "SAS",
       "home_abbr": "MEM",
       "away_name": "San Antonio Spurs",
       "home_name": "Memphis Grizzlies",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -9.5,
-      "prediction": -6.73,
-      "difference": 2.77,
+      "prediction": -6.75,
+      "difference": 2.75,
       "home_off_delta": -1.31,
-      "home_def_delta": 0.28,
+      "home_def_delta": 0.27,
       "away_off_delta": 0.19,
-      "away_def_delta": 0.18,
+      "away_def_delta": 0.17,
       "home_inj_delta": -2.65,
       "away_inj_delta": -0.25,
       "home_injuries": [
@@ -67,11 +64,7 @@
         "Jerami Grant (Out)",
         "Cameron Boozer (Out)"
       ],
-      "away_injuries": [],
-      "pick_result": null,
-      "start_time_utc": "2026-12-09T02:30:00Z",
-      "start_time_pt": "6:30 PM PT"
+      "away_injuries": []
     }
-  ],
-  "scores_updated_at": "2026-12-08 06:28 PM PST"
+  ]
 }
