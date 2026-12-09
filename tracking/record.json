@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 05:01 AM PST",
+  "updated_at": "2026-12-09 05:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -454,6 +454,22 @@
         "neutral": 1,
         "spread": -2.5,
         "prediction": 0.72
+      },
+      "2026-12-15|Buffalo|North Texas": {
+        "game_date": "2026-12-15",
+        "away_name": "Buffalo",
+        "home_name": "North Texas",
+        "neutral": 1,
+        "spread": 11.5,
+        "prediction": 12.38
+      },
+      "2026-12-15|Kennesaw State|Tulsa": {
+        "game_date": "2026-12-15",
+        "away_name": "Kennesaw State",
+        "home_name": "Tulsa",
+        "neutral": 1,
+        "spread": 7.0,
+        "prediction": 12.89
       }
     },
     "nfl": {

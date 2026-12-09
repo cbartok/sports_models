@@ -1,6 +1,6 @@
 {
-  "slate_date": "2026-12-08",
-  "updated_at": "2026-12-08 05:02 AM PST",
+  "slate_date": "2026-12-09",
+  "updated_at": "2026-12-09 05:02 AM PST",
   "games": [
     {
       "date": "Dec 12",
@@ -19,15 +19,37 @@
       ],
       "home_injuries": [
         "B. Mott (WR, Out)"
+      ]
+    },
+    {
+      "date": "Dec 15",
+      "away_name": "Buffalo",
+      "home_name": "North Texas",
+      "neutral": 1,
+      "spread": 11.5,
+      "prediction": 12.38,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 0.88,
+      "away_injuries": [
+        "E. Holmes (QB, Out)",
+        "B. Mays (WR, Out)",
+        "T. Richards (WR, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 3:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-12T20:00:00Z",
-      "start_time_pt": "12:00 PM PT"
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 15",
+      "away_name": "Kennesaw State",
+      "home_name": "Tulsa",
+      "neutral": 1,
+      "spread": 7.0,
+      "prediction": 12.89,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 5.89,
+      "away_injuries": [],
+      "home_injuries": []
     }
-  ],
-  "scores_updated_at": "2026-12-08 08:08 AM PST"
+  ]
 }
