@@ -9,7 +9,7 @@
       "tip_pt": "4:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "2:29 - 2nd",
+      "status_detail": "Halftime",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -17,8 +17,8 @@
       "home_abbr": "ATL",
       "away_name": "Boston Celtics",
       "home_name": "Atlanta Hawks",
-      "away_score": 53,
-      "home_score": 42,
+      "away_score": 62,
+      "home_score": 45,
       "spread": -5.5,
       "prediction": -2.77,
       "difference": 2.73,
@@ -74,5 +74,5 @@
       "start_time_pt": "6:30 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-08 05:08 PM PST"
+  "scores_updated_at": "2026-12-08 05:28 PM PST"
 }
