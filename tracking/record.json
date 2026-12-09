@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-09 03:05 PM PST",
+  "updated_at": "2026-12-09 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 206,
-        "l": 184,
+        "l": 185,
         "p": 0
       },
       "edge_1": {
         "w": 135,
-        "l": 113,
+        "l": 114,
         "p": 0
       },
       "edge_2": {
         "w": 66,
-        "l": 54,
+        "l": 55,
         "p": 0
       },
       "edge_3": {
@@ -356,14 +356,6 @@
         "neutral": 0,
         "spread": 27.5,
         "prediction": 30.22
-      },
-      "2026-12-09|Sam Houston State|Denver": {
-        "game_date": "2026-12-09",
-        "away_name": "Sam Houston State",
-        "home_name": "Denver",
-        "neutral": 1,
-        "spread": -7.5,
-        "prediction": -4.69
       },
       "2026-12-09|Southeast Missouri State|Southern Illinois": {
         "game_date": "2026-12-09",

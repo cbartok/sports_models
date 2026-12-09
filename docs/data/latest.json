@@ -176,10 +176,10 @@
       "difference": -1.33,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/9 - 6:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:57 - 1st",
+      "away_score": 2,
+      "home_score": 10,
       "pick_result": null,
       "start_time_utc": "2026-12-09T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
@@ -514,11 +514,11 @@
       "difference": 2.81,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "3:34 - 2nd",
-      "away_score": 71,
-      "home_score": 58,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 77,
+      "home_score": 64,
+      "pick_result": "L",
       "start_time_utc": "2026-12-09T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
     },
@@ -683,10 +683,10 @@
         "A. Jenkins (G, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/9 - 6:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "18:07 - 1st",
+      "away_score": 5,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-09T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
@@ -710,5 +710,5 @@
       "start_time_pt": "4:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-09 02:48 PM PST"
+  "scores_updated_at": "2026-12-09 03:08 PM PST"
 }
