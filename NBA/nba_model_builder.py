@@ -323,12 +323,14 @@ class NbaModelBuilder:
 
         val_preds = np.column_stack([m["model"].predict(self.X_val) for m in tuned])
         weights, bma_sigma = fit_bma_weights(val_preds, self.y_val, cap=self.trunc_cap)
-        cal_slope, cal_intercept = 1.0, 0.0
+        raw_val_slope, _ = np.polyfit(np.dot(val_preds, weights), self.y_val, 1)
+        cal_slope = float(np.clip(raw_val_slope, 1.00, 1.10))
+        cal_intercept = 0.0
 
         print(f"\nEM-BMA Weights (fitted on validation season {self.val_year}):")
         for m, w in zip(tuned, weights):
             print(f"  {m['name']:6s}: {w:.4f}")
-        print(f"  Calibration: slope={cal_slope:.4f}, intercept={cal_intercept:+.4f}, sigma={bma_sigma:.3f}")
+        print(f"  Calibration: slope={cal_slope:.4f} (raw={raw_val_slope:.4f}), intercept={cal_intercept:+.4f}, sigma={bma_sigma:.3f}")
 
         # Print top LASSO feature coefficients for interpretability
         lasso_pipe = tuned[0]["model"]
