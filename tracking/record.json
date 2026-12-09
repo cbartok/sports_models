@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:02 AM PST",
+  "updated_at": "2026-12-09 01:00 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -274,7 +274,824 @@
       }
     },
     "mlb": {},
-    "golf": {},
+    "golf": {
+      "401909147": {
+        "tournament": "PGA Tour Q-School presented by Korn Ferry",
+        "start_date": "2026-12-10",
+        "end_date": "2026-12-13",
+        "odds_locked": false,
+        "picks": [],
+        "player_ranks": {
+          "nick gabrelcik": 1,
+          "chris kirk": 2,
+          "william sides": 3,
+          "caleb vanarragon": 4,
+          "max mcgreevy": 5,
+          "neal shipley": 6,
+          "rico hoey": 7,
+          "bronson burgoon": 8,
+          "adrien dumont de chassart": 9,
+          "joseph bramlett": 10,
+          "john marshall butler": 11,
+          "hayden springer": 12,
+          "trent phillips": 13,
+          "barend botha": 14,
+          "yuta sugiura": 15,
+          "robby shelton": 16,
+          "christiaan maas": 17,
+          "a j ewart": 18,
+          "greyson sigg": 19,
+          "trevor cone": 20,
+          "thomas rosenmueller": 21,
+          "chan kim": 22,
+          "luke clanton": 23,
+          "cole hammer": 24,
+          "noah goodwin": 25,
+          "john vanderlaan": 26,
+          "justin biwer": 27,
+          "ryo ishikawa": 28,
+          "matthieu pavon": 29,
+          "will cannon": 30,
+          "chris korte": 31,
+          "paul peterson": 32,
+          "patrick fishburn": 33,
+          "quade cummins": 34,
+          "luke potter": 35,
+          "cameron tankersley": 36,
+          "jinichiro kozuma": 37,
+          "vince whaley": 38,
+          "taylor montgomery": 39,
+          "kyle westmoreland": 40,
+          "jesper svensson": 41,
+          "sanghun shin": 42,
+          "nicolo galletti": 43,
+          "ben carr": 44,
+          "jay card": 45,
+          "chandler blanchet": 46,
+          "ryan cole": 47,
+          "sanghee lee": 48,
+          "filip jakubcik": 49,
+          "jackson buchanan": 50,
+          "s y noh": 51,
+          "adam hadwin": 52,
+          "jackson van paris": 53,
+          "john pak": 54,
+          "frankie harris": 55,
+          "kevin tway": 56,
+          "mason andersen": 57,
+          "hank lebioda": 58,
+          "dylan wu": 59,
+          "takumi kanaya": 60,
+          "daniel wetterich": 61,
+          "chad sewell": 62,
+          "ben martin": 63,
+          "tyler duncan": 64,
+          "brice garnett": 65,
+          "davis chatfield": 66,
+          "patrick flavin": 67,
+          "matthew watkins": 68,
+          "mitchell meissner": 69,
+          "thomas ponder": 70,
+          "travis trace": 71,
+          "yusaku hosono": 72,
+          "justin lower": 73,
+          "charlie crockett": 74,
+          "tim widing": 75,
+          "derek hitchner": 76,
+          "kensei hirata": 77,
+          "anthony delisanti": 78,
+          "brendon jelley": 79,
+          "carl yuan": 80,
+          "julian suri": 81,
+          "patrick sheehan": 82,
+          "roger sloan": 83,
+          "patton kizzire": 84,
+          "james nicholas": 85,
+          "harrison endycott": 86,
+          "adam svensson": 87,
+          "jorge fernandez valdes": 88,
+          "will gordon": 89,
+          "joey savoie": 90,
+          "danny walker": 91,
+          "charlie nikitas": 92,
+          "davis riley": 93,
+          "jase summy": 94,
+          "zack fischer": 95,
+          "gordon sargent": 96,
+          "henrik norlander": 97,
+          "corey pereira": 98,
+          "k h lee": 99,
+          "logan mcallister": 100,
+          "joey vrzich": 101,
+          "drew nesbitt": 102,
+          "jeffrey kang": 103,
+          "peter malnati": 104,
+          "jeremy paul": 105,
+          "alejandro tosti": 106,
+          "sangha park": 107,
+          "jake peacock": 108,
+          "rafael campos": 109,
+          "bryan lee": 110,
+          "mark goetz": 111,
+          "etienne papineau": 112,
+          "blaine hale": 113,
+          "owen stamper": 114,
+          "pontus nyholm": 115,
+          "drew goodman": 116,
+          "kevin velo": 117,
+          "ryan voois": 118,
+          "aaron wise": 119,
+          "parker coody": 120,
+          "cam davis": 121,
+          "harry higgs": 122,
+          "brandon hoelzer": 123,
+          "carson bacha": 124,
+          "ford clegg": 125,
+          "esteban jaramillo": 126,
+          "brandon berry": 127,
+          "jack lundin": 128,
+          "brett roberts": 129,
+          "andrew beckler": 130,
+          "quentin debove": 131,
+          "felipe alvarez": 132,
+          "chez reavie": 133,
+          "santiago de la fuente": 134,
+          "tyson alexander": 135,
+          "seonghyeon an": 136,
+          "jake holbrook": 137,
+          "sebastian moss": 138,
+          "michael feagles": 139,
+          "jimmy stanger": 140,
+          "wells williams": 141,
+          "abel gallegos": 142,
+          "luke guthrie": 143,
+          "aaron baddeley": 144,
+          "tommy cocha": 145,
+          "adam long": 146,
+          "alex price": 147,
+          "seungtaek oh": 148,
+          "nathan petronzio": 149,
+          "frankie capan": 150,
+          "daniel svard": 151,
+          "ethan evans": 152,
+          "bryan bigley": 153,
+          "ian simon": 154,
+          "alejandro alonso": 155,
+          "jackson chandler": 156,
+          "william love": 157,
+          "ethan tseng": 158,
+          "mesa falleur": 159,
+          "paul chang": 160,
+          "robbie higgins": 161
+        },
+        "player_probs": {
+          "nick gabrelcik": [
+            0.02836,
+            null
+          ],
+          "chris kirk": [
+            0.02559,
+            null
+          ],
+          "william sides": [
+            0.02492,
+            null
+          ],
+          "caleb vanarragon": [
+            0.02309,
+            null
+          ],
+          "max mcgreevy": [
+            0.02226,
+            null
+          ],
+          "neal shipley": [
+            0.02177,
+            null
+          ],
+          "rico hoey": [
+            0.0201,
+            null
+          ],
+          "bronson burgoon": [
+            0.01968,
+            null
+          ],
+          "adrien dumont de chassart": [
+            0.01958,
+            null
+          ],
+          "joseph bramlett": [
+            0.01832,
+            null
+          ],
+          "john marshall butler": [
+            0.01753,
+            null
+          ],
+          "hayden springer": [
+            0.01583,
+            null
+          ],
+          "trent phillips": [
+            0.01583,
+            null
+          ],
+          "barend botha": [
+            0.01528,
+            null
+          ],
+          "yuta sugiura": [
+            0.01523,
+            null
+          ],
+          "robby shelton": [
+            0.01439,
+            null
+          ],
+          "christiaan maas": [
+            0.01425,
+            null
+          ],
+          "a j ewart": [
+            0.01399,
+            null
+          ],
+          "greyson sigg": [
+            0.01352,
+            null
+          ],
+          "trevor cone": [
+            0.01295,
+            null
+          ],
+          "thomas rosenmueller": [
+            0.01252,
+            null
+          ],
+          "chan kim": [
+            0.01241,
+            null
+          ],
+          "luke clanton": [
+            0.01221,
+            null
+          ],
+          "cole hammer": [
+            0.01205,
+            null
+          ],
+          "noah goodwin": [
+            0.01139,
+            null
+          ],
+          "john vanderlaan": [
+            0.01109,
+            null
+          ],
+          "justin biwer": [
+            0.01086,
+            null
+          ],
+          "ryo ishikawa": [
+            0.01076,
+            null
+          ],
+          "matthieu pavon": [
+            0.01074,
+            null
+          ],
+          "will cannon": [
+            0.01047,
+            null
+          ],
+          "chris korte": [
+            0.01038,
+            null
+          ],
+          "paul peterson": [
+            0.0102,
+            null
+          ],
+          "patrick fishburn": [
+            0.00991,
+            null
+          ],
+          "quade cummins": [
+            0.00987,
+            null
+          ],
+          "luke potter": [
+            0.00976,
+            null
+          ],
+          "cameron tankersley": [
+            0.00966,
+            null
+          ],
+          "jinichiro kozuma": [
+            0.00924,
+            null
+          ],
+          "vince whaley": [
+            0.00865,
+            null
+          ],
+          "taylor montgomery": [
+            0.00832,
+            null
+          ],
+          "kyle westmoreland": [
+            0.00818,
+            null
+          ],
+          "jesper svensson": [
+            0.00816,
+            null
+          ],
+          "sanghun shin": [
+            0.00792,
+            null
+          ],
+          "nicolo galletti": [
+            0.00776,
+            null
+          ],
+          "ben carr": [
+            0.00776,
+            null
+          ],
+          "jay card": [
+            0.00774,
+            null
+          ],
+          "chandler blanchet": [
+            0.00758,
+            null
+          ],
+          "ryan cole": [
+            0.00739,
+            null
+          ],
+          "sanghee lee": [
+            0.00722,
+            null
+          ],
+          "filip jakubcik": [
+            0.00711,
+            null
+          ],
+          "jackson buchanan": [
+            0.0071,
+            null
+          ],
+          "s y noh": [
+            0.00696,
+            null
+          ],
+          "adam hadwin": [
+            0.0069,
+            null
+          ],
+          "jackson van paris": [
+            0.0069,
+            null
+          ],
+          "john pak": [
+            0.00681,
+            null
+          ],
+          "frankie harris": [
+            0.00673,
+            null
+          ],
+          "kevin tway": [
+            0.00668,
+            null
+          ],
+          "mason andersen": [
+            0.00667,
+            null
+          ],
+          "hank lebioda": [
+            0.00657,
+            null
+          ],
+          "dylan wu": [
+            0.00652,
+            null
+          ],
+          "takumi kanaya": [
+            0.0063,
+            null
+          ],
+          "daniel wetterich": [
+            0.00617,
+            null
+          ],
+          "chad sewell": [
+            0.0061,
+            null
+          ],
+          "ben martin": [
+            0.00603,
+            null
+          ],
+          "tyler duncan": [
+            0.00595,
+            null
+          ],
+          "brice garnett": [
+            0.00588,
+            null
+          ],
+          "davis chatfield": [
+            0.00581,
+            null
+          ],
+          "patrick flavin": [
+            0.0057,
+            null
+          ],
+          "matthew watkins": [
+            0.00569,
+            null
+          ],
+          "mitchell meissner": [
+            0.00567,
+            null
+          ],
+          "thomas ponder": [
+            0.00558,
+            null
+          ],
+          "travis trace": [
+            0.00557,
+            null
+          ],
+          "yusaku hosono": [
+            0.00543,
+            null
+          ],
+          "justin lower": [
+            0.00534,
+            null
+          ],
+          "charlie crockett": [
+            0.00526,
+            null
+          ],
+          "tim widing": [
+            0.00526,
+            null
+          ],
+          "derek hitchner": [
+            0.0051,
+            null
+          ],
+          "kensei hirata": [
+            0.00507,
+            null
+          ],
+          "anthony delisanti": [
+            0.00498,
+            null
+          ],
+          "brendon jelley": [
+            0.0049,
+            null
+          ],
+          "carl yuan": [
+            0.00476,
+            null
+          ],
+          "julian suri": [
+            0.00466,
+            null
+          ],
+          "patrick sheehan": [
+            0.00457,
+            null
+          ],
+          "roger sloan": [
+            0.00452,
+            null
+          ],
+          "patton kizzire": [
+            0.00439,
+            null
+          ],
+          "james nicholas": [
+            0.00433,
+            null
+          ],
+          "harrison endycott": [
+            0.00418,
+            null
+          ],
+          "adam svensson": [
+            0.00416,
+            null
+          ],
+          "jorge fernandez valdes": [
+            0.00414,
+            null
+          ],
+          "will gordon": [
+            0.00413,
+            null
+          ],
+          "joey savoie": [
+            0.00399,
+            null
+          ],
+          "danny walker": [
+            0.00388,
+            null
+          ],
+          "charlie nikitas": [
+            0.00382,
+            null
+          ],
+          "davis riley": [
+            0.00375,
+            null
+          ],
+          "jase summy": [
+            0.00366,
+            null
+          ],
+          "zack fischer": [
+            0.00362,
+            null
+          ],
+          "gordon sargent": [
+            0.00361,
+            null
+          ],
+          "henrik norlander": [
+            0.00357,
+            null
+          ],
+          "corey pereira": [
+            0.00357,
+            null
+          ],
+          "k h lee": [
+            0.00325,
+            null
+          ],
+          "logan mcallister": [
+            0.00325,
+            null
+          ],
+          "joey vrzich": [
+            0.00305,
+            null
+          ],
+          "drew nesbitt": [
+            0.00293,
+            null
+          ],
+          "jeffrey kang": [
+            0.0029,
+            null
+          ],
+          "peter malnati": [
+            0.00283,
+            null
+          ],
+          "jeremy paul": [
+            0.00281,
+            null
+          ],
+          "alejandro tosti": [
+            0.00277,
+            null
+          ],
+          "sangha park": [
+            0.0027,
+            null
+          ],
+          "jake peacock": [
+            0.00263,
+            null
+          ],
+          "rafael campos": [
+            0.0026,
+            null
+          ],
+          "bryan lee": [
+            0.00257,
+            null
+          ],
+          "mark goetz": [
+            0.00257,
+            null
+          ],
+          "etienne papineau": [
+            0.0025,
+            null
+          ],
+          "blaine hale": [
+            0.00249,
+            null
+          ],
+          "owen stamper": [
+            0.00245,
+            null
+          ],
+          "pontus nyholm": [
+            0.00235,
+            null
+          ],
+          "drew goodman": [
+            0.00235,
+            null
+          ],
+          "kevin velo": [
+            0.00234,
+            null
+          ],
+          "ryan voois": [
+            0.00231,
+            null
+          ],
+          "aaron wise": [
+            0.00227,
+            null
+          ],
+          "parker coody": [
+            0.00227,
+            null
+          ],
+          "cam davis": [
+            0.00223,
+            null
+          ],
+          "harry higgs": [
+            0.00219,
+            null
+          ],
+          "brandon hoelzer": [
+            0.00217,
+            null
+          ],
+          "carson bacha": [
+            0.00217,
+            null
+          ],
+          "ford clegg": [
+            0.00214,
+            null
+          ],
+          "esteban jaramillo": [
+            0.00176,
+            null
+          ],
+          "brandon berry": [
+            0.00172,
+            null
+          ],
+          "jack lundin": [
+            0.00151,
+            null
+          ],
+          "brett roberts": [
+            0.00148,
+            null
+          ],
+          "andrew beckler": [
+            0.00146,
+            null
+          ],
+          "quentin debove": [
+            0.00144,
+            null
+          ],
+          "felipe alvarez": [
+            0.00136,
+            null
+          ],
+          "chez reavie": [
+            0.00134,
+            null
+          ],
+          "santiago de la fuente": [
+            0.00124,
+            null
+          ],
+          "tyson alexander": [
+            0.00112,
+            null
+          ],
+          "seonghyeon an": [
+            0.00111,
+            null
+          ],
+          "jake holbrook": [
+            0.00102,
+            null
+          ],
+          "sebastian moss": [
+            0.00098,
+            null
+          ],
+          "michael feagles": [
+            0.00096,
+            null
+          ],
+          "jimmy stanger": [
+            0.00071,
+            null
+          ],
+          "wells williams": [
+            0.00061,
+            null
+          ],
+          "abel gallegos": [
+            0.0006,
+            null
+          ],
+          "luke guthrie": [
+            0.00055,
+            null
+          ],
+          "aaron baddeley": [
+            0.00047,
+            null
+          ],
+          "tommy cocha": [
+            0.00045,
+            null
+          ],
+          "adam long": [
+            0.00042,
+            null
+          ],
+          "alex price": [
+            0.00035,
+            null
+          ],
+          "seungtaek oh": [
+            0.00032,
+            null
+          ],
+          "nathan petronzio": [
+            0.00026,
+            null
+          ],
+          "frankie capan": [
+            0.00021,
+            null
+          ],
+          "daniel svard": [
+            7e-05,
+            null
+          ],
+          "ethan evans": [
+            7e-05,
+            null
+          ],
+          "bryan bigley": [
+            7e-05,
+            null
+          ],
+          "ian simon": [
+            7e-05,
+            null
+          ],
+          "alejandro alonso": [
+            7e-05,
+            null
+          ],
+          "jackson chandler": [
+            7e-05,
+            null
+          ],
+          "william love": [
+            7e-05,
+            null
+          ],
+          "ethan tseng": [
+            7e-05,
+            null
+          ],
+          "mesa falleur": [
+            7e-05,
+            null
+          ],
+          "paul chang": [
+            7e-05,
+            null
+          ],
+          "robbie higgins": [
+            5e-05,
+            null
+          ]
+        }
+      }
+    },
     "nba": {},
     "tennis": {}
   }
