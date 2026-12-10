@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-09 06:05 PM PST",
+  "updated_at": "2026-12-09 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 208,
-        "l": 188,
+        "w": 211,
+        "l": 194,
         "p": 0
       },
       "edge_1": {
-        "w": 137,
-        "l": 115,
+        "w": 139,
+        "l": 119,
         "p": 0
       },
       "edge_2": {
-        "w": 67,
-        "l": 56,
+        "w": 68,
+        "l": 57,
         "p": 0
       },
       "edge_3": {
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-09|American|George Washington": {
-        "game_date": "2026-12-09",
-        "away_name": "American",
-        "home_name": "George Washington",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 13.45
-      },
       "2026-12-09|Arkansas-Pine Bluff|Murray State": {
         "game_date": "2026-12-09",
         "away_name": "Arkansas-Pine Bluff",
@@ -213,30 +205,6 @@
         "spread": 18.5,
         "prediction": 19.07
       },
-      "2026-12-09|James Madison|North Carolina A&T": {
-        "game_date": "2026-12-09",
-        "away_name": "James Madison",
-        "home_name": "North Carolina A&T",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -4.54
-      },
-      "2026-12-09|Kennesaw State|Georgia State": {
-        "game_date": "2026-12-09",
-        "away_name": "Kennesaw State",
-        "home_name": "Georgia State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.34
-      },
-      "2026-12-09|Kent State|Central Michigan": {
-        "game_date": "2026-12-09",
-        "away_name": "Kent State",
-        "home_name": "Central Michigan",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -3.32
-      },
       "2026-12-09|Loyola Marymount|Nevada": {
         "game_date": "2026-12-09",
         "away_name": "Loyola Marymount",
@@ -245,14 +213,6 @@
         "spread": 12.5,
         "prediction": 11.98
       },
-      "2026-12-09|Michigan|Rutgers": {
-        "game_date": "2026-12-09",
-        "away_name": "Michigan",
-        "home_name": "Rutgers",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -2.8
-      },
       "2026-12-09|Michigan State|Maryland": {
         "game_date": "2026-12-09",
         "away_name": "Michigan State",
@@ -260,14 +220,6 @@
         "neutral": 0,
         "spread": -4.5,
         "prediction": -4.51
-      },
-      "2026-12-09|NJIT|New Haven": {
-        "game_date": "2026-12-09",
-        "away_name": "NJIT",
-        "home_name": "New Haven",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 5.39
       },
       "2026-12-09|New Hampshire|Marquette": {
         "game_date": "2026-12-09",
@@ -285,14 +237,6 @@
         "spread": 17.5,
         "prediction": 17.46
       },
-      "2026-12-09|North Dakota|SIU-Edwardsville": {
-        "game_date": "2026-12-09",
-        "away_name": "North Dakota",
-        "home_name": "SIU-Edwardsville",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 2.69
-      },
       "2026-12-09|Northeastern|Boston College": {
         "game_date": "2026-12-09",
         "away_name": "Northeastern",
@@ -309,14 +253,6 @@
         "spread": 16.5,
         "prediction": 13.03
       },
-      "2026-12-09|Purdue-Fort Wayne|Xavier": {
-        "game_date": "2026-12-09",
-        "away_name": "Purdue-Fort Wayne",
-        "home_name": "Xavier",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 25.65
-      },
       "2026-12-09|Queens (NC)|Baylor": {
         "game_date": "2026-12-09",
         "away_name": "Queens (NC)",
@@ -332,14 +268,6 @@
         "neutral": 0,
         "spread": 11.5,
         "prediction": 11.37
-      },
-      "2026-12-09|St. Bonaventure|Siena": {
-        "game_date": "2026-12-09",
-        "away_name": "St. Bonaventure",
-        "home_name": "Siena",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -1.38
       },
       "2026-12-09|The Citadel|Georgia Tech": {
         "game_date": "2026-12-09",
