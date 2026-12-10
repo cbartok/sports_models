@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 10:35 AM PST",
+  "updated_at": "2026-12-10 11:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1275,7 +1275,7 @@
         "away_name": "New Orleans Pelicans",
         "home_name": "Brooklyn Nets",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": -1.5,
         "prediction": -0.54
       },
       "2026-12-10|Cleveland Cavaliers|Miami Heat": {
