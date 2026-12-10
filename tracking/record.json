@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-09 06:08 PM PST",
+  "updated_at": "2026-12-09 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 211,
-        "l": 194,
+        "w": 213,
+        "l": 196,
         "p": 0
       },
       "edge_1": {
-        "w": 139,
-        "l": 119,
+        "w": 140,
+        "l": 120,
         "p": 0
       },
       "edge_2": {
-        "w": 68,
-        "l": 57,
+        "w": 69,
+        "l": 58,
         "p": 0
       },
       "edge_3": {
         "w": 32,
-        "l": 23,
+        "l": 24,
         "p": 0
       }
     },
@@ -173,14 +173,6 @@
         "spread": 11.5,
         "prediction": 13.02
       },
-      "2026-12-09|Coastal Carolina|East Carolina": {
-        "game_date": "2026-12-09",
-        "away_name": "Coastal Carolina",
-        "home_name": "East Carolina",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 6.94
-      },
       "2026-12-09|Duquesne|Robert Morris": {
         "game_date": "2026-12-09",
         "away_name": "Duquesne",
@@ -220,14 +212,6 @@
         "neutral": 0,
         "spread": -4.5,
         "prediction": -4.51
-      },
-      "2026-12-09|New Hampshire|Marquette": {
-        "game_date": "2026-12-09",
-        "away_name": "New Hampshire",
-        "home_name": "Marquette",
-        "neutral": 0,
-        "spread": 33.5,
-        "prediction": 29.9
       },
       "2026-12-09|New Mexico State|Saint Mary's": {
         "game_date": "2026-12-09",
@@ -269,14 +253,6 @@
         "spread": 11.5,
         "prediction": 11.37
       },
-      "2026-12-09|The Citadel|Georgia Tech": {
-        "game_date": "2026-12-09",
-        "away_name": "The Citadel",
-        "home_name": "Georgia Tech",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 12.0
-      },
       "2026-12-09|UT Arlington|Stephen F. Austin": {
         "game_date": "2026-12-09",
         "away_name": "UT Arlington",
@@ -300,14 +276,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 3.44
-      },
-      "2026-12-09|Western Michigan|UMass": {
-        "game_date": "2026-12-09",
-        "away_name": "Western Michigan",
-        "home_name": "UMass",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.21
       }
     },
     "cfb": {
