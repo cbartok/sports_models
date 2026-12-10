@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-09 07:05 PM PST",
+  "updated_at": "2026-12-09 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 214,
-        "l": 198,
+        "w": 215,
+        "l": 200,
         "p": 0
       },
       "edge_1": {
-        "w": 140,
-        "l": 121,
+        "w": 141,
+        "l": 122,
         "p": 0
       },
       "edge_2": {
-        "w": 69,
+        "w": 70,
         "l": 58,
         "p": 0
       },
@@ -220,30 +220,6 @@
         "neutral": 0,
         "spread": 16.5,
         "prediction": 13.03
-      },
-      "2026-12-09|Queens (NC)|Baylor": {
-        "game_date": "2026-12-09",
-        "away_name": "Queens (NC)",
-        "home_name": "Baylor",
-        "neutral": 0,
-        "spread": 26.5,
-        "prediction": 24.34
-      },
-      "2026-12-09|Southeast Missouri State|Southern Illinois": {
-        "game_date": "2026-12-09",
-        "away_name": "Southeast Missouri State",
-        "home_name": "Southern Illinois",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 11.37
-      },
-      "2026-12-09|UT-Martin|North Alabama": {
-        "game_date": "2026-12-09",
-        "away_name": "UT-Martin",
-        "home_name": "North Alabama",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -3.44
       },
       "2026-12-09|Utah State|BYU": {
         "game_date": "2026-12-09",
