@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-09 07:35 PM PST",
+  "updated_at": "2026-12-09 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 216,
-        "l": 200,
+        "l": 201,
         "p": 0
       },
       "edge_1": {
         "w": 142,
-        "l": 122,
+        "l": 123,
         "p": 0
       },
       "edge_2": {
         "w": 71,
-        "l": 58,
+        "l": 59,
         "p": 0
       },
       "edge_3": {
         "w": 33,
-        "l": 24,
+        "l": 25,
         "p": 0
       }
     },
@@ -156,14 +156,6 @@
         "neutral": 0,
         "spread": 13.5,
         "prediction": 14.04
-      },
-      "2026-12-09|Duquesne|Robert Morris": {
-        "game_date": "2026-12-09",
-        "away_name": "Duquesne",
-        "home_name": "Robert Morris",
-        "neutral": 1,
-        "spread": -10.5,
-        "prediction": -5.78
       },
       "2026-12-09|Incarnate Word|Gonzaga": {
         "game_date": "2026-12-09",
