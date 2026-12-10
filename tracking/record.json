@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-09 07:48 PM PST",
+  "updated_at": "2026-12-09 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 216,
-        "l": 201,
+        "w": 218,
+        "l": 203,
         "p": 0
       },
       "edge_1": {
-        "w": 142,
-        "l": 123,
+        "w": 143,
+        "l": 124,
         "p": 0
       },
       "edge_2": {
-        "w": 71,
+        "w": 72,
         "l": 59,
         "p": 0
       },
@@ -149,22 +149,6 @@
         "spread": 2.5,
         "prediction": 3.24
       },
-      "2026-12-09|California Baptist|Utah": {
-        "game_date": "2026-12-09",
-        "away_name": "California Baptist",
-        "home_name": "Utah",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 14.04
-      },
-      "2026-12-09|Incarnate Word|Gonzaga": {
-        "game_date": "2026-12-09",
-        "away_name": "Incarnate Word",
-        "home_name": "Gonzaga",
-        "neutral": 0,
-        "spread": 35.5,
-        "prediction": 33.21
-      },
       "2026-12-09|Loyola Marymount|Nevada": {
         "game_date": "2026-12-09",
         "away_name": "Loyola Marymount",
@@ -173,14 +157,6 @@
         "spread": 12.5,
         "prediction": 11.98
       },
-      "2026-12-09|Michigan State|Maryland": {
-        "game_date": "2026-12-09",
-        "away_name": "Michigan State",
-        "home_name": "Maryland",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -4.51
-      },
       "2026-12-09|New Mexico State|Saint Mary's": {
         "game_date": "2026-12-09",
         "away_name": "New Mexico State",
@@ -188,14 +164,6 @@
         "neutral": 0,
         "spread": 17.5,
         "prediction": 17.46
-      },
-      "2026-12-09|Northeastern|Boston College": {
-        "game_date": "2026-12-09",
-        "away_name": "Northeastern",
-        "home_name": "Boston College",
-        "neutral": 0,
-        "spread": 15.5,
-        "prediction": 13.56
       },
       "2026-12-09|Prairie View|Pepperdine": {
         "game_date": "2026-12-09",
