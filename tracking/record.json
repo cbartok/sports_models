@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-09 05:08 PM PST",
+  "updated_at": "2026-12-09 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 207,
-        "l": 185,
+        "w": 208,
+        "l": 186,
         "p": 0
       },
       "edge_1": {
-        "w": 136,
+        "w": 137,
         "l": 114,
         "p": 0
       },
       "edge_2": {
-        "w": 66,
+        "w": 67,
         "l": 55,
         "p": 0
       },
@@ -341,14 +341,6 @@
         "spread": 26.5,
         "prediction": 24.34
       },
-      "2026-12-09|Rider|Georgetown": {
-        "game_date": "2026-12-09",
-        "away_name": "Rider",
-        "home_name": "Georgetown",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 30.22
-      },
       "2026-12-09|Southeast Missouri State|Southern Illinois": {
         "game_date": "2026-12-09",
         "away_name": "Southeast Missouri State",
@@ -396,14 +388,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 3.44
-      },
-      "2026-12-09|West Virginia|Pitt": {
-        "game_date": "2026-12-09",
-        "away_name": "West Virginia",
-        "home_name": "Pitt",
-        "neutral": 1,
-        "spread": -2.5,
-        "prediction": -2.32
       },
       "2026-12-09|Western Michigan|UMass": {
         "game_date": "2026-12-09",
