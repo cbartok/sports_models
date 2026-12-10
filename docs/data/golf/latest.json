@@ -4,12 +4,12 @@
   "start_date": "2026-12-10",
   "end_date": "2026-12-13",
   "state": "pre",
-  "status_detail": "12/10 - 12:00 AM EST",
+  "status_detail": "Scheduled",
   "winner": null,
   "odds_book": "FanDuel",
   "market_hold_pct": 0.0,
   "odds_locked": false,
-  "updated_at": "2026-12-09 01:00 AM PST",
+  "updated_at": "2026-12-10 01:00 AM PST",
   "model_meta": {
     "model_version": "v2",
     "turf": null,
@@ -4049,6 +4049,5 @@
       "open_book_odds": null,
       "odds_move": null
     }
-  ],
-  "scores_updated_at": "2026-12-09 08:08 AM PST"
+  ]
 }
