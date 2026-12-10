@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-09 06:35 PM PST",
+  "updated_at": "2026-12-09 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 213,
-        "l": 196,
+        "w": 214,
+        "l": 198,
         "p": 0
       },
       "edge_1": {
         "w": 140,
-        "l": 120,
+        "l": 121,
         "p": 0
       },
       "edge_2": {
@@ -165,14 +165,6 @@
         "spread": 13.5,
         "prediction": 14.04
       },
-      "2026-12-09|Campbell|Davidson": {
-        "game_date": "2026-12-09",
-        "away_name": "Campbell",
-        "home_name": "Davidson",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 13.02
-      },
       "2026-12-09|Duquesne|Robert Morris": {
         "game_date": "2026-12-09",
         "away_name": "Duquesne",
@@ -188,14 +180,6 @@
         "neutral": 0,
         "spread": 35.5,
         "prediction": 33.21
-      },
-      "2026-12-09|Jacksonville|South Florida": {
-        "game_date": "2026-12-09",
-        "away_name": "Jacksonville",
-        "home_name": "South Florida",
-        "neutral": 0,
-        "spread": 18.5,
-        "prediction": 19.07
       },
       "2026-12-09|Loyola Marymount|Nevada": {
         "game_date": "2026-12-09",
@@ -252,14 +236,6 @@
         "neutral": 0,
         "spread": 11.5,
         "prediction": 11.37
-      },
-      "2026-12-09|UT Arlington|Stephen F. Austin": {
-        "game_date": "2026-12-09",
-        "away_name": "UT Arlington",
-        "home_name": "Stephen F. Austin",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 8.25
       },
       "2026-12-09|UT-Martin|North Alabama": {
         "game_date": "2026-12-09",

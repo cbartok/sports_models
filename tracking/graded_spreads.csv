@@ -352,10 +352,12 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-08,nba,Boston Celtics,Atlanta Hawks,0,-5.5,-2.77,2.73,111,97,-14,L
 2026-12-08,nba,San Antonio Spurs,Memphis Grizzlies,0,-9.5,-6.75,2.75,109,91,-18,L
 2026-12-09,cbb,American,George Washington,0,13.5,13.45,-0.05,67,88,21,L
+2026-12-09,cbb,Campbell,Davidson,0,11.5,13.02,1.52,70,80,10,L
 2026-12-09,cbb,Coastal Carolina,East Carolina,0,6.5,6.94,0.44,59,53,-6,L
 2026-12-09,cbb,Eastern Illinois,Kansas City,1,10.5,8.47,-2.03,69,82,13,L
 2026-12-09,cbb,Eastern Michigan,Toledo,0,3.5,3.13,-0.37,67,80,13,L
 2026-12-09,cbb,Georgia Southern,Wofford,0,5.5,4.17,-1.33,76,71,-5,W
+2026-12-09,cbb,Jacksonville,South Florida,0,18.5,19.07,0.57,82,85,3,L
 2026-12-09,cbb,James Madison,North Carolina A&T,0,-5.5,-4.54,0.96,78,65,-13,L
 2026-12-09,cbb,Kennesaw State,Georgia State,0,-1.5,-0.34,1.16,75,73,-2,L
 2026-12-09,cbb,Kent State,Central Michigan,0,-4.5,-3.32,1.18,86,71,-15,L
@@ -369,6 +371,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-09,cbb,St. Bonaventure,Siena,0,-2.5,-1.38,1.12,90,92,2,W
 2026-12-09,cbb,The Citadel,Georgia Tech,0,14.5,12.0,-2.5,62,71,9,W
 2026-12-09,cbb,UMass-Lowell,Sacred Heart,0,-2.5,-3.17,-0.67,63,62,-1,L
+2026-12-09,cbb,UT Arlington,Stephen F. Austin,0,7.5,8.25,0.75,79,90,11,W
 2026-12-09,cbb,Washington State,Weber State,0,-7.5,-7.49,0.01,75,76,1,W
 2026-12-09,cbb,West Virginia,Pitt,1,-2.5,-2.32,0.18,93,59,-34,L
 2026-12-09,cbb,Western Michigan,UMass,0,1.5,2.21,0.71,74,77,3,W
