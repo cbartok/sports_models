@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-09 05:35 PM PST",
+  "updated_at": "2026-12-09 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 208,
-        "l": 186,
+        "l": 188,
         "p": 0
       },
       "edge_1": {
         "w": 137,
-        "l": 114,
+        "l": 115,
         "p": 0
       },
       "edge_2": {
         "w": 67,
-        "l": 55,
+        "l": 56,
         "p": 0
       },
       "edge_3": {
@@ -196,22 +196,6 @@
         "neutral": 1,
         "spread": -10.5,
         "prediction": -5.78
-      },
-      "2026-12-09|Eastern Illinois|Kansas City": {
-        "game_date": "2026-12-09",
-        "away_name": "Eastern Illinois",
-        "home_name": "Kansas City",
-        "neutral": 1,
-        "spread": 10.5,
-        "prediction": 8.47
-      },
-      "2026-12-09|Eastern Michigan|Toledo": {
-        "game_date": "2026-12-09",
-        "away_name": "Eastern Michigan",
-        "home_name": "Toledo",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 3.13
       },
       "2026-12-09|Incarnate Word|Gonzaga": {
         "game_date": "2026-12-09",
