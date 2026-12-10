@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 05:04 AM PST",
+  "updated_at": "2026-12-10 09:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1237,7 +1237,112 @@
         }
       }
     },
-    "nba": {},
+    "nba": {
+      "2026-12-10|New York Knicks|Charlotte Hornets": {
+        "game_date": "2026-12-10",
+        "away_name": "New York Knicks",
+        "home_name": "Charlotte Hornets",
+        "neutral": 0,
+        "spread": -4.5,
+        "prediction": -9.05
+      },
+      "2026-12-10|Chicago Bulls|Orlando Magic": {
+        "game_date": "2026-12-10",
+        "away_name": "Chicago Bulls",
+        "home_name": "Orlando Magic",
+        "neutral": 0,
+        "spread": 8.5,
+        "prediction": 8.8
+      },
+      "2026-12-10|Indiana Pacers|Washington Wizards": {
+        "game_date": "2026-12-10",
+        "away_name": "Indiana Pacers",
+        "home_name": "Washington Wizards",
+        "neutral": 0,
+        "spread": -4.5,
+        "prediction": -3.79
+      },
+      "2026-12-10|Detroit Pistons|Philadelphia 76ers": {
+        "game_date": "2026-12-10",
+        "away_name": "Detroit Pistons",
+        "home_name": "Philadelphia 76ers",
+        "neutral": 0,
+        "spread": 4.5,
+        "prediction": 3.56
+      },
+      "2026-12-10|New Orleans Pelicans|Brooklyn Nets": {
+        "game_date": "2026-12-10",
+        "away_name": "New Orleans Pelicans",
+        "home_name": "Brooklyn Nets",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": -0.54
+      },
+      "2026-12-10|Cleveland Cavaliers|Miami Heat": {
+        "game_date": "2026-12-10",
+        "away_name": "Cleveland Cavaliers",
+        "home_name": "Miami Heat",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": 1.92
+      },
+      "2026-12-10|Toronto Raptors|Milwaukee Bucks": {
+        "game_date": "2026-12-10",
+        "away_name": "Toronto Raptors",
+        "home_name": "Milwaukee Bucks",
+        "neutral": 0,
+        "spread": -6.5,
+        "prediction": -6.83
+      },
+      "2026-12-10|Portland Trail Blazers|Dallas Mavericks": {
+        "game_date": "2026-12-10",
+        "away_name": "Portland Trail Blazers",
+        "home_name": "Dallas Mavericks",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": -1.03
+      },
+      "2026-12-10|Oklahoma City Thunder|Phoenix Suns": {
+        "game_date": "2026-12-10",
+        "away_name": "Oklahoma City Thunder",
+        "home_name": "Phoenix Suns",
+        "neutral": 0,
+        "spread": -3.5,
+        "prediction": -2.92
+      },
+      "2026-12-10|Denver Nuggets|Golden State Warriors": {
+        "game_date": "2026-12-10",
+        "away_name": "Denver Nuggets",
+        "home_name": "Golden State Warriors",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": -4.95
+      },
+      "2026-12-10|Utah Jazz|Los Angeles Lakers": {
+        "game_date": "2026-12-10",
+        "away_name": "Utah Jazz",
+        "home_name": "Los Angeles Lakers",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 11.88
+      },
+      "2026-12-10|Minnesota Timberwolves|Sacramento Kings": {
+        "game_date": "2026-12-10",
+        "away_name": "Minnesota Timberwolves",
+        "home_name": "Sacramento Kings",
+        "neutral": 0,
+        "spread": -9.5,
+        "prediction": -10.77
+      },
+      "2026-12-10|Houston Rockets|LA Clippers": {
+        "game_date": "2026-12-10",
+        "away_name": "Houston Rockets",
+        "home_name": "LA Clippers",
+        "neutral": 0,
+        "spread": -9.5,
+        "prediction": -11.14
+      }
+    },
     "tennis": {}
   }
 }
