@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-09 05:05 PM PST",
+  "updated_at": "2026-12-09 05:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 206,
+        "w": 207,
         "l": 185,
         "p": 0
       },
       "edge_1": {
-        "w": 135,
+        "w": 136,
         "l": 114,
         "p": 0
       },
@@ -212,14 +212,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 3.13
-      },
-      "2026-12-09|Georgia Southern|Wofford": {
-        "game_date": "2026-12-09",
-        "away_name": "Georgia Southern",
-        "home_name": "Wofford",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 4.17
       },
       "2026-12-09|Incarnate Word|Gonzaga": {
         "game_date": "2026-12-09",
