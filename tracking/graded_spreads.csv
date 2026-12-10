@@ -353,6 +353,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-08,nba,San Antonio Spurs,Memphis Grizzlies,0,-9.5,-6.75,2.75,109,91,-18,L
 2026-12-09,cbb,American,George Washington,0,13.5,13.45,-0.05,67,88,21,L
 2026-12-09,cbb,Arkansas-Pine Bluff,Murray State,0,42.5,37.52,-4.98,67,103,36,W
+2026-12-09,cbb,Cal State Northridge,Fresno State,0,2.5,3.24,0.74,75,89,14,W
 2026-12-09,cbb,California Baptist,Utah,0,13.5,14.04,0.54,80,77,-3,L
 2026-12-09,cbb,Campbell,Davidson,0,11.5,13.02,1.52,70,80,10,L
 2026-12-09,cbb,Coastal Carolina,East Carolina,0,6.5,6.94,0.44,59,53,-6,L
@@ -371,6 +372,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-09,cbb,New Hampshire,Marquette,0,33.5,29.9,-3.6,45,96,51,L
 2026-12-09,cbb,North Dakota,SIU-Edwardsville,0,2.5,2.69,0.19,62,72,10,W
 2026-12-09,cbb,Northeastern,Boston College,0,15.5,13.56,-1.94,58,80,22,L
+2026-12-09,cbb,Prairie View,Pepperdine,0,16.5,13.03,-3.47,68,75,7,W
 2026-12-09,cbb,Purdue-Fort Wayne,Xavier,0,27.5,25.65,-1.85,55,95,40,L
 2026-12-09,cbb,Queens (NC),Baylor,0,26.5,24.34,-2.16,60,85,25,W
 2026-12-09,cbb,Rider,Georgetown,0,27.5,30.22,2.72,87,119,32,W
