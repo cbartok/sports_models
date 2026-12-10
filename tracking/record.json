@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 09:35 AM PST",
+  "updated_at": "2026-12-10 10:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1251,7 +1251,7 @@
         "away_name": "Chicago Bulls",
         "home_name": "Orlando Magic",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 9.5,
         "prediction": 7.7
       },
       "2026-12-10|Indiana Pacers|Washington Wizards": {
@@ -1275,7 +1275,7 @@
         "away_name": "New Orleans Pelicans",
         "home_name": "Brooklyn Nets",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": 1.5,
         "prediction": -0.54
       },
       "2026-12-10|Cleveland Cavaliers|Miami Heat": {
