@@ -1,6 +1,6 @@
 {
-  "slate_date": "2026-12-09",
-  "updated_at": "2026-12-09 05:04 AM PST",
+  "slate_date": "2026-12-10",
+  "updated_at": "2026-12-10 05:04 AM PST",
   "games": [
     {
       "date": "Dec 10",
@@ -15,42 +15,28 @@
       "prediction": -2.09,
       "difference": 2.41,
       "away_injuries": [
+        "I. Rodgers (CB, Out)",
+        "M. Price (WR, Out)",
         "A. Van Ginkel (LB, Out)"
       ],
       "home_injuries": [
         "D. Maye (QB, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/10 - 8:15 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-11T01:15:00Z",
-      "start_time_pt": "5:15 PM PT"
+      ]
     },
     {
       "date": "Dec 13",
       "away_name": "Atlanta",
       "home_name": "Cleveland",
       "neutral": 0,
-      "spread": 3.5,
-      "away_qb": "Backup (Jr. Out)",
+      "spread": 3.0,
+      "away_qb": "Andy Dalton",
       "home_qb": "Shedeur Sanders",
-      "starter_qb_out": true,
+      "starter_qb_out": false,
       "non_qb_inj_adj": 0.0,
-      "prediction": 6.38,
-      "difference": 2.88,
-      "away_injuries": [
-        "M. Penix Jr. (QB, Out)"
-      ],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-13T18:00:00Z",
-      "start_time_pt": "10:00 AM PT"
+      "prediction": 6.84,
+      "difference": 3.84,
+      "away_injuries": [],
+      "home_injuries": []
     },
     {
       "date": "Dec 13",
@@ -65,38 +51,25 @@
       "prediction": -1.72,
       "difference": 0.78,
       "away_injuries": [],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 8:20 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-14T01:20:00Z",
-      "start_time_pt": "5:20 PM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 13",
       "away_name": "Chicago",
       "home_name": "Miami",
       "neutral": 0,
-      "spread": -16.5,
+      "spread": -15.5,
       "away_qb": "Caleb Williams",
       "home_qb": "Kyle McCord",
       "starter_qb_out": false,
       "non_qb_inj_adj": 0.38,
       "prediction": -10.73,
-      "difference": 5.77,
+      "difference": 4.77,
       "away_injuries": [
+        "J. Blackwell (CB, Out)",
         "C. Loveland (TE, Out)"
       ],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-13T18:00:00Z",
-      "start_time_pt": "10:00 AM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 13",
@@ -111,14 +84,7 @@
       "prediction": -1.92,
       "difference": 1.08,
       "away_injuries": [],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-13T18:00:00Z",
-      "start_time_pt": "10:00 AM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 13",
@@ -129,20 +95,15 @@
       "away_qb": "C.J. Stroud",
       "home_qb": "Jayden Daniels",
       "starter_qb_out": false,
-      "non_qb_inj_adj": -0.53,
-      "prediction": -1.92,
-      "difference": 1.08,
-      "away_injuries": [],
+      "non_qb_inj_adj": -0.14,
+      "prediction": -1.53,
+      "difference": 1.47,
+      "away_injuries": [
+        "A. Ersery (OT, Doubtful)"
+      ],
       "home_injuries": [
         "A. Williams (WR, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-13T18:00:00Z",
-      "start_time_pt": "10:00 AM PT"
+      ]
     },
     {
       "date": "Dec 13",
@@ -157,14 +118,7 @@
       "prediction": 2.02,
       "difference": -0.48,
       "away_injuries": [],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-13T18:00:00Z",
-      "start_time_pt": "10:00 AM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 13",
@@ -179,38 +133,24 @@
       "prediction": -1.88,
       "difference": 0.62,
       "away_injuries": [],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-13T18:00:00Z",
-      "start_time_pt": "10:00 AM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 13",
       "away_name": "LA Chargers",
       "home_name": "Las Vegas",
       "neutral": 0,
-      "spread": 3.0,
+      "spread": 2.5,
       "away_qb": "Justin Herbert",
       "home_qb": "Fernando Mendoza",
       "starter_qb_out": false,
       "non_qb_inj_adj": 0.0,
       "prediction": 0.72,
-      "difference": -2.28,
+      "difference": -1.78,
       "away_injuries": [
         "K. Vidal (RB, Doubtful)"
       ],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 4:05 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-13T21:05:00Z",
-      "start_time_pt": "1:05 PM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 13",
@@ -227,41 +167,22 @@
       "away_injuries": [
         "O. Speights (LB, Doubtful)"
       ],
-      "home_injuries": [
-        "C.J. West (DT, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 4:25 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-13T21:25:00Z",
-      "start_time_pt": "1:25 PM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 13",
       "away_name": "NY Giants",
       "home_name": "Seattle",
       "neutral": 0,
-      "spread": 7.0,
+      "spread": 7.5,
       "away_qb": "J.J. McCarthy",
       "home_qb": "Sam Darnold",
       "starter_qb_out": false,
-      "non_qb_inj_adj": -0.45,
-      "prediction": 7.59,
-      "difference": 0.59,
+      "non_qb_inj_adj": 0.0,
+      "prediction": 8.04,
+      "difference": 0.54,
       "away_injuries": [],
-      "home_injuries": [
-        "J. Price (RB, Out)",
-        "A. Bradford (G, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 4:25 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-13T21:25:00Z",
-      "start_time_pt": "1:25 PM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 13",
@@ -279,14 +200,9 @@
         "T. Shough (QB, Out)",
         "B. Brown (WR, Doubtful)"
       ],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-13T18:00:00Z",
-      "start_time_pt": "10:00 AM PT"
+      "home_injuries": [
+        "I. Ekwonu (OT, Out)"
+      ]
     },
     {
       "date": "Dec 13",
@@ -301,38 +217,24 @@
       "prediction": -0.66,
       "difference": -3.16,
       "away_injuries": [],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-13T18:00:00Z",
-      "start_time_pt": "10:00 AM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 13",
       "away_name": "Tennessee",
       "home_name": "Detroit",
       "neutral": 0,
-      "spread": 7.5,
+      "spread": 9.5,
       "away_qb": "Cam Ward",
       "home_qb": "Jared Goff",
       "starter_qb_out": false,
       "non_qb_inj_adj": -0.72,
       "prediction": 10.94,
-      "difference": 3.44,
+      "difference": 1.44,
       "away_injuries": [],
       "home_injuries": [
         "P. Sewell (OT, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-13T18:00:00Z",
-      "start_time_pt": "10:00 AM PT"
+      ]
     },
     {
       "date": "Dec 14",
@@ -347,15 +249,7 @@
       "prediction": 8.12,
       "difference": 1.62,
       "away_injuries": [],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/14 - 8:15 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-15T01:15:00Z",
-      "start_time_pt": "5:15 PM PT"
+      "home_injuries": []
     }
-  ],
-  "scores_updated_at": "2026-12-09 08:08 AM PST"
+  ]
 }
