@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-10 03:05 PM PST",
+  "updated_at": "2026-12-10 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 223,
+        "w": 224,
         "l": 203,
         "p": 0
       },
       "edge_1": {
-        "w": 145,
+        "w": 146,
         "l": 124,
         "p": 0
       },
       "edge_2": {
-        "w": 74,
+        "w": 75,
         "l": 59,
         "p": 0
       },
@@ -172,14 +172,6 @@
         "neutral": 0,
         "spread": -1.5,
         "prediction": -0.02
-      },
-      "2026-12-10|Lamar|Portland": {
-        "game_date": "2026-12-10",
-        "away_name": "Lamar",
-        "home_name": "Portland",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.98
       },
       "2026-12-10|Long Beach State|Illinois State": {
         "game_date": "2026-12-10",
