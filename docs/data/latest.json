@@ -87,10 +87,10 @@
       "difference": 2.48,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/10 - 4:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:47 - 1st",
+      "away_score": 3,
+      "home_score": 4,
       "pick_result": null,
       "start_time_utc": "2026-12-10T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -276,5 +276,5 @@
       "start_time_pt": "4:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-10 08:08 AM PST"
+  "scores_updated_at": "2026-12-10 01:08 PM PST"
 }
