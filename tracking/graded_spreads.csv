@@ -352,6 +352,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-08,nba,Boston Celtics,Atlanta Hawks,0,-5.5,-2.77,2.73,111,97,-14,L
 2026-12-08,nba,San Antonio Spurs,Memphis Grizzlies,0,-9.5,-6.75,2.75,109,91,-18,L
 2026-12-09,cbb,American,George Washington,0,13.5,13.45,-0.05,67,88,21,L
+2026-12-09,cbb,Arkansas-Pine Bluff,Murray State,0,42.5,37.52,-4.98,67,103,36,W
 2026-12-09,cbb,Campbell,Davidson,0,11.5,13.02,1.52,70,80,10,L
 2026-12-09,cbb,Coastal Carolina,East Carolina,0,6.5,6.94,0.44,59,53,-6,L
 2026-12-09,cbb,Eastern Illinois,Kansas City,1,10.5,8.47,-2.03,69,82,13,L

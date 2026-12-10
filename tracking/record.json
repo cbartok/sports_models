@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-09 07:08 PM PST",
+  "updated_at": "2026-12-09 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 215,
+        "w": 216,
         "l": 200,
         "p": 0
       },
       "edge_1": {
-        "w": 141,
+        "w": 142,
         "l": 122,
         "p": 0
       },
       "edge_2": {
-        "w": 70,
+        "w": 71,
         "l": 58,
         "p": 0
       },
       "edge_3": {
-        "w": 32,
+        "w": 33,
         "l": 24,
         "p": 0
       }
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-09|Arkansas-Pine Bluff|Murray State": {
-        "game_date": "2026-12-09",
-        "away_name": "Arkansas-Pine Bluff",
-        "home_name": "Murray State",
-        "neutral": 0,
-        "spread": 42.5,
-        "prediction": 37.52
-      },
       "2026-12-09|Cal State Northridge|Fresno State": {
         "game_date": "2026-12-09",
         "away_name": "Cal State Northridge",
