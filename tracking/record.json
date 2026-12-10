@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-09 09:08 PM PST",
+  "updated_at": "2026-12-09 09:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 221,
+        "w": 223,
         "l": 203,
         "p": 0
       },
       "edge_1": {
-        "w": 144,
+        "w": 145,
         "l": 124,
         "p": 0
       },
       "edge_2": {
-        "w": 73,
+        "w": 74,
         "l": 59,
         "p": 0
       },
@@ -140,24 +140,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-09|Loyola Marymount|Nevada": {
-        "game_date": "2026-12-09",
-        "away_name": "Loyola Marymount",
-        "home_name": "Nevada",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 11.98
-      },
-      "2026-12-09|Utah State|BYU": {
-        "game_date": "2026-12-09",
-        "away_name": "Utah State",
-        "home_name": "BYU",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 3.44
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-12|Navy|Army": {
         "game_date": "2026-12-12",

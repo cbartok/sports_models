@@ -366,6 +366,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-09,cbb,James Madison,North Carolina A&T,0,-5.5,-4.54,0.96,78,65,-13,L
 2026-12-09,cbb,Kennesaw State,Georgia State,0,-1.5,-0.34,1.16,75,73,-2,L
 2026-12-09,cbb,Kent State,Central Michigan,0,-4.5,-3.32,1.18,86,71,-15,L
+2026-12-09,cbb,Loyola Marymount,Nevada,0,12.5,11.98,-0.52,68,78,10,W
 2026-12-09,cbb,Michigan,Rutgers,0,-5.5,-2.8,2.7,73,83,10,W
 2026-12-09,cbb,Michigan State,Maryland,0,-4.5,-4.51,-0.01,76,66,-10,W
 2026-12-09,cbb,NJIT,New Haven,0,2.5,5.39,2.89,63,60,-3,L
@@ -384,6 +385,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-09,cbb,UMass-Lowell,Sacred Heart,0,-2.5,-3.17,-0.67,63,62,-1,L
 2026-12-09,cbb,UT Arlington,Stephen F. Austin,0,7.5,8.25,0.75,79,90,11,W
 2026-12-09,cbb,UT-Martin,North Alabama,0,-4.5,-3.44,1.06,83,67,-16,L
+2026-12-09,cbb,Utah State,BYU,0,5.5,3.44,-2.06,95,82,-13,W
 2026-12-09,cbb,Washington State,Weber State,0,-7.5,-7.49,0.01,75,76,1,W
 2026-12-09,cbb,West Virginia,Pitt,1,-2.5,-2.32,0.18,93,59,-34,L
 2026-12-09,cbb,Western Michigan,UMass,0,1.5,2.21,0.71,74,77,3,W
