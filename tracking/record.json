@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 05:01 AM PST",
+  "updated_at": "2026-12-10 05:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -286,6 +286,14 @@
         "neutral": 1,
         "spread": 7.0,
         "prediction": 12.89
+      },
+      "2026-12-16|South Alabama|Fresno State": {
+        "game_date": "2026-12-16",
+        "away_name": "South Alabama",
+        "home_name": "Fresno State",
+        "neutral": 1,
+        "spread": 5.5,
+        "prediction": 8.5
       }
     },
     "nfl": {
