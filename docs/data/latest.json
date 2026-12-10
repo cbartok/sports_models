@@ -289,9 +289,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:57 - 2nd",
-      "away_score": 55,
-      "home_score": 62,
+      "status_detail": "1:25 - 2nd",
+      "away_score": 60,
+      "home_score": 71,
       "pick_result": null,
       "start_time_utc": "2026-12-10T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -388,11 +388,11 @@
         "G. Warren (G, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "2:25 - 2nd",
-      "away_score": 65,
-      "home_score": 68,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 73,
+      "home_score": 77,
+      "pick_result": "W",
       "start_time_utc": "2026-12-10T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
     },
@@ -646,9 +646,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:35 - 2nd",
-      "away_score": 85,
-      "home_score": 68,
+      "status_detail": "0:29 - 2nd",
+      "away_score": 95,
+      "home_score": 82,
       "pick_result": null,
       "start_time_utc": "2026-12-10T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -710,5 +710,5 @@
       "start_time_pt": "4:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-09 08:48 PM PST"
+  "scores_updated_at": "2026-12-09 09:08 PM PST"
 }

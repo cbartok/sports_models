@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09 08:28 PM PST",
+  "updated_at": "2026-12-09 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 220,
+        "w": 221,
         "l": 203,
         "p": 0
       },
@@ -148,14 +148,6 @@
         "neutral": 0,
         "spread": 12.5,
         "prediction": 11.98
-      },
-      "2026-12-09|New Mexico State|Saint Mary's": {
-        "game_date": "2026-12-09",
-        "away_name": "New Mexico State",
-        "home_name": "Saint Mary's",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 17.46
       },
       "2026-12-09|Utah State|BYU": {
         "game_date": "2026-12-09",
