@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 12:02 AM PST",
+  "updated_at": "2026-12-11 05:00 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -140,7 +140,120 @@
     }
   },
   "pending": {
-    "cbb": {},
+    "cbb": {
+      "2026-12-11|Army|Columbia": {
+        "game_date": "2026-12-11",
+        "away_name": "Army",
+        "home_name": "Columbia",
+        "neutral": 0,
+        "spread": 10.5,
+        "prediction": 13.16
+      },
+      "2026-12-11|Denver|UTSA": {
+        "game_date": "2026-12-11",
+        "away_name": "Denver",
+        "home_name": "UTSA",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": -1.85
+      },
+      "2026-12-11|Grand Canyon|Memphis": {
+        "game_date": "2026-12-11",
+        "away_name": "Grand Canyon",
+        "home_name": "Memphis",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": 1.95
+      },
+      "2026-12-11|Lamar|Oregon State": {
+        "game_date": "2026-12-11",
+        "away_name": "Lamar",
+        "home_name": "Oregon State",
+        "neutral": 0,
+        "spread": 13.5,
+        "prediction": 13.69
+      },
+      "2026-12-11|Montana State|San Diego State": {
+        "game_date": "2026-12-11",
+        "away_name": "Montana State",
+        "home_name": "San Diego State",
+        "neutral": 0,
+        "spread": 14.5,
+        "prediction": 13.14
+      },
+      "2026-12-11|North Carolina Central|Drake": {
+        "game_date": "2026-12-11",
+        "away_name": "North Carolina Central",
+        "home_name": "Drake",
+        "neutral": 0,
+        "spread": 18.5,
+        "prediction": 15.36
+      },
+      "2026-12-11|Northern Iowa|UC-Irvine": {
+        "game_date": "2026-12-11",
+        "away_name": "Northern Iowa",
+        "home_name": "UC-Irvine",
+        "neutral": 0,
+        "spread": 11.5,
+        "prediction": 10.42
+      },
+      "2026-12-11|Prairie View|San Diego": {
+        "game_date": "2026-12-11",
+        "away_name": "Prairie View",
+        "home_name": "San Diego",
+        "neutral": 0,
+        "spread": 18.5,
+        "prediction": 15.74
+      },
+      "2026-12-11|South Carolina State|Northern Kentucky": {
+        "game_date": "2026-12-11",
+        "away_name": "South Carolina State",
+        "home_name": "Northern Kentucky",
+        "neutral": 0,
+        "spread": 8.5,
+        "prediction": 9.72
+      },
+      "2026-12-11|Tennessee|Purdue": {
+        "game_date": "2026-12-11",
+        "away_name": "Tennessee",
+        "home_name": "Purdue",
+        "neutral": 0,
+        "spread": -2.5,
+        "prediction": -1.2
+      },
+      "2026-12-11|Tennessee State|Western Illinois": {
+        "game_date": "2026-12-11",
+        "away_name": "Tennessee State",
+        "home_name": "Western Illinois",
+        "neutral": 0,
+        "spread": -11.5,
+        "prediction": -10.06
+      },
+      "2026-12-11|UNC Greensboro|NC State": {
+        "game_date": "2026-12-11",
+        "away_name": "UNC Greensboro",
+        "home_name": "NC State",
+        "neutral": 0,
+        "spread": 23.5,
+        "prediction": 24.89
+      },
+      "2026-12-11|Wichita State|Kansas State": {
+        "game_date": "2026-12-11",
+        "away_name": "Wichita State",
+        "home_name": "Kansas State",
+        "neutral": 1,
+        "spread": -6.5,
+        "prediction": -8.4
+      },
+      "2026-12-11|Wyoming|Colorado State": {
+        "game_date": "2026-12-11",
+        "away_name": "Wyoming",
+        "home_name": "Colorado State",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": 0.46
+      }
+    },
     "cfb": {
       "2026-12-12|Navy|Army": {
         "game_date": "2026-12-12",
