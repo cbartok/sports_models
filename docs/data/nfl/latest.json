@@ -22,10 +22,10 @@
       "home_injuries": [
         "D. Maye (QB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/10 - 8:15 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "8:15 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-11T01:15:00Z",
       "start_time_pt": "5:15 PM PT"
@@ -357,5 +357,5 @@
       "start_time_pt": "5:15 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-10 08:08 AM PST"
+  "scores_updated_at": "2026-12-10 05:28 PM PST"
 }
