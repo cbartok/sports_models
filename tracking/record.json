@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10 07:48 PM PST",
+  "updated_at": "2026-12-10 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 230,
+        "w": 231,
         "l": 209,
         "p": 0
       },
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-10|Cal State Fullerton|Idaho State": {
-        "game_date": "2026-12-10",
-        "away_name": "Cal State Fullerton",
-        "home_name": "Idaho State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -2.26
-      },
       "2026-12-10|Southeastern Louisiana|California": {
         "game_date": "2026-12-10",
         "away_name": "Southeastern Louisiana",
