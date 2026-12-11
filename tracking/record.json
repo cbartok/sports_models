@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-10 06:05 PM PST",
+  "updated_at": "2026-12-10 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 224,
-        "l": 204,
+        "w": 228,
+        "l": 205,
         "p": 0
       },
       "edge_1": {
-        "w": 146,
-        "l": 125,
+        "w": 148,
+        "l": 126,
         "p": 0
       },
       "edge_2": {
-        "w": 75,
+        "w": 77,
         "l": 60,
         "p": 0
       },
       "edge_3": {
-        "w": 34,
+        "w": 36,
         "l": 25,
         "p": 0
       }
@@ -149,14 +149,6 @@
         "spread": 7.5,
         "prediction": 5.94
       },
-      "2026-12-10|Bryant|Fordham": {
-        "game_date": "2026-12-10",
-        "away_name": "Bryant",
-        "home_name": "Fordham",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 12.93
-      },
       "2026-12-10|Cal State Fullerton|Idaho State": {
         "game_date": "2026-12-10",
         "away_name": "Cal State Fullerton",
@@ -180,22 +172,6 @@
         "neutral": 0,
         "spread": -1.5,
         "prediction": 0.48
-      },
-      "2026-12-10|Maryland-Eastern Shore|Virginia Tech": {
-        "game_date": "2026-12-10",
-        "away_name": "Maryland-Eastern Shore",
-        "home_name": "Virginia Tech",
-        "neutral": 0,
-        "spread": 36.5,
-        "prediction": 35.84
-      },
-      "2026-12-10|Mount St. Mary's|Coppin State": {
-        "game_date": "2026-12-10",
-        "away_name": "Mount St. Mary's",
-        "home_name": "Coppin State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 1.93
       },
       "2026-12-10|Nicholls State|Rice": {
         "game_date": "2026-12-10",
@@ -228,22 +204,6 @@
         "neutral": 0,
         "spread": 11.5,
         "prediction": 10.19
-      },
-      "2026-12-10|Vermont|Merrimack": {
-        "game_date": "2026-12-10",
-        "away_name": "Vermont",
-        "home_name": "Merrimack",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 5.81
-      },
-      "2026-12-10|William & Mary|Delaware": {
-        "game_date": "2026-12-10",
-        "away_name": "William & Mary",
-        "home_name": "Delaware",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": 2.73
       }
     },
     "cfb": {
