@@ -17,8 +17,8 @@
       "home_abbr": "BOS",
       "away_name": "San Antonio Spurs",
       "home_name": "Boston Celtics",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -1.5,
       "prediction": 2.47,
       "difference": 3.97,
@@ -33,7 +33,11 @@
         "Keldon Johnson (Out)",
         "Victor Wembanyama (Q)",
         "Dylan Harper (Q)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-12T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-11 12:48 PM PST"
 }
