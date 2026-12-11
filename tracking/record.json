@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10 08:48 PM PST",
+  "updated_at": "2026-12-10 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 231,
+        "w": 232,
         "l": 209,
         "p": 0
       },
       "edge_1": {
-        "w": 149,
+        "w": 150,
         "l": 129,
         "p": 0
       },
@@ -140,16 +140,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-10|Southeastern Louisiana|California": {
-        "game_date": "2026-12-10",
-        "away_name": "Southeastern Louisiana",
-        "home_name": "California",
-        "neutral": 0,
-        "spread": 20.5,
-        "prediction": 18.73
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-12|Navy|Army": {
         "game_date": "2026-12-12",
