@@ -23,9 +23,9 @@
         "D. Maye (QB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "0:19 - 3rd",
-      "away_score": 7,
-      "home_score": 3,
+      "status_detail": "8:56 - 4th",
+      "away_score": 10,
+      "home_score": 6,
       "pick_result": null,
       "start_time_utc": "2026-12-11T01:15:00Z",
       "start_time_pt": "5:15 PM PT"
@@ -357,5 +357,5 @@
       "start_time_pt": "5:15 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-10 07:28 PM PST"
+  "scores_updated_at": "2026-12-10 07:48 PM PST"
 }

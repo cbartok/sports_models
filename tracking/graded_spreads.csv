@@ -394,6 +394,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-10,cbb,Iowa State,Iowa,0,-1.5,-0.02,1.48,73,61,-12,L
 2026-12-10,cbb,Lamar,Portland,0,-1.5,0.98,2.48,79,88,9,W
 2026-12-10,cbb,Long Beach State,Illinois State,0,14.5,11.94,-2.56,54,78,24,L
+2026-12-10,cbb,Loyola (IL),Howard,0,-1.5,0.48,1.98,71,61,-10,L
 2026-12-10,cbb,Maryland-Eastern Shore,Virginia Tech,0,36.5,35.84,-0.66,51,83,32,W
 2026-12-10,cbb,Mount St. Mary's,Coppin State,0,-1.5,1.93,3.43,60,63,3,W
 2026-12-10,cbb,Nicholls State,Rice,0,11.5,10.56,-0.94,59,88,29,L
@@ -407,4 +408,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-10,nba,Indiana Pacers,Washington Wizards,0,-5.5,-3.79,1.71,105,106,1,W
 2026-12-10,nba,New Orleans Pelicans,Brooklyn Nets,0,-1.5,-0.54,0.96,116,121,5,W
 2026-12-10,nba,New York Knicks,Charlotte Hornets,0,-3.5,-7.96,-4.46,114,103,-11,W
+2026-12-10,nba,Portland Trail Blazers,Dallas Mavericks,0,1.5,-1.24,-2.74,95,129,34,L
 2026-12-10,nba,Toronto Raptors,Milwaukee Bucks,0,-7.5,-6.76,0.74,130,119,-11,L
