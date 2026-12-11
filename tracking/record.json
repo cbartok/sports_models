@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-10 06:08 PM PST",
+  "updated_at": "2026-12-10 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 228,
-        "l": 205,
+        "w": 229,
+        "l": 206,
         "p": 0
       },
       "edge_1": {
         "w": 148,
-        "l": 126,
+        "l": 127,
         "p": 0
       },
       "edge_2": {
@@ -101,12 +101,12 @@
     },
     "nba": {
       "all": {
-        "w": 9,
+        "w": 11,
         "l": 11,
         "p": 0
       },
       "edge_1": {
-        "w": 7,
+        "w": 8,
         "l": 8,
         "p": 0
       },
@@ -157,14 +157,6 @@
         "spread": -1.5,
         "prediction": -2.26
       },
-      "2026-12-10|Iowa State|Iowa": {
-        "game_date": "2026-12-10",
-        "away_name": "Iowa State",
-        "home_name": "Iowa",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.02
-      },
       "2026-12-10|Loyola (IL)|Howard": {
         "game_date": "2026-12-10",
         "away_name": "Loyola (IL)",
@@ -188,14 +180,6 @@
         "neutral": 0,
         "spread": 20.5,
         "prediction": 18.73
-      },
-      "2026-12-10|Southern Miss|McNeese State": {
-        "game_date": "2026-12-10",
-        "away_name": "Southern Miss",
-        "home_name": "McNeese State",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 11.87
       },
       "2026-12-10|UNC Asheville|St. Thomas": {
         "game_date": "2026-12-10",
@@ -1197,22 +1181,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 7.7
-      },
-      "2026-12-10|Indiana Pacers|Washington Wizards": {
-        "game_date": "2026-12-10",
-        "away_name": "Indiana Pacers",
-        "home_name": "Washington Wizards",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -3.79
-      },
-      "2026-12-10|Detroit Pistons|Philadelphia 76ers": {
-        "game_date": "2026-12-10",
-        "away_name": "Detroit Pistons",
-        "home_name": "Philadelphia 76ers",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 3.63
       },
       "2026-12-10|New Orleans Pelicans|Brooklyn Nets": {
         "game_date": "2026-12-10",
