@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 09:08 PM PST",
+  "updated_at": "2026-12-10 09:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -101,23 +101,23 @@
     },
     "nba": {
       "all": {
-        "w": 14,
-        "l": 15,
+        "w": 15,
+        "l": 17,
         "p": 0
       },
       "edge_1": {
         "w": 9,
-        "l": 9,
+        "l": 11,
         "p": 0
       },
       "edge_2": {
         "w": 5,
-        "l": 6,
+        "l": 8,
         "p": 0
       },
       "edge_3": {
         "w": 2,
-        "l": 3,
+        "l": 5,
         "p": 0
       }
     },
@@ -1109,30 +1109,6 @@
       }
     },
     "nba": {
-      "2026-12-10|Denver Nuggets|Golden State Warriors": {
-        "game_date": "2026-12-10",
-        "away_name": "Denver Nuggets",
-        "home_name": "Golden State Warriors",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -4.84
-      },
-      "2026-12-10|Utah Jazz|Los Angeles Lakers": {
-        "game_date": "2026-12-10",
-        "away_name": "Utah Jazz",
-        "home_name": "Los Angeles Lakers",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 11.41
-      },
-      "2026-12-10|Minnesota Timberwolves|Sacramento Kings": {
-        "game_date": "2026-12-10",
-        "away_name": "Minnesota Timberwolves",
-        "home_name": "Sacramento Kings",
-        "neutral": 0,
-        "spread": -10.5,
-        "prediction": -10.17
-      },
       "2026-12-10|Houston Rockets|LA Clippers": {
         "game_date": "2026-12-10",
         "away_name": "Houston Rockets",

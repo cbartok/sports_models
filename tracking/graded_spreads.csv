@@ -406,11 +406,14 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-10,cbb,William & Mary,Delaware,0,-2.5,2.73,5.23,69,84,15,W
 2026-12-10,nba,Chicago Bulls,Orlando Magic,0,8.5,7.7,-0.8,106,101,-5,W
 2026-12-10,nba,Cleveland Cavaliers,Miami Heat,0,2.5,2.24,-0.26,89,139,50,L
+2026-12-10,nba,Denver Nuggets,Golden State Warriors,0,-1.5,-4.84,-3.34,117,142,25,L
 2026-12-10,nba,Detroit Pistons,Philadelphia 76ers,0,4.5,3.63,-0.87,110,93,-17,W
 2026-12-10,nba,Indiana Pacers,Washington Wizards,0,-5.5,-3.79,1.71,105,106,1,W
+2026-12-10,nba,Minnesota Timberwolves,Sacramento Kings,0,-10.5,-10.17,0.33,106,109,3,W
 2026-12-10,nba,New Orleans Pelicans,Brooklyn Nets,0,-1.5,-0.54,0.96,116,121,5,W
 2026-12-10,nba,New York Knicks,Charlotte Hornets,0,-3.5,-7.96,-4.46,114,103,-11,W
 2026-12-10,nba,Oklahoma City Thunder,Phoenix Suns,0,-3.5,-3.26,0.24,123,104,-19,L
 2026-12-10,nba,Portland Trail Blazers,Dallas Mavericks,0,1.5,-1.24,-2.74,95,129,34,L
 2026-12-10,nba,Toronto Raptors,Milwaukee Bucks,0,-7.5,-6.76,0.74,130,119,-11,L
+2026-12-10,nba,Utah Jazz,Los Angeles Lakers,0,6.5,11.41,4.91,120,119,-1,L
 2026-12-10,nfl,Minnesota,New England,0,-4.5,-2.09,2.41,10,9,-1,W
