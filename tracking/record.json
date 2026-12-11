@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 07:28 PM PST",
+  "updated_at": "2026-12-10 07:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,7 +102,7 @@
     "nba": {
       "all": {
         "w": 14,
-        "l": 12,
+        "l": 13,
         "p": 0
       },
       "edge_1": {
@@ -1142,14 +1142,6 @@
       }
     },
     "nba": {
-      "2026-12-10|Toronto Raptors|Milwaukee Bucks": {
-        "game_date": "2026-12-10",
-        "away_name": "Toronto Raptors",
-        "home_name": "Milwaukee Bucks",
-        "neutral": 0,
-        "spread": -7.5,
-        "prediction": -6.76
-      },
       "2026-12-10|Portland Trail Blazers|Dallas Mavericks": {
         "game_date": "2026-12-10",
         "away_name": "Portland Trail Blazers",
@@ -1196,7 +1188,7 @@
         "home_name": "LA Clippers",
         "neutral": 0,
         "spread": -9.5,
-        "prediction": -11.17
+        "prediction": -11.15
       }
     },
     "tennis": {}
