@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 03:35 PM PST",
+  "updated_at": "2026-12-10 04:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1235,7 +1235,7 @@
         "away_name": "New York Knicks",
         "home_name": "Charlotte Hornets",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -3.5,
         "prediction": -7.96
       },
       "2026-12-10|Chicago Bulls|Orlando Magic": {
@@ -1243,7 +1243,7 @@
         "away_name": "Chicago Bulls",
         "home_name": "Orlando Magic",
         "neutral": 0,
-        "spread": 9.5,
+        "spread": 8.5,
         "prediction": 7.7
       },
       "2026-12-10|Indiana Pacers|Washington Wizards": {
@@ -1276,15 +1276,15 @@
         "home_name": "Miami Heat",
         "neutral": 0,
         "spread": 2.5,
-        "prediction": -0.83
+        "prediction": 2.24
       },
       "2026-12-10|Toronto Raptors|Milwaukee Bucks": {
         "game_date": "2026-12-10",
         "away_name": "Toronto Raptors",
         "home_name": "Milwaukee Bucks",
         "neutral": 0,
-        "spread": -6.5,
-        "prediction": -6.45
+        "spread": -7.5,
+        "prediction": -6.76
       },
       "2026-12-10|Portland Trail Blazers|Dallas Mavericks": {
         "game_date": "2026-12-10",
