@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-11 11:05 AM PST",
+  "updated_at": "2026-12-11 11:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 232,
+        "w": 233,
         "l": 209,
         "p": 0
       },
       "edge_1": {
-        "w": 150,
+        "w": 151,
         "l": 129,
         "p": 0
       },
       "edge_2": {
-        "w": 77,
+        "w": 78,
         "l": 60,
         "p": 0
       },
       "edge_3": {
-        "w": 36,
+        "w": 37,
         "l": 25,
         "p": 0
       }
@@ -148,14 +148,6 @@
         "neutral": 0,
         "spread": 10.5,
         "prediction": 13.16
-      },
-      "2026-12-11|Denver|UTSA": {
-        "game_date": "2026-12-11",
-        "away_name": "Denver",
-        "home_name": "UTSA",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -1.85
       },
       "2026-12-11|Grand Canyon|Memphis": {
         "game_date": "2026-12-11",
