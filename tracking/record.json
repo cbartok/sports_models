@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 08:28 PM PST",
+  "updated_at": "2026-12-10 08:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,7 +102,7 @@
     "nba": {
       "all": {
         "w": 14,
-        "l": 14,
+        "l": 15,
         "p": 0
       },
       "edge_1": {
@@ -1118,14 +1118,6 @@
       }
     },
     "nba": {
-      "2026-12-10|Oklahoma City Thunder|Phoenix Suns": {
-        "game_date": "2026-12-10",
-        "away_name": "Oklahoma City Thunder",
-        "home_name": "Phoenix Suns",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -3.26
-      },
       "2026-12-10|Denver Nuggets|Golden State Warriors": {
         "game_date": "2026-12-10",
         "away_name": "Denver Nuggets",
