@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 05:00 AM PST",
+  "updated_at": "2026-12-11 05:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -260,7 +260,7 @@
         "away_name": "Navy",
         "home_name": "Army",
         "neutral": 1,
-        "spread": -2.5,
+        "spread": -3.0,
         "prediction": 0.72
       },
       "2026-12-15|Buffalo|North Texas": {

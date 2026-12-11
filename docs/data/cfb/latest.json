@@ -1,17 +1,17 @@
 {
-  "slate_date": "2026-12-10",
-  "updated_at": "2026-12-10 05:02 AM PST",
+  "slate_date": "2026-12-11",
+  "updated_at": "2026-12-11 05:02 AM PST",
   "games": [
     {
       "date": "Dec 12",
       "away_name": "Navy",
       "home_name": "Army",
       "neutral": 1,
-      "spread": -2.5,
+      "spread": -3.0,
       "prediction": 0.72,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": 3.22,
+      "difference": 3.72,
       "away_injuries": [
         "L. Walker (RB, Out)",
         "J. Chalmers (RB, Out)",
@@ -19,14 +19,7 @@
       ],
       "home_injuries": [
         "B. Mott (WR, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 3:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-12T20:00:00Z",
-      "start_time_pt": "12:00 PM PT"
+      ]
     },
     {
       "date": "Dec 15",
@@ -43,14 +36,7 @@
         "B. Mays (WR, Out)",
         "T. Richards (WR, Out)"
       ],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/15 - 9:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-16T02:00:00Z",
-      "start_time_pt": "6:00 PM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 15",
@@ -63,14 +49,7 @@
       "qb_out_note": "",
       "difference": 5.89,
       "away_injuries": [],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/15 - 5:30 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-15T22:30:00Z",
-      "start_time_pt": "2:30 PM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 16",
@@ -89,15 +68,7 @@
       ],
       "home_injuries": [
         "B. Ramirez (RB, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/16 - 7:30 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-17T00:30:00Z",
-      "start_time_pt": "4:30 PM PT"
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-10 08:08 AM PST"
+  ]
 }
