@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-10 07:08 PM PST",
+  "updated_at": "2026-12-10 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 230,
-        "l": 207,
+        "l": 208,
         "p": 0
       },
       "edge_1": {
         "w": 149,
-        "l": 127,
+        "l": 128,
         "p": 0
       },
       "edge_2": {
@@ -101,7 +101,7 @@
     },
     "nba": {
       "all": {
-        "w": 13,
+        "w": 14,
         "l": 12,
         "p": 0
       },
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-10|Air Force|Austin Peay": {
-        "game_date": "2026-12-10",
-        "away_name": "Air Force",
-        "home_name": "Austin Peay",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 5.94
-      },
       "2026-12-10|Cal State Fullerton|Idaho State": {
         "game_date": "2026-12-10",
         "away_name": "Cal State Fullerton",
@@ -1150,14 +1142,6 @@
       }
     },
     "nba": {
-      "2026-12-10|New Orleans Pelicans|Brooklyn Nets": {
-        "game_date": "2026-12-10",
-        "away_name": "New Orleans Pelicans",
-        "home_name": "Brooklyn Nets",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.54
-      },
       "2026-12-10|Toronto Raptors|Milwaukee Bucks": {
         "game_date": "2026-12-10",
         "away_name": "Toronto Raptors",
