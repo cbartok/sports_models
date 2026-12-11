@@ -411,3 +411,4 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-10,nba,New York Knicks,Charlotte Hornets,0,-3.5,-7.96,-4.46,114,103,-11,W
 2026-12-10,nba,Portland Trail Blazers,Dallas Mavericks,0,1.5,-1.24,-2.74,95,129,34,L
 2026-12-10,nba,Toronto Raptors,Milwaukee Bucks,0,-7.5,-6.76,0.74,130,119,-11,L
+2026-12-10,nfl,Minnesota,New England,0,-4.5,-2.09,2.41,10,9,-1,W

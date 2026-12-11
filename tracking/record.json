@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 08:08 PM PST",
+  "updated_at": "2026-12-10 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,17 +47,17 @@
     },
     "nfl": {
       "all": {
-        "w": 6,
+        "w": 7,
         "l": 9,
         "p": 0
       },
       "edge_1": {
-        "w": 3,
+        "w": 4,
         "l": 7,
         "p": 0
       },
       "edge_2": {
-        "w": 1,
+        "w": 2,
         "l": 5,
         "p": 0
       },
@@ -185,14 +185,6 @@
       }
     },
     "nfl": {
-      "2026-12-10|Minnesota|New England": {
-        "game_date": "2026-12-10",
-        "away_name": "Minnesota",
-        "home_name": "New England",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -2.09
-      },
       "2026-12-13|Atlanta|Cleveland": {
         "game_date": "2026-12-13",
         "away_name": "Atlanta",
