@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 06:35 PM PST",
+  "updated_at": "2026-12-10 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -101,22 +101,22 @@
     },
     "nba": {
       "all": {
-        "w": 12,
+        "w": 13,
         "l": 11,
         "p": 0
       },
       "edge_1": {
-        "w": 8,
+        "w": 9,
         "l": 8,
         "p": 0
       },
       "edge_2": {
-        "w": 4,
+        "w": 5,
         "l": 5,
         "p": 0
       },
       "edge_3": {
-        "w": 1,
+        "w": 2,
         "l": 3,
         "p": 0
       }
@@ -1166,14 +1166,6 @@
       }
     },
     "nba": {
-      "2026-12-10|New York Knicks|Charlotte Hornets": {
-        "game_date": "2026-12-10",
-        "away_name": "New York Knicks",
-        "home_name": "Charlotte Hornets",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -7.96
-      },
       "2026-12-10|New Orleans Pelicans|Brooklyn Nets": {
         "game_date": "2026-12-10",
         "away_name": "New Orleans Pelicans",
