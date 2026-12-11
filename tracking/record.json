@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-10 05:35 PM PST",
+  "updated_at": "2026-12-10 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 224,
-        "l": 203,
+        "l": 204,
         "p": 0
       },
       "edge_1": {
         "w": 146,
-        "l": 124,
+        "l": 125,
         "p": 0
       },
       "edge_2": {
         "w": 75,
-        "l": 59,
+        "l": 60,
         "p": 0
       },
       "edge_3": {
@@ -172,14 +172,6 @@
         "neutral": 0,
         "spread": -1.5,
         "prediction": -0.02
-      },
-      "2026-12-10|Long Beach State|Illinois State": {
-        "game_date": "2026-12-10",
-        "away_name": "Long Beach State",
-        "home_name": "Illinois State",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 11.94
       },
       "2026-12-10|Loyola (IL)|Howard": {
         "game_date": "2026-12-10",
