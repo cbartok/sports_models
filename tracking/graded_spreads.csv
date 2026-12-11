@@ -408,6 +408,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-10,nba,Cleveland Cavaliers,Miami Heat,0,2.5,2.24,-0.26,89,139,50,L
 2026-12-10,nba,Denver Nuggets,Golden State Warriors,0,-1.5,-4.84,-3.34,117,142,25,L
 2026-12-10,nba,Detroit Pistons,Philadelphia 76ers,0,4.5,3.63,-0.87,110,93,-17,W
+2026-12-10,nba,Houston Rockets,LA Clippers,0,-9.5,-11.15,-1.65,127,113,-14,W
 2026-12-10,nba,Indiana Pacers,Washington Wizards,0,-5.5,-3.79,1.71,105,106,1,W
 2026-12-10,nba,Minnesota Timberwolves,Sacramento Kings,0,-10.5,-10.17,0.33,106,109,3,W
 2026-12-10,nba,New Orleans Pelicans,Brooklyn Nets,0,-1.5,-0.54,0.96,116,121,5,W

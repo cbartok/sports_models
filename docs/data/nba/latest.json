@@ -428,8 +428,8 @@
       "date": "2026-12-10",
       "tip_pt": "7:30 PM PT",
       "status": "Preview",
-      "game_state": "Live",
-      "status_detail": "4:03 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -437,8 +437,8 @@
       "home_abbr": "LAC",
       "away_name": "Houston Rockets",
       "home_name": "LA Clippers",
-      "away_score": 116,
-      "home_score": 101,
+      "away_score": 127,
+      "home_score": 113,
       "spread": -9.5,
       "prediction": -11.15,
       "difference": -1.65,
@@ -450,10 +450,10 @@
       "away_inj_delta": 0.0,
       "home_injuries": [],
       "away_injuries": [],
-      "pick_result": null,
+      "pick_result": "W",
       "start_time_utc": "2026-12-11T03:30:00Z",
       "start_time_pt": "7:30 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-10 09:48 PM PST"
+  "scores_updated_at": "2026-12-10 10:08 PM PST"
 }

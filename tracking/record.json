@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 09:48 PM PST",
+  "updated_at": "2026-12-10 10:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -101,12 +101,12 @@
     },
     "nba": {
       "all": {
-        "w": 15,
+        "w": 16,
         "l": 17,
         "p": 0
       },
       "edge_1": {
-        "w": 9,
+        "w": 10,
         "l": 11,
         "p": 0
       },
@@ -1108,16 +1108,7 @@
         }
       }
     },
-    "nba": {
-      "2026-12-10|Houston Rockets|LA Clippers": {
-        "game_date": "2026-12-10",
-        "away_name": "Houston Rockets",
-        "home_name": "LA Clippers",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -11.15
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }
