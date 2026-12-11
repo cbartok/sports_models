@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10 07:05 PM PST",
+  "updated_at": "2026-12-10 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 229,
-        "l": 206,
+        "w": 230,
+        "l": 207,
         "p": 0
       },
       "edge_1": {
-        "w": 148,
+        "w": 149,
         "l": 127,
         "p": 0
       },
@@ -165,14 +165,6 @@
         "spread": -1.5,
         "prediction": 0.48
       },
-      "2026-12-10|Nicholls State|Rice": {
-        "game_date": "2026-12-10",
-        "away_name": "Nicholls State",
-        "home_name": "Rice",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 10.56
-      },
       "2026-12-10|Southeastern Louisiana|California": {
         "game_date": "2026-12-10",
         "away_name": "Southeastern Louisiana",
@@ -180,14 +172,6 @@
         "neutral": 0,
         "spread": 20.5,
         "prediction": 18.73
-      },
-      "2026-12-10|UNC Asheville|St. Thomas": {
-        "game_date": "2026-12-10",
-        "away_name": "UNC Asheville",
-        "home_name": "St. Thomas",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 10.19
       }
     },
     "cfb": {
