@@ -2994,8 +2994,8 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 157,
-      "live_score": "+7",
+      "live_order": 160,
+      "live_score": "E",
       "open_book_odds": null,
       "odds_move": null
     },
@@ -4050,5 +4050,5 @@
       "odds_move": null
     }
   ],
-  "scores_updated_at": "2026-12-10 03:48 PM PST"
+  "scores_updated_at": "2026-12-10 04:08 PM PST"
 }
