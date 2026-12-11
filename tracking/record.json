@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 10:35 AM PST",
+  "updated_at": "2026-12-11 11:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1235,7 +1235,7 @@
         "away_name": "San Antonio Spurs",
         "home_name": "Boston Celtics",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -1.5,
         "prediction": 2.47
       }
     },
