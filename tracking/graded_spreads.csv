@@ -398,5 +398,6 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-10,cbb,Southern Miss,McNeese State,0,11.5,11.87,0.37,68,83,15,W
 2026-12-10,cbb,Vermont,Merrimack,0,4.5,5.81,1.31,84,74,-10,L
 2026-12-10,cbb,William & Mary,Delaware,0,-2.5,2.73,5.23,69,84,15,W
+2026-12-10,nba,Chicago Bulls,Orlando Magic,0,8.5,7.7,-0.8,106,101,-5,W
 2026-12-10,nba,Detroit Pistons,Philadelphia 76ers,0,4.5,3.63,-0.87,110,93,-17,W
 2026-12-10,nba,Indiana Pacers,Washington Wizards,0,-5.5,-3.79,1.71,105,106,1,W

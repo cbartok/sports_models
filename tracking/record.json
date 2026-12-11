@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 06:28 PM PST",
+  "updated_at": "2026-12-10 06:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -101,7 +101,7 @@
     },
     "nba": {
       "all": {
-        "w": 11,
+        "w": 12,
         "l": 11,
         "p": 0
       },
@@ -1174,14 +1174,6 @@
         "spread": -3.5,
         "prediction": -7.96
       },
-      "2026-12-10|Chicago Bulls|Orlando Magic": {
-        "game_date": "2026-12-10",
-        "away_name": "Chicago Bulls",
-        "home_name": "Orlando Magic",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 7.7
-      },
       "2026-12-10|New Orleans Pelicans|Brooklyn Nets": {
         "game_date": "2026-12-10",
         "away_name": "New Orleans Pelicans",
@@ -1227,7 +1219,7 @@
         "away_name": "Denver Nuggets",
         "home_name": "Golden State Warriors",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -1.5,
         "prediction": -4.85
       },
       "2026-12-10|Utah Jazz|Los Angeles Lakers": {
@@ -1252,7 +1244,7 @@
         "home_name": "LA Clippers",
         "neutral": 0,
         "spread": -9.5,
-        "prediction": -11.14
+        "prediction": -11.12
       }
     },
     "tennis": {}
