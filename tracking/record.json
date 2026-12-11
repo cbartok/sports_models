@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 04:05 PM PST",
+  "updated_at": "2026-12-10 04:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1300,14 +1300,14 @@
         "home_name": "Phoenix Suns",
         "neutral": 0,
         "spread": -3.5,
-        "prediction": -3.21
+        "prediction": -3.26
       },
       "2026-12-10|Denver Nuggets|Golden State Warriors": {
         "game_date": "2026-12-10",
         "away_name": "Denver Nuggets",
         "home_name": "Golden State Warriors",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": -2.5,
         "prediction": -4.95
       },
       "2026-12-10|Utah Jazz|Los Angeles Lakers": {
