@@ -88,11 +88,11 @@
       "home_injuries": [
         "N. Anderson (G, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "0:45 - 2nd",
-      "away_score": 58,
-      "home_score": 79,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 60,
+      "home_score": 81,
+      "pick_result": "L",
       "start_time_utc": "2026-12-12T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
     },
@@ -124,11 +124,11 @@
       "difference": -1.08,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "7:43 - 2nd",
-      "away_score": 64,
-      "home_score": 74,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 79,
+      "home_score": 89,
+      "pick_result": "W",
       "start_time_utc": "2026-12-12T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
     },
@@ -265,5 +265,5 @@
       "start_time_pt": "5:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-11 08:48 PM PST"
+  "scores_updated_at": "2026-12-11 09:08 PM PST"
 }

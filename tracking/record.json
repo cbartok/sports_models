@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-11 08:48 PM PST",
+  "updated_at": "2026-12-11 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 238,
-        "l": 215,
+        "w": 239,
+        "l": 216,
         "p": 0
       },
       "edge_1": {
-        "w": 155,
-        "l": 134,
+        "w": 156,
+        "l": 135,
         "p": 0
       },
       "edge_2": {
@@ -140,24 +140,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-11|Montana State|San Diego State": {
-        "game_date": "2026-12-11",
-        "away_name": "Montana State",
-        "home_name": "San Diego State",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 13.14
-      },
-      "2026-12-11|Northern Iowa|UC-Irvine": {
-        "game_date": "2026-12-11",
-        "away_name": "Northern Iowa",
-        "home_name": "UC-Irvine",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 10.42
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-12|Navy|Army": {
         "game_date": "2026-12-12",
