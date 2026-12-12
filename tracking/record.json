@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 05:04 AM PST",
+  "updated_at": "2026-12-12 09:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1869,7 +1869,72 @@
         }
       }
     },
-    "nba": {},
+    "nba": {
+      "2026-12-12|Milwaukee Bucks|Memphis Grizzlies": {
+        "game_date": "2026-12-12",
+        "away_name": "Milwaukee Bucks",
+        "home_name": "Memphis Grizzlies",
+        "neutral": 0,
+        "spread": 8.5,
+        "prediction": 9.49
+      },
+      "2026-12-12|Charlotte Hornets|Washington Wizards": {
+        "game_date": "2026-12-12",
+        "away_name": "Charlotte Hornets",
+        "home_name": "Washington Wizards",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": 3.38
+      },
+      "2026-12-12|Orlando Magic|Philadelphia 76ers": {
+        "game_date": "2026-12-12",
+        "away_name": "Orlando Magic",
+        "home_name": "Philadelphia 76ers",
+        "neutral": 0,
+        "spread": 2.5,
+        "prediction": 1.89
+      },
+      "2026-12-12|Golden State Warriors|Cleveland Cavaliers": {
+        "game_date": "2026-12-12",
+        "away_name": "Golden State Warriors",
+        "home_name": "Cleveland Cavaliers",
+        "neutral": 0,
+        "spread": 2.5,
+        "prediction": 1.87
+      },
+      "2026-12-12|New York Knicks|Miami Heat": {
+        "game_date": "2026-12-12",
+        "away_name": "New York Knicks",
+        "home_name": "Miami Heat",
+        "neutral": 0,
+        "spread": 2.5,
+        "prediction": 1.46
+      },
+      "2026-12-12|Minnesota Timberwolves|Phoenix Suns": {
+        "game_date": "2026-12-12",
+        "away_name": "Minnesota Timberwolves",
+        "home_name": "Phoenix Suns",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": -1.71
+      },
+      "2026-12-12|Denver Nuggets|Utah Jazz": {
+        "game_date": "2026-12-12",
+        "away_name": "Denver Nuggets",
+        "home_name": "Utah Jazz",
+        "neutral": 0,
+        "spread": -6.5,
+        "prediction": -3.53
+      },
+      "2026-12-12|Atlanta Hawks|Portland Trail Blazers": {
+        "game_date": "2026-12-12",
+        "away_name": "Atlanta Hawks",
+        "home_name": "Portland Trail Blazers",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": 0.08
+      }
+    },
     "tennis": {}
   }
 }
