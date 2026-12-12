@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11 08:08 PM PST",
+  "updated_at": "2026-12-11 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 237,
-        "l": 214,
+        "l": 215,
         "p": 0
       },
       "edge_1": {
         "w": 155,
-        "l": 133,
+        "l": 134,
         "p": 0
       },
       "edge_2": {
         "w": 79,
-        "l": 61,
+        "l": 62,
         "p": 0
       },
       "edge_3": {
@@ -164,14 +164,6 @@
         "neutral": 0,
         "spread": 11.5,
         "prediction": 10.42
-      },
-      "2026-12-11|Prairie View|San Diego": {
-        "game_date": "2026-12-11",
-        "away_name": "Prairie View",
-        "home_name": "San Diego",
-        "neutral": 0,
-        "spread": 18.5,
-        "prediction": 15.74
       }
     },
     "cfb": {
