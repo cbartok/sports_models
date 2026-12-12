@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-12 02:08 PM PST",
+  "updated_at": "2026-12-12 02:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 260,
-        "l": 233,
+        "w": 261,
+        "l": 235,
         "p": 0
       },
       "edge_1": {
-        "w": 168,
-        "l": 145,
+        "w": 169,
+        "l": 146,
         "p": 0
       },
       "edge_2": {
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-12|Arkansas State|St. Thomas": {
-        "game_date": "2026-12-12",
-        "away_name": "Arkansas State",
-        "home_name": "St. Thomas",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 3.9
-      },
       "2026-12-12|Cal State Fullerton|BYU": {
         "game_date": "2026-12-12",
         "away_name": "Cal State Fullerton",
@@ -172,14 +164,6 @@
         "neutral": 0,
         "spread": 11.5,
         "prediction": 11.22
-      },
-      "2026-12-12|Chicago State|Valparaiso": {
-        "game_date": "2026-12-12",
-        "away_name": "Chicago State",
-        "home_name": "Valparaiso",
-        "neutral": 0,
-        "spread": 15.5,
-        "prediction": 13.83
       },
       "2026-12-12|Clemson|TCU": {
         "game_date": "2026-12-12",
@@ -228,14 +212,6 @@
         "neutral": 0,
         "spread": 23.5,
         "prediction": 21.22
-      },
-      "2026-12-12|Florida State|Texas A&M": {
-        "game_date": "2026-12-12",
-        "away_name": "Florida State",
-        "home_name": "Texas A&M",
-        "neutral": 1,
-        "spread": 5.5,
-        "prediction": 5.8
       },
       "2026-12-12|Gonzaga|Creighton": {
         "game_date": "2026-12-12",

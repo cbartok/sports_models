@@ -433,13 +433,16 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-11,cbb,Wichita State,Kansas State,1,-6.5,-8.4,-1.9,69,75,6,L
 2026-12-11,cbb,Wyoming,Colorado State,0,-1.5,0.46,1.96,84,88,4,W
 2026-12-11,nba,San Antonio Spurs,Boston Celtics,1,-2.5,-3.41,-0.91,84,94,10,L
+2026-12-12,cbb,Arkansas State,St. Thomas,0,2.5,3.9,1.4,84,96,12,W
 2026-12-12,cbb,Arkansas-Pine Bluff,Eastern Illinois,0,13.5,11.18,-2.32,47,68,21,L
 2026-12-12,cbb,Boston University,Maine,0,-4.5,-2.23,2.27,75,49,-26,L
 2026-12-12,cbb,Butler,Providence,0,7.5,7.38,-0.12,67,97,30,L
 2026-12-12,cbb,Campbell,Gardner-Webb,0,-7.5,-8.58,-1.08,75,71,-4,L
 2026-12-12,cbb,Central Michigan,Eastern Michigan,0,6.5,7.61,1.11,44,67,23,W
+2026-12-12,cbb,Chicago State,Valparaiso,0,15.5,13.83,-1.67,57,87,30,L
 2026-12-12,cbb,Dartmouth,New Hampshire,0,-1.5,2.56,4.06,87,75,-12,L
 2026-12-12,cbb,Florida A&M,Tulsa,0,32.5,30.49,-2.01,64,85,21,W
+2026-12-12,cbb,Florida State,Texas A&M,1,5.5,5.8,0.3,90,95,5,L
 2026-12-12,cbb,George Washington,Boston College,0,3.5,1.83,-1.67,77,74,-3,W
 2026-12-12,cbb,Georgia Tech,Florida,1,23.5,21.08,-2.42,77,92,15,W
 2026-12-12,cbb,Hofstra,Quinnipiac,0,-2.5,-2.9,-0.4,63,66,3,L

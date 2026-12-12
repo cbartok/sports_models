@@ -8,8 +8,8 @@
       "date": "2026-12-12",
       "tip_pt": "2:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/12 - 5:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "3:56 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -17,8 +17,8 @@
       "home_abbr": "MEM",
       "away_name": "Milwaukee Bucks",
       "home_name": "Memphis Grizzlies",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 10,
+      "home_score": 21,
       "spread": 7.5,
       "prediction": 9.33,
       "difference": 1.83,
@@ -294,5 +294,5 @@
       "start_time_pt": "7:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-12 02:08 PM PST"
+  "scores_updated_at": "2026-12-12 02:28 PM PST"
 }
