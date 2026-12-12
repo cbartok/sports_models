@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12 11:05 AM PST",
+  "updated_at": "2026-12-12 11:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 239,
-        "l": 216,
+        "l": 217,
         "p": 0
       },
       "edge_1": {
         "w": 156,
-        "l": 135,
+        "l": 136,
         "p": 0
       },
       "edge_2": {
         "w": 79,
-        "l": 62,
+        "l": 63,
         "p": 0
       },
       "edge_3": {
         "w": 38,
-        "l": 25,
+        "l": 26,
         "p": 0
       }
     },
@@ -820,14 +820,6 @@
         "neutral": 1,
         "spread": -10.5,
         "prediction": -11.27
-      },
-      "2026-12-12|Villanova|Wisconsin": {
-        "game_date": "2026-12-12",
-        "away_name": "Villanova",
-        "home_name": "Wisconsin",
-        "neutral": 1,
-        "spread": -4.5,
-        "prediction": -1.26
       },
       "2026-12-12|Washington State|UNLV": {
         "game_date": "2026-12-12",
