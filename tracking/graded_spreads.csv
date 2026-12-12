@@ -451,10 +451,12 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Longwood,Delaware State,0,-6.5,-5.96,0.54,80,91,11,W
 2026-12-12,cbb,Louisiana,Oral Roberts,0,5.5,5.12,-0.38,67,68,1,W
 2026-12-12,cbb,Louisiana-Monroe,Ole Miss,1,30.5,28.36,-2.14,58,85,27,W
+2026-12-12,cbb,Louisville,Kentucky,0,-2.5,-1.33,1.17,66,68,2,W
 2026-12-12,cbb,Merrimack,Michigan State,0,28.5,27.38,-1.12,55,83,28,W
 2026-12-12,cbb,Miami (OH),High Point,1,9.5,8.21,-1.29,69,92,23,L
 2026-12-12,cbb,Minnesota,SMU,1,-1.5,-1.4,0.1,84,85,1,W
 2026-12-12,cbb,Missouri State,Tarleton State,0,7.5,9.14,1.64,58,66,8,W
+2026-12-12,cbb,Norfolk State,Hampton,0,3.5,6.25,2.75,73,86,13,W
 2026-12-12,cbb,North Carolina A&T,Furman,0,11.5,10.93,-0.57,76,91,15,L
 2026-12-12,cbb,North Florida,South Dakota,0,6.5,7.04,0.54,89,82,-7,L
 2026-12-12,cbb,Northern Illinois,Lindenwood,0,-5.5,-4.01,1.49,61,67,6,W
@@ -483,3 +485,4 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Washington State,UNLV,1,4.5,5.37,0.87,72,66,-6,L
 2026-12-12,cbb,West Georgia,Vanderbilt,0,42.5,39.62,-2.88,59,109,50,L
 2026-12-12,cbb,Youngstown State,South Carolina,0,17.5,17.23,-0.27,67,76,9,W
+2026-12-12,cfb,Navy,Army,1,-2.5,0.72,3.22,24,27,3,W

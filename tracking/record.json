@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-12 03:08 PM PST",
+  "updated_at": "2026-12-12 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 265,
+        "w": 267,
         "l": 240,
         "p": 0
       },
       "edge_1": {
-        "w": 169,
+        "w": 171,
         "l": 149,
         "p": 0
       },
       "edge_2": {
-        "w": 84,
+        "w": 85,
         "l": 70,
         "p": 0
       },
@@ -25,22 +25,22 @@
     },
     "cfb": {
       "all": {
-        "w": 7,
+        "w": 8,
         "l": 3,
         "p": 0
       },
       "edge_1": {
-        "w": 6,
+        "w": 7,
         "l": 3,
         "p": 0
       },
       "edge_2": {
-        "w": 3,
+        "w": 4,
         "l": 2,
         "p": 0
       },
       "edge_3": {
-        "w": 1,
+        "w": 2,
         "l": 2,
         "p": 0
       }
@@ -253,14 +253,6 @@
         "spread": 1.5,
         "prediction": -0.18
       },
-      "2026-12-12|Louisville|Kentucky": {
-        "game_date": "2026-12-12",
-        "away_name": "Louisville",
-        "home_name": "Kentucky",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -1.33
-      },
       "2026-12-12|Mercyhurst|Syracuse": {
         "game_date": "2026-12-12",
         "away_name": "Mercyhurst",
@@ -300,14 +292,6 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 5.16
-      },
-      "2026-12-12|Norfolk State|Hampton": {
-        "game_date": "2026-12-12",
-        "away_name": "Norfolk State",
-        "home_name": "Hampton",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 6.25
       },
       "2026-12-12|North Dakota|Cal State Northridge": {
         "game_date": "2026-12-12",
@@ -463,14 +447,6 @@
       }
     },
     "cfb": {
-      "2026-12-12|Navy|Army": {
-        "game_date": "2026-12-12",
-        "away_name": "Navy",
-        "home_name": "Army",
-        "neutral": 1,
-        "spread": -2.5,
-        "prediction": 0.72
-      },
       "2026-12-15|Buffalo|North Texas": {
         "game_date": "2026-12-15",
         "away_name": "Buffalo",
