@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12 12:05 PM PST",
+  "updated_at": "2026-12-12 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 243,
-        "l": 217,
+        "w": 247,
+        "l": 220,
         "p": 0
       },
       "edge_1": {
-        "w": 159,
-        "l": 136,
+        "w": 162,
+        "l": 139,
         "p": 0
       },
       "edge_2": {
-        "w": 81,
-        "l": 63,
+        "w": 82,
+        "l": 65,
         "p": 0
       },
       "edge_3": {
-        "w": 38,
-        "l": 26,
+        "w": 39,
+        "l": 27,
         "p": 0
       }
     },
@@ -157,14 +157,6 @@
         "spread": 13.5,
         "prediction": 11.18
       },
-      "2026-12-12|Boston University|Maine": {
-        "game_date": "2026-12-12",
-        "away_name": "Boston University",
-        "home_name": "Maine",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -2.23
-      },
       "2026-12-12|Butler|Providence": {
         "game_date": "2026-12-12",
         "away_name": "Butler",
@@ -236,14 +228,6 @@
         "neutral": 0,
         "spread": -1.5,
         "prediction": -1.53
-      },
-      "2026-12-12|Dartmouth|New Hampshire": {
-        "game_date": "2026-12-12",
-        "away_name": "Dartmouth",
-        "home_name": "New Hampshire",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 2.56
       },
       "2026-12-12|DePaul|Saint Louis": {
         "game_date": "2026-12-12",
@@ -413,14 +397,6 @@
         "spread": 1.5,
         "prediction": -1.0
       },
-      "2026-12-12|Miami (OH)|High Point": {
-        "game_date": "2026-12-12",
-        "away_name": "Miami (OH)",
-        "home_name": "High Point",
-        "neutral": 1,
-        "spread": 9.5,
-        "prediction": 8.21
-      },
       "2026-12-12|Minnesota|SMU": {
         "game_date": "2026-12-12",
         "away_name": "Minnesota",
@@ -444,14 +420,6 @@
         "neutral": 1,
         "spread": 5.5,
         "prediction": 5.37
-      },
-      "2026-12-12|Missouri State|Tarleton State": {
-        "game_date": "2026-12-12",
-        "away_name": "Missouri State",
-        "home_name": "Tarleton State",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 9.14
       },
       "2026-12-12|Montana|Cal Poly": {
         "game_date": "2026-12-12",
@@ -525,14 +493,6 @@
         "spread": -6.5,
         "prediction": -5.4
       },
-      "2026-12-12|Old Dominion|George Mason": {
-        "game_date": "2026-12-12",
-        "away_name": "Old Dominion",
-        "home_name": "George Mason",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 9.82
-      },
       "2026-12-12|Penn State|Illinois": {
         "game_date": "2026-12-12",
         "away_name": "Penn State",
@@ -540,14 +500,6 @@
         "neutral": 0,
         "spread": 30.5,
         "prediction": 28.82
-      },
-      "2026-12-12|Princeton|LIU": {
-        "game_date": "2026-12-12",
-        "away_name": "Princeton",
-        "home_name": "LIU",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -4.6
       },
       "2026-12-12|Purdue-Fort Wayne|Buffalo": {
         "game_date": "2026-12-12",
@@ -740,14 +692,6 @@
         "neutral": 0,
         "spread": -5.5,
         "prediction": -4.54
-      },
-      "2026-12-12|UMBC|Wagner": {
-        "game_date": "2026-12-12",
-        "away_name": "UMBC",
-        "home_name": "Wagner",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 3.2
       },
       "2026-12-12|UMass|Kent State": {
         "game_date": "2026-12-12",
