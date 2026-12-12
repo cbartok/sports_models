@@ -21,8 +21,8 @@
         "B. Mott (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:21 - 1st",
-      "away_score": 0,
+      "status_detail": "14:52 - 2nd",
+      "away_score": 7,
       "home_score": 7,
       "pick_result": null,
       "start_time_utc": "2026-12-12T20:00:00Z",
@@ -164,5 +164,5 @@
       "start_time_pt": "8:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-12 12:28 PM PST"
+  "scores_updated_at": "2026-12-12 12:48 PM PST"
 }
