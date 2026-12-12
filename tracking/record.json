@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-12 12:08 PM PST",
+  "updated_at": "2026-12-12 12:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 247,
-        "l": 220,
+        "l": 221,
         "p": 0
       },
       "edge_1": {
         "w": 162,
-        "l": 139,
+        "l": 140,
         "p": 0
       },
       "edge_2": {
@@ -172,14 +172,6 @@
         "neutral": 0,
         "spread": 22.5,
         "prediction": 21.67
-      },
-      "2026-12-12|Campbell|Gardner-Webb": {
-        "game_date": "2026-12-12",
-        "away_name": "Campbell",
-        "home_name": "Gardner-Webb",
-        "neutral": 0,
-        "spread": -7.5,
-        "prediction": -8.58
       },
       "2026-12-12|Canisius|Duquesne": {
         "game_date": "2026-12-12",
