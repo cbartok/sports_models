@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-11 07:05 PM PST",
+  "updated_at": "2026-12-11 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 235,
+        "w": 236,
         "l": 212,
         "p": 0
       },
       "edge_1": {
-        "w": 153,
+        "w": 154,
         "l": 132,
         "p": 0
       },
@@ -180,14 +180,6 @@
         "neutral": 0,
         "spread": 18.5,
         "prediction": 15.74
-      },
-      "2026-12-11|Tennessee|Purdue": {
-        "game_date": "2026-12-11",
-        "away_name": "Tennessee",
-        "home_name": "Purdue",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -1.2
       },
       "2026-12-11|Wichita State|Kansas State": {
         "game_date": "2026-12-11",
