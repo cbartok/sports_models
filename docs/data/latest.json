@@ -13,9 +13,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:47 - 2nd",
-      "away_score": 60,
-      "home_score": 72,
+      "status_detail": "5:50 - 2nd",
+      "away_score": 74,
+      "home_score": 81,
       "pick_result": null,
       "start_time_utc": "2026-12-12T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -31,9 +31,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:19 - 2nd",
-      "away_score": 39,
-      "home_score": 54,
+      "status_detail": "3:42 - 2nd",
+      "away_score": 43,
+      "home_score": 62,
       "pick_result": null,
       "start_time_utc": "2026-12-12T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -88,10 +88,10 @@
       "home_injuries": [
         "C. Chandler (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 4:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "14:44 - 1st",
+      "away_score": 5,
+      "home_score": 12,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:30:00Z",
       "start_time_pt": "1:30 PM PT"
@@ -179,9 +179,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:08 - 2nd",
-      "away_score": 39,
-      "home_score": 46,
+      "status_detail": "8:07 - 2nd",
+      "away_score": 45,
+      "home_score": 66,
       "pick_result": null,
       "start_time_utc": "2026-12-12T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -202,10 +202,10 @@
       "home_injuries": [
         "L. Bamgboye (F, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 4:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "14:38 - 1st",
+      "away_score": 7,
+      "home_score": 10,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:30:00Z",
       "start_time_pt": "1:30 PM PT"
@@ -316,9 +316,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:58 - 2nd",
-      "away_score": 35,
-      "home_score": 59,
+      "status_detail": "2:01 - 2nd",
+      "away_score": 58,
+      "home_score": 83,
       "pick_result": null,
       "start_time_utc": "2026-12-12T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -356,9 +356,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:51 - 2nd",
-      "away_score": 45,
-      "home_score": 59,
+      "status_detail": "9:52 - 2nd",
+      "away_score": 67,
+      "home_score": 75,
       "pick_result": null,
       "start_time_utc": "2026-12-12T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -489,9 +489,9 @@
         "T. Riley IV (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:01 - 1st",
-      "away_score": 12,
-      "home_score": 23,
+      "status_detail": "3:18 - 1st",
+      "away_score": 29,
+      "home_score": 33,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -530,10 +530,10 @@
       "difference": -1.68,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 4:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:47 - 1st",
+      "away_score": 14,
+      "home_score": 14,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:30:00Z",
       "start_time_pt": "1:30 PM PT"
@@ -585,9 +585,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:48 - 2nd",
-      "away_score": 36,
-      "home_score": 30,
+      "status_detail": "7:00 - 2nd",
+      "away_score": 53,
+      "home_score": 44,
       "pick_result": null,
       "start_time_utc": "2026-12-12T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -625,9 +625,9 @@
         "T. Noah (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "8:33 - 1st",
-      "away_score": 20,
-      "home_score": 18,
+      "status_detail": "2:43 - 1st",
+      "away_score": 34,
+      "home_score": 34,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -818,9 +818,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:32 - 1st",
-      "away_score": 14,
-      "home_score": 14,
+      "status_detail": "3:16 - 1st",
+      "away_score": 23,
+      "home_score": 30,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -836,9 +836,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:55 - 1st",
-      "away_score": 21,
-      "home_score": 28,
+      "status_detail": "1:09 - 1st",
+      "away_score": 39,
+      "home_score": 42,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -914,10 +914,10 @@
         "L. Cosby (F, Out)",
         "B. McCoy Jr. (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 4:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "12:12 - 1st",
+      "away_score": 10,
+      "home_score": 13,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:30:00Z",
       "start_time_pt": "1:30 PM PT"
@@ -934,11 +934,11 @@
       "home_injuries": [
         "T. Ahneman (C, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "1:52 - 2nd",
-      "away_score": 83,
-      "home_score": 83,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 85,
+      "home_score": 88,
+      "pick_result": "W",
       "start_time_utc": "2026-12-12T19:30:00Z",
       "start_time_pt": "11:30 AM PT"
     },
@@ -955,9 +955,9 @@
         "D. Brennan (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:17 - 2nd",
-      "away_score": 62,
-      "home_score": 57,
+      "status_detail": "1:21 - 2nd",
+      "away_score": 70,
+      "home_score": 72,
       "pick_result": null,
       "start_time_utc": "2026-12-12T19:30:00Z",
       "start_time_pt": "11:30 AM PT"
@@ -1120,10 +1120,10 @@
       "home_injuries": [
         "N. Zulemie (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 4:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "13:12 - 1st",
+      "away_score": 9,
+      "home_score": 5,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:30:00Z",
       "start_time_pt": "1:30 PM PT"
@@ -1159,10 +1159,10 @@
         "S. Wilcher (G, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 4:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "13:03 - 1st",
+      "away_score": 9,
+      "home_score": 8,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:30:00Z",
       "start_time_pt": "1:30 PM PT"
@@ -1296,9 +1296,9 @@
         "K. Bristow (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 34,
-      "home_score": 43,
+      "status_detail": "15:59 - 2nd",
+      "away_score": 40,
+      "home_score": 47,
       "pick_result": null,
       "start_time_utc": "2026-12-12T20:30:00Z",
       "start_time_pt": "12:30 PM PT"
@@ -1314,9 +1314,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:50 - 1st",
-      "away_score": 19,
-      "home_score": 19,
+      "status_detail": "0:00 - 1st",
+      "away_score": 29,
+      "home_score": 30,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -1351,11 +1351,11 @@
       "home_injuries": [
         "R. Godfrey (F, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "0:55 - 2nd",
-      "away_score": 99,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 101,
       "home_score": 132,
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-12T19:30:00Z",
       "start_time_pt": "11:30 AM PT"
     },
@@ -1371,11 +1371,11 @@
       "home_injuries": [
         "T. Rodgers (G, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "1:43 - 2nd",
-      "away_score": 60,
-      "home_score": 90,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 62,
+      "home_score": 94,
+      "pick_result": "L",
       "start_time_utc": "2026-12-12T19:30:00Z",
       "start_time_pt": "11:30 AM PT"
     },
@@ -1390,9 +1390,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 50,
-      "home_score": 42,
+      "status_detail": "16:07 - 2nd",
+      "away_score": 56,
+      "home_score": 52,
       "pick_result": null,
       "start_time_utc": "2026-12-12T20:25:00Z",
       "start_time_pt": "12:25 PM PT"
@@ -1444,9 +1444,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "14:19 - 2nd",
-      "away_score": 50,
-      "home_score": 49,
+      "status_detail": "5:34 - 2nd",
+      "away_score": 62,
+      "home_score": 74,
       "pick_result": null,
       "start_time_utc": "2026-12-12T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -1484,9 +1484,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:07 - 2nd",
-      "away_score": 52,
-      "home_score": 49,
+      "status_detail": "1:27 - 2nd",
+      "away_score": 68,
+      "home_score": 65,
       "pick_result": null,
       "start_time_utc": "2026-12-12T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -1576,9 +1576,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:41 - 1st",
-      "away_score": 13,
-      "home_score": 21,
+      "status_detail": "1:36 - 1st",
+      "away_score": 22,
+      "home_score": 28,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -1612,9 +1612,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:53 - 2nd",
-      "away_score": 67,
-      "home_score": 53,
+      "status_detail": "2:55 - 2nd",
+      "away_score": 79,
+      "home_score": 69,
       "pick_result": null,
       "start_time_utc": "2026-12-12T19:30:00Z",
       "start_time_pt": "11:30 AM PT"
@@ -1654,9 +1654,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:12 - 1st",
-      "away_score": 23,
-      "home_score": 17,
+      "status_detail": "Halftime",
+      "away_score": 30,
+      "home_score": 24,
       "pick_result": null,
       "start_time_utc": "2026-12-12T20:45:00Z",
       "start_time_pt": "12:45 PM PT"
@@ -1734,13 +1734,13 @@
         "M. Alessanco (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "6:35 - 1st",
-      "away_score": 13,
-      "home_score": 21,
+      "status_detail": "Halftime",
+      "away_score": 24,
+      "home_score": 34,
       "pick_result": null,
       "start_time_utc": "2026-12-12T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-12 01:28 PM PST"
+  "scores_updated_at": "2026-12-12 01:48 PM PST"
 }

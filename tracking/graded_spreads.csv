@@ -450,6 +450,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Missouri State,Tarleton State,0,7.5,9.14,1.64,58,66,8,W
 2026-12-12,cbb,North Florida,South Dakota,0,6.5,7.04,0.54,89,82,-7,L
 2026-12-12,cbb,Northern Illinois,Lindenwood,0,-5.5,-4.01,1.49,61,67,6,W
+2026-12-12,cbb,Ohio State,Notre Dame,0,-1.5,-0.79,0.71,85,88,3,W
 2026-12-12,cbb,Old Dominion,George Mason,0,11.5,9.82,-1.68,70,79,9,W
 2026-12-12,cbb,Penn State,Illinois,0,30.5,28.82,-1.68,63,115,52,L
 2026-12-12,cbb,Princeton,LIU,0,-5.5,-4.6,0.9,83,84,1,W
@@ -457,6 +458,8 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Rhode Island,Tulane,0,-3.5,-2.96,0.54,65,79,14,W
 2026-12-12,cbb,St. Bonaventure,Temple,1,-2.5,-2.79,-0.29,68,72,4,L
 2026-12-12,cbb,Stonehill,UMass-Lowell,0,9.5,12.07,2.57,72,66,-6,L
+2026-12-12,cbb,Tennessee Tech,Arizona,0,24.5,24.37,-0.13,101,132,31,L
+2026-12-12,cbb,Texas A&M-Corpus Christi,Boise State,0,17.5,13.93,-3.57,62,94,32,L
 2026-12-12,cbb,UCF,Indiana,0,12.5,12.14,-0.36,80,82,2,W
 2026-12-12,cbb,UMBC,Wagner,0,-1.5,3.2,4.7,51,62,11,W
 2026-12-12,cbb,UNC,Georgetown,0,1.5,-0.73,-2.23,79,71,-8,W

@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12 01:35 PM PST",
+  "updated_at": "2026-12-12 01:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 256,
-        "l": 228,
+        "w": 257,
+        "l": 230,
         "p": 0
       },
       "edge_1": {
         "w": 166,
-        "l": 143,
+        "l": 144,
         "p": 0
       },
       "edge_2": {
         "w": 83,
-        "l": 67,
+        "l": 68,
         "p": 0
       },
       "edge_3": {
         "w": 39,
-        "l": 27,
+        "l": 28,
         "p": 0
       }
     },
@@ -389,14 +389,6 @@
         "spread": 17.5,
         "prediction": 16.48
       },
-      "2026-12-12|Ohio State|Notre Dame": {
-        "game_date": "2026-12-12",
-        "away_name": "Ohio State",
-        "home_name": "Notre Dame",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.79
-      },
       "2026-12-12|Oklahoma State|Oklahoma": {
         "game_date": "2026-12-12",
         "away_name": "Oklahoma State",
@@ -508,22 +500,6 @@
         "neutral": 0,
         "spread": 1.5,
         "prediction": -1.56
-      },
-      "2026-12-12|Tennessee Tech|Arizona": {
-        "game_date": "2026-12-12",
-        "away_name": "Tennessee Tech",
-        "home_name": "Arizona",
-        "neutral": 0,
-        "spread": 24.5,
-        "prediction": 24.37
-      },
-      "2026-12-12|Texas A&M-Corpus Christi|Boise State": {
-        "game_date": "2026-12-12",
-        "away_name": "Texas A&M-Corpus Christi",
-        "home_name": "Boise State",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 13.93
       },
       "2026-12-12|Texas Southern|Georgia State": {
         "game_date": "2026-12-12",
