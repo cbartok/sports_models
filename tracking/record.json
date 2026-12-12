@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 04:35 PM PST",
+  "updated_at": "2026-12-11 05:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1228,7 +1228,7 @@
         "home_name": "Boston Celtics",
         "neutral": 1,
         "spread": -2.5,
-        "prediction": 0.69
+        "prediction": -3.41
       }
     },
     "tennis": {}

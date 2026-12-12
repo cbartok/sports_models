@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-11",
-  "updated_at": "2026-12-11 04:35 PM PST",
+  "updated_at": "2026-12-11 05:05 PM PST",
   "model_mode": "FULL",
   "games": [
     {
@@ -10,34 +10,28 @@
       "status": "Preview",
       "game_state": "Preview",
       "status_detail": "12/11 - 8:00 PM EST",
-      "lineup_status": "PROJ",
+      "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 1,
       "away_abbr": "SAS",
       "home_abbr": "BOS",
       "away_name": "San Antonio Spurs",
       "home_name": "Boston Celtics",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -2.5,
-      "prediction": 0.69,
-      "difference": 3.19,
+      "prediction": -3.41,
+      "difference": -0.91,
       "home_off_delta": -1.42,
       "home_def_delta": 0.32,
-      "away_off_delta": -2.41,
-      "away_def_delta": -1.32,
+      "away_off_delta": -0.23,
+      "away_def_delta": 0.39,
       "home_inj_delta": 0.0,
-      "away_inj_delta": -4.12,
+      "away_inj_delta": -0.23,
       "home_injuries": [],
       "away_injuries": [
-        "Keldon Johnson (Out)",
-        "Victor Wembanyama (Q)",
-        "Dylan Harper (Q)"
-      ],
-      "pick_result": null,
-      "start_time_utc": "2026-12-12T01:00:00Z",
-      "start_time_pt": "5:00 PM PT"
+        "Keldon Johnson (Out)"
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-11 04:48 PM PST"
+  ]
 }
