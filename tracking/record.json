@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12 03:35 PM PST",
+  "updated_at": "2026-12-12 03:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 267,
-        "l": 240,
+        "w": 271,
+        "l": 241,
         "p": 0
       },
       "edge_1": {
-        "w": 171,
+        "w": 174,
         "l": 149,
         "p": 0
       },
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-12|Cal State Fullerton|BYU": {
-        "game_date": "2026-12-12",
-        "away_name": "Cal State Fullerton",
-        "home_name": "BYU",
-        "neutral": 0,
-        "spread": 22.5,
-        "prediction": 21.67
-      },
       "2026-12-12|Canisius|Duquesne": {
         "game_date": "2026-12-12",
         "away_name": "Canisius",
@@ -164,14 +156,6 @@
         "neutral": 0,
         "spread": 11.5,
         "prediction": 11.22
-      },
-      "2026-12-12|Clemson|TCU": {
-        "game_date": "2026-12-12",
-        "away_name": "Clemson",
-        "home_name": "TCU",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 11.26
       },
       "2026-12-12|Colgate|Iona": {
         "game_date": "2026-12-12",
@@ -245,14 +229,6 @@
         "spread": 3.5,
         "prediction": 0.52
       },
-      "2026-12-12|Kansas City|Southeast Missouri State": {
-        "game_date": "2026-12-12",
-        "away_name": "Kansas City",
-        "home_name": "Southeast Missouri State",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.18
-      },
       "2026-12-12|Mercyhurst|Syracuse": {
         "game_date": "2026-12-12",
         "away_name": "Mercyhurst",
@@ -301,14 +277,6 @@
         "spread": 9.5,
         "prediction": 8.61
       },
-      "2026-12-12|Northwestern|Michigan": {
-        "game_date": "2026-12-12",
-        "away_name": "Northwestern",
-        "home_name": "Michigan",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 16.48
-      },
       "2026-12-12|Saint Mary's|New Mexico": {
         "game_date": "2026-12-12",
         "away_name": "Saint Mary's",
@@ -332,14 +300,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": -0.33
-      },
-      "2026-12-12|San Francisco|Fresno State": {
-        "game_date": "2026-12-12",
-        "away_name": "San Francisco",
-        "home_name": "Fresno State",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 2.13
       },
       "2026-12-12|Santa Clara|Murray State": {
         "game_date": "2026-12-12",
