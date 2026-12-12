@@ -433,4 +433,8 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-11,cbb,Wichita State,Kansas State,1,-6.5,-8.4,-1.9,69,75,6,L
 2026-12-11,cbb,Wyoming,Colorado State,0,-1.5,0.46,1.96,84,88,4,W
 2026-12-11,nba,San Antonio Spurs,Boston Celtics,1,-2.5,-3.41,-0.91,84,94,10,L
+2026-12-12,cbb,George Washington,Boston College,0,3.5,1.83,-1.67,77,74,-3,W
+2026-12-12,cbb,Georgia Tech,Florida,1,23.5,21.08,-2.42,77,92,15,W
+2026-12-12,cbb,UCF,Indiana,0,12.5,12.14,-0.36,80,82,2,W
+2026-12-12,cbb,UNC,Georgetown,0,1.5,-0.73,-2.23,79,71,-8,W
 2026-12-12,cbb,Villanova,Wisconsin,1,-4.5,-1.26,3.24,60,52,-8,L

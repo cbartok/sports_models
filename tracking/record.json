@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-12 11:08 AM PST",
+  "updated_at": "2026-12-12 11:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 239,
+        "w": 243,
         "l": 217,
         "p": 0
       },
       "edge_1": {
-        "w": 156,
+        "w": 159,
         "l": 136,
         "p": 0
       },
       "edge_2": {
-        "w": 79,
+        "w": 81,
         "l": 63,
         "p": 0
       },
@@ -292,22 +292,6 @@
         "neutral": 1,
         "spread": 5.5,
         "prediction": 5.8
-      },
-      "2026-12-12|George Washington|Boston College": {
-        "game_date": "2026-12-12",
-        "away_name": "George Washington",
-        "home_name": "Boston College",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 1.83
-      },
-      "2026-12-12|Georgia Tech|Florida": {
-        "game_date": "2026-12-12",
-        "away_name": "Georgia Tech",
-        "home_name": "Florida",
-        "neutral": 1,
-        "spread": 23.5,
-        "prediction": 21.08
       },
       "2026-12-12|Gonzaga|Creighton": {
         "game_date": "2026-12-12",
@@ -749,14 +733,6 @@
         "spread": 15.5,
         "prediction": 14.63
       },
-      "2026-12-12|UCF|Indiana": {
-        "game_date": "2026-12-12",
-        "away_name": "UCF",
-        "home_name": "Indiana",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 12.14
-      },
       "2026-12-12|UIC|Milwaukee": {
         "game_date": "2026-12-12",
         "away_name": "UIC",
@@ -780,14 +756,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 5.18
-      },
-      "2026-12-12|UNC|Georgetown": {
-        "game_date": "2026-12-12",
-        "away_name": "UNC",
-        "home_name": "Georgetown",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.73
       },
       "2026-12-12|UNC Wilmington|Georgia Southern": {
         "game_date": "2026-12-12",
