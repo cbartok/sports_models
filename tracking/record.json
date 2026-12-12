@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-12 01:08 PM PST",
+  "updated_at": "2026-12-12 01:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 254,
-        "l": 225,
+        "w": 256,
+        "l": 228,
         "p": 0
       },
       "edge_1": {
-        "w": 165,
-        "l": 142,
+        "w": 166,
+        "l": 143,
         "p": 0
       },
       "edge_2": {
@@ -156,14 +156,6 @@
         "neutral": 0,
         "spread": 13.5,
         "prediction": 11.18
-      },
-      "2026-12-12|Butler|Providence": {
-        "game_date": "2026-12-12",
-        "away_name": "Butler",
-        "home_name": "Providence",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 7.38
       },
       "2026-12-12|Cal State Fullerton|BYU": {
         "game_date": "2026-12-12",
@@ -389,22 +381,6 @@
         "spread": 9.5,
         "prediction": 8.61
       },
-      "2026-12-12|North Florida|South Dakota": {
-        "game_date": "2026-12-12",
-        "away_name": "North Florida",
-        "home_name": "South Dakota",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 7.04
-      },
-      "2026-12-12|Northern Illinois|Lindenwood": {
-        "game_date": "2026-12-12",
-        "away_name": "Northern Illinois",
-        "home_name": "Lindenwood",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -4.01
-      },
       "2026-12-12|Northwestern|Michigan": {
         "game_date": "2026-12-12",
         "away_name": "Northwestern",
@@ -428,22 +404,6 @@
         "neutral": 1,
         "spread": -6.5,
         "prediction": -5.4
-      },
-      "2026-12-12|Penn State|Illinois": {
-        "game_date": "2026-12-12",
-        "away_name": "Penn State",
-        "home_name": "Illinois",
-        "neutral": 0,
-        "spread": 30.5,
-        "prediction": 28.82
-      },
-      "2026-12-12|Rhode Island|Tulane": {
-        "game_date": "2026-12-12",
-        "away_name": "Rhode Island",
-        "home_name": "Tulane",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -2.96
       },
       "2026-12-12|Saint Mary's|New Mexico": {
         "game_date": "2026-12-12",

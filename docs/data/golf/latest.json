@@ -44,12 +44,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 56,
+      "live_order": 50,
       "live_score": "-2",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T51"
+      "live_pos": "T49"
     },
     {
       "name": "Chris Kirk",
@@ -103,7 +103,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T60"
+      "live_pos": "T59"
     },
     {
       "name": "Caleb VanArragon",
@@ -130,7 +130,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T41"
+      "live_pos": "T40"
     },
     {
       "name": "Max McGreevy",
@@ -157,7 +157,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T51"
+      "live_pos": "T49"
     },
     {
       "name": "Neal Shipley",
@@ -265,7 +265,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "8"
+      "live_pos": "T7"
     },
     {
       "name": "Joseph Bramlett",
@@ -292,7 +292,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T60"
+      "live_pos": "T59"
     },
     {
       "name": "John Marshall Butler",
@@ -341,12 +341,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 82,
+      "live_order": 85,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "Trent Phillips",
@@ -368,12 +368,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 33,
+      "live_order": 35,
       "live_score": "-4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T29"
     },
     {
       "name": "Barend Botha",
@@ -400,7 +400,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T118"
+      "live_pos": "T117"
     },
     {
       "name": "Yuta Sugiura",
@@ -422,12 +422,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 146,
-      "live_score": "+11",
+      "live_order": 148,
+      "live_score": "+12",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T145"
+      "live_pos": "T146"
     },
     {
       "name": "Robby Shelton",
@@ -449,12 +449,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 109,
-      "live_score": "+3",
+      "live_order": 116,
+      "live_score": "+4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T103"
+      "live_pos": "T110"
     },
     {
       "name": "Christiaan Maas",
@@ -476,7 +476,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 126,
+      "live_order": 127,
       "live_score": "+6",
       "open_book_odds": null,
       "odds_move": null,
@@ -503,12 +503,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 28,
+      "live_order": 30,
       "live_score": "-4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T29"
     },
     {
       "name": "Greyson Sigg",
@@ -562,7 +562,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T60"
+      "live_pos": "T59"
     },
     {
       "name": "Thomas Rosenmueller",
@@ -584,7 +584,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 19,
+      "live_order": 20,
       "live_score": "-5",
       "open_book_odds": null,
       "odds_move": null,
@@ -616,7 +616,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T41"
+      "live_pos": "T40"
     },
     {
       "name": "Luke Clanton",
@@ -638,12 +638,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 61,
+      "live_order": 60,
       "live_score": "-1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T60"
+      "live_pos": "T59"
     },
     {
       "name": "Cole Hammer",
@@ -692,7 +692,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 10,
+      "live_order": 11,
       "live_score": "-7",
       "open_book_odds": null,
       "odds_move": null,
@@ -719,12 +719,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 36,
+      "live_order": 38,
       "live_score": "-4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T29"
     },
     {
       "name": "Justin Biwer",
@@ -746,12 +746,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 39,
-      "live_score": "-4",
+      "live_order": 47,
+      "live_score": "-3",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T40"
     },
     {
       "name": "Ryo Ishikawa",
@@ -773,12 +773,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 62,
+      "live_order": 61,
       "live_score": "-1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T60"
+      "live_pos": "T59"
     },
     {
       "name": "Matthieu Pavon",
@@ -800,12 +800,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 78,
+      "live_order": 81,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "Will Cannon",
@@ -827,12 +827,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 92,
+      "live_order": 90,
       "live_score": "+1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T85"
+      "live_pos": "T86"
     },
     {
       "name": "Chris Korte",
@@ -854,12 +854,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 139,
+      "live_order": 138,
       "live_score": "+8",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T138"
+      "live_pos": "T137"
     },
     {
       "name": "Paul Peterson",
@@ -881,12 +881,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 83,
-      "live_score": "E",
+      "live_order": 70,
+      "live_score": "-1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T59"
     },
     {
       "name": "Patrick Fishburn",
@@ -913,7 +913,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T118"
+      "live_pos": "T117"
     },
     {
       "name": "Quade Cummins",
@@ -1016,12 +1016,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 59,
+      "live_order": 56,
       "live_score": "-2",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T51"
+      "live_pos": "T49"
     },
     {
       "name": "Vince Whaley",
@@ -1043,7 +1043,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 11,
+      "live_order": 9,
       "live_score": "-7",
       "open_book_odds": null,
       "odds_move": null,
@@ -1070,7 +1070,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 24,
+      "live_order": 25,
       "live_score": "-5",
       "open_book_odds": null,
       "odds_move": null,
@@ -1097,12 +1097,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 75,
+      "live_order": 78,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "Jesper Svensson",
@@ -1129,7 +1129,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T111"
+      "live_pos": "T110"
     },
     {
       "name": "Sanghun Shin",
@@ -1178,12 +1178,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 29,
+      "live_order": 31,
       "live_score": "-4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T29"
     },
     {
       "name": "Ben Carr",
@@ -1257,12 +1257,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 58,
+      "live_order": 57,
       "live_score": "-2",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T51"
+      "live_pos": "T49"
     },
     {
       "name": "Ryan Cole",
@@ -1284,12 +1284,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 48,
+      "live_order": 49,
       "live_score": "-3",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T41"
+      "live_pos": "T49"
     },
     {
       "name": "Sanghee Lee",
@@ -1311,12 +1311,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 150,
+      "live_order": 149,
       "live_score": "+12",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T148"
+      "live_pos": "T146"
     },
     {
       "name": "Filip Jakubcik",
@@ -1338,12 +1338,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 38,
+      "live_order": 29,
       "live_score": "-4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T29"
     },
     {
       "name": "Jackson Buchanan",
@@ -1370,7 +1370,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T118"
+      "live_pos": "T117"
     },
     {
       "name": "S.Y. Noh",
@@ -1424,7 +1424,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T85"
+      "live_pos": "T86"
     },
     {
       "name": "Jackson Van Paris",
@@ -1446,7 +1446,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 22,
+      "live_order": 23,
       "live_score": "-5",
       "open_book_odds": null,
       "odds_move": null,
@@ -1473,7 +1473,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 7,
+      "live_order": 6,
       "live_score": "-9",
       "open_book_odds": null,
       "odds_move": null,
@@ -1527,12 +1527,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 93,
-      "live_score": "+1",
+      "live_order": 84,
+      "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T85"
+      "live_pos": "T72"
     },
     {
       "name": "Mason Andersen",
@@ -1586,7 +1586,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T41"
+      "live_pos": "T40"
     },
     {
       "name": "Dylan Wu",
@@ -1608,7 +1608,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 23,
+      "live_order": 24,
       "live_score": "-5",
       "open_book_odds": null,
       "odds_move": null,
@@ -1635,7 +1635,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 25,
+      "live_order": 18,
       "live_score": "-5",
       "open_book_odds": null,
       "odds_move": null,
@@ -1689,12 +1689,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 88,
+      "live_order": 89,
       "live_score": "+1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T85"
+      "live_pos": "T86"
     },
     {
       "name": "Ben Martin",
@@ -1716,12 +1716,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 37,
+      "live_order": 39,
       "live_score": "-4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T29"
     },
     {
       "name": "Tyler Duncan",
@@ -1748,7 +1748,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T118"
+      "live_pos": "T117"
     },
     {
       "name": "Brice Garnett",
@@ -1770,12 +1770,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 90,
+      "live_order": 92,
       "live_score": "+1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T85"
+      "live_pos": "T86"
     },
     {
       "name": "Davis Chatfield",
@@ -1797,7 +1797,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 124,
+      "live_order": 125,
       "live_score": "+6",
       "open_book_odds": null,
       "odds_move": null,
@@ -1878,12 +1878,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 47,
+      "live_order": 40,
       "live_score": "-3",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T41"
+      "live_pos": "T40"
     },
     {
       "name": "Thomas Ponder",
@@ -1905,12 +1905,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 6,
-      "live_score": "-9",
+      "live_order": 7,
+      "live_score": "-8",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T4"
+      "live_pos": "T7"
     },
     {
       "name": "Travis Trace",
@@ -1959,12 +1959,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 60,
+      "live_order": 59,
       "live_score": "-1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T60"
+      "live_pos": "T59"
     },
     {
       "name": "Justin Lower",
@@ -1991,7 +1991,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T51"
+      "live_pos": "T49"
     },
     {
       "name": "Charlie Crockett",
@@ -2040,7 +2040,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 20,
+      "live_order": 21,
       "live_score": "-5",
       "open_book_odds": null,
       "odds_move": null,
@@ -2067,7 +2067,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 128,
+      "live_order": 129,
       "live_score": "+6",
       "open_book_odds": null,
       "odds_move": null,
@@ -2099,7 +2099,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T60"
+      "live_pos": "T59"
     },
     {
       "name": "Anthony Delisanti",
@@ -2121,12 +2121,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 35,
+      "live_order": 37,
       "live_score": "-4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T29"
     },
     {
       "name": "Brendon Jelley",
@@ -2148,12 +2148,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 34,
+      "live_order": 36,
       "live_score": "-4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T29"
     },
     {
       "name": "Carl Yuan",
@@ -2175,7 +2175,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 18,
+      "live_order": 19,
       "live_score": "-5",
       "open_book_odds": null,
       "odds_move": null,
@@ -2234,7 +2234,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T51"
+      "live_pos": "T49"
     },
     {
       "name": "Roger Sloan",
@@ -2261,7 +2261,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T51"
+      "live_pos": "T49"
     },
     {
       "name": "Patton Kizzire",
@@ -2283,12 +2283,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 89,
+      "live_order": 91,
       "live_score": "+1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T85"
+      "live_pos": "T86"
     },
     {
       "name": "James Nicholas",
@@ -2310,12 +2310,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 138,
+      "live_order": 137,
       "live_score": "+8",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T138"
+      "live_pos": "T137"
     },
     {
       "name": "Harrison Endycott",
@@ -2337,12 +2337,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 84,
-      "live_score": "E",
+      "live_order": 71,
+      "live_score": "-1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T59"
     },
     {
       "name": "Adam Svensson",
@@ -2391,12 +2391,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 57,
-      "live_score": "-2",
+      "live_order": 62,
+      "live_score": "-1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T51"
+      "live_pos": "T59"
     },
     {
       "name": "Will Gordon",
@@ -2418,12 +2418,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 31,
+      "live_order": 33,
       "live_score": "-4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T29"
     },
     {
       "name": "Joey Savoie",
@@ -2472,12 +2472,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 32,
+      "live_order": 34,
       "live_score": "-4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T29"
     },
     {
       "name": "Charlie Nikitas",
@@ -2499,7 +2499,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 107,
+      "live_order": 108,
       "live_score": "+3",
       "open_book_odds": null,
       "odds_move": null,
@@ -2553,12 +2553,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 76,
+      "live_order": 79,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "Zack Fischer",
@@ -2580,12 +2580,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 149,
-      "live_score": "+12",
+      "live_order": 150,
+      "live_score": "+14",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T148"
+      "live_pos": "150"
     },
     {
       "name": "Gordon Sargent",
@@ -2634,12 +2634,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 116,
+      "live_order": 110,
       "live_score": "+4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T111"
+      "live_pos": "T110"
     },
     {
       "name": "Corey Pereira",
@@ -2661,12 +2661,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 71,
+      "live_order": 73,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "K.H. Lee",
@@ -2688,12 +2688,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 87,
+      "live_order": 88,
       "live_score": "+1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T85"
+      "live_pos": "T86"
     },
     {
       "name": "Logan McAllister",
@@ -2715,12 +2715,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 79,
+      "live_order": 82,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "Joey Vrzich",
@@ -2747,7 +2747,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T111"
+      "live_pos": "T110"
     },
     {
       "name": "Drew Nesbitt",
@@ -2769,7 +2769,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 110,
+      "live_order": 109,
       "live_score": "+3",
       "open_book_odds": null,
       "odds_move": null,
@@ -2828,7 +2828,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T51"
+      "live_pos": "T49"
     },
     {
       "name": "Jeremy Paul",
@@ -2855,7 +2855,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T60"
+      "live_pos": "T59"
     },
     {
       "name": "Alejandro Tosti",
@@ -2877,7 +2877,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 123,
+      "live_order": 124,
       "live_score": "+6",
       "open_book_odds": null,
       "odds_move": null,
@@ -2909,7 +2909,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T60"
+      "live_pos": "T59"
     },
     {
       "name": "Jake Peacock",
@@ -2936,7 +2936,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T111"
+      "live_pos": "T110"
     },
     {
       "name": "Rafael Campos",
@@ -2958,12 +2958,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 70,
+      "live_order": 72,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "Bryan Lee",
@@ -2985,12 +2985,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 40,
-      "live_score": "-4",
+      "live_order": 28,
+      "live_score": "-5",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T17"
     },
     {
       "name": "Mark Goetz",
@@ -3118,12 +3118,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 80,
+      "live_order": 83,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "Drew Goodman",
@@ -3145,7 +3145,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 21,
+      "live_order": 22,
       "live_score": "-5",
       "open_book_odds": null,
       "odds_move": null,
@@ -3177,7 +3177,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T60"
+      "live_pos": "T59"
     },
     {
       "name": "Ryan Voois",
@@ -3280,7 +3280,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 108,
+      "live_order": 107,
       "live_score": "+3",
       "open_book_odds": null,
       "odds_move": null,
@@ -3307,12 +3307,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 85,
+      "live_order": 86,
       "live_score": "+1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T85"
+      "live_pos": "T86"
     },
     {
       "name": "Brandon Hoelzer",
@@ -3334,7 +3334,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 9,
+      "live_order": 10,
       "live_score": "-7",
       "open_book_odds": null,
       "odds_move": null,
@@ -3361,12 +3361,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 50,
+      "live_order": 48,
       "live_score": "-3",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T41"
+      "live_pos": "T40"
     },
     {
       "name": "Ford Clegg",
@@ -3388,12 +3388,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 147,
-      "live_score": "+11",
+      "live_order": 141,
+      "live_score": "+10",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T145"
+      "live_pos": "T141"
     },
     {
       "name": "Esteban Jaramillo",
@@ -3415,7 +3415,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 132,
+      "live_order": 123,
       "live_score": "+6",
       "open_book_odds": null,
       "odds_move": null,
@@ -3442,12 +3442,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 137,
-      "live_score": "+7",
+      "live_order": 140,
+      "live_score": "+8",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T133"
+      "live_pos": "T137"
     },
     {
       "name": "Jack Lundin",
@@ -3469,7 +3469,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 127,
+      "live_order": 128,
       "live_score": "+6",
       "open_book_odds": null,
       "odds_move": null,
@@ -3501,7 +3501,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T41"
+      "live_pos": "T40"
     },
     {
       "name": "Andrew Beckler",
@@ -3528,7 +3528,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T118"
+      "live_pos": "T117"
     },
     {
       "name": "Quentin Debove",
@@ -3555,7 +3555,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T41"
+      "live_pos": "T40"
     },
     {
       "name": "Felipe Alvarez",
@@ -3577,12 +3577,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 140,
+      "live_order": 139,
       "live_score": "+8",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T138"
+      "live_pos": "T137"
     },
     {
       "name": "Chez Reavie",
@@ -3631,12 +3631,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 72,
+      "live_order": 74,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "Tyson Alexander",
@@ -3658,12 +3658,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 81,
+      "live_order": 76,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "Seonghyeon An",
@@ -3712,12 +3712,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 148,
+      "live_order": 147,
       "live_score": "+12",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T148"
+      "live_pos": "T146"
     },
     {
       "name": "Sebastian Moss",
@@ -3739,12 +3739,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 73,
+      "live_order": 75,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "Michael Feagles",
@@ -3820,7 +3820,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 143,
+      "live_order": 144,
       "live_score": "+10",
       "open_book_odds": null,
       "odds_move": null,
@@ -3847,7 +3847,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 131,
+      "live_order": 132,
       "live_score": "+6",
       "open_book_odds": null,
       "odds_move": null,
@@ -3879,7 +3879,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T111"
+      "live_pos": "T110"
     },
     {
       "name": "Aaron Baddeley",
@@ -3901,7 +3901,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 125,
+      "live_order": 126,
       "live_score": "+6",
       "open_book_odds": null,
       "odds_move": null,
@@ -3928,12 +3928,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 30,
+      "live_order": 32,
       "live_score": "-4",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T28"
+      "live_pos": "T29"
     },
     {
       "name": "Adam Long",
@@ -3960,7 +3960,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T111"
+      "live_pos": "T110"
     },
     {
       "name": "Alex Price",
@@ -3982,7 +3982,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 142,
+      "live_order": 143,
       "live_score": "+10",
       "open_book_odds": null,
       "odds_move": null,
@@ -4036,7 +4036,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 141,
+      "live_order": 142,
       "live_score": "+10",
       "open_book_odds": null,
       "odds_move": null,
@@ -4088,12 +4088,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 74,
+      "live_order": 77,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "Ethan Evans",
@@ -4142,12 +4142,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 145,
-      "live_score": "+11",
+      "live_order": 146,
+      "live_score": "+12",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T145"
+      "live_pos": "T146"
     },
     {
       "name": "Ian Simon",
@@ -4169,12 +4169,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 77,
+      "live_order": 80,
       "live_score": "E",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T70"
+      "live_pos": "T72"
     },
     {
       "name": "Alejandro Alonso",
@@ -4196,12 +4196,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 86,
+      "live_order": 87,
       "live_score": "+1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T85"
+      "live_pos": "T86"
     },
     {
       "name": "Jackson Chandler",
@@ -4228,7 +4228,7 @@
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T41"
+      "live_pos": "T40"
     },
     {
       "name": "William Love",
@@ -4250,12 +4250,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 49,
-      "live_score": "-3",
+      "live_order": 58,
+      "live_score": "-2",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T41"
+      "live_pos": "T49"
     },
     {
       "name": "Ethan Tseng",
@@ -4277,7 +4277,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 130,
+      "live_order": 131,
       "live_score": "+6",
       "open_book_odds": null,
       "odds_move": null,
@@ -4304,7 +4304,7 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 129,
+      "live_order": 130,
       "live_score": "+6",
       "open_book_odds": null,
       "odds_move": null,
@@ -4331,12 +4331,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 91,
+      "live_order": 93,
       "live_score": "+1",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T85"
+      "live_pos": "T86"
     },
     {
       "name": "Robbie Higgins",
@@ -4359,12 +4359,12 @@
       "ev_pct": null,
       "quarter_kelly_pct": null,
       "live_order": 117,
-      "live_score": "+4",
+      "live_score": "+5",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T111"
+      "live_pos": "T117"
     }
   ],
-  "scores_updated_at": "2026-12-12 01:08 PM PST"
+  "scores_updated_at": "2026-12-12 01:28 PM PST"
 }

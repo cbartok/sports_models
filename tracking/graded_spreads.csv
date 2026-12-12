@@ -434,6 +434,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-11,cbb,Wyoming,Colorado State,0,-1.5,0.46,1.96,84,88,4,W
 2026-12-11,nba,San Antonio Spurs,Boston Celtics,1,-2.5,-3.41,-0.91,84,94,10,L
 2026-12-12,cbb,Boston University,Maine,0,-4.5,-2.23,2.27,75,49,-26,L
+2026-12-12,cbb,Butler,Providence,0,7.5,7.38,-0.12,67,97,30,L
 2026-12-12,cbb,Campbell,Gardner-Webb,0,-7.5,-8.58,-1.08,75,71,-4,L
 2026-12-12,cbb,Central Michigan,Eastern Michigan,0,6.5,7.61,1.11,44,67,23,W
 2026-12-12,cbb,Dartmouth,New Hampshire,0,-1.5,2.56,4.06,87,75,-12,L
@@ -447,9 +448,13 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Miami (OH),High Point,1,9.5,8.21,-1.29,69,92,23,L
 2026-12-12,cbb,Minnesota,SMU,1,-1.5,-1.4,0.1,84,85,1,W
 2026-12-12,cbb,Missouri State,Tarleton State,0,7.5,9.14,1.64,58,66,8,W
+2026-12-12,cbb,North Florida,South Dakota,0,6.5,7.04,0.54,89,82,-7,L
+2026-12-12,cbb,Northern Illinois,Lindenwood,0,-5.5,-4.01,1.49,61,67,6,W
 2026-12-12,cbb,Old Dominion,George Mason,0,11.5,9.82,-1.68,70,79,9,W
+2026-12-12,cbb,Penn State,Illinois,0,30.5,28.82,-1.68,63,115,52,L
 2026-12-12,cbb,Princeton,LIU,0,-5.5,-4.6,0.9,83,84,1,W
 2026-12-12,cbb,Purdue-Fort Wayne,Buffalo,0,6.5,6.53,0.03,45,73,28,W
+2026-12-12,cbb,Rhode Island,Tulane,0,-3.5,-2.96,0.54,65,79,14,W
 2026-12-12,cbb,St. Bonaventure,Temple,1,-2.5,-2.79,-0.29,68,72,4,L
 2026-12-12,cbb,Stonehill,UMass-Lowell,0,9.5,12.07,2.57,72,66,-6,L
 2026-12-12,cbb,UCF,Indiana,0,12.5,12.14,-0.36,80,82,2,W
