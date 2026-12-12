@@ -1,17 +1,17 @@
 {
-  "slate_date": "2026-12-11",
-  "updated_at": "2026-12-11 05:02 AM PST",
+  "slate_date": "2026-12-12",
+  "updated_at": "2026-12-12 05:02 AM PST",
   "games": [
     {
       "date": "Dec 12",
       "away_name": "Navy",
       "home_name": "Army",
       "neutral": 1,
-      "spread": -3.0,
+      "spread": -2.5,
       "prediction": 0.72,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": 3.72,
+      "difference": 3.22,
       "away_injuries": [
         "L. Walker (RB, Out)",
         "J. Chalmers (RB, Out)",
@@ -19,14 +19,7 @@
       ],
       "home_injuries": [
         "B. Mott (WR, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 3:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-12T20:00:00Z",
-      "start_time_pt": "12:00 PM PT"
+      ]
     },
     {
       "date": "Dec 15",
@@ -43,45 +36,31 @@
         "B. Mays (WR, Out)",
         "T. Richards (WR, Out)"
       ],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/15 - 9:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-16T02:00:00Z",
-      "start_time_pt": "6:00 PM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 15",
       "away_name": "Kennesaw State",
       "home_name": "Tulsa",
       "neutral": 1,
-      "spread": 7.0,
+      "spread": 6.5,
       "prediction": 12.89,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": 5.89,
+      "difference": 6.39,
       "away_injuries": [],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/15 - 5:30 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-15T22:30:00Z",
-      "start_time_pt": "2:30 PM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 16",
       "away_name": "South Alabama",
       "home_name": "Fresno State",
       "neutral": 1,
-      "spread": 5.5,
+      "spread": 4.0,
       "prediction": 8.5,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": 3.0,
+      "difference": 4.5,
       "away_injuries": [
         "K. Marion (WR, Out)",
         "B. Barnes (WR, Out)",
@@ -89,15 +68,51 @@
       ],
       "home_injuries": [
         "B. Ramirez (RB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 18",
+      "away_name": "Cincinnati",
+      "home_name": "Alabama",
+      "neutral": 1,
+      "spread": 13.5,
+      "prediction": 22.88,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 9.38,
+      "away_injuries": [],
+      "home_injuries": [
+        "A. Walker (WR, Out)",
+        "R. Coleman-Williams (WR, Out)"
+      ]
+    },
+    {
+      "date": "Dec 18",
+      "away_name": "Indiana",
+      "home_name": "Brigham Young",
+      "neutral": 0,
+      "spread": 1.5,
+      "prediction": -0.54,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": -2.04,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 18",
+      "away_name": "UConn",
+      "home_name": "Florida Atlantic",
+      "neutral": 0,
+      "spread": -3.0,
+      "prediction": 3.34,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 6.34,
+      "away_injuries": [
+        "J. Brown (WR, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/16 - 7:30 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-17T00:30:00Z",
-      "start_time_pt": "4:30 PM PT"
+      "home_injuries": []
     }
-  ],
-  "scores_updated_at": "2026-12-11 08:08 AM PST"
+  ]
 }

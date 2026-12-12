@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 05:00 AM PST",
+  "updated_at": "2026-12-12 05:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -876,7 +876,7 @@
         "away_name": "Navy",
         "home_name": "Army",
         "neutral": 1,
-        "spread": -3.0,
+        "spread": -2.5,
         "prediction": 0.72
       },
       "2026-12-15|Buffalo|North Texas": {
@@ -892,7 +892,7 @@
         "away_name": "Kennesaw State",
         "home_name": "Tulsa",
         "neutral": 1,
-        "spread": 7.0,
+        "spread": 6.5,
         "prediction": 12.89
       },
       "2026-12-16|South Alabama|Fresno State": {
@@ -900,8 +900,32 @@
         "away_name": "South Alabama",
         "home_name": "Fresno State",
         "neutral": 1,
-        "spread": 5.5,
+        "spread": 4.0,
         "prediction": 8.5
+      },
+      "2026-12-18|Cincinnati|Alabama": {
+        "game_date": "2026-12-18",
+        "away_name": "Cincinnati",
+        "home_name": "Alabama",
+        "neutral": 1,
+        "spread": 13.5,
+        "prediction": 22.88
+      },
+      "2026-12-18|Indiana|Brigham Young": {
+        "game_date": "2026-12-18",
+        "away_name": "Indiana",
+        "home_name": "Brigham Young",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": -0.54
+      },
+      "2026-12-18|UConn|Florida Atlantic": {
+        "game_date": "2026-12-18",
+        "away_name": "UConn",
+        "home_name": "Florida Atlantic",
+        "neutral": 0,
+        "spread": -3.0,
+        "prediction": 3.34
       }
     },
     "nfl": {
