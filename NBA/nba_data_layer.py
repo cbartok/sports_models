@@ -964,6 +964,7 @@ class NbaDataLayer:
                 "status": status_label,
                 "status_detail": status_type.get("shortDetail", ""),
                 "is_playoffs": 1 if season_type == 3 else 0,
+                "neutral": int(bool(comp.get("neutralSite", False))),
             })
         return games
 
@@ -1126,7 +1127,8 @@ class NbaDataLayer:
             h_rest, h_b2b, h_3in4 = _rest(h_tid)
             a_rest, a_b2b, a_3in4 = _rest(a_tid)
             rest_diff = max(-3, min(3, h_rest - a_rest))
-            alt_hca = ALTITUDE_BOOST.get(h_abbr, 0.0) * (1.35 if a_b2b else 1.0)
+            is_neutral = int(g.get("neutral", 0))
+            alt_hca = 0.0 if is_neutral else ALTITUDE_BOOST.get(h_abbr, 0.0) * (1.35 if a_b2b else 1.0)
 
             confirmed = {}
             if g["status"] == "Preview":

@@ -35,6 +35,45 @@ def _format_pt_time(iso_utc: str | None) -> str:
         return ""
 
 
+_SWAP_PAIRS = (
+    ("home_b2b", "away_b2b"),
+    ("home_3in4", "away_3in4"),
+    ("home_off_vs_away_def", "away_off_vs_home_def"),
+    ("home_off_delta", "away_off_delta"),
+    ("home_def_delta", "away_def_delta"),
+)
+
+_NEGATE_COLS = (
+    "rest_diff",
+    "net_rating_diff",
+    "recent_net_rating_diff",
+    "sos_diff",
+    "net_talent_diff",
+    "playoff_talent_interaction",
+    "net_avail_delta_diff",
+    "usg_gap_diff",
+    "efg_matchup_diff",
+    "tov_matchup_diff",
+    "orb_matchup_diff",
+    "ftr_matchup_diff",
+    "three_par_matchup_diff",
+)
+
+
+def _swap_home_away_features(df: pd.DataFrame) -> pd.DataFrame:
+    """Return a copy of feature rows with Home and Away roles swapped (altitude_hca=0)."""
+    swapped = df.copy()
+    if "altitude_hca" in swapped.columns:
+        swapped["altitude_hca"] = 0.0
+    for h_col, a_col in _SWAP_PAIRS:
+        if h_col in swapped.columns and a_col in swapped.columns:
+            swapped[h_col], swapped[a_col] = df[a_col].values, df[h_col].values
+    for col in _NEGATE_COLS:
+        if col in swapped.columns:
+            swapped[col] = -df[col].values
+    return swapped
+
+
 def _predict_with_ensemble(model: EnsembleModel, X: np.ndarray) -> np.ndarray:
     preds = np.column_stack([m["model"].predict(X) for m in model.model_list])
     raw = np.dot(preds, model.weights)
@@ -102,6 +141,12 @@ def run_daily_slate(
         return pd.DataFrame()
 
     preds = _predict_with_ensemble(model, feat_df[feature_cols].to_numpy())
+    if "neutral" in feat_df.columns:
+        neutral_mask = feat_df["neutral"].fillna(0).astype(int).to_numpy() == 1
+        if np.any(neutral_mask):
+            swapped_df = _swap_home_away_features(feat_df.loc[neutral_mask, feature_cols])
+            rev_preds = _predict_with_ensemble(model, swapped_df[feature_cols].to_numpy())
+            preds[neutral_mask] = 0.5 * (preds[neutral_mask] - rev_preds)
     feat_df["prediction"] = np.round(preds, 2)
 
     output_records = []
@@ -129,7 +174,7 @@ def run_daily_slate(
             "status_detail": row.get("status_detail", ""),
             "lineup_status": lineup_status,
             "is_playoffs": int(row.get("is_playoffs", 0)),
-            "neutral": 0,
+            "neutral": int(row.get("neutral", 0)),
             "away_abbr": row["away_abbr"],
             "home_abbr": row["home_abbr"],
             "away_name": row["away_name"],
