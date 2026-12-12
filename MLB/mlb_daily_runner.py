@@ -40,6 +40,7 @@ from model import (
     fetch_team_pitching_roster,
     find_bulk_pitcher,
     get_team_bullpen_rate,
+    is_neutral_site_game,
     is_opener_pitcher,
     to_american_odds,
 )
@@ -255,14 +256,17 @@ def _model_games(
             (LG_RUNS_PER_GAME + home_m["off_raa"] + away_m["pitch_raa_allowed"] - away_m["def_raa"]) * pf,
         )
 
+        is_neutral = is_neutral_site_game(g)
         gamma = (rs_home + rs_away) ** 0.287
         p_home_neutral = (rs_home ** gamma) / ((rs_home ** gamma) + (rs_away ** gamma))
-        logit_home = math.log(p_home_neutral / (1.0 - p_home_neutral)) + HFA_LOG_ODDS
+        hfa_log_odds = 0.0 if is_neutral else HFA_LOG_ODDS
+        logit_home = math.log(p_home_neutral / (1.0 - p_home_neutral)) + hfa_log_odds
         p_home = 1.0 / (1.0 + math.exp(-logit_home))
         p_away = 1.0 - p_home
 
         modeled[pk] = {
             "game_pk": pk,
+            "neutral": int(is_neutral),
             "away_abbr": away_m["abbr"],
             "home_abbr": home_m["abbr"],
             "away_name": away_m["name"],
@@ -322,7 +326,7 @@ def sync_mlb_slate(
             print(f"Warning: could not read existing {json_path} ({exc}); starting fresh.")
 
     sched = SESSION.get(
-        f"{BASE_URL}/schedule?sportId=1&date={slate_date}&hydrate=venue,probablePitcher",
+        f"{BASE_URL}/schedule?sportId=1&date={slate_date}&hydrate=venue,team,probablePitcher",
         timeout=20,
     ).json()
     raw_games = sched.get("dates", [{}])[0].get("games", []) if sched.get("dates") else []

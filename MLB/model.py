@@ -26,6 +26,16 @@ LG_ERA_FIP = 4.10
 FIP_CONSTANT = 3.15
 HFA_LOG_ODDS = 0.1254  # Empirical 2019-2026 HFA (~53.13% neutral win%)
 
+
+def is_neutral_site_game(game: dict) -> bool:
+    """Detect neutral-site MLB games (Tokyo/London/Mexico City/Little League/Speedway Classic, etc.)."""
+    if game.get("gameType") == "S":
+        return False
+    game_vid = game.get("venue", {}).get("id")
+    home_vid = game.get("teams", {}).get("home", {}).get("team", {}).get("venue", {}).get("id")
+    return bool(game_vid and home_vid and game_vid != home_vid)
+
+
 PA_BY_SPOT = [4.65, 4.55, 4.45, 4.35, 4.25, 4.15, 4.05, 3.95, 3.85]
 
 PLATOON_PRIOR_WOBA = {
@@ -445,7 +455,7 @@ def run_date(
     print(f"  FanGraphs CSVs: {fg_status}")
 
     sched = SESSION.get(
-        f"{BASE_URL}/schedule?sportId=1&date={target_date}&hydrate=venue,probablePitcher", timeout=20
+        f"{BASE_URL}/schedule?sportId=1&date={target_date}&hydrate=venue,team,probablePitcher", timeout=20
     ).json()
     games = sched.get("dates", [{}])[0].get("games", [])
     if not games:
@@ -619,14 +629,17 @@ def run_date(
             (LG_RUNS_PER_GAME + home_m["off_raa"] + away_m["pitch_raa_allowed"] - away_m["def_raa"]) * pf,
         )
 
+        is_neutral = is_neutral_site_game(g)
         gamma = (rs_home + rs_away) ** 0.287
         p_home_neutral = (rs_home ** gamma) / ((rs_home ** gamma) + (rs_away ** gamma))
-        logit_home = math.log(p_home_neutral / (1.0 - p_home_neutral)) + HFA_LOG_ODDS
+        hfa_log_odds = 0.0 if is_neutral else HFA_LOG_ODDS
+        logit_home = math.log(p_home_neutral / (1.0 - p_home_neutral)) + hfa_log_odds
         p_home = 1.0 / (1.0 + math.exp(-logit_home))
         p_away = 1.0 - p_home
 
         status_tag = "[OFF]" if both_official else "[PROJ]"
-        matchup_str = f"{status_tag} {away_m['abbr']} @ {home_m['abbr']} ({pf:.2f})"
+        sep = "vs" if is_neutral else "@"
+        matchup_str = f"{status_tag} {away_m['abbr']} {sep} {home_m['abbr']} ({pf:.2f})"
         sp_str = f"{away_m['sp_label']} v {home_m['sp_label']}"
         off_str = f"{away_m['off_raa']:+.2f}/{home_m['off_raa']:+.2f}"
         def_str = f"{away_m['def_raa']:+.2f}/{home_m['def_raa']:+.2f}"
