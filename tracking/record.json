@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 08:28 PM PST",
+  "updated_at": "2026-12-11 08:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 237,
+        "w": 238,
         "l": 215,
         "p": 0
       },
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-11|Lamar|Oregon State": {
-        "game_date": "2026-12-11",
-        "away_name": "Lamar",
-        "home_name": "Oregon State",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 13.69
-      },
       "2026-12-11|Montana State|San Diego State": {
         "game_date": "2026-12-11",
         "away_name": "Montana State",
