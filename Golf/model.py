@@ -556,6 +556,8 @@ def project_tournament_field(
                 "quarter_kelly_pct": round(100.0 * q_kelly, 3) if q_kelly is not None else None,
                 "live_order": fp.get("order"),
                 "live_score": fp.get("score"),
+                "live_status": fp.get("status"),
+                "live_pos": fp.get("pos"),
             }
         )
 

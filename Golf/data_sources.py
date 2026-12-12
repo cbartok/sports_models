@@ -207,6 +207,48 @@ def _extract_next_data(html: str) -> dict[str, Any]:
     return json.loads(m.group(1))
 
 
+_ELIM_STATUSES = {"CUT", "MC", "WD", "DQ", "MDF"}
+
+
+def fetch_espn_pga_leaderboard_statuses(event_id: str) -> dict[str, dict[str, str | None]]:
+    """Fetch per-player CUT/WD/DQ status and official tie position (e.g. T10) from ESPN leaderboard API."""
+    if not event_id:
+        return {}
+    url = f"https://site.web.api.espn.com/apis/site/v2/sports/golf/leaderboard?league=pga&event={event_id}"
+    try:
+        resp = SESSION.get(url, timeout=15)
+        resp.raise_for_status()
+        events = resp.json().get("events") or []
+    except Exception:
+        return {}
+    if not events:
+        return {}
+    comp = (events[0].get("competitions") or [{}])[0]
+    out: dict[str, dict[str, str | None]] = {}
+    for c in comp.get("competitors") or []:
+        pname = (c.get("athlete") or {}).get("displayName") or ""
+        if not pname:
+            continue
+        st = c.get("status") or {}
+        st_type = st.get("type") or {}
+        short_det = str(st_type.get("shortDetail") or st.get("displayValue") or "").strip().upper()
+        st_name = str(st_type.get("name") or "").strip().upper()
+        elim_status: str | None = None
+        if short_det in _ELIM_STATUSES:
+            elim_status = "CUT" if short_det == "MC" else short_det
+        elif st_name == "STATUS_CUT":
+            elim_status = "CUT"
+        elif "WD" in st_name or "WITHDRAW" in st_name:
+            elim_status = "WD"
+        elif "DQ" in st_name or "DISQUAL" in st_name:
+            elim_status = "DQ"
+        pos_disp = str((st.get("position") or {}).get("displayName") or "").strip()
+        if elim_status or not pos_disp or pos_disp == "-":
+            pos_disp = None
+        out[normalize_player_name(pname)] = {"status": elim_status, "pos": pos_disp}
+    return out
+
+
 def fetch_espn_current_pga_event() -> dict[str, Any] | None:
     """Fetch the active/upcoming PGA Tour event from ESPN scoreboard."""
     resp = SESSION.get(ESPN_SCOREBOARD_URL.format(tour="pga"), timeout=15)
@@ -220,26 +262,32 @@ def fetch_espn_current_pga_event() -> dict[str, Any] | None:
     comp = (ev.get("competitions") or [{}])[0]
     status_obj = ev.get("status", {}).get("type", {})
     state = status_obj.get("state", "pre")  # "pre", "in", "post"
+    event_id = str(ev.get("id", ""))
+    lb_statuses = fetch_espn_pga_leaderboard_statuses(event_id) if state in ("in", "post") else {}
 
     field = []
     winner_name = None
     for c in comp.get("competitors", []):
         ath = c.get("athlete", {})
         pname = ath.get("displayName", "")
+        norm = normalize_player_name(pname)
+        lb_info = lb_statuses.get(norm, {})
         if c.get("order") == 1 and state == "post":
             winner_name = pname
         field.append(
             {
                 "espn_id": str(c.get("id", "")),
                 "name": pname,
-                "norm_name": normalize_player_name(pname),
+                "norm_name": norm,
                 "order": c.get("order"),
                 "score": c.get("score"),
+                "status": lb_info.get("status"),
+                "pos": lb_info.get("pos"),
             }
         )
 
     return {
-        "espn_event_id": str(ev.get("id", "")),
+        "espn_event_id": event_id,
         "name": ev.get("name", "PGA Tour Event"),
         "date": (ev.get("date") or "")[:10],
         "end_date": (ev.get("endDate") or "")[:10],

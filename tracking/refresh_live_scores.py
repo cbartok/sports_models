@@ -347,6 +347,41 @@ def _refresh_golf_json(now_pt: datetime) -> int:
     else:
         new_state = "pre"
 
+    lb_info: dict[str, tuple[str | None, str | None]] = {}
+    if new_state in ("in", "post"):
+        try:
+            lb_resp = requests.get(
+                f"https://site.web.api.espn.com/apis/site/v2/sports/golf/leaderboard?league=pga&event={event_id}",
+                timeout=15,
+            )
+            lb_resp.raise_for_status()
+            lb_events = lb_resp.json().get("events") or []
+            if lb_events:
+                lb_comp = (lb_events[0].get("competitions") or [{}])[0]
+                for c in lb_comp.get("competitors") or []:
+                    name = (c.get("athlete") or {}).get("displayName") or ""
+                    if not name:
+                        continue
+                    st = c.get("status") or {}
+                    st_type = st.get("type") or {}
+                    short_det = str(st_type.get("shortDetail") or st.get("displayValue") or "").strip().upper()
+                    st_name = str(st_type.get("name") or "").strip().upper()
+                    elim_status: str | None = None
+                    if short_det in ("CUT", "MC", "WD", "DQ", "MDF"):
+                        elim_status = "CUT" if short_det == "MC" else short_det
+                    elif st_name == "STATUS_CUT":
+                        elim_status = "CUT"
+                    elif "WD" in st_name or "WITHDRAW" in st_name:
+                        elim_status = "WD"
+                    elif "DQ" in st_name or "DISQUAL" in st_name:
+                        elim_status = "DQ"
+                    pos_disp = str((st.get("position") or {}).get("displayName") or "").strip()
+                    if elim_status or not pos_disp or pos_disp == "-":
+                        pos_disp = None
+                    lb_info[_norm_key(name)] = (elim_status, pos_disp)
+        except Exception:
+            pass
+
     board: dict[str, tuple[int | None, str | None]] = {}
     winner_name = None
     for c in comp.get("competitors") or []:
@@ -377,9 +412,17 @@ def _refresh_golf_json(now_pt: datetime) -> int:
         if key not in board:
             continue
         order, score = board[key]
-        if p.get("live_order") != order or p.get("live_score") != score:
+        elim_status, pos_disp = lb_info.get(key, (p.get("live_status"), p.get("live_pos")))
+        if (
+            p.get("live_order") != order
+            or p.get("live_score") != score
+            or p.get("live_status") != elim_status
+            or p.get("live_pos") != pos_disp
+        ):
             p["live_order"] = order
             p["live_score"] = score
+            p["live_status"] = elim_status
+            p["live_pos"] = pos_disp
             changed += 1
 
     if changed > 0:

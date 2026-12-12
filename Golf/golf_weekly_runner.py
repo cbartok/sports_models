@@ -78,6 +78,8 @@ def run_weekly_sync(force_remodel: bool = False, use_cache: bool = True) -> dict
             if live:
                 pl["live_order"] = live.get("order")
                 pl["live_score"] = live.get("score")
+                pl["live_status"] = live.get("status")
+                pl["live_pos"] = live.get("pos")
         existing["state"] = state
         existing["status_detail"] = espn_ev["status_detail"]
         existing["winner"] = espn_ev.get("winner")
