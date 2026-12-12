@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-11 06:08 PM PST",
+  "updated_at": "2026-12-11 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 234,
-        "l": 211,
+        "w": 235,
+        "l": 212,
         "p": 0
       },
       "edge_1": {
-        "w": 152,
-        "l": 131,
+        "w": 153,
+        "l": 132,
         "p": 0
       },
       "edge_2": {
-        "w": 78,
+        "w": 79,
         "l": 61,
         "p": 0
       },
       "edge_3": {
-        "w": 37,
+        "w": 38,
         "l": 25,
         "p": 0
       }
@@ -165,14 +165,6 @@
         "spread": 14.5,
         "prediction": 13.14
       },
-      "2026-12-11|North Carolina Central|Drake": {
-        "game_date": "2026-12-11",
-        "away_name": "North Carolina Central",
-        "home_name": "Drake",
-        "neutral": 0,
-        "spread": 18.5,
-        "prediction": 15.36
-      },
       "2026-12-11|Northern Iowa|UC-Irvine": {
         "game_date": "2026-12-11",
         "away_name": "Northern Iowa",
@@ -188,14 +180,6 @@
         "neutral": 0,
         "spread": 18.5,
         "prediction": 15.74
-      },
-      "2026-12-11|South Carolina State|Northern Kentucky": {
-        "game_date": "2026-12-11",
-        "away_name": "South Carolina State",
-        "home_name": "Northern Kentucky",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 9.72
       },
       "2026-12-11|Tennessee|Purdue": {
         "game_date": "2026-12-11",

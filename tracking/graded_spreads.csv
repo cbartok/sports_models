@@ -420,5 +420,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-10,nfl,Minnesota,New England,0,-4.5,-2.09,2.41,10,9,-1,W
 2026-12-11,cbb,Army,Columbia,0,10.5,13.16,2.66,82,88,6,L
 2026-12-11,cbb,Denver,UTSA,0,1.5,-1.85,-3.35,81,73,-8,W
+2026-12-11,cbb,North Carolina Central,Drake,0,18.5,15.36,-3.14,67,85,18,W
+2026-12-11,cbb,South Carolina State,Northern Kentucky,0,8.5,9.72,1.22,76,82,6,L
 2026-12-11,cbb,Tennessee State,Western Illinois,0,-11.5,-10.06,1.44,70,56,-14,L
 2026-12-11,cbb,UNC Greensboro,NC State,0,23.5,24.89,1.39,49,80,31,W
