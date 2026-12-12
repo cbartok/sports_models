@@ -8,8 +8,8 @@
       "date": "2026-12-11",
       "tip_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "29.2 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 1,
@@ -32,7 +32,11 @@
       "away_injuries": [
         "Keldon Johnson (Out)",
         "De'Aaron Fox (Out)"
-      ]
+      ],
+      "pick_result": "L",
+      "start_time_utc": "2026-12-12T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-11 07:48 PM PST"
 }

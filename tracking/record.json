@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-11 07:35 PM PST",
+  "updated_at": "2026-12-11 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 236,
+        "w": 237,
         "l": 213,
         "p": 0
       },
       "edge_1": {
-        "w": 154,
+        "w": 155,
         "l": 133,
         "p": 0
       },
@@ -102,7 +102,7 @@
     "nba": {
       "all": {
         "w": 16,
-        "l": 17,
+        "l": 18,
         "p": 0
       },
       "edge_1": {
@@ -180,14 +180,6 @@
         "neutral": 0,
         "spread": 18.5,
         "prediction": 15.74
-      },
-      "2026-12-11|Wyoming|Colorado State": {
-        "game_date": "2026-12-11",
-        "away_name": "Wyoming",
-        "home_name": "Colorado State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.46
       }
     },
     "cfb": {
@@ -1165,16 +1157,7 @@
         }
       }
     },
-    "nba": {
-      "2026-12-11|San Antonio Spurs|Boston Celtics": {
-        "game_date": "2026-12-11",
-        "away_name": "San Antonio Spurs",
-        "home_name": "Boston Celtics",
-        "neutral": 1,
-        "spread": -2.5,
-        "prediction": -3.41
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }

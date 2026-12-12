@@ -426,3 +426,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-11,cbb,Tennessee State,Western Illinois,0,-11.5,-10.06,1.44,70,56,-14,L
 2026-12-11,cbb,UNC Greensboro,NC State,0,23.5,24.89,1.39,49,80,31,W
 2026-12-11,cbb,Wichita State,Kansas State,1,-6.5,-8.4,-1.9,69,75,6,L
+2026-12-11,cbb,Wyoming,Colorado State,0,-1.5,0.46,1.96,84,88,4,W
+2026-12-11,nba,San Antonio Spurs,Boston Celtics,1,-2.5,-3.41,-0.91,84,94,10,L

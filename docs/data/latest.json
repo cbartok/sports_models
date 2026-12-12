@@ -51,9 +51,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "4:57 - OT",
-      "away_score": 70,
-      "home_score": 70,
+      "status_detail": "0:09 - OT",
+      "away_score": 82,
+      "home_score": 78,
       "pick_result": null,
       "start_time_utc": "2026-12-12T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
@@ -69,9 +69,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 46,
-      "home_score": 67,
+      "status_detail": "16:40 - 2nd",
+      "away_score": 50,
+      "home_score": 77,
       "pick_result": null,
       "start_time_utc": "2026-12-12T02:30:00Z",
       "start_time_pt": "6:30 PM PT"
@@ -89,9 +89,9 @@
         "N. Anderson (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:30 - 1st",
-      "away_score": 23,
-      "home_score": 29,
+      "status_detail": "Halftime",
+      "away_score": 28,
+      "home_score": 44,
       "pick_result": null,
       "start_time_utc": "2026-12-12T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -125,9 +125,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:27 - 1st",
-      "away_score": 22,
-      "home_score": 24,
+      "status_detail": "1:42 - 1st",
+      "away_score": 39,
+      "home_score": 37,
       "pick_result": null,
       "start_time_utc": "2026-12-12T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -143,9 +143,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 28,
-      "home_score": 37,
+      "status_detail": "15:01 - 2nd",
+      "away_score": 34,
+      "home_score": 55,
       "pick_result": null,
       "start_time_utc": "2026-12-12T02:30:00Z",
       "start_time_pt": "6:30 PM PT"
@@ -256,14 +256,14 @@
       "home_injuries": [
         "J. Ghoreishi (F, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "4:04 - 2OT",
-      "away_score": 79,
-      "home_score": 82,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final/2OT",
+      "away_score": 84,
+      "home_score": 88,
+      "pick_result": "W",
       "start_time_utc": "2026-12-12T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-11 07:28 PM PST"
+  "scores_updated_at": "2026-12-11 07:48 PM PST"
 }
