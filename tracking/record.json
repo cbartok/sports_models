@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:35 PM PST",
+  "updated_at": "2026-12-11 04:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1226,9 +1226,9 @@
         "game_date": "2026-12-11",
         "away_name": "San Antonio Spurs",
         "home_name": "Boston Celtics",
-        "neutral": 0,
+        "neutral": 1,
         "spread": -2.5,
-        "prediction": 2.47
+        "prediction": 0.69
       }
     },
     "tennis": {}
