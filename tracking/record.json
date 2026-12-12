@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-12 01:05 PM PST",
+  "updated_at": "2026-12-12 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 247,
-        "l": 221,
+        "w": 254,
+        "l": 225,
         "p": 0
       },
       "edge_1": {
-        "w": 162,
-        "l": 140,
+        "w": 165,
+        "l": 142,
         "p": 0
       },
       "edge_2": {
-        "w": 82,
-        "l": 65,
+        "w": 83,
+        "l": 67,
         "p": 0
       },
       "edge_3": {
@@ -189,14 +189,6 @@
         "spread": 11.5,
         "prediction": 11.22
       },
-      "2026-12-12|Central Michigan|Eastern Michigan": {
-        "game_date": "2026-12-12",
-        "away_name": "Central Michigan",
-        "home_name": "Eastern Michigan",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 7.61
-      },
       "2026-12-12|Chicago State|Valparaiso": {
         "game_date": "2026-12-12",
         "away_name": "Chicago State",
@@ -277,14 +269,6 @@
         "spread": -1.5,
         "prediction": -1.22
       },
-      "2026-12-12|Hofstra|Quinnipiac": {
-        "game_date": "2026-12-12",
-        "away_name": "Hofstra",
-        "home_name": "Quinnipiac",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -2.9
-      },
       "2026-12-12|IUPUI|Loyola (IL)": {
         "game_date": "2026-12-12",
         "away_name": "IUPUI",
@@ -325,22 +309,6 @@
         "spread": 1.5,
         "prediction": -0.18
       },
-      "2026-12-12|La Salle|Stony Brook": {
-        "game_date": "2026-12-12",
-        "away_name": "La Salle",
-        "home_name": "Stony Brook",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 4.19
-      },
-      "2026-12-12|Longwood|Delaware State": {
-        "game_date": "2026-12-12",
-        "away_name": "Longwood",
-        "home_name": "Delaware State",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -5.96
-      },
       "2026-12-12|Louisiana|Oral Roberts": {
         "game_date": "2026-12-12",
         "away_name": "Louisiana",
@@ -348,14 +316,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 5.12
-      },
-      "2026-12-12|Louisiana-Monroe|Ole Miss": {
-        "game_date": "2026-12-12",
-        "away_name": "Louisiana-Monroe",
-        "home_name": "Ole Miss",
-        "neutral": 1,
-        "spread": 30.5,
-        "prediction": 28.36
       },
       "2026-12-12|Louisville|Kentucky": {
         "game_date": "2026-12-12",
@@ -373,14 +333,6 @@
         "spread": 23.5,
         "prediction": 23.52
       },
-      "2026-12-12|Merrimack|Michigan State": {
-        "game_date": "2026-12-12",
-        "away_name": "Merrimack",
-        "home_name": "Michigan State",
-        "neutral": 0,
-        "spread": 28.5,
-        "prediction": 27.38
-      },
       "2026-12-12|Miami (FL)|Texas": {
         "game_date": "2026-12-12",
         "away_name": "Miami (FL)",
@@ -388,14 +340,6 @@
         "neutral": 1,
         "spread": 1.5,
         "prediction": -1.0
-      },
-      "2026-12-12|Minnesota|SMU": {
-        "game_date": "2026-12-12",
-        "away_name": "Minnesota",
-        "home_name": "SMU",
-        "neutral": 1,
-        "spread": -1.5,
-        "prediction": -1.4
       },
       "2026-12-12|Mississippi State|Marquette": {
         "game_date": "2026-12-12",
@@ -493,14 +437,6 @@
         "spread": 30.5,
         "prediction": 28.82
       },
-      "2026-12-12|Purdue-Fort Wayne|Buffalo": {
-        "game_date": "2026-12-12",
-        "away_name": "Purdue-Fort Wayne",
-        "home_name": "Buffalo",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 6.53
-      },
       "2026-12-12|Rhode Island|Tulane": {
         "game_date": "2026-12-12",
         "away_name": "Rhode Island",
@@ -597,14 +533,6 @@
         "spread": 13.5,
         "prediction": 12.04
       },
-      "2026-12-12|St. Bonaventure|Temple": {
-        "game_date": "2026-12-12",
-        "away_name": "St. Bonaventure",
-        "home_name": "Temple",
-        "neutral": 1,
-        "spread": -2.5,
-        "prediction": -2.79
-      },
       "2026-12-12|St. John's (NY)|Alabama": {
         "game_date": "2026-12-12",
         "away_name": "St. John's (NY)",
@@ -620,14 +548,6 @@
         "neutral": 0,
         "spread": 1.5,
         "prediction": -1.56
-      },
-      "2026-12-12|Stonehill|UMass-Lowell": {
-        "game_date": "2026-12-12",
-        "away_name": "Stonehill",
-        "home_name": "UMass-Lowell",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 12.07
       },
       "2026-12-12|Tennessee Tech|Arizona": {
         "game_date": "2026-12-12",
@@ -652,14 +572,6 @@
         "neutral": 0,
         "spread": 14.5,
         "prediction": 13.97
-      },
-      "2026-12-12|Toledo|Western Michigan": {
-        "game_date": "2026-12-12",
-        "away_name": "Toledo",
-        "home_name": "Western Michigan",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 3.5
       },
       "2026-12-12|UAB|Western Kentucky": {
         "game_date": "2026-12-12",
@@ -732,14 +644,6 @@
         "neutral": 1,
         "spread": 4.5,
         "prediction": 5.37
-      },
-      "2026-12-12|West Georgia|Vanderbilt": {
-        "game_date": "2026-12-12",
-        "away_name": "West Georgia",
-        "home_name": "Vanderbilt",
-        "neutral": 0,
-        "spread": 42.5,
-        "prediction": 39.62
       },
       "2026-12-12|Winthrop|Utah State": {
         "game_date": "2026-12-12",
