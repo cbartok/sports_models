@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 01:28 PM PST",
+  "updated_at": "2026-12-12 01:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1635,8 +1635,8 @@
         "away_name": "Milwaukee Bucks",
         "home_name": "Memphis Grizzlies",
         "neutral": 0,
-        "spread": 8.5,
-        "prediction": 9.49
+        "spread": 7.5,
+        "prediction": 9.33
       },
       "2026-12-12|Charlotte Hornets|Washington Wizards": {
         "game_date": "2026-12-12",
