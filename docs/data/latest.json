@@ -50,11 +50,11 @@
       "difference": 0.45,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "0:09 - OT",
-      "away_score": 82,
+      "game_state": "Final",
+      "status_detail": "Final/OT",
+      "away_score": 84,
       "home_score": 78,
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-12T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
     },
@@ -69,9 +69,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:40 - 2nd",
-      "away_score": 50,
-      "home_score": 77,
+      "status_detail": "9:10 - 2nd",
+      "away_score": 69,
+      "home_score": 97,
       "pick_result": null,
       "start_time_utc": "2026-12-12T02:30:00Z",
       "start_time_pt": "6:30 PM PT"
@@ -89,9 +89,9 @@
         "N. Anderson (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 28,
-      "home_score": 44,
+      "status_detail": "15:27 - 2nd",
+      "away_score": 32,
+      "home_score": 48,
       "pick_result": null,
       "start_time_utc": "2026-12-12T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -125,9 +125,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "1:42 - 1st",
+      "status_detail": "19:27 - 2nd",
       "away_score": 39,
-      "home_score": 37,
+      "home_score": 43,
       "pick_result": null,
       "start_time_utc": "2026-12-12T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -143,9 +143,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:01 - 2nd",
-      "away_score": 34,
-      "home_score": 55,
+      "status_detail": "7:06 - 2nd",
+      "away_score": 51,
+      "home_score": 73,
       "pick_result": null,
       "start_time_utc": "2026-12-12T02:30:00Z",
       "start_time_pt": "6:30 PM PT"
@@ -265,5 +265,5 @@
       "start_time_pt": "5:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-11 07:48 PM PST"
+  "scores_updated_at": "2026-12-11 08:08 PM PST"
 }

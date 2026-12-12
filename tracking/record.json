@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11 07:48 PM PST",
+  "updated_at": "2026-12-11 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 237,
-        "l": 213,
+        "l": 214,
         "p": 0
       },
       "edge_1": {
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-11|Grand Canyon|Memphis": {
-        "game_date": "2026-12-11",
-        "away_name": "Grand Canyon",
-        "home_name": "Memphis",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.95
-      },
       "2026-12-11|Lamar|Oregon State": {
         "game_date": "2026-12-11",
         "away_name": "Lamar",
