@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12 03:05 PM PST",
+  "updated_at": "2026-12-12 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 263,
-        "l": 236,
+        "w": 265,
+        "l": 240,
         "p": 0
       },
       "edge_1": {
         "w": 169,
-        "l": 147,
+        "l": 149,
         "p": 0
       },
       "edge_2": {
         "w": 84,
-        "l": 69,
+        "l": 70,
         "p": 0
       },
       "edge_3": {
         "w": 39,
-        "l": 28,
+        "l": 29,
         "p": 0
       }
     },
@@ -237,14 +237,6 @@
         "spread": 4.5,
         "prediction": 4.66
       },
-      "2026-12-12|Indiana State|Oregon": {
-        "game_date": "2026-12-12",
-        "away_name": "Indiana State",
-        "home_name": "Oregon",
-        "neutral": 0,
-        "spread": 20.5,
-        "prediction": 20.18
-      },
       "2026-12-12|Kansas|UConn": {
         "game_date": "2026-12-12",
         "away_name": "Kansas",
@@ -316,14 +308,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 6.25
-      },
-      "2026-12-12|North Carolina A&T|Furman": {
-        "game_date": "2026-12-12",
-        "away_name": "North Carolina A&T",
-        "home_name": "Furman",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 10.93
       },
       "2026-12-12|North Dakota|Cal State Northridge": {
         "game_date": "2026-12-12",
@@ -429,14 +413,6 @@
         "spread": 13.5,
         "prediction": 12.04
       },
-      "2026-12-12|Stephen F. Austin|Louisiana Tech": {
-        "game_date": "2026-12-12",
-        "away_name": "Stephen F. Austin",
-        "home_name": "Louisiana Tech",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -1.56
-      },
       "2026-12-12|UAB|Western Kentucky": {
         "game_date": "2026-12-12",
         "away_name": "UAB",
@@ -461,14 +437,6 @@
         "spread": -7.5,
         "prediction": -7.57
       },
-      "2026-12-12|USC Upstate|Davidson": {
-        "game_date": "2026-12-12",
-        "away_name": "USC Upstate",
-        "home_name": "Davidson",
-        "neutral": 0,
-        "spread": 21.5,
-        "prediction": 22.97
-      },
       "2026-12-12|Utah Valley|Pacific": {
         "game_date": "2026-12-12",
         "away_name": "Utah Valley",
@@ -476,14 +444,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 2.55
-      },
-      "2026-12-12|Washington State|UNLV": {
-        "game_date": "2026-12-12",
-        "away_name": "Washington State",
-        "home_name": "UNLV",
-        "neutral": 1,
-        "spread": 4.5,
-        "prediction": 5.37
       },
       "2026-12-12|Winthrop|Utah State": {
         "game_date": "2026-12-12",
@@ -500,14 +460,6 @@
         "neutral": 1,
         "spread": 7.5,
         "prediction": 8.07
-      },
-      "2026-12-12|Youngstown State|South Carolina": {
-        "game_date": "2026-12-12",
-        "away_name": "Youngstown State",
-        "home_name": "South Carolina",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 17.23
       }
     },
     "cfb": {

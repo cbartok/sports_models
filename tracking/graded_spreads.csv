@@ -446,6 +446,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,George Washington,Boston College,0,3.5,1.83,-1.67,77,74,-3,W
 2026-12-12,cbb,Georgia Tech,Florida,1,23.5,21.08,-2.42,77,92,15,W
 2026-12-12,cbb,Hofstra,Quinnipiac,0,-2.5,-2.9,-0.4,63,66,3,L
+2026-12-12,cbb,Indiana State,Oregon,0,20.5,20.18,-0.32,65,79,14,W
 2026-12-12,cbb,La Salle,Stony Brook,0,3.5,4.19,0.69,51,77,26,W
 2026-12-12,cbb,Longwood,Delaware State,0,-6.5,-5.96,0.54,80,91,11,W
 2026-12-12,cbb,Louisiana,Oral Roberts,0,5.5,5.12,-0.38,67,68,1,W
@@ -454,6 +455,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Miami (OH),High Point,1,9.5,8.21,-1.29,69,92,23,L
 2026-12-12,cbb,Minnesota,SMU,1,-1.5,-1.4,0.1,84,85,1,W
 2026-12-12,cbb,Missouri State,Tarleton State,0,7.5,9.14,1.64,58,66,8,W
+2026-12-12,cbb,North Carolina A&T,Furman,0,11.5,10.93,-0.57,76,91,15,L
 2026-12-12,cbb,North Florida,South Dakota,0,6.5,7.04,0.54,89,82,-7,L
 2026-12-12,cbb,Northern Illinois,Lindenwood,0,-5.5,-4.01,1.49,61,67,6,W
 2026-12-12,cbb,Ohio State,Notre Dame,0,-1.5,-0.79,0.71,85,88,3,W
@@ -465,6 +467,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Rhode Island,Tulane,0,-3.5,-2.96,0.54,65,79,14,W
 2026-12-12,cbb,St. Bonaventure,Temple,1,-2.5,-2.79,-0.29,68,72,4,L
 2026-12-12,cbb,St. John's (NY),Alabama,1,-3.5,-4.52,-1.02,83,90,7,L
+2026-12-12,cbb,Stephen F. Austin,Louisiana Tech,0,1.5,-1.56,-3.06,61,64,3,L
 2026-12-12,cbb,Stonehill,UMass-Lowell,0,9.5,12.07,2.57,72,66,-6,L
 2026-12-12,cbb,Tennessee Tech,Arizona,0,24.5,24.37,-0.13,101,132,31,L
 2026-12-12,cbb,Texas A&M-Corpus Christi,Boise State,0,17.5,13.93,-3.57,62,94,32,L
@@ -474,6 +477,9 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,UIC,Milwaukee,0,-5.5,-4.54,0.96,74,68,-6,L
 2026-12-12,cbb,UMBC,Wagner,0,-1.5,3.2,4.7,51,62,11,W
 2026-12-12,cbb,UNC,Georgetown,0,1.5,-0.73,-2.23,79,71,-8,W
+2026-12-12,cbb,USC Upstate,Davidson,0,21.5,22.97,1.47,62,69,7,L
 2026-12-12,cbb,VCU,Florida Atlantic,1,-10.5,-11.27,-0.77,82,71,-11,W
 2026-12-12,cbb,Villanova,Wisconsin,1,-4.5,-1.26,3.24,60,52,-8,L
+2026-12-12,cbb,Washington State,UNLV,1,4.5,5.37,0.87,72,66,-6,L
 2026-12-12,cbb,West Georgia,Vanderbilt,0,42.5,39.62,-2.88,59,109,50,L
+2026-12-12,cbb,Youngstown State,South Carolina,0,17.5,17.23,-0.27,67,76,9,W
