@@ -418,4 +418,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-10,nba,Toronto Raptors,Milwaukee Bucks,0,-7.5,-6.76,0.74,130,119,-11,L
 2026-12-10,nba,Utah Jazz,Los Angeles Lakers,0,6.5,11.41,4.91,120,119,-1,L
 2026-12-10,nfl,Minnesota,New England,0,-4.5,-2.09,2.41,10,9,-1,W
+2026-12-11,cbb,Army,Columbia,0,10.5,13.16,2.66,82,88,6,L
 2026-12-11,cbb,Denver,UTSA,0,1.5,-1.85,-3.35,81,73,-8,W
+2026-12-11,cbb,Tennessee State,Western Illinois,0,-11.5,-10.06,1.44,70,56,-14,L
+2026-12-11,cbb,UNC Greensboro,NC State,0,23.5,24.89,1.39,49,80,31,W

@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11 06:05 PM PST",
+  "updated_at": "2026-12-11 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 233,
-        "l": 209,
+        "w": 234,
+        "l": 211,
         "p": 0
       },
       "edge_1": {
-        "w": 151,
-        "l": 129,
+        "w": 152,
+        "l": 131,
         "p": 0
       },
       "edge_2": {
         "w": 78,
-        "l": 60,
+        "l": 61,
         "p": 0
       },
       "edge_3": {
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-11|Army|Columbia": {
-        "game_date": "2026-12-11",
-        "away_name": "Army",
-        "home_name": "Columbia",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 13.16
-      },
       "2026-12-11|Grand Canyon|Memphis": {
         "game_date": "2026-12-11",
         "away_name": "Grand Canyon",
@@ -212,22 +204,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": -1.2
-      },
-      "2026-12-11|Tennessee State|Western Illinois": {
-        "game_date": "2026-12-11",
-        "away_name": "Tennessee State",
-        "home_name": "Western Illinois",
-        "neutral": 0,
-        "spread": -11.5,
-        "prediction": -10.06
-      },
-      "2026-12-11|UNC Greensboro|NC State": {
-        "game_date": "2026-12-11",
-        "away_name": "UNC Greensboro",
-        "home_name": "NC State",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 24.89
       },
       "2026-12-11|Wichita State|Kansas State": {
         "game_date": "2026-12-11",

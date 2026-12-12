@@ -14,11 +14,11 @@
       "home_injuries": [
         "M. Franklin (G, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "2:25 - 2nd",
-      "away_score": 80,
-      "home_score": 80,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 82,
+      "home_score": 88,
+      "pick_result": "L",
       "start_time_utc": "2026-12-12T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
     },
@@ -51,9 +51,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "1:35 - 1st",
-      "away_score": 36,
-      "home_score": 29,
+      "status_detail": "Halftime",
+      "away_score": 38,
+      "home_score": 31,
       "pick_result": null,
       "start_time_utc": "2026-12-12T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
@@ -107,9 +107,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:55 - 2nd",
-      "away_score": 34,
-      "home_score": 47,
+      "status_detail": "7:55 - 2nd",
+      "away_score": 48,
+      "home_score": 70,
       "pick_result": null,
       "start_time_utc": "2026-12-12T00:30:00Z",
       "start_time_pt": "4:30 PM PT"
@@ -161,9 +161,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "4:32 - 2nd",
-      "away_score": 64,
-      "home_score": 67,
+      "status_detail": "4:11 - OT",
+      "away_score": 70,
+      "home_score": 74,
       "pick_result": null,
       "start_time_utc": "2026-12-12T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
@@ -179,9 +179,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "1:32 - 1st",
+      "status_detail": "Halftime",
       "away_score": 30,
-      "home_score": 37,
+      "home_score": 39,
       "pick_result": null,
       "start_time_utc": "2026-12-12T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
@@ -196,11 +196,11 @@
       "difference": 1.44,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "4:47 - 2nd",
-      "away_score": 57,
-      "home_score": 45,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 70,
+      "home_score": 56,
+      "pick_result": "L",
       "start_time_utc": "2026-12-12T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
     },
@@ -214,11 +214,11 @@
       "difference": 1.39,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "3:25 - 2nd",
-      "away_score": 45,
-      "home_score": 74,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 49,
+      "home_score": 80,
+      "pick_result": "W",
       "start_time_utc": "2026-12-12T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
     },
@@ -237,9 +237,9 @@
         "M. Gilhool (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:13 - 1st",
-      "away_score": 15,
-      "home_score": 12,
+      "status_detail": "3:37 - 1st",
+      "away_score": 29,
+      "home_score": 27,
       "pick_result": null,
       "start_time_utc": "2026-12-12T01:30:00Z",
       "start_time_pt": "5:30 PM PT"
@@ -257,13 +257,13 @@
         "J. Ghoreishi (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "1:40 - 1st",
-      "away_score": 37,
-      "home_score": 33,
+      "status_detail": "19:34 - 2nd",
+      "away_score": 38,
+      "home_score": 34,
       "pick_result": null,
       "start_time_utc": "2026-12-12T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-11 05:48 PM PST"
+  "scores_updated_at": "2026-12-11 06:08 PM PST"
 }
