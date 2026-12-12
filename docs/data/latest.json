@@ -374,9 +374,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:29 - 1st",
-      "away_score": 15,
-      "home_score": 16,
+      "status_detail": "1:59 - 1st",
+      "away_score": 32,
+      "home_score": 37,
       "pick_result": null,
       "start_time_utc": "2026-12-12T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -394,9 +394,9 @@
         "B. Fland (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:45 - 1st",
-      "away_score": 13,
-      "home_score": 14,
+      "status_detail": "4:15 - 1st",
+      "away_score": 28,
+      "home_score": 33,
       "pick_result": null,
       "start_time_utc": "2026-12-12T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -972,10 +972,10 @@
       "difference": -1.68,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 12:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:54 - 1st",
+      "away_score": 8,
+      "home_score": 13,
       "pick_result": null,
       "start_time_utc": "2026-12-12T17:30:00Z",
       "start_time_pt": "9:30 AM PT"
@@ -1466,9 +1466,9 @@
         "P. Moody (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "8:52 - 1st",
-      "away_score": 17,
-      "home_score": 21,
+      "status_detail": "2:13 - 1st",
+      "away_score": 32,
+      "home_score": 35,
       "pick_result": null,
       "start_time_utc": "2026-12-12T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -1540,9 +1540,9 @@
         "V. Miller (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "8:32 - 1st",
-      "away_score": 11,
-      "home_score": 17,
+      "status_detail": "0:20 - 1st",
+      "away_score": 36,
+      "home_score": 32,
       "pick_result": null,
       "start_time_utc": "2026-12-12T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -1636,9 +1636,9 @@
         "L. Fenderson (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "8:35 - 1st",
-      "away_score": 15,
-      "home_score": 16,
+      "status_detail": "1:13 - 1st",
+      "away_score": 29,
+      "home_score": 29,
       "pick_result": null,
       "start_time_utc": "2026-12-12T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -1742,5 +1742,5 @@
       "start_time_pt": "1:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-12 09:28 AM PST"
+  "scores_updated_at": "2026-12-12 09:48 AM PST"
 }
