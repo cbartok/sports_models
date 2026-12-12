@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-12 02:05 PM PST",
+  "updated_at": "2026-12-12 02:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 257,
-        "l": 230,
+        "w": 260,
+        "l": 233,
         "p": 0
       },
       "edge_1": {
-        "w": 166,
-        "l": 144,
+        "w": 168,
+        "l": 145,
         "p": 0
       },
       "edge_2": {
-        "w": 83,
-        "l": 68,
+        "w": 84,
+        "l": 69,
         "p": 0
       },
       "edge_3": {
@@ -149,14 +149,6 @@
         "spread": 2.5,
         "prediction": 3.9
       },
-      "2026-12-12|Arkansas-Pine Bluff|Eastern Illinois": {
-        "game_date": "2026-12-12",
-        "away_name": "Arkansas-Pine Bluff",
-        "home_name": "Eastern Illinois",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 11.18
-      },
       "2026-12-12|Cal State Fullerton|BYU": {
         "game_date": "2026-12-12",
         "away_name": "Cal State Fullerton",
@@ -228,14 +220,6 @@
         "neutral": 0,
         "spread": 7.5,
         "prediction": 7.75
-      },
-      "2026-12-12|Florida A&M|Tulsa": {
-        "game_date": "2026-12-12",
-        "away_name": "Florida A&M",
-        "home_name": "Tulsa",
-        "neutral": 0,
-        "spread": 32.5,
-        "prediction": 30.49
       },
       "2026-12-12|Florida International|Xavier": {
         "game_date": "2026-12-12",
@@ -389,14 +373,6 @@
         "spread": 17.5,
         "prediction": 16.48
       },
-      "2026-12-12|Oklahoma State|Oklahoma": {
-        "game_date": "2026-12-12",
-        "away_name": "Oklahoma State",
-        "home_name": "Oklahoma",
-        "neutral": 1,
-        "spread": -6.5,
-        "prediction": -5.4
-      },
       "2026-12-12|Saint Mary's|New Mexico": {
         "game_date": "2026-12-12",
         "away_name": "Saint Mary's",
@@ -517,22 +493,6 @@
         "spread": 7.5,
         "prediction": 7.14
       },
-      "2026-12-12|UC-Riverside|California": {
-        "game_date": "2026-12-12",
-        "away_name": "UC-Riverside",
-        "home_name": "California",
-        "neutral": 0,
-        "spread": 15.5,
-        "prediction": 14.63
-      },
-      "2026-12-12|UIC|Milwaukee": {
-        "game_date": "2026-12-12",
-        "away_name": "UIC",
-        "home_name": "Milwaukee",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -4.54
-      },
       "2026-12-12|UMass|Kent State": {
         "game_date": "2026-12-12",
         "away_name": "UMass",
@@ -564,14 +524,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 2.55
-      },
-      "2026-12-12|VCU|Florida Atlantic": {
-        "game_date": "2026-12-12",
-        "away_name": "VCU",
-        "home_name": "Florida Atlantic",
-        "neutral": 1,
-        "spread": -10.5,
-        "prediction": -11.27
       },
       "2026-12-12|Washington State|UNLV": {
         "game_date": "2026-12-12",
