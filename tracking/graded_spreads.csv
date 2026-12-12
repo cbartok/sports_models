@@ -448,6 +448,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Hofstra,Quinnipiac,0,-2.5,-2.9,-0.4,63,66,3,L
 2026-12-12,cbb,La Salle,Stony Brook,0,3.5,4.19,0.69,51,77,26,W
 2026-12-12,cbb,Longwood,Delaware State,0,-6.5,-5.96,0.54,80,91,11,W
+2026-12-12,cbb,Louisiana,Oral Roberts,0,5.5,5.12,-0.38,67,68,1,W
 2026-12-12,cbb,Louisiana-Monroe,Ole Miss,1,30.5,28.36,-2.14,58,85,27,W
 2026-12-12,cbb,Merrimack,Michigan State,0,28.5,27.38,-1.12,55,83,28,W
 2026-12-12,cbb,Miami (OH),High Point,1,9.5,8.21,-1.29,69,92,23,L
@@ -463,9 +464,11 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Purdue-Fort Wayne,Buffalo,0,6.5,6.53,0.03,45,73,28,W
 2026-12-12,cbb,Rhode Island,Tulane,0,-3.5,-2.96,0.54,65,79,14,W
 2026-12-12,cbb,St. Bonaventure,Temple,1,-2.5,-2.79,-0.29,68,72,4,L
+2026-12-12,cbb,St. John's (NY),Alabama,1,-3.5,-4.52,-1.02,83,90,7,L
 2026-12-12,cbb,Stonehill,UMass-Lowell,0,9.5,12.07,2.57,72,66,-6,L
 2026-12-12,cbb,Tennessee Tech,Arizona,0,24.5,24.37,-0.13,101,132,31,L
 2026-12-12,cbb,Texas A&M-Corpus Christi,Boise State,0,17.5,13.93,-3.57,62,94,32,L
+2026-12-12,cbb,Texas Southern,Georgia State,0,14.5,13.97,-0.53,80,85,5,W
 2026-12-12,cbb,UC-Riverside,California,0,15.5,14.63,-0.87,72,90,18,L
 2026-12-12,cbb,UCF,Indiana,0,12.5,12.14,-0.36,80,82,2,W
 2026-12-12,cbb,UIC,Milwaukee,0,-5.5,-4.54,0.96,74,68,-6,L

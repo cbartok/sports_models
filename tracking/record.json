@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-12 02:35 PM PST",
+  "updated_at": "2026-12-12 02:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 261,
-        "l": 235,
+        "w": 263,
+        "l": 236,
         "p": 0
       },
       "edge_1": {
         "w": 169,
-        "l": 146,
+        "l": 147,
         "p": 0
       },
       "edge_2": {
@@ -261,14 +261,6 @@
         "spread": 1.5,
         "prediction": -0.18
       },
-      "2026-12-12|Louisiana|Oral Roberts": {
-        "game_date": "2026-12-12",
-        "away_name": "Louisiana",
-        "home_name": "Oral Roberts",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 5.12
-      },
       "2026-12-12|Louisville|Kentucky": {
         "game_date": "2026-12-12",
         "away_name": "Louisville",
@@ -437,14 +429,6 @@
         "spread": 13.5,
         "prediction": 12.04
       },
-      "2026-12-12|St. John's (NY)|Alabama": {
-        "game_date": "2026-12-12",
-        "away_name": "St. John's (NY)",
-        "home_name": "Alabama",
-        "neutral": 1,
-        "spread": -3.5,
-        "prediction": -4.52
-      },
       "2026-12-12|Stephen F. Austin|Louisiana Tech": {
         "game_date": "2026-12-12",
         "away_name": "Stephen F. Austin",
@@ -452,14 +436,6 @@
         "neutral": 0,
         "spread": 1.5,
         "prediction": -1.56
-      },
-      "2026-12-12|Texas Southern|Georgia State": {
-        "game_date": "2026-12-12",
-        "away_name": "Texas Southern",
-        "home_name": "Georgia State",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 13.97
       },
       "2026-12-12|UAB|Western Kentucky": {
         "game_date": "2026-12-12",
