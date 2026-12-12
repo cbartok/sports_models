@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-11 07:08 PM PST",
+  "updated_at": "2026-12-11 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 236,
-        "l": 212,
+        "l": 213,
         "p": 0
       },
       "edge_1": {
         "w": 154,
-        "l": 132,
+        "l": 133,
         "p": 0
       },
       "edge_2": {
@@ -180,14 +180,6 @@
         "neutral": 0,
         "spread": 18.5,
         "prediction": 15.74
-      },
-      "2026-12-11|Wichita State|Kansas State": {
-        "game_date": "2026-12-11",
-        "away_name": "Wichita State",
-        "home_name": "Kansas State",
-        "neutral": 1,
-        "spread": -6.5,
-        "prediction": -8.4
       },
       "2026-12-11|Wyoming|Colorado State": {
         "game_date": "2026-12-11",

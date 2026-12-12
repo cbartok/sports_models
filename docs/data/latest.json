@@ -51,9 +51,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "1:49 - 2nd",
-      "away_score": 65,
-      "home_score": 65,
+      "status_detail": "4:57 - OT",
+      "away_score": 70,
+      "home_score": 70,
       "pick_result": null,
       "start_time_utc": "2026-12-12T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
@@ -69,9 +69,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:18 - 1st",
-      "away_score": 28,
-      "home_score": 38,
+      "status_detail": "Halftime",
+      "away_score": 46,
+      "home_score": 67,
       "pick_result": null,
       "start_time_utc": "2026-12-12T02:30:00Z",
       "start_time_pt": "6:30 PM PT"
@@ -89,9 +89,9 @@
         "N. Anderson (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "16:38 - 1st",
-      "away_score": 4,
-      "home_score": 5,
+      "status_detail": "7:30 - 1st",
+      "away_score": 23,
+      "home_score": 29,
       "pick_result": null,
       "start_time_utc": "2026-12-12T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -125,9 +125,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "17:41 - 1st",
-      "away_score": 4,
-      "home_score": 6,
+      "status_detail": "9:27 - 1st",
+      "away_score": 22,
+      "home_score": 24,
       "pick_result": null,
       "start_time_utc": "2026-12-12T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -143,9 +143,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "4:54 - 1st",
-      "away_score": 23,
-      "home_score": 30,
+      "status_detail": "Halftime",
+      "away_score": 28,
+      "home_score": 37,
       "pick_result": null,
       "start_time_utc": "2026-12-12T02:30:00Z",
       "start_time_pt": "6:30 PM PT"
@@ -236,11 +236,11 @@
       "home_injuries": [
         "M. Gilhool (F, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "6:55 - 2nd",
-      "away_score": 62,
-      "home_score": 63,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 69,
+      "home_score": 75,
+      "pick_result": "L",
       "start_time_utc": "2026-12-12T01:30:00Z",
       "start_time_pt": "5:30 PM PT"
     },
@@ -257,13 +257,13 @@
         "J. Ghoreishi (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "3:41 - OT",
-      "away_score": 71,
-      "home_score": 73,
+      "status_detail": "4:04 - 2OT",
+      "away_score": 79,
+      "home_score": 82,
       "pick_result": null,
       "start_time_utc": "2026-12-12T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-11 07:08 PM PST"
+  "scores_updated_at": "2026-12-11 07:28 PM PST"
 }
