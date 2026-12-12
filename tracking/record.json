@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 05:02 AM PST",
+  "updated_at": "2026-12-12 05:04 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -935,7 +935,7 @@
         "home_name": "Cleveland",
         "neutral": 0,
         "spread": 3.0,
-        "prediction": 6.84
+        "prediction": 7.0
       },
       "2026-12-13|Buffalo|Green Bay": {
         "game_date": "2026-12-13",
@@ -951,7 +951,7 @@
         "home_name": "Miami",
         "neutral": 0,
         "spread": -15.5,
-        "prediction": -10.73
+        "prediction": -11.1
       },
       "2026-12-13|Denver|NY Jets": {
         "game_date": "2026-12-13",
@@ -967,7 +967,7 @@
         "home_name": "Washington",
         "neutral": 0,
         "spread": -3.0,
-        "prediction": -1.17
+        "prediction": -0.58
       },
       "2026-12-13|Indianapolis|Philadelphia": {
         "game_date": "2026-12-13",
@@ -975,7 +975,7 @@
         "home_name": "Philadelphia",
         "neutral": 0,
         "spread": 3.0,
-        "prediction": 2.02
+        "prediction": 1.09
       },
       "2026-12-13|Kansas City|Cincinnati": {
         "game_date": "2026-12-13",
@@ -999,14 +999,14 @@
         "home_name": "San Francisco",
         "neutral": 0,
         "spread": 5.5,
-        "prediction": 5.24
+        "prediction": 5.55
       },
       "2026-12-13|NY Giants|Seattle": {
         "game_date": "2026-12-13",
         "away_name": "NY Giants",
         "home_name": "Seattle",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 9.5,
         "prediction": 8.04
       },
       "2026-12-13|New Orleans|Carolina": {
@@ -1015,7 +1015,7 @@
         "home_name": "Carolina",
         "neutral": 0,
         "spread": 5.5,
-        "prediction": 6.36
+        "prediction": 6.04
       },
       "2026-12-13|Tampa Bay|Baltimore": {
         "game_date": "2026-12-13",
@@ -1023,14 +1023,14 @@
         "home_name": "Baltimore",
         "neutral": 0,
         "spread": 2.5,
-        "prediction": -0.66
+        "prediction": -1.25
       },
       "2026-12-13|Tennessee|Detroit": {
         "game_date": "2026-12-13",
         "away_name": "Tennessee",
         "home_name": "Detroit",
         "neutral": 0,
-        "spread": 9.5,
+        "spread": 10.0,
         "prediction": 10.94
       },
       "2026-12-14|Pittsburgh|Jacksonville": {
