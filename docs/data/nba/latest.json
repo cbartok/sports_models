@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-11",
-  "updated_at": "2026-12-11 06:35 PM PST",
+  "updated_at": "2026-12-11 07:05 PM PST",
   "model_mode": "FULL",
   "games": [
     {
@@ -9,7 +9,7 @@
       "tip_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "3:50 - 3rd",
+      "status_detail": "10:04 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 1,
@@ -17,25 +17,22 @@
       "home_abbr": "BOS",
       "away_name": "San Antonio Spurs",
       "home_name": "Boston Celtics",
-      "away_score": 53,
-      "home_score": 64,
+      "away_score": 61,
+      "home_score": 71,
       "spread": -2.5,
       "prediction": -3.41,
       "difference": -0.91,
       "home_off_delta": -1.42,
       "home_def_delta": 0.32,
-      "away_off_delta": -0.23,
-      "away_def_delta": 0.39,
+      "away_off_delta": -0.98,
+      "away_def_delta": 0.1,
       "home_inj_delta": 0.0,
-      "away_inj_delta": -0.23,
+      "away_inj_delta": -1.27,
       "home_injuries": [],
       "away_injuries": [
-        "Keldon Johnson (Out)"
-      ],
-      "pick_result": null,
-      "start_time_utc": "2026-12-12T01:00:00Z",
-      "start_time_pt": "5:00 PM PT"
+        "Keldon Johnson (Out)",
+        "De'Aaron Fox (Out)"
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-11 06:48 PM PST"
+  ]
 }
