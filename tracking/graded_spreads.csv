@@ -467,6 +467,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Miami (OH),High Point,1,9.5,8.21,-1.29,69,92,23,L
 2026-12-12,cbb,Minnesota,SMU,1,-1.5,-1.4,0.1,84,85,1,W
 2026-12-12,cbb,Mississippi State,Marquette,0,8.5,11.39,2.89,59,73,14,W
+2026-12-12,cbb,Missouri,Nebraska,1,5.5,5.37,-0.13,75,83,8,L
 2026-12-12,cbb,Missouri State,Tarleton State,0,7.5,9.14,1.64,58,66,8,W
 2026-12-12,cbb,Montana,Cal Poly,0,4.5,5.16,0.66,61,60,-1,L
 2026-12-12,cbb,Norfolk State,Hampton,0,3.5,6.25,2.75,73,86,13,W
@@ -481,10 +482,12 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Princeton,LIU,0,-5.5,-4.6,0.9,83,84,1,W
 2026-12-12,cbb,Purdue-Fort Wayne,Buffalo,0,6.5,6.53,0.03,45,73,28,W
 2026-12-12,cbb,Rhode Island,Tulane,0,-3.5,-2.96,0.54,65,79,14,W
+2026-12-12,cbb,Saint Mary's,New Mexico,0,5.5,2.45,-3.05,91,92,1,W
 2026-12-12,cbb,Samford,Presbyterian,0,-2.5,-0.33,2.17,57,73,16,W
 2026-12-12,cbb,San Francisco,Fresno State,0,2.5,2.13,-0.37,64,52,-12,W
 2026-12-12,cbb,Seton Hall,Rutgers,0,2.5,2.89,0.39,67,64,-3,L
 2026-12-12,cbb,Siena,Albany (NY),0,-9.5,-9.49,0.01,104,72,-32,L
+2026-12-12,cbb,South Florida,Dayton,0,2.5,1.12,-1.38,81,77,-4,W
 2026-12-12,cbb,St. Bonaventure,Temple,1,-2.5,-2.79,-0.29,68,72,4,L
 2026-12-12,cbb,St. John's (NY),Alabama,1,-3.5,-4.52,-1.02,83,90,7,L
 2026-12-12,cbb,Stephen F. Austin,Louisiana Tech,0,1.5,-1.56,-3.06,61,64,3,L
@@ -497,6 +500,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,UCF,Indiana,0,12.5,12.14,-0.36,80,82,2,W
 2026-12-12,cbb,UIC,Milwaukee,0,-5.5,-4.54,0.96,74,68,-6,L
 2026-12-12,cbb,UMBC,Wagner,0,-1.5,3.2,4.7,51,62,11,W
+2026-12-12,cbb,UMass,Kent State,0,5.5,5.18,-0.32,71,75,4,W
 2026-12-12,cbb,UNC,Georgetown,0,1.5,-0.73,-2.23,79,71,-8,W
 2026-12-12,cbb,UNC Wilmington,Georgia Southern,0,-7.5,-7.57,-0.07,78,68,-10,W
 2026-12-12,cbb,USC Upstate,Davidson,0,21.5,22.97,1.47,62,69,7,L

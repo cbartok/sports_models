@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-12 06:08 PM PST",
+  "updated_at": "2026-12-12 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 279,
-        "l": 249,
+        "w": 282,
+        "l": 250,
         "p": 0
       },
       "edge_1": {
-        "w": 178,
+        "w": 180,
         "l": 150,
         "p": 0
       },
       "edge_2": {
-        "w": 89,
+        "w": 90,
         "l": 71,
         "p": 0
       },
       "edge_3": {
-        "w": 39,
+        "w": 40,
         "l": 29,
         "p": 0
       }
@@ -181,14 +181,6 @@
         "spread": 3.5,
         "prediction": 0.52
       },
-      "2026-12-12|Missouri|Nebraska": {
-        "game_date": "2026-12-12",
-        "away_name": "Missouri",
-        "home_name": "Nebraska",
-        "neutral": 1,
-        "spread": 5.5,
-        "prediction": 5.37
-      },
       "2026-12-12|North Dakota|Cal State Northridge": {
         "game_date": "2026-12-12",
         "away_name": "North Dakota",
@@ -196,14 +188,6 @@
         "neutral": 0,
         "spread": 9.5,
         "prediction": 8.61
-      },
-      "2026-12-12|Saint Mary's|New Mexico": {
-        "game_date": "2026-12-12",
-        "away_name": "Saint Mary's",
-        "home_name": "New Mexico",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 2.45
       },
       "2026-12-12|Sam Houston State|Nevada": {
         "game_date": "2026-12-12",
@@ -220,14 +204,6 @@
         "neutral": 1,
         "spread": 3.5,
         "prediction": 1.95
-      },
-      "2026-12-12|South Florida|Dayton": {
-        "game_date": "2026-12-12",
-        "away_name": "South Florida",
-        "home_name": "Dayton",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 1.12
       },
       "2026-12-12|Southeastern Louisiana|Hawaii": {
         "game_date": "2026-12-12",
@@ -252,14 +228,6 @@
         "neutral": 0,
         "spread": 13.5,
         "prediction": 12.04
-      },
-      "2026-12-12|UMass|Kent State": {
-        "game_date": "2026-12-12",
-        "away_name": "UMass",
-        "home_name": "Kent State",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 5.18
       },
       "2026-12-12|Winthrop|Utah State": {
         "game_date": "2026-12-12",
