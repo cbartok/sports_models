@@ -13,9 +13,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:37 - 2nd",
-      "away_score": 41,
-      "home_score": 58,
+      "status_detail": "7:57 - 2nd",
+      "away_score": 55,
+      "home_score": 69,
       "pick_result": null,
       "start_time_utc": "2026-12-13T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -49,9 +49,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:56 - 1st",
-      "away_score": 13,
-      "home_score": 13,
+      "status_detail": "1:26 - 1st",
+      "away_score": 25,
+      "home_score": 31,
       "pick_result": null,
       "start_time_utc": "2026-12-13T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -123,9 +123,9 @@
         "A. Jenkins (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "12:51 - 2nd",
-      "away_score": 40,
-      "home_score": 64,
+      "status_detail": "5:16 - 2nd",
+      "away_score": 42,
+      "home_score": 82,
       "pick_result": null,
       "start_time_utc": "2026-12-13T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -141,9 +141,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:09 - 1st",
-      "away_score": 20,
-      "home_score": 11,
+      "status_detail": "0:04 - 1st",
+      "away_score": 34,
+      "home_score": 18,
       "pick_result": null,
       "start_time_utc": "2026-12-13T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -177,9 +177,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:23 - 1st",
-      "away_score": 26,
-      "home_score": 18,
+      "status_detail": "1:36 - 1st",
+      "away_score": 48,
+      "home_score": 29,
       "pick_result": null,
       "start_time_utc": "2026-12-13T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -195,9 +195,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 34,
-      "home_score": 35,
+      "status_detail": "17:57 - 2nd",
+      "away_score": 37,
+      "home_score": 37,
       "pick_result": null,
       "start_time_utc": "2026-12-13T20:30:00Z",
       "start_time_pt": "12:30 PM PT"
@@ -213,9 +213,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:18 - 2nd",
-      "away_score": 69,
-      "home_score": 60,
+      "status_detail": "End of 2nd",
+      "away_score": 75,
+      "home_score": 75,
       "pick_result": null,
       "start_time_utc": "2026-12-13T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -249,9 +249,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:35 - 1st",
-      "away_score": 27,
-      "home_score": 24,
+      "status_detail": "Halftime",
+      "away_score": 47,
+      "home_score": 42,
       "pick_result": null,
       "start_time_utc": "2026-12-13T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -360,9 +360,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "14:13 - 1st",
-      "away_score": 15,
-      "home_score": 12,
+      "status_detail": "4:26 - 1st",
+      "away_score": 28,
+      "home_score": 27,
       "pick_result": null,
       "start_time_utc": "2026-12-13T21:00:00Z",
       "start_time_pt": "1:00 PM PT"
@@ -413,10 +413,10 @@
       "difference": -1.3,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 4:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:51 - 1st",
+      "away_score": 7,
+      "home_score": 2,
       "pick_result": null,
       "start_time_utc": "2026-12-13T21:30:00Z",
       "start_time_pt": "1:30 PM PT"
@@ -520,5 +520,5 @@
       "start_time_pt": "3:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 01:28 PM PST"
+  "scores_updated_at": "2026-12-13 01:48 PM PST"
 }

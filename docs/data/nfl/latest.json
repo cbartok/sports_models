@@ -212,9 +212,9 @@
         "D. Luter Jr. (CB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "3:30 - 1st",
-      "away_score": 7,
-      "home_score": 3,
+      "status_detail": "13:07 - 2nd",
+      "away_score": 14,
+      "home_score": 6,
       "pick_result": null,
       "start_time_utc": "2026-12-13T21:05:00Z",
       "start_time_pt": "1:05 PM PT"
@@ -237,8 +237,8 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "14:53 - 1st",
-      "away_score": 0,
+      "status_detail": "6:20 - 1st",
+      "away_score": 3,
       "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-13T21:25:00Z",
@@ -263,9 +263,9 @@
         "J. Reed (DT, Doubtful)"
       ],
       "game_state": "Live",
-      "status_detail": "15:00 - 1st",
+      "status_detail": "5:15 - 1st",
       "away_score": 0,
-      "home_score": 0,
+      "home_score": 7,
       "pick_result": null,
       "start_time_utc": "2026-12-13T21:25:00Z",
       "start_time_pt": "1:25 PM PT"
@@ -464,5 +464,5 @@
       "start_time_pt": "2:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 01:28 PM PST"
+  "scores_updated_at": "2026-12-13 01:48 PM PST"
 }
