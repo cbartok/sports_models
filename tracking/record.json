@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 03:08 PM PST",
+  "updated_at": "2026-12-13 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,12 +102,12 @@
     "nba": {
       "all": {
         "w": 19,
-        "l": 24,
+        "l": 25,
         "p": 0
       },
       "edge_1": {
         "w": 13,
-        "l": 15,
+        "l": 16,
         "p": 0
       },
       "edge_2": {
@@ -1438,14 +1438,6 @@
       }
     },
     "nba": {
-      "2026-12-13|Toronto Raptors|Oklahoma City Thunder": {
-        "game_date": "2026-12-13",
-        "away_name": "Toronto Raptors",
-        "home_name": "Oklahoma City Thunder",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 1.55
-      },
       "2026-12-13|Detroit Pistons|Indiana Pacers": {
         "game_date": "2026-12-13",
         "away_name": "Detroit Pistons",
