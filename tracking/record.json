@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-13 02:35 PM PST",
+  "updated_at": "2026-12-13 02:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 292,
+        "w": 294,
         "l": 264,
         "p": 0
       },
       "edge_1": {
-        "w": 187,
+        "w": 188,
         "l": 159,
         "p": 0
       },
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-13|Abilene Christian|Utah": {
-        "game_date": "2026-12-13",
-        "away_name": "Abilene Christian",
-        "home_name": "Utah",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 12.44
-      },
       "2026-12-13|Alabama State|Auburn": {
         "game_date": "2026-12-13",
         "away_name": "Alabama State",
@@ -180,14 +172,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 5.32
-      },
-      "2026-12-13|LSU|Houston": {
-        "game_date": "2026-12-13",
-        "away_name": "LSU",
-        "home_name": "Houston",
-        "neutral": 1,
-        "spread": 11.5,
-        "prediction": 9.57
       },
       "2026-12-13|Le Moyne|Fairfield": {
         "game_date": "2026-12-13",
@@ -1527,6 +1511,18 @@
         "prediction": -0.6
       }
     },
-    "tennis": {}
+    "tennis": {
+      "wta_187591": {
+        "match_date": "2026-12-14",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Aneta Laboutkova",
+        "player_b": "Lisa Pigato",
+        "best_bet_side": "B",
+        "best_bet_player": "Lisa Pigato",
+        "best_ml": -276,
+        "best_ev": 0.0993
+      }
+    }
   }
 }
