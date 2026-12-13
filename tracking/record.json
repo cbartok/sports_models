@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-12 06:05 PM PST",
+  "updated_at": "2026-12-12 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 278,
-        "l": 245,
+        "w": 279,
+        "l": 249,
         "p": 0
       },
       "edge_1": {
-        "w": 177,
+        "w": 178,
         "l": 150,
         "p": 0
       },
       "edge_2": {
-        "w": 88,
+        "w": 89,
         "l": 71,
         "p": 0
       },
@@ -157,22 +157,6 @@
         "spread": 11.5,
         "prediction": 11.22
       },
-      "2026-12-12|Colgate|Iona": {
-        "game_date": "2026-12-12",
-        "away_name": "Colgate",
-        "home_name": "Iona",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -1.53
-      },
-      "2026-12-12|DePaul|Saint Louis": {
-        "game_date": "2026-12-12",
-        "away_name": "DePaul",
-        "home_name": "Saint Louis",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 2.74
-      },
       "2026-12-12|Gonzaga|Creighton": {
         "game_date": "2026-12-12",
         "away_name": "Gonzaga",
@@ -229,14 +213,6 @@
         "spread": 13.5,
         "prediction": 10.82
       },
-      "2026-12-12|Samford|Presbyterian": {
-        "game_date": "2026-12-12",
-        "away_name": "Samford",
-        "home_name": "Presbyterian",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -0.33
-      },
       "2026-12-12|Santa Clara|Murray State": {
         "game_date": "2026-12-12",
         "away_name": "Santa Clara",
@@ -244,14 +220,6 @@
         "neutral": 1,
         "spread": 3.5,
         "prediction": 1.95
-      },
-      "2026-12-12|Siena|Albany (NY)": {
-        "game_date": "2026-12-12",
-        "away_name": "Siena",
-        "home_name": "Albany (NY)",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -9.49
       },
       "2026-12-12|South Florida|Dayton": {
         "game_date": "2026-12-12",
@@ -284,14 +252,6 @@
         "neutral": 0,
         "spread": 13.5,
         "prediction": 12.04
-      },
-      "2026-12-12|UAB|Western Kentucky": {
-        "game_date": "2026-12-12",
-        "away_name": "UAB",
-        "home_name": "Western Kentucky",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 7.14
       },
       "2026-12-12|UMass|Kent State": {
         "game_date": "2026-12-12",
