@@ -8,8 +8,8 @@
       "date": "2026-12-12",
       "tip_pt": "2:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "4:38 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -17,8 +17,8 @@
       "home_abbr": "MEM",
       "away_name": "Milwaukee Bucks",
       "home_name": "Memphis Grizzlies",
-      "away_score": 91,
-      "home_score": 122,
+      "away_score": 103,
+      "home_score": 136,
       "spread": 7.5,
       "prediction": 9.33,
       "difference": 1.83,
@@ -36,7 +36,7 @@
         "Kyle Kuzma (Out)",
         "Myles Turner (Out)"
       ],
-      "pick_result": null,
+      "pick_result": "W",
       "start_time_utc": "2026-12-12T22:00:00Z",
       "start_time_pt": "2:00 PM PT"
     },
@@ -45,8 +45,8 @@
       "date": "2026-12-12",
       "tip_pt": "4:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/12 - 7:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "5:46 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -54,8 +54,8 @@
       "home_abbr": "WAS",
       "away_name": "Charlotte Hornets",
       "home_name": "Washington Wizards",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 10,
+      "home_score": 22,
       "spread": -1.5,
       "prediction": 3.38,
       "difference": 4.88,
@@ -292,5 +292,5 @@
       "start_time_pt": "7:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-12 04:08 PM PST"
+  "scores_updated_at": "2026-12-12 04:28 PM PST"
 }

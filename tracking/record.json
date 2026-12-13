@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-12 04:08 PM PST",
+  "updated_at": "2026-12-12 04:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 273,
+        "w": 274,
         "l": 243,
         "p": 0
       },
       "edge_1": {
-        "w": 174,
+        "w": 175,
         "l": 149,
         "p": 0
       },
       "edge_2": {
-        "w": 85,
+        "w": 86,
         "l": 70,
         "p": 0
       },
@@ -101,12 +101,12 @@
     },
     "nba": {
       "all": {
-        "w": 16,
+        "w": 17,
         "l": 18,
         "p": 0
       },
       "edge_1": {
-        "w": 10,
+        "w": 11,
         "l": 11,
         "p": 0
       },
@@ -172,14 +172,6 @@
         "neutral": 0,
         "spread": 2.5,
         "prediction": 2.74
-      },
-      "2026-12-12|ETSU|Jacksonville State": {
-        "game_date": "2026-12-12",
-        "away_name": "ETSU",
-        "home_name": "Jacksonville State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 1.2
       },
       "2026-12-12|Elon|Richmond": {
         "game_date": "2026-12-12",
@@ -1366,14 +1358,6 @@
       }
     },
     "nba": {
-      "2026-12-12|Milwaukee Bucks|Memphis Grizzlies": {
-        "game_date": "2026-12-12",
-        "away_name": "Milwaukee Bucks",
-        "home_name": "Memphis Grizzlies",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 9.33
-      },
       "2026-12-12|Charlotte Hornets|Washington Wizards": {
         "game_date": "2026-12-12",
         "away_name": "Charlotte Hornets",
