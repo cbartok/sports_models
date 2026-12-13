@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-12 09:48 PM PST",
+  "updated_at": "2026-12-12 11:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 288,
-        "l": 255,
+        "l": 257,
         "p": 0
       },
       "edge_1": {
         "w": 183,
-        "l": 152,
+        "l": 154,
         "p": 0
       },
       "edge_2": {
@@ -140,24 +140,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-12|Santa Clara|Murray State": {
-        "game_date": "2026-12-12",
-        "away_name": "Santa Clara",
-        "home_name": "Murray State",
-        "neutral": 1,
-        "spread": 3.5,
-        "prediction": 1.95
-      },
-      "2026-12-12|Southeastern Louisiana|Hawaii": {
-        "game_date": "2026-12-12",
-        "away_name": "Southeastern Louisiana",
-        "home_name": "Hawaii",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 10.21
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-15|Buffalo|North Texas": {
         "game_date": "2026-12-15",

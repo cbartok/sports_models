@@ -492,9 +492,11 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Sam Houston State,Nevada,0,13.5,10.82,-2.68,64,79,15,L
 2026-12-12,cbb,Samford,Presbyterian,0,-2.5,-0.33,2.17,57,73,16,W
 2026-12-12,cbb,San Francisco,Fresno State,0,2.5,2.13,-0.37,64,52,-12,W
+2026-12-12,cbb,Santa Clara,Murray State,1,3.5,1.95,-1.55,65,83,18,L
 2026-12-12,cbb,Seton Hall,Rutgers,0,2.5,2.89,0.39,67,64,-3,L
 2026-12-12,cbb,Siena,Albany (NY),0,-9.5,-9.49,0.01,104,72,-32,L
 2026-12-12,cbb,South Florida,Dayton,0,2.5,1.12,-1.38,81,77,-4,W
+2026-12-12,cbb,Southeastern Louisiana,Hawaii,0,11.5,10.21,-1.29,55,81,26,L
 2026-12-12,cbb,Southern Illinois,Little Rock,0,-3.5,-3.12,0.38,99,93,-6,L
 2026-12-12,cbb,Southern Utah,San Jose State,0,13.5,12.04,-1.46,71,82,11,W
 2026-12-12,cbb,St. Bonaventure,Temple,1,-2.5,-2.79,-0.29,68,72,4,L
