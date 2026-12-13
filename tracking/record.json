@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-13 02:05 PM PST",
+  "updated_at": "2026-12-13 02:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 292,
-        "l": 262,
+        "l": 264,
         "p": 0
       },
       "edge_1": {
         "w": 187,
-        "l": 158,
+        "l": 159,
         "p": 0
       },
       "edge_2": {
         "w": 93,
-        "l": 74,
+        "l": 75,
         "p": 0
       },
       "edge_3": {
@@ -165,14 +165,6 @@
         "spread": -1.5,
         "prediction": -3.24
       },
-      "2026-12-13|Coppin State|West Virginia": {
-        "game_date": "2026-12-13",
-        "away_name": "Coppin State",
-        "home_name": "West Virginia",
-        "neutral": 0,
-        "spread": 39.5,
-        "prediction": 36.95
-      },
       "2026-12-13|Drexel|NJIT": {
         "game_date": "2026-12-13",
         "away_name": "Drexel",
@@ -196,14 +188,6 @@
         "neutral": 1,
         "spread": 11.5,
         "prediction": 9.57
-      },
-      "2026-12-13|LSU New Orleans|Grambling": {
-        "game_date": "2026-12-13",
-        "away_name": "LSU New Orleans",
-        "home_name": "Grambling",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 4.88
       },
       "2026-12-13|Le Moyne|Fairfield": {
         "game_date": "2026-12-13",
