@@ -413,11 +413,11 @@
         "J. Bennett (G, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "3:51 - 2nd",
-      "away_score": 54,
-      "home_score": 61,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 69,
+      "home_score": 73,
+      "pick_result": "W",
       "start_time_utc": "2026-12-13T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
     },
@@ -1138,10 +1138,10 @@
       "difference": -1.55,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 11:59 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:50 - 1st",
+      "away_score": 11,
+      "home_score": 16,
       "pick_result": null,
       "start_time_utc": "2026-12-13T04:59:00Z",
       "start_time_pt": "8:59 PM PT"
@@ -1220,9 +1220,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "18:24 - 1st",
-      "away_score": 0,
-      "home_score": 0,
+      "status_detail": "9:50 - 1st",
+      "away_score": 17,
+      "home_score": 10,
       "pick_result": null,
       "start_time_utc": "2026-12-13T04:59:00Z",
       "start_time_pt": "8:59 PM PT"
@@ -1742,5 +1742,5 @@
       "start_time_pt": "1:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-12 09:08 PM PST"
+  "scores_updated_at": "2026-12-12 09:28 PM PST"
 }

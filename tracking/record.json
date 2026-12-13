@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12 09:08 PM PST",
+  "updated_at": "2026-12-12 09:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 287,
+        "w": 288,
         "l": 255,
         "p": 0
       },
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-12|Gonzaga|Creighton": {
-        "game_date": "2026-12-12",
-        "away_name": "Gonzaga",
-        "home_name": "Creighton",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -1.22
-      },
       "2026-12-12|Santa Clara|Murray State": {
         "game_date": "2026-12-12",
         "away_name": "Santa Clara",
