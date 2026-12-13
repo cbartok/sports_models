@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12 04:05 PM PST",
+  "updated_at": "2026-12-12 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 271,
-        "l": 241,
+        "w": 273,
+        "l": 243,
         "p": 0
       },
       "edge_1": {
@@ -229,14 +229,6 @@
         "spread": 3.5,
         "prediction": 0.52
       },
-      "2026-12-12|Mercyhurst|Syracuse": {
-        "game_date": "2026-12-12",
-        "away_name": "Mercyhurst",
-        "home_name": "Syracuse",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 23.52
-      },
       "2026-12-12|Miami (FL)|Texas": {
         "game_date": "2026-12-12",
         "away_name": "Miami (FL)",
@@ -309,14 +301,6 @@
         "spread": 3.5,
         "prediction": 1.95
       },
-      "2026-12-12|Seton Hall|Rutgers": {
-        "game_date": "2026-12-12",
-        "away_name": "Seton Hall",
-        "home_name": "Rutgers",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 2.89
-      },
       "2026-12-12|Siena|Albany (NY)": {
         "game_date": "2026-12-12",
         "away_name": "Siena",
@@ -372,22 +356,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 5.18
-      },
-      "2026-12-12|UNC Wilmington|Georgia Southern": {
-        "game_date": "2026-12-12",
-        "away_name": "UNC Wilmington",
-        "home_name": "Georgia Southern",
-        "neutral": 0,
-        "spread": -7.5,
-        "prediction": -7.57
-      },
-      "2026-12-12|Utah Valley|Pacific": {
-        "game_date": "2026-12-12",
-        "away_name": "Utah Valley",
-        "home_name": "Pacific",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 2.55
       },
       "2026-12-12|Winthrop|Utah State": {
         "game_date": "2026-12-12",
