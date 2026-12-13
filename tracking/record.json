@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 02:08 PM PST",
+  "updated_at": "2026-12-13 02:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,17 +102,17 @@
     "nba": {
       "all": {
         "w": 19,
-        "l": 23,
+        "l": 24,
         "p": 0
       },
       "edge_1": {
         "w": 13,
-        "l": 14,
+        "l": 15,
         "p": 0
       },
       "edge_2": {
         "w": 5,
-        "l": 9,
+        "l": 10,
         "p": 0
       },
       "edge_3": {
@@ -1486,14 +1486,6 @@
       }
     },
     "nba": {
-      "2026-12-13|Boston Celtics|Brooklyn Nets": {
-        "game_date": "2026-12-13",
-        "away_name": "Boston Celtics",
-        "home_name": "Brooklyn Nets",
-        "neutral": 0,
-        "spread": -7.5,
-        "prediction": -4.62
-      },
       "2026-12-13|Toronto Raptors|Oklahoma City Thunder": {
         "game_date": "2026-12-13",
         "away_name": "Toronto Raptors",
@@ -1516,7 +1508,7 @@
         "home_name": "Chicago Bulls",
         "neutral": 0,
         "spread": -10.5,
-        "prediction": -11.98
+        "prediction": -11.96
       },
       "2026-12-13|LA Clippers|San Antonio Spurs": {
         "game_date": "2026-12-13",
@@ -1532,7 +1524,7 @@
         "home_name": "Sacramento Kings",
         "neutral": 0,
         "spread": -4.5,
-        "prediction": -1.73
+        "prediction": -0.6
       }
     },
     "tennis": {}
