@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-12 07:08 PM PST",
+  "updated_at": "2026-12-12 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 284,
-        "l": 251,
+        "l": 253,
         "p": 0
       },
       "edge_1": {
         "w": 181,
-        "l": 150,
+        "l": 151,
         "p": 0
       },
       "edge_2": {
         "w": 91,
-        "l": 71,
+        "l": 72,
         "p": 0
       },
       "edge_3": {
@@ -102,7 +102,7 @@
     "nba": {
       "all": {
         "w": 17,
-        "l": 19,
+        "l": 20,
         "p": 0
       },
       "edge_1": {
@@ -156,22 +156,6 @@
         "neutral": 0,
         "spread": -1.5,
         "prediction": -1.22
-      },
-      "2026-12-12|IUPUI|Loyola (IL)": {
-        "game_date": "2026-12-12",
-        "away_name": "IUPUI",
-        "home_name": "Loyola (IL)",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 13.71
-      },
-      "2026-12-12|Kansas|UConn": {
-        "game_date": "2026-12-12",
-        "away_name": "Kansas",
-        "home_name": "UConn",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 0.52
       },
       "2026-12-12|North Dakota|Cal State Northridge": {
         "game_date": "2026-12-12",
@@ -1214,14 +1198,6 @@
       }
     },
     "nba": {
-      "2026-12-12|Orlando Magic|Philadelphia 76ers": {
-        "game_date": "2026-12-12",
-        "away_name": "Orlando Magic",
-        "home_name": "Philadelphia 76ers",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.89
-      },
       "2026-12-12|Golden State Warriors|Cleveland Cavaliers": {
         "game_date": "2026-12-12",
         "away_name": "Golden State Warriors",
