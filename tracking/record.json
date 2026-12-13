@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 09:05 AM PST",
+  "updated_at": "2026-12-13 09:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -124,18 +124,18 @@
     "tennis": {
       "all_ev": {
         "w": 2,
-        "l": 4,
-        "units": -1.89
+        "l": 5,
+        "units": -2.89
       },
       "ev_2_5": {
         "w": 2,
-        "l": 4,
-        "units": -1.89
+        "l": 5,
+        "units": -2.89
       },
       "ev_5_0": {
         "w": 1,
-        "l": 4,
-        "units": -2.68
+        "l": 5,
+        "units": -3.68
       }
     }
   },
@@ -1695,18 +1695,6 @@
         "prediction": -1.97
       }
     },
-    "tennis": {
-      "wta_187767": {
-        "match_date": "2026-12-13",
-        "tour": "WTA",
-        "tournament": "Open BLS de Limoges",
-        "player_a": "Tina Nadine Smith",
-        "player_b": "Diana Martynov",
-        "best_bet_side": "B",
-        "best_bet_player": "Diana Martynov",
-        "best_ml": 142,
-        "best_ev": 0.3412
-      }
-    }
+    "tennis": {}
   }
 }
