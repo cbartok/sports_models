@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 11:28 AM PST",
+  "updated_at": "2026-12-13 11:35 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1643,8 +1643,8 @@
         "away_name": "Toronto Raptors",
         "home_name": "Oklahoma City Thunder",
         "neutral": 0,
-        "spread": 4.5,
-        "prediction": 4.13
+        "spread": 3.5,
+        "prediction": 1.55
       },
       "2026-12-13|Detroit Pistons|Indiana Pacers": {
         "game_date": "2026-12-13",
