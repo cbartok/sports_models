@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-12 05:05 PM PST",
+  "updated_at": "2026-12-12 05:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 274,
+        "w": 276,
         "l": 244,
         "p": 0
       },
       "edge_1": {
-        "w": 175,
+        "w": 176,
         "l": 149,
         "p": 0
       },
       "edge_2": {
-        "w": 86,
+        "w": 87,
         "l": 70,
         "p": 0
       },
@@ -172,22 +172,6 @@
         "neutral": 0,
         "spread": 2.5,
         "prediction": 2.74
-      },
-      "2026-12-12|Elon|Richmond": {
-        "game_date": "2026-12-12",
-        "away_name": "Elon",
-        "home_name": "Richmond",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 7.75
-      },
-      "2026-12-12|Florida International|Xavier": {
-        "game_date": "2026-12-12",
-        "away_name": "Florida International",
-        "home_name": "Xavier",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 21.22
       },
       "2026-12-12|Gonzaga|Creighton": {
         "game_date": "2026-12-12",
