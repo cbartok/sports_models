@@ -61,6 +61,7 @@ MAX_PICK_ML = 250          # Block Hail-Mary longshots (e.g. R1 Slam +800/+1400 
 MIN_PICK_PROB = 0.28       # Pick must have >= 28% model win probability
 MIN_PICK_PROB_EDGE = 0.03  # Model must beat Pinnacle devigged prob by >= 3.0%
 MIN_PICK_EV = 0.025        # Minimum +2.5% EV vs vigged Pinnacle line
+MAX_PICK_RD = 110.0        # Block bets when either player has sparse tour history (high Glicko RD)
 
 
 def attach_market_metrics(rec: dict[str, Any], ml_a: int | None, ml_b: int | None, provider: str | None) -> None:
@@ -86,8 +87,20 @@ def attach_market_metrics(rec: dict[str, Any], ml_a: int | None, ml_b: int | Non
         rec["kelly_a"] = round(kelly_a, 4)
         rec["kelly_b"] = round(kelly_b, 4)
 
+        rd_a = rec.get("rd_a")
+        rd_b = rec.get("rd_b")
+        high_uncertainty = (rd_a is not None and float(rd_a) > MAX_PICK_RD) or (
+            rd_b is not None and float(rd_b) > MAX_PICK_RD
+        )
+
         def _qualifies(ml: int, prob: float, edge: float, ev: float) -> bool:
-            return ml <= MAX_PICK_ML and prob >= MIN_PICK_PROB and edge >= MIN_PICK_PROB_EDGE and ev >= MIN_PICK_EV
+            return (
+                not high_uncertainty
+                and ml <= MAX_PICK_ML
+                and prob >= MIN_PICK_PROB
+                and edge >= MIN_PICK_PROB_EDGE
+                and ev >= MIN_PICK_EV
+            )
 
         cand = []
         if _qualifies(ml_a, rec["win_prob_a"], edge_a, ev_a):

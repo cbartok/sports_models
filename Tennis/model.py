@@ -439,6 +439,8 @@ class TourStateEngine:
             "elo_b": round(eb_all, 1),
             "surf_elo_a": round(ea_s, 1),
             "surf_elo_b": round(eb_s, 1),
+            "rd_a": round(rd_a, 1),
+            "rd_b": round(rd_b, 1),
             "rank_a": disp_rank_a,
             "rank_b": disp_rank_b,
             "markov_prob_a": round(p_mk_slow, 4),

@@ -311,26 +311,51 @@ def load_tour_history(
 
 
 def fetch_espn_rankings(tour: str) -> dict[str, tuple[float, float]]:
-    """Fetch live Top-150 ATP or WTA rankings & points from ESPN's public Tennis API."""
+    """Fetch live rankings & points (Top-150 ESPN for ATP/WTA + Top-1000 official WTA API)."""
     tour = tour.lower()
     url = f"{ESPN_TENNIS_BASE}/{tour}/rankings"
     out: dict[str, tuple[float, float]] = {}
     try:
         resp = requests.get(url, headers=HTTP_HEADERS, timeout=12)
-        if resp.status_code != 200:
-            return out
-        ranks = (resp.json().get("rankings") or [{}])[0].get("ranks") or []
-        for item in ranks:
-            name = (item.get("athlete") or {}).get("displayName") or ""
-            cur = item.get("current")
-            pts = item.get("points")
-            if name and cur is not None:
-                k = normalize_name(name)
-                r_val = float(cur)
-                p_val = float(pts) if pts is not None and float(pts) > 0 else max(30.0, 11000.0 * (r_val ** -0.78))
-                out[k] = (r_val, p_val)
+        if resp.status_code == 200:
+            ranks = (resp.json().get("rankings") or [{}])[0].get("ranks") or []
+            for item in ranks:
+                name = (item.get("athlete") or {}).get("displayName") or ""
+                cur = item.get("current")
+                pts = item.get("points")
+                if name and cur is not None:
+                    k = normalize_name(name)
+                    r_val = float(cur)
+                    p_val = float(pts) if pts is not None and float(pts) > 0 else max(30.0, 11000.0 * (r_val ** -0.78))
+                    out[k] = (r_val, p_val)
     except Exception:
         pass
+
+    # Official WTA public rankings API covers Top 1,000+ (fixes unranked #151-#1000 WTA 125 / qualifying players)
+    if tour == "wta":
+        for pg in range(10):
+            try:
+                wta_url = (
+                    f"https://api.wtatennis.com/tennis/players/ranked"
+                    f"?page={pg}&pageSize=100&type=rankSingles&sort=asc&metric=SINGLES"
+                )
+                resp = requests.get(wta_url, headers=HTTP_HEADERS, timeout=12)
+                if resp.status_code != 200:
+                    break
+                items = resp.json()
+                if not isinstance(items, list) or not items:
+                    break
+                for item in items:
+                    name = (item.get("player") or {}).get("fullName") or ""
+                    cur = item.get("ranking")
+                    pts = item.get("points")
+                    if name and cur is not None:
+                        k = normalize_name(name)
+                        r_val = float(cur)
+                        p_val = float(pts) if pts is not None and float(pts) > 0 else max(10.0, 11000.0 * (r_val ** -0.78))
+                        out[k] = (r_val, p_val)
+            except Exception:
+                break
     return out
 
 
