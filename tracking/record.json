@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-13 03:35 PM PST",
+  "updated_at": "2026-12-13 03:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 297,
-        "l": 265,
+        "w": 298,
+        "l": 267,
         "p": 0
       },
       "edge_1": {
-        "w": 188,
-        "l": 160,
+        "w": 189,
+        "l": 161,
         "p": 0
       },
       "edge_2": {
@@ -141,30 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-13|Central Connecticut|Loyola (MD)": {
-        "game_date": "2026-12-13",
-        "away_name": "Central Connecticut",
-        "home_name": "Loyola (MD)",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -3.24
-      },
-      "2026-12-13|Le Moyne|Fairfield": {
-        "game_date": "2026-12-13",
-        "away_name": "Le Moyne",
-        "home_name": "Fairfield",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 8.01
-      },
-      "2026-12-13|Lipscomb|Eastern Kentucky": {
-        "game_date": "2026-12-13",
-        "away_name": "Lipscomb",
-        "home_name": "Eastern Kentucky",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 0.68
-      },
       "2026-12-13|Loyola Marymount|McNeese State": {
         "game_date": "2026-12-13",
         "away_name": "Loyola Marymount",

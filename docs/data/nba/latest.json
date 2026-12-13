@@ -35,7 +35,10 @@
         "Neemias Queta (Out)",
         "Payton Pritchard (Out)",
         "Paul George (Out)"
-      ]
+      ],
+      "pick_result": "L",
+      "start_time_utc": "2026-12-13T20:00:00Z",
+      "start_time_pt": "12:00 PM PT"
     },
     {
       "espn_id": "401910099",
@@ -71,7 +74,10 @@
       "away_injuries": [
         "Collin Murray-Boyles (Out)",
         "Kawhi Leonard (Out)"
-      ]
+      ],
+      "pick_result": "L",
+      "start_time_utc": "2026-12-13T20:30:00Z",
+      "start_time_pt": "12:30 PM PT"
     },
     {
       "espn_id": "401910100",
@@ -79,7 +85,7 @@
       "tip_pt": "2:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "5:53 - 3rd",
+      "status_detail": "1:39 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -87,8 +93,8 @@
       "home_abbr": "IND",
       "away_name": "Detroit Pistons",
       "home_name": "Indiana Pacers",
-      "away_score": 68,
-      "home_score": 81,
+      "away_score": 78,
+      "home_score": 89,
       "spread": -1.5,
       "prediction": -0.7,
       "difference": 0.8,
@@ -106,7 +112,10 @@
         "Jalen Duren (Out)",
         "Cade Cunningham (Out)",
         "Paul Reed (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T22:00:00Z",
+      "start_time_pt": "2:00 PM PT"
     },
     {
       "espn_id": "401910101",
@@ -114,7 +123,7 @@
       "tip_pt": "3:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "End of 1st",
+      "status_detail": "6:52 - 2nd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -122,8 +131,8 @@
       "home_abbr": "CHI",
       "away_name": "Houston Rockets",
       "home_name": "Chicago Bulls",
-      "away_score": 29,
-      "home_score": 25,
+      "away_score": 37,
+      "home_score": 39,
       "spread": -10.5,
       "prediction": -11.96,
       "difference": -1.46,
@@ -137,7 +146,10 @@
         "Norman Powell (Out)",
         "Caleb Wilson (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T23:00:00Z",
+      "start_time_pt": "3:00 PM PT"
     },
     {
       "espn_id": "401910102",
@@ -153,8 +165,8 @@
       "home_abbr": "SAS",
       "away_name": "LA Clippers",
       "home_name": "San Antonio Spurs",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 9.5,
       "prediction": 13.31,
       "difference": 3.81,
@@ -169,7 +181,10 @@
         "De'Aaron Fox (Out)",
         "Dylan Harper (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null,
+      "start_time_utc": "2026-12-14T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "espn_id": "401910103",
@@ -185,8 +200,8 @@
       "home_abbr": "SAC",
       "away_name": "New Orleans Pelicans",
       "home_name": "Sacramento Kings",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -4.5,
       "prediction": -0.6,
       "difference": 3.9,
@@ -199,7 +214,11 @@
       "home_injuries": [
         "Keegan Murray (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null,
+      "start_time_utc": "2026-12-14T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-13 03:48 PM PST"
 }
