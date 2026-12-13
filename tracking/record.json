@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12 04:35 PM PST",
+  "updated_at": "2026-12-12 04:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 274,
-        "l": 243,
+        "l": 244,
         "p": 0
       },
       "edge_1": {
@@ -244,14 +244,6 @@
         "neutral": 1,
         "spread": 5.5,
         "prediction": 5.37
-      },
-      "2026-12-12|Montana|Cal Poly": {
-        "game_date": "2026-12-12",
-        "away_name": "Montana",
-        "home_name": "Cal Poly",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 5.16
       },
       "2026-12-12|North Dakota|Cal State Northridge": {
         "game_date": "2026-12-12",
