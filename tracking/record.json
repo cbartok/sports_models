@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12 07:35 PM PST",
+  "updated_at": "2026-12-12 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 284,
+        "w": 286,
         "l": 253,
         "p": 0
       },
       "edge_1": {
-        "w": 181,
+        "w": 182,
         "l": 151,
         "p": 0
       },
@@ -102,12 +102,12 @@
     "nba": {
       "all": {
         "w": 18,
-        "l": 20,
+        "l": 21,
         "p": 0
       },
       "edge_1": {
         "w": 12,
-        "l": 12,
+        "l": 13,
         "p": 0
       },
       "edge_2": {
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-12|Central Arkansas|Colorado": {
-        "game_date": "2026-12-12",
-        "away_name": "Central Arkansas",
-        "home_name": "Colorado",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 11.22
-      },
       "2026-12-12|Gonzaga|Creighton": {
         "game_date": "2026-12-12",
         "away_name": "Gonzaga",
@@ -188,14 +180,6 @@
         "neutral": 0,
         "spread": 11.5,
         "prediction": 10.21
-      },
-      "2026-12-12|Southern Utah|San Jose State": {
-        "game_date": "2026-12-12",
-        "away_name": "Southern Utah",
-        "home_name": "San Jose State",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 12.04
       },
       "2026-12-12|Winthrop|Utah State": {
         "game_date": "2026-12-12",
@@ -1198,14 +1182,6 @@
       }
     },
     "nba": {
-      "2026-12-12|New York Knicks|Miami Heat": {
-        "game_date": "2026-12-12",
-        "away_name": "New York Knicks",
-        "home_name": "Miami Heat",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 0.23
-      },
       "2026-12-12|Minnesota Timberwolves|Phoenix Suns": {
         "game_date": "2026-12-12",
         "away_name": "Minnesota Timberwolves",

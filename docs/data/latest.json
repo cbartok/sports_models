@@ -142,11 +142,11 @@
       "difference": -0.28,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "2:59 - 2nd",
-      "away_score": 61,
-      "home_score": 60,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 72,
+      "home_score": 70,
+      "pick_result": "W",
       "start_time_utc": "2026-12-13T02:00:00Z",
       "start_time_pt": "6:00 PM PT"
     },
@@ -414,9 +414,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "4:27 - 1st",
-      "away_score": 28,
-      "home_score": 28,
+      "status_detail": "Halftime",
+      "away_score": 32,
+      "home_score": 34,
       "pick_result": null,
       "start_time_utc": "2026-12-13T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -854,9 +854,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "1:17 - 1st",
-      "away_score": 28,
-      "home_score": 38,
+      "status_detail": "19:45 - 2nd",
+      "away_score": 30,
+      "home_score": 41,
       "pick_result": null,
       "start_time_utc": "2026-12-13T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -1083,9 +1083,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "2:02 - 1st",
-      "away_score": 30,
-      "home_score": 32,
+      "status_detail": "Halftime",
+      "away_score": 34,
+      "home_score": 37,
       "pick_result": null,
       "start_time_utc": "2026-12-13T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -1255,11 +1255,11 @@
       "difference": -1.46,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "2:31 - 2nd",
-      "away_score": 60,
-      "home_score": 74,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 71,
+      "home_score": 82,
+      "pick_result": "W",
       "start_time_utc": "2026-12-13T02:00:00Z",
       "start_time_pt": "6:00 PM PT"
     },
@@ -1695,9 +1695,9 @@
         "J. Allen (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "3:14 - 1st",
-      "away_score": 26,
-      "home_score": 59,
+      "status_detail": "Halftime",
+      "away_score": 33,
+      "home_score": 68,
       "pick_result": null,
       "start_time_utc": "2026-12-13T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -1742,5 +1742,5 @@
       "start_time_pt": "1:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-12 07:48 PM PST"
+  "scores_updated_at": "2026-12-12 08:08 PM PST"
 }
