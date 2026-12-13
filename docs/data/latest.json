@@ -30,10 +30,10 @@
       "difference": -3.24,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:17 - 1st",
+      "away_score": 3,
+      "home_score": 12,
       "pick_result": null,
       "start_time_utc": "2026-12-13T19:00:00Z",
       "start_time_pt": "11:00 AM PT"
@@ -67,9 +67,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "5:43 - 2nd",
-      "away_score": 60,
-      "home_score": 65,
+      "status_detail": "0:23 - 2nd",
+      "away_score": 73,
+      "home_score": 84,
       "pick_result": null,
       "start_time_utc": "2026-12-13T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -84,10 +84,10 @@
       "difference": 1.82,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "17:11 - 1st",
+      "away_score": 7,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-13T19:00:00Z",
       "start_time_pt": "11:00 AM PT"
@@ -159,9 +159,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "1:52 - 1st",
-      "away_score": 32,
-      "home_score": 48,
+      "status_detail": "19:49 - 2nd",
+      "away_score": 36,
+      "home_score": 52,
       "pick_result": null,
       "start_time_utc": "2026-12-13T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -284,10 +284,10 @@
       "difference": 1.88,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:16 - 1st",
+      "away_score": 6,
+      "home_score": 10,
       "pick_result": null,
       "start_time_utc": "2026-12-13T19:00:00Z",
       "start_time_pt": "11:00 AM PT"
@@ -303,9 +303,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "0:00 - 1st",
-      "away_score": 40,
-      "home_score": 45,
+      "status_detail": "17:21 - 2nd",
+      "away_score": 42,
+      "home_score": 48,
       "pick_result": null,
       "start_time_utc": "2026-12-13T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -396,9 +396,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 21,
-      "home_score": 34,
+      "status_detail": "16:58 - 2nd",
+      "away_score": 27,
+      "home_score": 40,
       "pick_result": null,
       "start_time_utc": "2026-12-13T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -457,10 +457,10 @@
       "home_injuries": [
         "J. Toppin (F, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "17:35 - 1st",
+      "away_score": 5,
+      "home_score": 5,
       "pick_result": null,
       "start_time_utc": "2026-12-13T19:00:00Z",
       "start_time_pt": "11:00 AM PT"
@@ -494,9 +494,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:38 - 2nd",
-      "away_score": 38,
-      "home_score": 68,
+      "status_detail": "3:44 - 2nd",
+      "away_score": 43,
+      "home_score": 81,
       "pick_result": null,
       "start_time_utc": "2026-12-13T17:00:00Z",
       "start_time_pt": "9:00 AM PT"
@@ -520,5 +520,5 @@
       "start_time_pt": "3:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 10:48 AM PST"
+  "scores_updated_at": "2026-12-13 11:08 AM PST"
 }
