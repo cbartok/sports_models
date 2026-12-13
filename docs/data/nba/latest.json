@@ -8,8 +8,8 @@
       "date": "2026-12-13",
       "tip_pt": "12:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/13 - 3:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "3:00 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -17,8 +17,8 @@
       "home_abbr": "BKN",
       "away_name": "Boston Celtics",
       "home_name": "Brooklyn Nets",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 14,
+      "home_score": 19,
       "spread": -7.5,
       "prediction": -4.62,
       "difference": 2.88,
@@ -221,5 +221,5 @@
       "start_time_pt": "6:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 12:08 PM PST"
+  "scores_updated_at": "2026-12-13 12:28 PM PST"
 }

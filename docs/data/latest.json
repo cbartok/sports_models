@@ -13,9 +13,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:47 - 1st",
-      "away_score": 6,
-      "home_score": 4,
+      "status_detail": "9:36 - 1st",
+      "away_score": 18,
+      "home_score": 19,
       "pick_result": null,
       "start_time_utc": "2026-12-13T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -31,9 +31,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "18:26 - 2nd",
-      "away_score": 24,
-      "home_score": 42,
+      "status_detail": "12:28 - 2nd",
+      "away_score": 33,
+      "home_score": 67,
       "pick_result": null,
       "start_time_utc": "2026-12-13T19:00:00Z",
       "start_time_pt": "11:00 AM PT"
@@ -85,9 +85,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "18:18 - 2nd",
-      "away_score": 35,
-      "home_score": 15,
+      "status_detail": "11:28 - 2nd",
+      "away_score": 53,
+      "home_score": 24,
       "pick_result": null,
       "start_time_utc": "2026-12-13T19:00:00Z",
       "start_time_pt": "11:00 AM PT"
@@ -123,9 +123,9 @@
         "A. Jenkins (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "15:36 - 1st",
-      "away_score": 9,
-      "home_score": 10,
+      "status_detail": "9:08 - 1st",
+      "away_score": 22,
+      "home_score": 28,
       "pick_result": null,
       "start_time_utc": "2026-12-13T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -213,9 +213,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:47 - 1st",
-      "away_score": 5,
-      "home_score": 4,
+      "status_detail": "7:32 - 1st",
+      "away_score": 22,
+      "home_score": 23,
       "pick_result": null,
       "start_time_utc": "2026-12-13T20:00:00Z",
       "start_time_pt": "12:00 PM PT"
@@ -285,9 +285,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:42 - 2nd",
-      "away_score": 22,
-      "home_score": 43,
+      "status_detail": "8:46 - 2nd",
+      "away_score": 40,
+      "home_score": 59,
       "pick_result": null,
       "start_time_utc": "2026-12-13T19:00:00Z",
       "start_time_pt": "11:00 AM PT"
@@ -458,9 +458,9 @@
         "J. Toppin (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 36,
-      "home_score": 34,
+      "status_detail": "12:40 - 2nd",
+      "away_score": 42,
+      "home_score": 46,
       "pick_result": null,
       "start_time_utc": "2026-12-13T19:00:00Z",
       "start_time_pt": "11:00 AM PT"
@@ -520,5 +520,5 @@
       "start_time_pt": "3:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 12:08 PM PST"
+  "scores_updated_at": "2026-12-13 12:28 PM PST"
 }
