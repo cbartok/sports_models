@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -347,6 +348,10 @@ def _refresh_golf_json(now_pt: datetime) -> int:
     else:
         new_state = "pre"
 
+    def _golf_name_key(raw: str) -> str:
+        s = re.sub(r"\b(jr|sr|ii|iii|iv)\b\.?", "", raw.lower())
+        return _norm_key(s)
+
     lb_info: dict[str, tuple[str | None, str | None]] = {}
     if new_state in ("in", "post"):
         try:
@@ -378,7 +383,7 @@ def _refresh_golf_json(now_pt: datetime) -> int:
                     pos_disp = str((st.get("position") or {}).get("displayName") or "").strip()
                     if elim_status or not pos_disp or pos_disp == "-":
                         pos_disp = None
-                    lb_info[_norm_key(name)] = (elim_status, pos_disp)
+                    lb_info[_golf_name_key(name)] = (elim_status, pos_disp)
         except Exception:
             pass
 
@@ -390,7 +395,7 @@ def _refresh_golf_json(now_pt: datetime) -> int:
             continue
         order = c.get("order")
         score = c.get("score")
-        board[_norm_key(name)] = (int(order) if order is not None else None, str(score) if score is not None else None)
+        board[_golf_name_key(name)] = (int(order) if order is not None else None, str(score) if score is not None else None)
         if is_final and order == 1 and winner_name is None:
             winner_name = name
 
@@ -408,7 +413,7 @@ def _refresh_golf_json(now_pt: datetime) -> int:
             changed += 1
 
     for p in players:
-        key = _norm_key(p.get("norm_name") or p.get("name") or "")
+        key = _golf_name_key(p.get("norm_name") or p.get("name") or "")
         if key not in board:
             continue
         order, score = board[key]
