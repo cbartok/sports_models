@@ -235,10 +235,10 @@
       "match_date": "2026-12-13",
       "start_time": "2026-12-13T14:00Z",
       "status": "Live",
-      "status_detail": "1st",
+      "status_detail": "2nd",
       "player_a": "Tina Nadine Smith",
       "player_b": "Diana Martynov",
-      "score": "6-4",
+      "score": "6-4, 3-2",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Diana Martynov",
@@ -1002,5 +1002,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-13 08:08 AM PST"
+  "scores_updated_at": "2026-12-13 08:28 AM PST"
 }
