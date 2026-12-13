@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-12 05:08 PM PST",
+  "updated_at": "2026-12-12 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 276,
-        "l": 244,
+        "w": 277,
+        "l": 245,
         "p": 0
       },
       "edge_1": {
         "w": 176,
-        "l": 149,
+        "l": 150,
         "p": 0
       },
       "edge_2": {
         "w": 87,
-        "l": 70,
+        "l": 71,
         "p": 0
       },
       "edge_3": {
@@ -189,14 +189,6 @@
         "spread": 13.5,
         "prediction": 13.71
       },
-      "2026-12-12|Idaho|South Dakota State": {
-        "game_date": "2026-12-12",
-        "away_name": "Idaho",
-        "home_name": "South Dakota State",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 4.66
-      },
       "2026-12-12|Kansas|UConn": {
         "game_date": "2026-12-12",
         "away_name": "Kansas",
@@ -204,14 +196,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 0.52
-      },
-      "2026-12-12|Miami (FL)|Texas": {
-        "game_date": "2026-12-12",
-        "away_name": "Miami (FL)",
-        "home_name": "Texas",
-        "neutral": 1,
-        "spread": 1.5,
-        "prediction": -1.0
       },
       "2026-12-12|Mississippi State|Marquette": {
         "game_date": "2026-12-12",
