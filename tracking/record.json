@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13 01:05 PM PST",
+  "updated_at": "2026-12-13 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 290,
-        "l": 260,
+        "w": 291,
+        "l": 262,
         "p": 0
       },
       "edge_1": {
-        "w": 185,
-        "l": 156,
+        "w": 186,
+        "l": 158,
         "p": 0
       },
       "edge_2": {
         "w": 92,
-        "l": 73,
+        "l": 74,
         "p": 0
       },
       "edge_3": {
         "w": 41,
-        "l": 29,
+        "l": 30,
         "p": 0
       }
     },
@@ -47,22 +47,22 @@
     },
     "nfl": {
       "all": {
-        "w": 7,
-        "l": 9,
+        "w": 9,
+        "l": 10,
         "p": 0
       },
       "edge_1": {
-        "w": 4,
-        "l": 7,
+        "w": 6,
+        "l": 8,
         "p": 0
       },
       "edge_2": {
-        "w": 2,
-        "l": 5,
+        "w": 3,
+        "l": 6,
         "p": 0
       },
       "edge_3": {
-        "w": 1,
+        "w": 2,
         "l": 4,
         "p": 0
       }
@@ -149,14 +149,6 @@
         "spread": 12.5,
         "prediction": 12.44
       },
-      "2026-12-13|Alabama A&M|Georgia": {
-        "game_date": "2026-12-13",
-        "away_name": "Alabama A&M",
-        "home_name": "Georgia",
-        "neutral": 0,
-        "spread": 29.5,
-        "prediction": 26.26
-      },
       "2026-12-13|Alabama State|Auburn": {
         "game_date": "2026-12-13",
         "away_name": "Alabama State",
@@ -164,14 +156,6 @@
         "neutral": 0,
         "spread": 36.5,
         "prediction": 36.96
-      },
-      "2026-12-13|American|Maryland-Eastern Shore": {
-        "game_date": "2026-12-13",
-        "away_name": "American",
-        "home_name": "Maryland-Eastern Shore",
-        "neutral": 0,
-        "spread": -13.5,
-        "prediction": -11.68
       },
       "2026-12-13|Central Connecticut|Loyola (MD)": {
         "game_date": "2026-12-13",
@@ -244,14 +228,6 @@
         "neutral": 1,
         "spread": 3.5,
         "prediction": 2.69
-      },
-      "2026-12-13|Monmouth|Robert Morris": {
-        "game_date": "2026-12-13",
-        "away_name": "Monmouth",
-        "home_name": "Robert Morris",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.38
       },
       "2026-12-13|North Carolina Central|Iowa State": {
         "game_date": "2026-12-13",
@@ -649,14 +625,6 @@
       }
     },
     "nfl": {
-      "2026-12-13|Atlanta|Cleveland": {
-        "game_date": "2026-12-13",
-        "away_name": "Atlanta",
-        "home_name": "Cleveland",
-        "neutral": 0,
-        "spread": 3.0,
-        "prediction": 7.0
-      },
       "2026-12-13|Buffalo|Green Bay": {
         "game_date": "2026-12-13",
         "away_name": "Buffalo",
@@ -688,14 +656,6 @@
         "neutral": 0,
         "spread": -3.0,
         "prediction": -0.58
-      },
-      "2026-12-13|Indianapolis|Philadelphia": {
-        "game_date": "2026-12-13",
-        "away_name": "Indianapolis",
-        "home_name": "Philadelphia",
-        "neutral": 0,
-        "spread": 3.0,
-        "prediction": 1.09
       },
       "2026-12-13|Kansas City|Cincinnati": {
         "game_date": "2026-12-13",
@@ -744,14 +704,6 @@
         "neutral": 0,
         "spread": 2.5,
         "prediction": -1.25
-      },
-      "2026-12-13|Tennessee|Detroit": {
-        "game_date": "2026-12-13",
-        "away_name": "Tennessee",
-        "home_name": "Detroit",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 11.66
       },
       "2026-12-14|Pittsburgh|Jacksonville": {
         "game_date": "2026-12-14",
