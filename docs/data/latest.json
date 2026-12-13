@@ -414,9 +414,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:44 - 2nd",
-      "away_score": 50,
-      "home_score": 50,
+      "status_detail": "3:51 - 2nd",
+      "away_score": 54,
+      "home_score": 61,
       "pick_result": null,
       "start_time_utc": "2026-12-13T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
@@ -853,11 +853,11 @@
       "difference": -0.89,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "4:14 - 2nd",
-      "away_score": 58,
-      "home_score": 70,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 72,
+      "home_score": 82,
+      "pick_result": "L",
       "start_time_utc": "2026-12-13T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
     },
@@ -1082,11 +1082,11 @@
       "difference": -2.68,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "6:21 - 2nd",
-      "away_score": 56,
-      "home_score": 64,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 64,
+      "home_score": 79,
+      "pick_result": "L",
       "start_time_utc": "2026-12-13T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
     },
@@ -1219,10 +1219,10 @@
       "difference": -1.29,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/12 - 11:59 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "18:24 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-13T04:59:00Z",
       "start_time_pt": "8:59 PM PT"
@@ -1694,11 +1694,11 @@
         "C. Turnbull (F, Out)",
         "J. Allen (G, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "3:48 - 2nd",
-      "away_score": 61,
-      "home_score": 120,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 72,
+      "home_score": 127,
+      "pick_result": "W",
       "start_time_utc": "2026-12-13T03:00:00Z",
       "start_time_pt": "7:00 PM PT"
     },
@@ -1742,5 +1742,5 @@
       "start_time_pt": "1:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-12 08:48 PM PST"
+  "scores_updated_at": "2026-12-12 09:08 PM PST"
 }

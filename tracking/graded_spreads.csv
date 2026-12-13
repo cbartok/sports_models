@@ -476,6 +476,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Montana,Cal Poly,0,4.5,5.16,0.66,61,60,-1,L
 2026-12-12,cbb,Norfolk State,Hampton,0,3.5,6.25,2.75,73,86,13,W
 2026-12-12,cbb,North Carolina A&T,Furman,0,11.5,10.93,-0.57,76,91,15,L
+2026-12-12,cbb,North Dakota,Cal State Northridge,0,9.5,8.61,-0.89,72,82,10,L
 2026-12-12,cbb,North Florida,South Dakota,0,6.5,7.04,0.54,89,82,-7,L
 2026-12-12,cbb,Northern Illinois,Lindenwood,0,-5.5,-4.01,1.49,61,67,6,W
 2026-12-12,cbb,Northwestern,Michigan,0,17.5,16.48,-1.02,74,90,16,W
@@ -487,6 +488,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Purdue-Fort Wayne,Buffalo,0,6.5,6.53,0.03,45,73,28,W
 2026-12-12,cbb,Rhode Island,Tulane,0,-3.5,-2.96,0.54,65,79,14,W
 2026-12-12,cbb,Saint Mary's,New Mexico,0,5.5,2.45,-3.05,91,92,1,W
+2026-12-12,cbb,Sam Houston State,Nevada,0,13.5,10.82,-2.68,64,79,15,L
 2026-12-12,cbb,Samford,Presbyterian,0,-2.5,-0.33,2.17,57,73,16,W
 2026-12-12,cbb,San Francisco,Fresno State,0,2.5,2.13,-0.37,64,52,-12,W
 2026-12-12,cbb,Seton Hall,Rutgers,0,2.5,2.89,0.39,67,64,-3,L
@@ -515,10 +517,12 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Villanova,Wisconsin,1,-4.5,-1.26,3.24,60,52,-8,L
 2026-12-12,cbb,Washington State,UNLV,1,4.5,5.37,0.87,72,66,-6,L
 2026-12-12,cbb,West Georgia,Vanderbilt,0,42.5,39.62,-2.88,59,109,50,L
+2026-12-12,cbb,Winthrop,Utah State,0,31.5,33.15,1.65,72,127,55,W
 2026-12-12,cbb,Yale,UCSB,1,7.5,8.07,0.57,51,60,9,W
 2026-12-12,cbb,Youngstown State,South Carolina,0,17.5,17.23,-0.27,67,76,9,W
 2026-12-12,cfb,Navy,Army,1,-2.5,0.72,3.22,24,27,3,W
 2026-12-12,nba,Charlotte Hornets,Washington Wizards,0,-1.5,3.38,4.88,96,90,-6,L
+2026-12-12,nba,Denver Nuggets,Utah Jazz,0,-5.5,-3.53,1.97,137,123,-14,L
 2026-12-12,nba,Golden State Warriors,Cleveland Cavaliers,0,3.5,2.27,-1.23,116,106,-10,W
 2026-12-12,nba,Milwaukee Bucks,Memphis Grizzlies,0,7.5,9.33,1.83,103,136,33,W
 2026-12-12,nba,Minnesota Timberwolves,Phoenix Suns,0,-1.5,-0.92,0.58,131,119,-12,L

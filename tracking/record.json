@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-12 08:48 PM PST",
+  "updated_at": "2026-12-12 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 286,
-        "l": 253,
+        "w": 287,
+        "l": 255,
         "p": 0
       },
       "edge_1": {
-        "w": 182,
-        "l": 151,
+        "w": 183,
+        "l": 152,
         "p": 0
       },
       "edge_2": {
         "w": 91,
-        "l": 72,
+        "l": 73,
         "p": 0
       },
       "edge_3": {
@@ -102,12 +102,12 @@
     "nba": {
       "all": {
         "w": 18,
-        "l": 22,
+        "l": 23,
         "p": 0
       },
       "edge_1": {
         "w": 12,
-        "l": 13,
+        "l": 14,
         "p": 0
       },
       "edge_2": {
@@ -149,22 +149,6 @@
         "spread": -1.5,
         "prediction": -1.22
       },
-      "2026-12-12|North Dakota|Cal State Northridge": {
-        "game_date": "2026-12-12",
-        "away_name": "North Dakota",
-        "home_name": "Cal State Northridge",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 8.61
-      },
-      "2026-12-12|Sam Houston State|Nevada": {
-        "game_date": "2026-12-12",
-        "away_name": "Sam Houston State",
-        "home_name": "Nevada",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 10.82
-      },
       "2026-12-12|Santa Clara|Murray State": {
         "game_date": "2026-12-12",
         "away_name": "Santa Clara",
@@ -180,14 +164,6 @@
         "neutral": 0,
         "spread": 11.5,
         "prediction": 10.21
-      },
-      "2026-12-12|Winthrop|Utah State": {
-        "game_date": "2026-12-12",
-        "away_name": "Winthrop",
-        "home_name": "Utah State",
-        "neutral": 0,
-        "spread": 31.5,
-        "prediction": 33.15
       }
     },
     "cfb": {
@@ -1182,14 +1158,6 @@
       }
     },
     "nba": {
-      "2026-12-12|Denver Nuggets|Utah Jazz": {
-        "game_date": "2026-12-12",
-        "away_name": "Denver Nuggets",
-        "home_name": "Utah Jazz",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -3.53
-      },
       "2026-12-12|Atlanta Hawks|Portland Trail Blazers": {
         "game_date": "2026-12-12",
         "away_name": "Atlanta Hawks",
