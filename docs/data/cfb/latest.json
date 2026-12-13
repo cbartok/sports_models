@@ -1,33 +1,7 @@
 {
-  "slate_date": "2026-12-12",
-  "updated_at": "2026-12-12 05:02 AM PST",
+  "slate_date": "2026-12-13",
+  "updated_at": "2026-12-13 05:02 AM PST",
   "games": [
-    {
-      "date": "Dec 12",
-      "away_name": "Navy",
-      "home_name": "Army",
-      "neutral": 1,
-      "spread": -2.5,
-      "prediction": 0.72,
-      "qb_out_adj": 0.0,
-      "qb_out_note": "",
-      "difference": 3.22,
-      "away_injuries": [
-        "L. Walker (RB, Out)",
-        "J. Chalmers (RB, Out)",
-        "M. Barlow (TE, Out)"
-      ],
-      "home_injuries": [
-        "B. Mott (WR, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 24,
-      "home_score": 27,
-      "pick_result": "W",
-      "start_time_utc": "2026-12-12T20:00:00Z",
-      "start_time_pt": "12:00 PM PT"
-    },
     {
       "date": "Dec 15",
       "away_name": "Buffalo",
@@ -43,14 +17,7 @@
         "B. Mays (WR, Out)",
         "T. Richards (WR, Out)"
       ],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/15 - 9:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-16T02:00:00Z",
-      "start_time_pt": "6:00 PM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 15",
@@ -63,14 +30,7 @@
       "qb_out_note": "",
       "difference": 6.39,
       "away_injuries": [],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/15 - 5:30 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-15T22:30:00Z",
-      "start_time_pt": "2:30 PM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 16",
@@ -78,10 +38,10 @@
       "home_name": "Fresno State",
       "neutral": 1,
       "spread": 4.0,
-      "prediction": 8.5,
+      "prediction": 8.51,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": 4.5,
+      "difference": 4.51,
       "away_injuries": [
         "K. Marion (WR, Out)",
         "B. Barnes (WR, Out)",
@@ -89,14 +49,7 @@
       ],
       "home_injuries": [
         "B. Ramirez (RB, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/16 - 7:30 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-17T00:30:00Z",
-      "start_time_pt": "4:30 PM PT"
+      ]
     },
     {
       "date": "Dec 18",
@@ -104,22 +57,15 @@
       "home_name": "Alabama",
       "neutral": 1,
       "spread": 13.5,
-      "prediction": 22.88,
+      "prediction": 22.89,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
-      "difference": 9.38,
+      "difference": 9.39,
       "away_injuries": [],
       "home_injuries": [
         "A. Walker (WR, Out)",
         "R. Coleman-Williams (WR, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/18 - 2:30 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-18T19:30:00Z",
-      "start_time_pt": "11:30 AM PT"
+      ]
     },
     {
       "date": "Dec 18",
@@ -132,14 +78,7 @@
       "qb_out_note": "",
       "difference": -2.04,
       "away_injuries": [],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/18 - 8:00 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-19T01:00:00Z",
-      "start_time_pt": "5:00 PM PT"
+      "home_injuries": []
     },
     {
       "date": "Dec 18",
@@ -154,15 +93,628 @@
       "away_injuries": [
         "J. Brown (WR, Out)"
       ],
-      "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/18 - 11:00 AM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null,
-      "start_time_utc": "2026-12-18T16:00:00Z",
-      "start_time_pt": "8:00 AM PT"
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 19",
+      "away_name": "Boise State",
+      "home_name": "Texas",
+      "neutral": 0,
+      "spread": 20.5,
+      "prediction": 19.42,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": -1.08,
+      "away_injuries": [],
+      "home_injuries": [
+        "T. Goosby (OG, Out)"
+      ]
+    },
+    {
+      "date": "Dec 19",
+      "away_name": "Iowa",
+      "home_name": "Tennessee",
+      "neutral": 0,
+      "spread": 4.0,
+      "prediction": 4.2,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 0.2,
+      "away_injuries": [
+        "H. Brown (QB, Out)"
+      ],
+      "home_injuries": [
+        "B. Brady (LS, Out)",
+        "W. Moe Jr. (OG, Out)",
+        "J. Harmon (LB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 19",
+      "away_name": "Texas Tech",
+      "home_name": "Miami (FL)",
+      "neutral": 0,
+      "spread": 7.0,
+      "prediction": 13.0,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 6.0,
+      "away_injuries": [
+        "D. Lee Jr. (WR, Out)",
+        "C. Dickey (RB, Out)"
+      ],
+      "home_injuries": [
+        "J. Moore (WR, Out)",
+        "C. Brown (RB, Out)",
+        "L. Gilbert (TE, Out)"
+      ]
+    },
+    {
+      "date": "Dec 21",
+      "away_name": "Appalachian State",
+      "home_name": "Middle Tennessee State",
+      "neutral": 1,
+      "spread": -4.0,
+      "prediction": -1.64,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 2.36,
+      "away_injuries": [
+        "M. Singleton (QB, Out)"
+      ],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 21",
+      "away_name": "Western Michigan",
+      "home_name": "Texas State",
+      "neutral": 1,
+      "spread": 12.5,
+      "prediction": 10.5,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": -2.0,
+      "away_injuries": [],
+      "home_injuries": [
+        "C. Snodgrass (TE, Out)"
+      ]
+    },
+    {
+      "date": "Dec 22",
+      "away_name": "Arizona State",
+      "home_name": "Washington",
+      "neutral": 1,
+      "spread": 5.5,
+      "prediction": 7.99,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 2.49,
+      "away_injuries": [
+        "H. Hassmann (WR, Out)",
+        "L. Rawls (CB, Out)",
+        "K. Anderson (TE, Out)"
+      ],
+      "home_injuries": [
+        "C. Christian (S, Out)",
+        "J. Limar (RB, Out)",
+        "Q. Carr (RB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 22",
+      "away_name": "Delaware",
+      "home_name": "Miami (OH)",
+      "neutral": 1,
+      "spread": -3.0,
+      "prediction": 0.42,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 3.42,
+      "away_injuries": [
+        "T. Salazer (WR, Out)",
+        "G. Spiller (RB, Out)"
+      ],
+      "home_injuries": [
+        "D. McComb (QB, Out)",
+        "T. Gotkowski (QB, Out)",
+        "C. Ross (TE, Out)"
+      ]
+    },
+    {
+      "date": "Dec 22",
+      "away_name": "Toledo",
+      "home_name": "Georgia Southern",
+      "neutral": 1,
+      "spread": 7.5,
+      "prediction": 11.56,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 4.06,
+      "away_injuries": [
+        "T. Kelleher (TE, Out)",
+        "K. Gilbert Jr. (WR, Out)",
+        "T. Jones (WR, Out)"
+      ],
+      "home_injuries": [
+        "A. Hollins (WR, Out)"
+      ]
+    },
+    {
+      "date": "Dec 23",
+      "away_name": "Liberty",
+      "home_name": "New Mexico",
+      "neutral": 1,
+      "spread": -3.0,
+      "prediction": -1.07,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 1.93,
+      "away_injuries": [
+        "J. Marshall (RB, Out)"
+      ],
+      "home_injuries": [
+        "J. Layne (QB, Out)",
+        "T. Walsh (TE, Out)",
+        "S. Miller (WR, Out)"
+      ]
+    },
+    {
+      "date": "Dec 23",
+      "away_name": "Louisiana",
+      "home_name": "Jacksonville State",
+      "neutral": 1,
+      "spread": -2.5,
+      "prediction": -1.48,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 1.02,
+      "away_injuries": [
+        "D. Smith (RB, Out)"
+      ],
+      "home_injuries": [
+        "F. Baret Jr. (WR, Out)",
+        "A. Watkins (WR, Out)",
+        "A. Paul (RB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 23",
+      "away_name": "Stanford",
+      "home_name": "Oregon State",
+      "neutral": 1,
+      "spread": 2.5,
+      "prediction": 9.62,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 7.12,
+      "away_injuries": [
+        "N. Prongos (OG, Out)",
+        "L. Bironas (K, Out)"
+      ],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 23",
+      "away_name": "UTSA",
+      "home_name": "Air Force",
+      "neutral": 1,
+      "spread": 7.5,
+      "prediction": -1.02,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": -8.52,
+      "away_injuries": [
+        "B. Donnell (RB, Out)"
+      ],
+      "home_injuries": [
+        "L. Szarka (QB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 24",
+      "away_name": "San Diego State",
+      "home_name": "UNLV",
+      "neutral": 1,
+      "spread": 2.5,
+      "prediction": 0.96,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": -1.54,
+      "away_injuries": [],
+      "home_injuries": [
+        "D. Irvin Jr. (WR, Out)"
+      ]
+    },
+    {
+      "date": "Dec 24",
+      "away_name": "Wyoming",
+      "home_name": "Tulane",
+      "neutral": 1,
+      "spread": -2.5,
+      "prediction": 0.03,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 2.53,
+      "away_injuries": [
+        "T. Hasselbeck (QB, Out)",
+        "D. Hubbard (RB, Out)",
+        "T. Nystrom (WR, Out)"
+      ],
+      "home_injuries": [
+        "J. McClure (RB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 26",
+      "away_name": "Illinois",
+      "home_name": "North Carolina",
+      "neutral": 1,
+      "spread": 6.5,
+      "prediction": 1.04,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": -5.46,
+      "away_injuries": [
+        "G. Smith (TE, Out)",
+        "B. Thurman (TE, Out)",
+        "A. Perry (WR, Out)"
+      ],
+      "home_injuries": [
+        "J. Washington (TE, Out)",
+        "J. Warren (TE, Out)"
+      ]
+    },
+    {
+      "date": "Dec 26",
+      "away_name": "James Madison",
+      "home_name": "Pitt",
+      "neutral": 1,
+      "spread": -3.5,
+      "prediction": -2.37,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 1.13,
+      "away_injuries": [],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 26",
+      "away_name": "Marshall",
+      "home_name": "Central Michigan",
+      "neutral": 1,
+      "spread": -3.0,
+      "prediction": -0.17,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 2.83,
+      "away_injuries": [],
+      "home_injuries": [
+        "J. Allen (TE, Out)"
+      ]
+    },
+    {
+      "date": "Dec 26",
+      "away_name": "Minnesota",
+      "home_name": "UCF",
+      "neutral": 1,
+      "spread": 3.5,
+      "prediction": 0.4,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": -3.1,
+      "away_injuries": [
+        "R. Estrada (RB, Out)"
+      ],
+      "home_injuries": [
+        "A. Barnett III (QB, Out)",
+        "D. Thomas Jr. (WR, Out)",
+        "L. Carter (LB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 26",
+      "away_name": "Virginia",
+      "home_name": "Northwestern",
+      "neutral": 1,
+      "spread": 1.5,
+      "prediction": 7.02,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 5.52,
+      "away_injuries": [
+        "E. Minter (S, Out)",
+        "R. Flores Jr. (WR, Out)",
+        "D. Newton-Short (WR, Out)"
+      ],
+      "home_injuries": [
+        "T. McGlinchey (TE, Out)",
+        "J. Fussell (CB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 28",
+      "away_name": "Army",
+      "home_name": "Virginia Tech",
+      "neutral": 1,
+      "spread": 3.5,
+      "prediction": 2.16,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": -1.34,
+      "away_injuries": [
+        "B. Mott (WR, Out)"
+      ],
+      "home_injuries": [
+        "S. Peterkin (WR, Out)",
+        "B. Davis (RB, Out)",
+        "T. Heath (WR, Out)"
+      ]
+    },
+    {
+      "date": "Dec 28",
+      "away_name": "Duke",
+      "home_name": "Arizona",
+      "neutral": 1,
+      "spread": 4.5,
+      "prediction": 5.28,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 0.78,
+      "away_injuries": [
+        "A. Pellicciotta (S, Out)",
+        "C. Salas (K, Out)"
+      ],
+      "home_injuries": [
+        "T. Spivey (WR, Out)",
+        "D. Austin (S, Out)"
+      ]
+    },
+    {
+      "date": "Dec 29",
+      "away_name": "East Carolina",
+      "home_name": "South Carolina",
+      "neutral": 1,
+      "spread": 12.5,
+      "prediction": 21.3,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 8.8,
+      "away_injuries": [],
+      "home_injuries": [
+        "D. Stewart (DL, Out)",
+        "J. Sellers (WR, Out)",
+        "J. Gibson (WR, Out)"
+      ]
+    },
+    {
+      "date": "Dec 29",
+      "away_name": "Houston",
+      "home_name": "Oregon",
+      "neutral": 1,
+      "spread": 4.0,
+      "prediction": 6.95,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 2.95,
+      "away_injuries": [
+        "J. Thurman (TE, Out)",
+        "J. Hebert (RB, Out)",
+        "M. Tounkara (WR, Out)"
+      ],
+      "home_injuries": [
+        "I. Hooks (WR, Out)",
+        "A. Flowers (CB, Out)",
+        "J. McClellan (WR, Out)"
+      ]
+    },
+    {
+      "date": "Dec 29",
+      "away_name": "Oklahoma State",
+      "home_name": "Clemson",
+      "neutral": 1,
+      "spread": 2.5,
+      "prediction": -7.61,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": -10.11,
+      "away_injuries": [
+        "J. Sexton (OG, Out)",
+        "O. Hammond (TE, Out)"
+      ],
+      "home_injuries": [
+        "C. Vizzina (QB, Out)",
+        "D. Eziomume (RB, Out)",
+        "C. Turner (WR, Out)"
+      ]
+    },
+    {
+      "date": "Dec 30",
+      "away_name": "Louisville",
+      "home_name": "Auburn",
+      "neutral": 1,
+      "spread": 7.5,
+      "prediction": -1.92,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": -9.42,
+      "away_injuries": [
+        "M. Quisenberry (WR, Out)",
+        "A. O'neal (OG, Out)",
+        "A. Watts (CB, Out)"
+      ],
+      "home_injuries": [
+        "E. Smith (WR, Out)",
+        "N. Davenport (RB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 30",
+      "away_name": "Penn State",
+      "home_name": "Kentucky",
+      "neutral": 1,
+      "spread": 3.0,
+      "prediction": 0.11,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": -2.89,
+      "away_injuries": [
+        "B. Kortovich (TE, Out)",
+        "D. Sheffey (RB, Out)",
+        "K. Howard (WR, Out)"
+      ],
+      "home_injuries": [
+        "L. Watkins (TE, Out)",
+        "T. Mizell (RB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 31",
+      "away_name": "Baylor",
+      "home_name": "Missouri",
+      "neutral": 1,
+      "spread": 3.0,
+      "prediction": 2.28,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": -0.72,
+      "away_injuries": [
+        "C. Redding (S, Out)",
+        "T. Williams Jr. (WR, Out)"
+      ],
+      "home_injuries": [
+        "G. Hoffman (TE, Out)",
+        "J. Brady (WR, Out)",
+        "C. Green (OG, Out)"
+      ]
+    },
+    {
+      "date": "Dec 31",
+      "away_name": "Florida",
+      "home_name": "Nebraska",
+      "neutral": 1,
+      "spread": -3.0,
+      "prediction": -0.34,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 2.66,
+      "away_injuries": [
+        "D. Groce (WR, Out)",
+        "K. Jimenez (RB, Out)"
+      ],
+      "home_injuries": [
+        "A. Jones Jr. (DL, Out)",
+        "I. Mozee (RB, Out)",
+        "V. Genatone (RB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 31",
+      "away_name": "SMU",
+      "home_name": "UCLA",
+      "neutral": 1,
+      "spread": 4.5,
+      "prediction": 10.07,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 5.57,
+      "away_injuries": [
+        "T. Polley Jr. (S, Out)",
+        "D. Green (RB, Out)",
+        "I. Singleton IV (DL, Out)"
+      ],
+      "home_injuries": [
+        "N. Iamaleava (QB, Out)",
+        "R. Pleasant (CB, Out)",
+        "J. Davis (OG, Out)"
+      ]
+    },
+    {
+      "date": "Dec 31",
+      "away_name": "USC",
+      "home_name": "Ole Miss",
+      "neutral": 1,
+      "spread": -1.5,
+      "prediction": 1.38,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 2.88,
+      "away_injuries": [
+        "T. Anderson (WR, Out)",
+        "C. Simms (WR, Out)",
+        "K. O'Connor (OG, Out)"
+      ],
+      "home_injuries": []
+    },
+    {
+      "date": "Jan 2",
+      "away_name": "Iowa State",
+      "home_name": "LSU",
+      "neutral": 1,
+      "spread": 6.5,
+      "prediction": 17.87,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 11.37,
+      "away_injuries": [
+        "C. Pabst (WR, Out)",
+        "J. Bailey (WR, Out)"
+      ],
+      "home_injuries": [
+        "P. Wright III (WR, Out)",
+        "D. Spears (S, Out)"
+      ]
+    },
+    {
+      "date": "Jan 2",
+      "away_name": "Memphis",
+      "home_name": "Louisiana Tech",
+      "neutral": 1,
+      "spread": -4.0,
+      "prediction": 0.21,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 4.21,
+      "away_injuries": [],
+      "home_injuries": [
+        "D. Brooks (RB, Out)",
+        "D. Benedix (WR, Out)"
+      ]
+    },
+    {
+      "date": "Jan 2",
+      "away_name": "Ohio",
+      "home_name": "North Dakota State",
+      "neutral": 1,
+      "spread": 10.0,
+      "prediction": 10.66,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 0.66,
+      "away_injuries": [
+        "R. Perry (WR, Out)"
+      ],
+      "home_injuries": [
+        "D. Scott (RB, Out)",
+        "N. Punni (RB, Out)",
+        "B. Toliver (RB, Out)"
+      ]
+    },
+    {
+      "date": "Jan 2",
+      "away_name": "Oklahoma",
+      "home_name": "Wisconsin",
+      "neutral": 1,
+      "spread": -4.0,
+      "prediction": -0.71,
+      "qb_out_adj": 0.0,
+      "qb_out_note": "",
+      "difference": 3.29,
+      "away_injuries": [
+        "T. Harris (WR, Out)"
+      ],
+      "home_injuries": [
+        "D. O'Neil (QB, Out)"
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-12 03:28 PM PST"
+  ]
 }
