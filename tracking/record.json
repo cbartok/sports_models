@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 08:08 AM PST",
+  "updated_at": "2026-12-13 09:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1645,7 +1645,56 @@
         }
       }
     },
-    "nba": {},
+    "nba": {
+      "2026-12-13|Boston Celtics|Brooklyn Nets": {
+        "game_date": "2026-12-13",
+        "away_name": "Boston Celtics",
+        "home_name": "Brooklyn Nets",
+        "neutral": 0,
+        "spread": -8.5,
+        "prediction": -10.56
+      },
+      "2026-12-13|Toronto Raptors|Oklahoma City Thunder": {
+        "game_date": "2026-12-13",
+        "away_name": "Toronto Raptors",
+        "home_name": "Oklahoma City Thunder",
+        "neutral": 0,
+        "spread": 4.5,
+        "prediction": 4.13
+      },
+      "2026-12-13|Detroit Pistons|Indiana Pacers": {
+        "game_date": "2026-12-13",
+        "away_name": "Detroit Pistons",
+        "home_name": "Indiana Pacers",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": 0.79
+      },
+      "2026-12-13|Houston Rockets|Chicago Bulls": {
+        "game_date": "2026-12-13",
+        "away_name": "Houston Rockets",
+        "home_name": "Chicago Bulls",
+        "neutral": 0,
+        "spread": -10.5,
+        "prediction": -11.98
+      },
+      "2026-12-13|LA Clippers|San Antonio Spurs": {
+        "game_date": "2026-12-13",
+        "away_name": "LA Clippers",
+        "home_name": "San Antonio Spurs",
+        "neutral": 0,
+        "spread": 7.5,
+        "prediction": 11.27
+      },
+      "2026-12-13|New Orleans Pelicans|Sacramento Kings": {
+        "game_date": "2026-12-13",
+        "away_name": "New Orleans Pelicans",
+        "home_name": "Sacramento Kings",
+        "neutral": 0,
+        "spread": -4.5,
+        "prediction": -1.97
+      }
+    },
     "tennis": {
       "wta_187767": {
         "match_date": "2026-12-13",
