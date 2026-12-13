@@ -23,7 +23,7 @@
         "Q. Judkins (RB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "9:31 - 3rd",
+      "status_detail": "End of 3rd",
       "away_score": 6,
       "home_score": 24,
       "pick_result": null,
@@ -77,9 +77,9 @@
         "O. Gordon II (RB, Doubtful)"
       ],
       "game_state": "Live",
-      "status_detail": "14:26 - 3rd",
-      "away_score": 19,
-      "home_score": 13,
+      "status_detail": "8:46 - 3rd",
+      "away_score": 26,
+      "home_score": 20,
       "pick_result": null,
       "start_time_utc": "2026-12-13T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -101,9 +101,9 @@
         "B. Freeland (OL, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "14:53 - 3rd",
+      "status_detail": "8:08 - 3rd",
       "away_score": 10,
-      "home_score": 9,
+      "home_score": 12,
       "pick_result": null,
       "start_time_utc": "2026-12-13T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -130,8 +130,8 @@
         "A. Williams (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "5:13 - 3rd",
-      "away_score": 13,
+      "status_detail": "13:25 - 4th",
+      "away_score": 16,
       "home_score": 13,
       "pick_result": null,
       "start_time_utc": "2026-12-13T18:00:00Z",
@@ -160,8 +160,8 @@
         "J. Trotter Jr. (LB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "14:21 - 3rd",
-      "away_score": 17,
+      "status_detail": "3:54 - 3rd",
+      "away_score": 24,
       "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-13T18:00:00Z",
@@ -184,9 +184,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:41 - 3rd",
-      "away_score": 6,
-      "home_score": 13,
+      "status_detail": "2:22 - 3rd",
+      "away_score": 13,
+      "home_score": 20,
       "pick_result": null,
       "start_time_utc": "2026-12-13T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -292,9 +292,9 @@
         "P. Jones II (LB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "8:01 - 3rd",
       "away_score": 21,
-      "home_score": 28,
+      "home_score": 35,
       "pick_result": null,
       "start_time_utc": "2026-12-13T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -320,7 +320,7 @@
         "R. Bateman (WR, Doubtful)"
       ],
       "game_state": "Live",
-      "status_detail": "11:11 - 3rd",
+      "status_detail": "3:12 - 3rd",
       "away_score": 14,
       "home_score": 16,
       "pick_result": null,
@@ -347,9 +347,9 @@
         "T. Lacy (DT, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "15:00 - 3rd",
+      "status_detail": "8:00 - 3rd",
       "away_score": 10,
-      "home_score": 17,
+      "home_score": 24,
       "pick_result": null,
       "start_time_utc": "2026-12-13T18:00:00Z",
       "start_time_pt": "10:00 AM PT"
@@ -464,5 +464,5 @@
       "start_time_pt": "2:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 11:48 AM PST"
+  "scores_updated_at": "2026-12-13 12:08 PM PST"
 }

@@ -3,9 +3,9 @@
   "tournament": "PGA Tour Q-School presented by Korn Ferry",
   "start_date": "2026-12-10",
   "end_date": "2026-12-13",
-  "state": "in",
-  "status_detail": "Round 4 - In Progress",
-  "winner": null,
+  "state": "post",
+  "status_detail": "Complete",
+  "winner": "Rico Hoey",
   "odds_book": "FanDuel",
   "market_hold_pct": 0.0,
   "odds_locked": true,
@@ -530,12 +530,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 7,
-      "live_score": "-10",
+      "live_order": 5,
+      "live_score": "-11",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T5"
+      "live_pos": "T3"
     },
     {
       "name": "Trevor Cone",
@@ -1475,12 +1475,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 6,
+      "live_order": 7,
       "live_score": "-10",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T5"
+      "live_pos": "T6"
     },
     {
       "name": "Frankie Harris",
@@ -2366,12 +2366,12 @@
       "market_devig_prob": null,
       "ev_pct": null,
       "quarter_kelly_pct": null,
-      "live_order": 5,
+      "live_order": 6,
       "live_score": "-10",
       "open_book_odds": null,
       "odds_move": null,
       "live_status": null,
-      "live_pos": "T5"
+      "live_pos": "T6"
     },
     {
       "name": "Jorge Fern\u00e1ndez Vald\u00e9s",
@@ -4372,5 +4372,5 @@
       "live_pos": "T127"
     }
   ],
-  "scores_updated_at": "2026-12-13 11:48 AM PST"
+  "scores_updated_at": "2026-12-13 12:08 PM PST"
 }

@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-13 12:05 PM PST",
+  "updated_at": "2026-12-13 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 289,
-        "l": 258,
+        "w": 290,
+        "l": 260,
         "p": 0
       },
       "edge_1": {
-        "w": 184,
-        "l": 155,
+        "w": 185,
+        "l": 156,
         "p": 0
       },
       "edge_2": {
@@ -197,14 +197,6 @@
         "spread": -4.5,
         "prediction": -4.91
       },
-      "2026-12-13|East Carolina|Appalachian State": {
-        "game_date": "2026-12-13",
-        "away_name": "East Carolina",
-        "home_name": "Appalachian State",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.76
-      },
       "2026-12-13|Eastern Washington|Portland": {
         "game_date": "2026-12-13",
         "away_name": "Eastern Washington",
@@ -261,14 +253,6 @@
         "spread": -1.5,
         "prediction": 0.38
       },
-      "2026-12-13|Navy|West Florida": {
-        "game_date": "2026-12-13",
-        "away_name": "Navy",
-        "home_name": "West Florida",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 4.57
-      },
       "2026-12-13|North Carolina Central|Iowa State": {
         "game_date": "2026-12-13",
         "away_name": "North Carolina Central",
@@ -300,14 +284,6 @@
         "neutral": 0,
         "spread": -4.5,
         "prediction": -1.77
-      },
-      "2026-12-13|Radford|Virginia Tech": {
-        "game_date": "2026-12-13",
-        "away_name": "Radford",
-        "home_name": "Virginia Tech",
-        "neutral": 0,
-        "spread": 19.5,
-        "prediction": 18.3
       },
       "2026-12-13|Texas State|North Texas": {
         "game_date": "2026-12-13",
