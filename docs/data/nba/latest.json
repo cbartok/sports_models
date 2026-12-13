@@ -185,8 +185,8 @@
       "date": "2026-12-12",
       "tip_pt": "6:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "2:59 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -194,8 +194,8 @@
       "home_abbr": "PHX",
       "away_name": "Minnesota Timberwolves",
       "home_name": "Phoenix Suns",
-      "away_score": 129,
-      "home_score": 108,
+      "away_score": 131,
+      "home_score": 119,
       "spread": -1.5,
       "prediction": -0.92,
       "difference": 0.58,
@@ -212,7 +212,7 @@
         "Joan Beringer (Out)",
         "LaMelo Ball (Out)"
       ],
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-13T02:00:00Z",
       "start_time_pt": "6:00 PM PT"
     },
@@ -222,7 +222,7 @@
       "tip_pt": "6:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "0.0 - 3rd",
+      "status_detail": "5:34 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -230,8 +230,8 @@
       "home_abbr": "UTA",
       "away_name": "Denver Nuggets",
       "home_name": "Utah Jazz",
-      "away_score": 106,
-      "home_score": 91,
+      "away_score": 126,
+      "home_score": 103,
       "spread": -5.5,
       "prediction": -3.53,
       "difference": 1.97,
@@ -256,7 +256,7 @@
       "tip_pt": "7:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "3:27 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -264,8 +264,8 @@
       "home_abbr": "POR",
       "away_name": "Atlanta Hawks",
       "home_name": "Portland Trail Blazers",
-      "away_score": 62,
-      "home_score": 61,
+      "away_score": 92,
+      "home_score": 79,
       "spread": 1.5,
       "prediction": 0.08,
       "difference": -1.42,
@@ -288,5 +288,5 @@
       "start_time_pt": "7:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-12 08:28 PM PST"
+  "scores_updated_at": "2026-12-12 08:48 PM PST"
 }
