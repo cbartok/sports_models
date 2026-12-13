@@ -534,14 +534,18 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,nba,Orlando Magic,Philadelphia 76ers,0,1.5,1.89,0.39,118,100,-18,L
 2026-12-13,cbb,Abilene Christian,Utah,0,12.5,12.44,-0.06,96,100,4,W
 2026-12-13,cbb,Alabama A&M,Georgia,0,29.5,26.26,-3.24,56,92,36,L
+2026-12-13,cbb,Alabama State,Auburn,0,36.5,36.96,0.46,44,88,44,W
 2026-12-13,cbb,Alcorn State,Florida Gulf Coast,0,20.5,16.69,-3.81,76,87,11,W
 2026-12-13,cbb,American,Maryland-Eastern Shore,0,-13.5,-11.68,1.82,75,42,-33,L
 2026-12-13,cbb,Coppin State,West Virginia,0,39.5,36.95,-2.55,47,89,42,L
+2026-12-13,cbb,Drexel,NJIT,0,-4.5,-4.91,-0.41,62,50,-12,W
 2026-12-13,cbb,East Carolina,Appalachian State,0,5.5,6.76,1.26,62,89,27,W
+2026-12-13,cbb,Eastern Washington,Portland,0,3.5,5.32,1.82,89,72,-17,L
 2026-12-13,cbb,LSU,Houston,1,11.5,9.57,-1.93,76,63,-13,W
 2026-12-13,cbb,LSU New Orleans,Grambling,0,4.5,4.88,0.38,80,81,1,L
 2026-12-13,cbb,Monmouth,Robert Morris,0,-1.5,0.38,1.88,57,76,19,W
 2026-12-13,cbb,Navy,West Florida,0,4.5,4.57,0.07,76,73,-3,L
+2026-12-13,cbb,Northeastern,Vermont,0,3.5,2.51,-0.99,76,69,-7,W
 2026-12-13,cbb,Radford,Virginia Tech,0,19.5,18.3,-1.2,48,86,38,L
 2026-12-13,cbb,USC,Texas Tech,1,5.5,3.09,-2.41,69,63,-6,W
 2026-12-13,cbb,Western Carolina,Virginia,0,27.5,25.56,-1.94,54,92,38,L

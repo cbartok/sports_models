@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-13 03:05 PM PST",
+  "updated_at": "2026-12-13 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 294,
-        "l": 264,
+        "w": 297,
+        "l": 265,
         "p": 0
       },
       "edge_1": {
         "w": 188,
-        "l": 159,
+        "l": 160,
         "p": 0
       },
       "edge_2": {
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-13|Alabama State|Auburn": {
-        "game_date": "2026-12-13",
-        "away_name": "Alabama State",
-        "home_name": "Auburn",
-        "neutral": 0,
-        "spread": 36.5,
-        "prediction": 36.96
-      },
       "2026-12-13|Central Connecticut|Loyola (MD)": {
         "game_date": "2026-12-13",
         "away_name": "Central Connecticut",
@@ -156,22 +148,6 @@
         "neutral": 0,
         "spread": -1.5,
         "prediction": -3.24
-      },
-      "2026-12-13|Drexel|NJIT": {
-        "game_date": "2026-12-13",
-        "away_name": "Drexel",
-        "home_name": "NJIT",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -4.91
-      },
-      "2026-12-13|Eastern Washington|Portland": {
-        "game_date": "2026-12-13",
-        "away_name": "Eastern Washington",
-        "home_name": "Portland",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 5.32
       },
       "2026-12-13|Le Moyne|Fairfield": {
         "game_date": "2026-12-13",
@@ -212,14 +188,6 @@
         "neutral": 0,
         "spread": 12.5,
         "prediction": 13.23
-      },
-      "2026-12-13|Northeastern|Vermont": {
-        "game_date": "2026-12-13",
-        "away_name": "Northeastern",
-        "home_name": "Vermont",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 2.51
       },
       "2026-12-13|Pepperdine|Sacramento State": {
         "game_date": "2026-12-13",
