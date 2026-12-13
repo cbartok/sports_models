@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-12 06:35 PM PST",
+  "updated_at": "2026-12-12 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 282,
+        "w": 283,
         "l": 250,
         "p": 0
       },
       "edge_1": {
-        "w": 180,
+        "w": 181,
         "l": 150,
         "p": 0
       },
       "edge_2": {
-        "w": 90,
+        "w": 91,
         "l": 71,
         "p": 0
       },
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-12|Canisius|Duquesne": {
-        "game_date": "2026-12-12",
-        "away_name": "Canisius",
-        "home_name": "Duquesne",
-        "neutral": 0,
-        "spread": 21.5,
-        "prediction": 19.34
-      },
       "2026-12-12|Central Arkansas|Colorado": {
         "game_date": "2026-12-12",
         "away_name": "Central Arkansas",
