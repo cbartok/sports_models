@@ -126,6 +126,44 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
     results["prediction"] = np.round(results["prediction"] + results["qb_out_adj"], 2)
     results["difference"] = np.round(results["prediction"] - results["spread"], 2)
 
+    def _is_bowl_date(d_str):
+        s = str(d_str or "").strip()
+        if s.startswith("Jan"):
+            return 1
+        if s.startswith("Dec"):
+            try:
+                return 1 if int(s.split()[1]) >= 13 else 0
+            except Exception:
+                return 0
+        return 0
+
+    results["is_bowl"] = [_is_bowl_date(d) for d in results["date"]]
+
+    # Preserve first-seen open_spread from existing docs/data/cfb/latest.json to track bowl opt-out/portal line moves
+    open_spread_map = {}
+    latest_json_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "docs", "data", "cfb", "latest.json"))
+    if os.path.exists(latest_json_path):
+        try:
+            with open(latest_json_path, "r", encoding="utf-8") as f:
+                prev_payload = json.load(f)
+            for pg in prev_payload.get("games", []):
+                key = (str(pg.get("date", "")), str(pg.get("away_name", "")), str(pg.get("home_name", "")))
+                osp = pg.get("open_spread") if pg.get("open_spread") is not None else pg.get("spread")
+                if osp is not None:
+                    open_spread_map[key] = float(osp)
+        except Exception:
+            pass
+
+    open_spreads, spread_moves = [], []
+    for _, row in results.iterrows():
+        key = (str(row["date"]), str(row["away_name"]), str(row["home_name"]))
+        sp = None if pd.isna(row["spread"]) else float(row["spread"])
+        osp = open_spread_map.get(key, sp)
+        open_spreads.append(osp)
+        spread_moves.append(round(sp - osp, 2) if (sp is not None and osp is not None) else None)
+    results["open_spread"] = open_spreads
+    results["spread_move"] = spread_moves
+
     try:
         import sys
         tracking_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "tracking"))
@@ -134,6 +172,9 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
         from pit_logger import append_pit_features
 
         pit_df = model_data[["date", "away_name", "home_name", "neutral", "spread"] + [c for c in cmb.FULL_FEATURE_COLUMNS if c in model_data.columns and c != "neutral"]].copy()
+        pit_df["is_bowl"] = results["is_bowl"].values
+        pit_df["open_spread"] = results["open_spread"].values
+        pit_df["spread_move"] = results["spread_move"].values
         pit_df["away_out_count"] = [len(_match_covers_team(an, gw_map)) for an in results["away_name"]]
         pit_df["home_out_count"] = [len(_match_covers_team(hn, gw_map)) for hn in results["home_name"]]
         pit_df["qb_out_adj"] = results["qb_out_adj"].values
