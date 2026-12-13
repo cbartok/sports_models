@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12 07:05 PM PST",
+  "updated_at": "2026-12-12 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 283,
-        "l": 250,
+        "w": 284,
+        "l": 251,
         "p": 0
       },
       "edge_1": {
@@ -205,14 +205,6 @@
         "spread": 11.5,
         "prediction": 10.21
       },
-      "2026-12-12|Southern Illinois|Little Rock": {
-        "game_date": "2026-12-12",
-        "away_name": "Southern Illinois",
-        "home_name": "Little Rock",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -3.12
-      },
       "2026-12-12|Southern Utah|San Jose State": {
         "game_date": "2026-12-12",
         "away_name": "Southern Utah",
@@ -228,14 +220,6 @@
         "neutral": 0,
         "spread": 31.5,
         "prediction": 33.15
-      },
-      "2026-12-12|Yale|UCSB": {
-        "game_date": "2026-12-12",
-        "away_name": "Yale",
-        "home_name": "UCSB",
-        "neutral": 1,
-        "spread": 7.5,
-        "prediction": 8.07
       }
     },
     "cfb": {
