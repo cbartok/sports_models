@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-13 11:05 AM PST",
+  "updated_at": "2026-12-13 11:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 288,
-        "l": 257,
+        "w": 289,
+        "l": 258,
         "p": 0
       },
       "edge_1": {
-        "w": 183,
-        "l": 154,
+        "w": 184,
+        "l": 155,
         "p": 0
       },
       "edge_2": {
-        "w": 91,
+        "w": 92,
         "l": 73,
         "p": 0
       },
       "edge_3": {
-        "w": 40,
+        "w": 41,
         "l": 29,
         "p": 0
       }
@@ -164,14 +164,6 @@
         "neutral": 0,
         "spread": 36.5,
         "prediction": 36.96
-      },
-      "2026-12-13|Alcorn State|Florida Gulf Coast": {
-        "game_date": "2026-12-13",
-        "away_name": "Alcorn State",
-        "home_name": "Florida Gulf Coast",
-        "neutral": 0,
-        "spread": 20.5,
-        "prediction": 16.69
       },
       "2026-12-13|American|Maryland-Eastern Shore": {
         "game_date": "2026-12-13",
@@ -348,14 +340,6 @@
         "neutral": 0,
         "spread": 23.5,
         "prediction": 22.73
-      },
-      "2026-12-13|Western Carolina|Virginia": {
-        "game_date": "2026-12-13",
-        "away_name": "Western Carolina",
-        "home_name": "Virginia",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 25.56
       },
       "2026-12-13|Western Illinois|Iowa": {
         "game_date": "2026-12-13",

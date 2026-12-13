@@ -532,3 +532,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,nba,Minnesota Timberwolves,Phoenix Suns,0,-1.5,-0.92,0.58,131,119,-12,L
 2026-12-12,nba,New York Knicks,Miami Heat,0,1.5,0.23,-1.27,98,104,6,L
 2026-12-12,nba,Orlando Magic,Philadelphia 76ers,0,1.5,1.89,0.39,118,100,-18,L
+2026-12-13,cbb,Alcorn State,Florida Gulf Coast,0,20.5,16.69,-3.81,76,87,11,W
+2026-12-13,cbb,Western Carolina,Virginia,0,27.5,25.56,-1.94,54,92,38,L
