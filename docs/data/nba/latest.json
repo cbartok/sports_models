@@ -35,7 +35,10 @@
       "away_injuries": [
         "Kyle Kuzma (Out)",
         "Myles Turner (Out)"
-      ]
+      ],
+      "pick_result": "W",
+      "start_time_utc": "2026-12-12T22:00:00Z",
+      "start_time_pt": "2:00 PM PT"
     },
     {
       "espn_id": "401910091",
@@ -67,7 +70,10 @@
       ],
       "away_injuries": [
         "Kon Knueppel (Out)"
-      ]
+      ],
+      "pick_result": "L",
+      "start_time_utc": "2026-12-13T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "espn_id": "401910092",
@@ -101,7 +107,10 @@
       "away_injuries": [
         "Franz Wagner (Out)",
         "Paolo Banchero (Out)"
-      ]
+      ],
+      "pick_result": "L",
+      "start_time_utc": "2026-12-13T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "espn_id": "401910093",
@@ -131,7 +140,10 @@
       "home_injuries": [],
       "away_injuries": [
         "Draymond Green (Out)"
-      ]
+      ],
+      "pick_result": "W",
+      "start_time_utc": "2026-12-13T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "espn_id": "401910094",
@@ -139,7 +151,7 @@
       "tip_pt": "5:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "11:01 - 4th",
+      "status_detail": "6:34 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -147,8 +159,8 @@
       "home_abbr": "MIA",
       "away_name": "New York Knicks",
       "home_name": "Miami Heat",
-      "away_score": 75,
-      "home_score": 83,
+      "away_score": 84,
+      "home_score": 93,
       "spread": 1.5,
       "prediction": 0.23,
       "difference": -1.27,
@@ -163,7 +175,10 @@
       ],
       "away_injuries": [
         "Miles McBride (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T01:30:00Z",
+      "start_time_pt": "5:30 PM PT"
     },
     {
       "espn_id": "401910095",
@@ -171,7 +186,7 @@
       "tip_pt": "6:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "5:42 - 3rd",
+      "status_detail": "1:50 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -179,8 +194,8 @@
       "home_abbr": "PHX",
       "away_name": "Minnesota Timberwolves",
       "home_name": "Phoenix Suns",
-      "away_score": 88,
-      "home_score": 73,
+      "away_score": 96,
+      "home_score": 81,
       "spread": -1.5,
       "prediction": -0.92,
       "difference": 0.58,
@@ -196,7 +211,10 @@
         "Terrence Shannon Jr. (Out)",
         "Joan Beringer (Out)",
         "LaMelo Ball (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "espn_id": "401910096",
@@ -204,7 +222,7 @@
       "tip_pt": "6:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "4:09 - 2nd",
+      "status_detail": "Halftime",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -212,8 +230,8 @@
       "home_abbr": "UTA",
       "away_name": "Denver Nuggets",
       "home_name": "Utah Jazz",
-      "away_score": 58,
-      "home_score": 50,
+      "away_score": 70,
+      "home_score": 65,
       "spread": -5.5,
       "prediction": -3.53,
       "difference": 1.97,
@@ -227,7 +245,10 @@
         "Jaren Jackson Jr. (Out)",
         "Josh Green (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T02:30:00Z",
+      "start_time_pt": "6:30 PM PT"
     },
     {
       "espn_id": "401910097",
@@ -235,7 +256,7 @@
       "tip_pt": "7:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "2:41 - 1st",
+      "status_detail": "10:18 - 2nd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -243,8 +264,8 @@
       "home_abbr": "POR",
       "away_name": "Atlanta Hawks",
       "home_name": "Portland Trail Blazers",
-      "away_score": 19,
-      "home_score": 29,
+      "away_score": 28,
+      "home_score": 44,
       "spread": 1.5,
       "prediction": 0.08,
       "difference": -1.42,
@@ -261,7 +282,11 @@
       "away_injuries": [
         "CJ McCollum (Out)",
         "Luguentz Dort (Out)"
-      ]
+      ],
+      "pick_result": null,
+      "start_time_utc": "2026-12-13T03:00:00Z",
+      "start_time_pt": "7:00 PM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-12 07:48 PM PST"
 }
