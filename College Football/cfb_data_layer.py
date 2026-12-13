@@ -108,9 +108,12 @@ class CfbDataLayer:
                     spread = -float(odds_list[0]["spread"])
                 except (TypeError, ValueError):
                     spread = np.nan
+            notes_txt = " ".join(str(n.get("headline", "")) for n in (comp.get("notes") or []))
+            is_cfp = int("college football playoff" in notes_txt.lower() or "cfp " in notes_txt.lower())
             games.append({
                 "game_id": str(ev["id"]), "datetime": game_dt.tz_localize(None), "date": _format_short_date(game_dt),
                 "completed": completed, "neutral": int(bool(comp.get("neutralSite", False))),
+                "is_cfp": is_cfp,
                 "away_id": str(away["team"]["id"]), "away_abbr": away["team"].get("abbreviation", "").lower(),
                 "away_name": away["team"].get("location") or away["team"].get("displayName"),
                 "away_score": pd.to_numeric(away.get("score"), errors="coerce") if completed else np.nan,
@@ -162,7 +165,7 @@ class CfbDataLayer:
             for f in as_completed([pool.submit(self._fetch_espn_scoreboard_day, d) for d in days]):
                 all_games.extend(f.result())
         if not all_games:
-            return pd.DataFrame(columns=["away_abbr", "away_name", "home_abbr", "home_name", "date", "neutral", "away_short_rest", "away_long_rest", "home_short_rest", "home_long_rest"])
+            return pd.DataFrame(columns=["away_abbr", "away_name", "home_abbr", "home_name", "date", "neutral", "is_cfp", "away_short_rest", "away_long_rest", "home_short_rest", "home_long_rest"])
         full = pd.DataFrame(all_games).drop_duplicates("game_id")
         full = full[full["away_id"] != full["home_id"]]
         if not include_completed:
@@ -193,7 +196,7 @@ class CfbDataLayer:
         full["home_long_rest"] = np.where(full["home_off_days"] > 10, 1, 0)
         full["away_name"] = self.normalize_team_name(full["away_name"])
         full["home_name"] = self.normalize_team_name(full["home_name"])
-        return full[["away_abbr", "away_name", "home_abbr", "home_name", "date", "neutral", "away_short_rest", "away_long_rest", "home_short_rest", "home_long_rest"]].reset_index(drop=True)
+        return full[["away_abbr", "away_name", "home_abbr", "home_name", "date", "neutral", "is_cfp", "away_short_rest", "away_long_rest", "home_short_rest", "home_long_rest"]].reset_index(drop=True)
 
     def pull_historical_schedule(self, year):
         days = pd.date_range(datetime(year, 8, 20), datetime(year + 1, 1, 25), freq="D")

@@ -138,6 +138,7 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
         return 0
 
     results["is_bowl"] = [_is_bowl_date(d) for d in results["date"]]
+    results["is_cfp"] = data["is_cfp"].fillna(0).astype(int).values if "is_cfp" in data.columns else 0
 
     # Preserve first-seen open_spread from existing docs/data/cfb/latest.json to track bowl opt-out/portal line moves
     open_spread_map = {}
@@ -173,6 +174,7 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
 
         pit_df = model_data[["date", "away_name", "home_name", "neutral", "spread"] + [c for c in cmb.FULL_FEATURE_COLUMNS if c in model_data.columns and c != "neutral"]].copy()
         pit_df["is_bowl"] = results["is_bowl"].values
+        pit_df["is_cfp"] = results["is_cfp"].values
         pit_df["open_spread"] = results["open_spread"].values
         pit_df["spread_move"] = results["spread_move"].values
         pit_df["away_out_count"] = [len(_match_covers_team(an, gw_map)) for an in results["away_name"]]

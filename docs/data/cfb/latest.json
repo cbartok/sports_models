@@ -27,7 +27,8 @@
       "start_time_pt": "6:00 PM PT",
       "is_bowl": 1,
       "open_spread": 11.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 15",
@@ -50,7 +51,8 @@
       "start_time_pt": "2:30 PM PT",
       "is_bowl": 1,
       "open_spread": 7.0,
-      "spread_move": -0.5
+      "spread_move": -0.5,
+      "is_cfp": 0
     },
     {
       "date": "Dec 16",
@@ -79,7 +81,8 @@
       "start_time_pt": "4:30 PM PT",
       "is_bowl": 1,
       "open_spread": 5.5,
-      "spread_move": -1.5
+      "spread_move": -1.5,
+      "is_cfp": 0
     },
     {
       "date": "Dec 18",
@@ -105,7 +108,8 @@
       "start_time_pt": "11:30 AM PT",
       "is_bowl": 1,
       "open_spread": 13.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 18",
@@ -128,7 +132,8 @@
       "start_time_pt": "5:00 PM PT",
       "is_bowl": 1,
       "open_spread": 1.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 1
     },
     {
       "date": "Dec 18",
@@ -153,7 +158,8 @@
       "start_time_pt": "8:00 AM PT",
       "is_bowl": 1,
       "open_spread": -3.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 19",
@@ -178,7 +184,8 @@
       "start_time_pt": "12:30 PM PT",
       "is_bowl": 1,
       "open_spread": 20.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 1
     },
     {
       "date": "Dec 19",
@@ -207,7 +214,8 @@
       "start_time_pt": "9:00 AM PT",
       "is_bowl": 1,
       "open_spread": 4.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 1
     },
     {
       "date": "Dec 19",
@@ -237,7 +245,8 @@
       "start_time_pt": "4:30 PM PT",
       "is_bowl": 1,
       "open_spread": 7.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 1
     },
     {
       "date": "Dec 21",
@@ -262,7 +271,8 @@
       "start_time_pt": "8:00 AM PT",
       "is_bowl": 1,
       "open_spread": -4.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 21",
@@ -287,7 +297,8 @@
       "start_time_pt": "11:30 AM PT",
       "is_bowl": 1,
       "open_spread": 12.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 22",
@@ -318,7 +329,8 @@
       "start_time_pt": "5:30 PM PT",
       "is_bowl": 1,
       "open_spread": 5.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 22",
@@ -348,7 +360,8 @@
       "start_time_pt": "10:30 AM PT",
       "is_bowl": 1,
       "open_spread": -3.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 22",
@@ -377,7 +390,8 @@
       "start_time_pt": "2:00 PM PT",
       "is_bowl": 1,
       "open_spread": 7.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 23",
@@ -406,7 +420,8 @@
       "start_time_pt": "6:00 PM PT",
       "is_bowl": 1,
       "open_spread": -3.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 23",
@@ -435,7 +450,8 @@
       "start_time_pt": "11:00 AM PT",
       "is_bowl": 1,
       "open_spread": -2.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 23",
@@ -461,7 +477,8 @@
       "start_time_pt": "4:30 PM PT",
       "is_bowl": 1,
       "open_spread": 2.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 23",
@@ -488,7 +505,8 @@
       "start_time_pt": "2:30 PM PT",
       "is_bowl": 1,
       "open_spread": 7.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 24",
@@ -513,7 +531,8 @@
       "start_time_pt": "4:00 PM PT",
       "is_bowl": 1,
       "open_spread": 2.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 24",
@@ -542,7 +561,8 @@
       "start_time_pt": "11:30 AM PT",
       "is_bowl": 1,
       "open_spread": -2.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 26",
@@ -572,7 +592,8 @@
       "start_time_pt": "12:30 PM PT",
       "is_bowl": 1,
       "open_spread": 6.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 26",
@@ -595,7 +616,8 @@
       "start_time_pt": "11:00 AM PT",
       "is_bowl": 1,
       "open_spread": -3.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 26",
@@ -620,7 +642,8 @@
       "start_time_pt": "2:30 PM PT",
       "is_bowl": 1,
       "open_spread": -3.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 26",
@@ -649,7 +672,8 @@
       "start_time_pt": "4:30 PM PT",
       "is_bowl": 1,
       "open_spread": 3.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 26",
@@ -679,7 +703,8 @@
       "start_time_pt": "9:00 AM PT",
       "is_bowl": 1,
       "open_spread": 1.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 28",
@@ -708,7 +733,8 @@
       "start_time_pt": "11:00 AM PT",
       "is_bowl": 1,
       "open_spread": 3.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 28",
@@ -737,7 +763,8 @@
       "start_time_pt": "2:00 PM PT",
       "is_bowl": 1,
       "open_spread": 4.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 29",
@@ -764,7 +791,8 @@
       "start_time_pt": "11:00 AM PT",
       "is_bowl": 1,
       "open_spread": 12.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 29",
@@ -795,7 +823,8 @@
       "start_time_pt": "6:00 PM PT",
       "is_bowl": 1,
       "open_spread": 4.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 29",
@@ -825,7 +854,8 @@
       "start_time_pt": "2:30 PM PT",
       "is_bowl": 1,
       "open_spread": 2.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 30",
@@ -855,7 +885,8 @@
       "start_time_pt": "8:30 AM PT",
       "is_bowl": 1,
       "open_spread": 7.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 30",
@@ -885,7 +916,8 @@
       "start_time_pt": "12:00 PM PT",
       "is_bowl": 1,
       "open_spread": 3.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 31",
@@ -915,7 +947,8 @@
       "start_time_pt": "4:30 PM PT",
       "is_bowl": 1,
       "open_spread": 3.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 31",
@@ -945,7 +978,8 @@
       "start_time_pt": "9:00 AM PT",
       "is_bowl": 1,
       "open_spread": -3.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 31",
@@ -976,7 +1010,8 @@
       "start_time_pt": "11:00 AM PT",
       "is_bowl": 1,
       "open_spread": 4.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Dec 31",
@@ -1003,7 +1038,8 @@
       "start_time_pt": "12:45 PM PT",
       "is_bowl": 1,
       "open_spread": -1.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Jan 2",
@@ -1032,7 +1068,8 @@
       "start_time_pt": "4:30 PM PT",
       "is_bowl": 1,
       "open_spread": 6.5,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Jan 2",
@@ -1058,7 +1095,8 @@
       "start_time_pt": "12:30 PM PT",
       "is_bowl": 1,
       "open_spread": -4.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Jan 2",
@@ -1087,7 +1125,8 @@
       "start_time_pt": "1:30 PM PT",
       "is_bowl": 1,
       "open_spread": 10.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     },
     {
       "date": "Jan 2",
@@ -1114,7 +1153,8 @@
       "start_time_pt": "9:00 AM PT",
       "is_bowl": 1,
       "open_spread": -4.0,
-      "spread_move": 0.0
+      "spread_move": 0.0,
+      "is_cfp": 0
     }
   ],
   "scores_updated_at": "2026-12-13 08:08 AM PST"
