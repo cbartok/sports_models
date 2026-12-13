@@ -522,6 +522,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Yale,UCSB,1,7.5,8.07,0.57,51,60,9,W
 2026-12-12,cbb,Youngstown State,South Carolina,0,17.5,17.23,-0.27,67,76,9,W
 2026-12-12,cfb,Navy,Army,1,-2.5,0.72,3.22,24,27,3,W
+2026-12-12,nba,Atlanta Hawks,Portland Trail Blazers,0,1.5,0.08,-1.42,121,114,-7,W
 2026-12-12,nba,Charlotte Hornets,Washington Wizards,0,-1.5,3.38,4.88,96,90,-6,L
 2026-12-12,nba,Denver Nuggets,Utah Jazz,0,-5.5,-3.53,1.97,137,123,-14,L
 2026-12-12,nba,Golden State Warriors,Cleveland Cavaliers,0,3.5,2.27,-1.23,116,106,-10,W

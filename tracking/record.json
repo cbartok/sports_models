@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 09:28 PM PST",
+  "updated_at": "2026-12-12 09:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -101,12 +101,12 @@
     },
     "nba": {
       "all": {
-        "w": 18,
+        "w": 19,
         "l": 23,
         "p": 0
       },
       "edge_1": {
-        "w": 12,
+        "w": 13,
         "l": 14,
         "p": 0
       },
@@ -1149,16 +1149,7 @@
         }
       }
     },
-    "nba": {
-      "2026-12-12|Atlanta Hawks|Portland Trail Blazers": {
-        "game_date": "2026-12-12",
-        "away_name": "Atlanta Hawks",
-        "home_name": "Portland Trail Blazers",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 0.08
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }
