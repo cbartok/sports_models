@@ -17,7 +17,14 @@
         "B. Mays (WR, Out)",
         "T. Richards (WR, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/15 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-16T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 15",
@@ -30,7 +37,14 @@
       "qb_out_note": "",
       "difference": 6.39,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/15 - 5:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-15T22:30:00Z",
+      "start_time_pt": "2:30 PM PT"
     },
     {
       "date": "Dec 16",
@@ -49,7 +63,14 @@
       ],
       "home_injuries": [
         "B. Ramirez (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/16 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-17T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "date": "Dec 18",
@@ -65,7 +86,14 @@
       "home_injuries": [
         "A. Walker (WR, Out)",
         "R. Coleman-Williams (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/18 - 2:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-18T19:30:00Z",
+      "start_time_pt": "11:30 AM PT"
     },
     {
       "date": "Dec 18",
@@ -78,7 +106,14 @@
       "qb_out_note": "",
       "difference": -2.04,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/18 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-19T01:00:00Z",
+      "start_time_pt": "5:00 PM PT"
     },
     {
       "date": "Dec 18",
@@ -93,7 +128,14 @@
       "away_injuries": [
         "J. Brown (WR, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/18 - 11:00 AM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-18T16:00:00Z",
+      "start_time_pt": "8:00 AM PT"
     },
     {
       "date": "Dec 19",
@@ -108,7 +150,14 @@
       "away_injuries": [],
       "home_injuries": [
         "T. Goosby (OG, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/19 - 3:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-19T20:30:00Z",
+      "start_time_pt": "12:30 PM PT"
     },
     {
       "date": "Dec 19",
@@ -127,7 +176,14 @@
         "B. Brady (LS, Out)",
         "W. Moe Jr. (OG, Out)",
         "J. Harmon (LB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/19 - 12:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-19T17:00:00Z",
+      "start_time_pt": "9:00 AM PT"
     },
     {
       "date": "Dec 19",
@@ -147,7 +203,14 @@
         "J. Moore (WR, Out)",
         "C. Brown (RB, Out)",
         "L. Gilbert (TE, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/19 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-20T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "date": "Dec 21",
@@ -162,7 +225,14 @@
       "away_injuries": [
         "M. Singleton (QB, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 11:00 AM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-21T16:00:00Z",
+      "start_time_pt": "8:00 AM PT"
     },
     {
       "date": "Dec 21",
@@ -177,7 +247,14 @@
       "away_injuries": [],
       "home_injuries": [
         "C. Snodgrass (TE, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 2:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-21T19:30:00Z",
+      "start_time_pt": "11:30 AM PT"
     },
     {
       "date": "Dec 22",
@@ -198,7 +275,14 @@
         "C. Christian (S, Out)",
         "J. Limar (RB, Out)",
         "Q. Carr (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/22 - 8:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-23T01:30:00Z",
+      "start_time_pt": "5:30 PM PT"
     },
     {
       "date": "Dec 22",
@@ -218,7 +302,14 @@
         "D. McComb (QB, Out)",
         "T. Gotkowski (QB, Out)",
         "C. Ross (TE, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/22 - 1:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-22T18:30:00Z",
+      "start_time_pt": "10:30 AM PT"
     },
     {
       "date": "Dec 22",
@@ -237,7 +328,14 @@
       ],
       "home_injuries": [
         "A. Hollins (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/22 - 5:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-22T22:00:00Z",
+      "start_time_pt": "2:00 PM PT"
     },
     {
       "date": "Dec 23",
@@ -256,7 +354,14 @@
         "J. Layne (QB, Out)",
         "T. Walsh (TE, Out)",
         "S. Miller (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-24T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 23",
@@ -275,7 +380,14 @@
         "F. Baret Jr. (WR, Out)",
         "A. Watkins (WR, Out)",
         "A. Paul (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-23T19:00:00Z",
+      "start_time_pt": "11:00 AM PT"
     },
     {
       "date": "Dec 23",
@@ -291,7 +403,14 @@
         "N. Prongos (OG, Out)",
         "L. Bironas (K, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-24T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "date": "Dec 23",
@@ -308,7 +427,14 @@
       ],
       "home_injuries": [
         "L. Szarka (QB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 5:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-23T22:30:00Z",
+      "start_time_pt": "2:30 PM PT"
     },
     {
       "date": "Dec 24",
@@ -323,7 +449,14 @@
       "away_injuries": [],
       "home_injuries": [
         "D. Irvin Jr. (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/24 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-25T00:00:00Z",
+      "start_time_pt": "4:00 PM PT"
     },
     {
       "date": "Dec 24",
@@ -342,7 +475,14 @@
       ],
       "home_injuries": [
         "J. McClure (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/24 - 2:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-24T19:30:00Z",
+      "start_time_pt": "11:30 AM PT"
     },
     {
       "date": "Dec 26",
@@ -362,7 +502,14 @@
       "home_injuries": [
         "J. Washington (TE, Out)",
         "J. Warren (TE, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/26 - 3:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-26T20:30:00Z",
+      "start_time_pt": "12:30 PM PT"
     },
     {
       "date": "Dec 26",
@@ -375,7 +522,14 @@
       "qb_out_note": "",
       "difference": 1.13,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/26 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-26T19:00:00Z",
+      "start_time_pt": "11:00 AM PT"
     },
     {
       "date": "Dec 26",
@@ -390,7 +544,14 @@
       "away_injuries": [],
       "home_injuries": [
         "J. Allen (TE, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/26 - 5:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-26T22:30:00Z",
+      "start_time_pt": "2:30 PM PT"
     },
     {
       "date": "Dec 26",
@@ -409,7 +570,14 @@
         "A. Barnett III (QB, Out)",
         "D. Thomas Jr. (WR, Out)",
         "L. Carter (LB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/26 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-27T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "date": "Dec 26",
@@ -429,7 +597,14 @@
       "home_injuries": [
         "T. McGlinchey (TE, Out)",
         "J. Fussell (CB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/26 - 12:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-26T17:00:00Z",
+      "start_time_pt": "9:00 AM PT"
     },
     {
       "date": "Dec 28",
@@ -448,7 +623,14 @@
         "S. Peterkin (WR, Out)",
         "B. Davis (RB, Out)",
         "T. Heath (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-28T19:00:00Z",
+      "start_time_pt": "11:00 AM PT"
     },
     {
       "date": "Dec 28",
@@ -467,7 +649,14 @@
       "home_injuries": [
         "T. Spivey (WR, Out)",
         "D. Austin (S, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 5:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-28T22:00:00Z",
+      "start_time_pt": "2:00 PM PT"
     },
     {
       "date": "Dec 29",
@@ -484,7 +673,14 @@
         "D. Stewart (DL, Out)",
         "J. Sellers (WR, Out)",
         "J. Gibson (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/29 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-29T19:00:00Z",
+      "start_time_pt": "11:00 AM PT"
     },
     {
       "date": "Dec 29",
@@ -505,7 +701,14 @@
         "I. Hooks (WR, Out)",
         "A. Flowers (CB, Out)",
         "J. McClellan (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/29 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-30T02:00:00Z",
+      "start_time_pt": "6:00 PM PT"
     },
     {
       "date": "Dec 29",
@@ -525,7 +728,14 @@
         "C. Vizzina (QB, Out)",
         "D. Eziomume (RB, Out)",
         "C. Turner (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/29 - 5:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-29T22:30:00Z",
+      "start_time_pt": "2:30 PM PT"
     },
     {
       "date": "Dec 30",
@@ -545,7 +755,14 @@
       "home_injuries": [
         "E. Smith (WR, Out)",
         "N. Davenport (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/30 - 11:30 AM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-30T16:30:00Z",
+      "start_time_pt": "8:30 AM PT"
     },
     {
       "date": "Dec 30",
@@ -565,7 +782,14 @@
       "home_injuries": [
         "L. Watkins (TE, Out)",
         "T. Mizell (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/30 - 3:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-30T20:00:00Z",
+      "start_time_pt": "12:00 PM PT"
     },
     {
       "date": "Dec 31",
@@ -585,7 +809,14 @@
         "G. Hoffman (TE, Out)",
         "J. Brady (WR, Out)",
         "C. Green (OG, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/31 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2027-01-01T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "date": "Dec 31",
@@ -605,7 +836,14 @@
         "A. Jones Jr. (DL, Out)",
         "I. Mozee (RB, Out)",
         "V. Genatone (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/31 - 12:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-31T17:00:00Z",
+      "start_time_pt": "9:00 AM PT"
     },
     {
       "date": "Dec 31",
@@ -626,7 +864,14 @@
         "N. Iamaleava (QB, Out)",
         "R. Pleasant (CB, Out)",
         "J. Davis (OG, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/31 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-31T19:00:00Z",
+      "start_time_pt": "11:00 AM PT"
     },
     {
       "date": "Dec 31",
@@ -643,7 +888,14 @@
         "C. Simms (WR, Out)",
         "K. O'Connor (OG, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/31 - 3:45 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2026-12-31T20:45:00Z",
+      "start_time_pt": "12:45 PM PT"
     },
     {
       "date": "Jan 2",
@@ -662,7 +914,14 @@
       "home_injuries": [
         "P. Wright III (WR, Out)",
         "D. Spears (S, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "1/2 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2027-01-03T00:30:00Z",
+      "start_time_pt": "4:30 PM PT"
     },
     {
       "date": "Jan 2",
@@ -678,7 +937,14 @@
       "home_injuries": [
         "D. Brooks (RB, Out)",
         "D. Benedix (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "1/2 - 3:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2027-01-02T20:30:00Z",
+      "start_time_pt": "12:30 PM PT"
     },
     {
       "date": "Jan 2",
@@ -697,7 +963,14 @@
         "D. Scott (RB, Out)",
         "N. Punni (RB, Out)",
         "B. Toliver (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "1/2 - 4:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2027-01-02T21:30:00Z",
+      "start_time_pt": "1:30 PM PT"
     },
     {
       "date": "Jan 2",
@@ -714,7 +987,15 @@
       ],
       "home_injuries": [
         "D. O'Neil (QB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "1/2 - 12:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null,
+      "start_time_utc": "2027-01-02T17:00:00Z",
+      "start_time_pt": "9:00 AM PT"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-13 08:08 AM PST"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 05:04 AM PST",
+  "updated_at": "2026-12-13 08:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -124,18 +124,18 @@
     "tennis": {
       "all_ev": {
         "w": 2,
-        "l": 3,
-        "units": -0.89
+        "l": 4,
+        "units": -1.89
       },
       "ev_2_5": {
         "w": 2,
-        "l": 3,
-        "units": -0.89
+        "l": 4,
+        "units": -1.89
       },
       "ev_5_0": {
         "w": 1,
-        "l": 3,
-        "units": -1.68
+        "l": 4,
+        "units": -2.68
       }
     }
   },
@@ -1647,17 +1647,6 @@
     },
     "nba": {},
     "tennis": {
-      "wta_187764": {
-        "match_date": "2026-12-13",
-        "tour": "WTA",
-        "tournament": "Open BLS de Limoges",
-        "player_a": "Ekaterina Kazionova",
-        "player_b": "Aneta Laboutkova",
-        "best_bet_side": "A",
-        "best_bet_player": "Ekaterina Kazionova",
-        "best_ml": 173,
-        "best_ev": 0.175
-      },
       "wta_187767": {
         "match_date": "2026-12-13",
         "tour": "WTA",
