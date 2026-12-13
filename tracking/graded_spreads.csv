@@ -517,5 +517,6 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-12,cbb,Youngstown State,South Carolina,0,17.5,17.23,-0.27,67,76,9,W
 2026-12-12,cfb,Navy,Army,1,-2.5,0.72,3.22,24,27,3,W
 2026-12-12,nba,Charlotte Hornets,Washington Wizards,0,-1.5,3.38,4.88,96,90,-6,L
+2026-12-12,nba,Golden State Warriors,Cleveland Cavaliers,0,3.5,2.27,-1.23,116,106,-10,W
 2026-12-12,nba,Milwaukee Bucks,Memphis Grizzlies,0,7.5,9.33,1.83,103,136,33,W
 2026-12-12,nba,Orlando Magic,Philadelphia 76ers,0,1.5,1.89,0.39,118,100,-18,L
