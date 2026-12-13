@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 05:02 AM PST",
+  "updated_at": "2026-12-13 05:04 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -710,7 +710,7 @@
         "away_name": "Chicago",
         "home_name": "Miami",
         "neutral": 0,
-        "spread": -15.5,
+        "spread": -16.5,
         "prediction": -11.1
       },
       "2026-12-13|Denver|NY Jets": {
@@ -790,8 +790,8 @@
         "away_name": "Tennessee",
         "home_name": "Detroit",
         "neutral": 0,
-        "spread": 10.0,
-        "prediction": 10.94
+        "spread": 9.5,
+        "prediction": 11.66
       },
       "2026-12-14|Pittsburgh|Jacksonville": {
         "game_date": "2026-12-14",
@@ -808,6 +808,22 @@
         "neutral": 0,
         "spread": -13.5,
         "prediction": -11.5
+      },
+      "2026-12-19|Chicago|Buffalo": {
+        "game_date": "2026-12-19",
+        "away_name": "Chicago",
+        "home_name": "Buffalo",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": 5.14
+      },
+      "2026-12-19|Seattle|Philadelphia": {
+        "game_date": "2026-12-19",
+        "away_name": "Seattle",
+        "home_name": "Philadelphia",
+        "neutral": 0,
+        "spread": -7.0,
+        "prediction": -8.46
       }
     },
     "mlb": {},
