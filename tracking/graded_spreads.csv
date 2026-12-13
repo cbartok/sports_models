@@ -539,7 +539,14 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-13,cbb,Monmouth,Robert Morris,0,-1.5,0.38,1.88,57,76,19,W
 2026-12-13,cbb,Navy,West Florida,0,4.5,4.57,0.07,76,73,-3,L
 2026-12-13,cbb,Radford,Virginia Tech,0,19.5,18.3,-1.2,48,86,38,L
+2026-12-13,cbb,USC,Texas Tech,1,5.5,3.09,-2.41,69,63,-6,W
 2026-12-13,cbb,Western Carolina,Virginia,0,27.5,25.56,-1.94,54,92,38,L
 2026-12-13,nfl,Atlanta,Cleveland,0,3.0,7.0,4.0,13,27,14,W
+2026-12-13,nfl,Chicago,Miami,0,-16.5,-11.1,5.4,29,23,-6,W
+2026-12-13,nfl,Denver,NY Jets,0,-3.0,-1.92,1.08,24,22,-2,W
+2026-12-13,nfl,Houston,Washington,0,-3.0,-0.58,2.42,19,22,3,W
 2026-12-13,nfl,Indianapolis,Philadelphia,0,3.0,1.09,-1.91,27,0,-27,W
+2026-12-13,nfl,Kansas City,Cincinnati,0,-2.5,-1.88,0.62,20,30,10,W
+2026-12-13,nfl,New Orleans,Carolina,0,5.5,6.04,0.54,35,52,17,W
+2026-12-13,nfl,Tampa Bay,Baltimore,0,2.5,-1.25,-3.75,33,32,-1,W
 2026-12-13,nfl,Tennessee,Detroit,0,9.5,11.66,2.16,24,31,7,L

@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-13 01:08 PM PST",
+  "updated_at": "2026-12-13 01:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 291,
+        "w": 292,
         "l": 262,
         "p": 0
       },
       "edge_1": {
-        "w": 186,
+        "w": 187,
         "l": 158,
         "p": 0
       },
       "edge_2": {
-        "w": 92,
+        "w": 93,
         "l": 74,
         "p": 0
       },
@@ -47,22 +47,22 @@
     },
     "nfl": {
       "all": {
-        "w": 9,
+        "w": 15,
         "l": 10,
         "p": 0
       },
       "edge_1": {
-        "w": 6,
+        "w": 10,
         "l": 8,
         "p": 0
       },
       "edge_2": {
-        "w": 3,
+        "w": 6,
         "l": 6,
         "p": 0
       },
       "edge_3": {
-        "w": 2,
+        "w": 4,
         "l": 4,
         "p": 0
       }
@@ -276,14 +276,6 @@
         "neutral": 0,
         "spread": -9.5,
         "prediction": -10.04
-      },
-      "2026-12-13|USC|Texas Tech": {
-        "game_date": "2026-12-13",
-        "away_name": "USC",
-        "home_name": "Texas Tech",
-        "neutral": 1,
-        "spread": 5.5,
-        "prediction": 3.09
       },
       "2026-12-13|UT Arlington|Arkansas": {
         "game_date": "2026-12-13",
@@ -633,38 +625,6 @@
         "spread": -2.5,
         "prediction": -1.72
       },
-      "2026-12-13|Chicago|Miami": {
-        "game_date": "2026-12-13",
-        "away_name": "Chicago",
-        "home_name": "Miami",
-        "neutral": 0,
-        "spread": -16.5,
-        "prediction": -11.1
-      },
-      "2026-12-13|Denver|NY Jets": {
-        "game_date": "2026-12-13",
-        "away_name": "Denver",
-        "home_name": "NY Jets",
-        "neutral": 0,
-        "spread": -3.0,
-        "prediction": -1.92
-      },
-      "2026-12-13|Houston|Washington": {
-        "game_date": "2026-12-13",
-        "away_name": "Houston",
-        "home_name": "Washington",
-        "neutral": 0,
-        "spread": -3.0,
-        "prediction": -0.58
-      },
-      "2026-12-13|Kansas City|Cincinnati": {
-        "game_date": "2026-12-13",
-        "away_name": "Kansas City",
-        "home_name": "Cincinnati",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -1.88
-      },
       "2026-12-13|LA Chargers|Las Vegas": {
         "game_date": "2026-12-13",
         "away_name": "LA Chargers",
@@ -688,22 +648,6 @@
         "neutral": 0,
         "spread": 9.5,
         "prediction": 8.04
-      },
-      "2026-12-13|New Orleans|Carolina": {
-        "game_date": "2026-12-13",
-        "away_name": "New Orleans",
-        "home_name": "Carolina",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.04
-      },
-      "2026-12-13|Tampa Bay|Baltimore": {
-        "game_date": "2026-12-13",
-        "away_name": "Tampa Bay",
-        "home_name": "Baltimore",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": -1.25
       },
       "2026-12-14|Pittsburgh|Jacksonville": {
         "game_date": "2026-12-14",
