@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 05:08 PM PST",
+  "updated_at": "2026-12-13 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,12 +102,12 @@
     "nba": {
       "all": {
         "w": 20,
-        "l": 25,
+        "l": 26,
         "p": 0
       },
       "edge_1": {
         "w": 13,
-        "l": 16,
+        "l": 17,
         "p": 0
       },
       "edge_2": {
@@ -1342,14 +1342,6 @@
       }
     },
     "nba": {
-      "2026-12-13|Houston Rockets|Chicago Bulls": {
-        "game_date": "2026-12-13",
-        "away_name": "Houston Rockets",
-        "home_name": "Chicago Bulls",
-        "neutral": 0,
-        "spread": -10.5,
-        "prediction": -11.96
-      },
       "2026-12-13|LA Clippers|San Antonio Spurs": {
         "game_date": "2026-12-13",
         "away_name": "LA Clippers",

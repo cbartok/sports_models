@@ -121,8 +121,8 @@
       "date": "2026-12-13",
       "tip_pt": "3:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "3:10 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -130,8 +130,8 @@
       "home_abbr": "CHI",
       "away_name": "Houston Rockets",
       "home_name": "Chicago Bulls",
-      "away_score": 99,
-      "home_score": 110,
+      "away_score": 107,
+      "home_score": 115,
       "spread": -10.5,
       "prediction": -11.96,
       "difference": -1.46,
@@ -146,7 +146,7 @@
         "Caleb Wilson (Out)"
       ],
       "away_injuries": [],
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-13T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
     },
@@ -156,7 +156,7 @@
       "tip_pt": "4:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "8.1 - 2nd",
+      "status_detail": "9:32 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -164,8 +164,8 @@
       "home_abbr": "SAS",
       "away_name": "LA Clippers",
       "home_name": "San Antonio Spurs",
-      "away_score": 62,
-      "home_score": 43,
+      "away_score": 64,
+      "home_score": 50,
       "spread": 9.5,
       "prediction": 13.31,
       "difference": 3.81,
@@ -219,5 +219,5 @@
       "start_time_pt": "6:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 05:08 PM PST"
+  "scores_updated_at": "2026-12-13 05:28 PM PST"
 }
