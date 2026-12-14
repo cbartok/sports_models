@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13 07:05 PM PST",
+  "updated_at": "2026-12-13 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 301,
+        "w": 302,
         "l": 271,
         "p": 0
       },
@@ -140,16 +140,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-13|UCLA|Washington": {
-        "game_date": "2026-12-13",
-        "away_name": "UCLA",
-        "home_name": "Washington",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -10.04
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-15|Buffalo|North Texas": {
         "game_date": "2026-12-15",
