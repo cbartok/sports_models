@@ -365,7 +365,7 @@ class CfbDataLayer:
         data["neutral"] = np.where(data["neutral"] == 1, 1, 0)
         data = self._merge_team_features(data, year=None)
         data.dropna(inplace=True)
-        data = self.create_opponent_adjusted_stats(data, 10)
+        data = self.create_opponent_adjusted_stats(data, 11)
         odds = self.pull_current_odds(start_day, end_day)
         if not odds.empty:
             rev = pd.DataFrame({"home_name": odds["away_name"], "away_name": odds["home_name"], "spread": -odds["spread"]})
