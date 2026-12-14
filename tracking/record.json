@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 08:48 PM PST",
+  "updated_at": "2026-12-13 09:07 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1328,6 +1328,39 @@
         "best_bet_player": "Lisa Pigato",
         "best_ml": -276,
         "best_ev": 0.0993
+      },
+      "wta_187594": {
+        "match_date": "2026-12-15",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Elsa Jacquemot",
+        "player_b": "Sara Sorribes Tormo",
+        "best_bet_side": "B",
+        "best_bet_player": "Sara Sorribes Tormo",
+        "best_ml": 162,
+        "best_ev": 0.6061
+      },
+      "wta_187596": {
+        "match_date": "2026-12-15",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Jil Teichmann",
+        "player_b": "Alice Tubello",
+        "best_bet_side": "B",
+        "best_bet_player": "Alice Tubello",
+        "best_ml": 163,
+        "best_ev": 0.1627
+      },
+      "wta_187593": {
+        "match_date": "2026-12-15",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Tamara Korpatsch",
+        "player_b": "Anna-Lena Friedsam",
+        "best_bet_side": "A",
+        "best_bet_player": "Tamara Korpatsch",
+        "best_ml": -112,
+        "best_ev": 0.31
       }
     }
   }
