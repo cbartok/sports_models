@@ -36,7 +36,7 @@ SET_RE = re.compile(r"(\d+)-(\d+)")
 
 CORE_FEATURES = [
     "elo_all_diff", "elo_surf_diff", "gelo_all_diff", "gelo_surf_diff",
-    "elo_bo5_inter", "gelo_bo5_inter", "rd_diff",
+    "elo_bo5_inter", "gelo_bo5_inter", "rd_diff", "elo_mom_diff",
     "markov_slow_logit", "markov_fast_logit", "dom_ratio_diff",
     "spw_slow_diff", "rpw_slow_diff", "spw_fast_diff", "rpw_fast_diff", "ace_diff",
     "log_rank_diff", "log_pts_diff",
@@ -49,7 +49,7 @@ ATP_FEATURES = CORE_FEATURES + [
 ]
 
 WTA_FEATURES = CORE_FEATURES + [
-    "surf_trans_diff", "df2_fast_diff", "df2_drift_diff", "yips_tail_diff", "spw_vol_diff",
+    "surf_trans_diff", "df2_fast_diff", "df2_drift_diff", "yips_tail_diff", "spw_vol_diff", "age_x_rd_diff",
 ]
 
 LEVEL_K_MULT = {
@@ -135,6 +135,7 @@ class TourStateEngine:
         self.gelo_surf: dict[str, dict[str, float]] = {}
         self.rd_all: dict[str, float] = {}
         self.rd_surf: dict[str, dict[str, float]] = {}
+        self.elo_hist: dict[str, list[tuple[pd.Timestamp, float]]] = {}
 
         # Dual-half-life opponent- & court-speed-adjusted serve/return
         self.spw_slow: dict[str, float] = {}
@@ -171,10 +172,25 @@ class TourStateEngine:
         self.display_name: dict[str, str] = {}
         self.last_match_date: pd.Timestamp | None = None
 
+    def _elo_momentum(self, p: str, dt: pd.Timestamp) -> float:
+        """Return 180-day Elo change (positive = fast-rising player, negative = declining)."""
+        cur = self.elo_all.get(p)
+        hist = getattr(self, "elo_hist", {}).get(p)
+        if cur is None or not hist:
+            return 0.0
+        target = dt - pd.Timedelta(days=180)
+        ref = hist[0][1]
+        for d0, e0 in hist:
+            if d0 <= target:
+                ref = e0
+            else:
+                break
+        return cur - ref
+
     def _init_player(self, p: str, surf: str, env: str, is_main: bool, rank_val: Any = None) -> None:
         if p not in self.elo_all:
             if pd.notna(rank_val) and float(rank_val) > 0:
-                base = min(max(1650.0 - 85.0 * math.log(max(float(rank_val), 1.0)), 1250.0), 1750.0)
+                base = min(max(1650.0 - 85.0 * math.log(max(float(rank_val), 1.0)), 950.0), 1750.0)
             else:
                 base = 1480.0 if is_main else 1360.0
             self.elo_all[p] = base
@@ -190,6 +206,7 @@ class TourStateEngine:
             self.last_surf_date[p] = {}
             self.recent_matches[p] = []
             self.spw_hist[p] = []
+            self.elo_hist[p] = []
 
         if surf not in self.elo_surf[p]:
             self.elo_surf[p][surf] = self.elo_all[p]
@@ -387,6 +404,8 @@ class TourStateEngine:
             "elo_bo5_inter": elo_blend_diff * is_bo5,
             "gelo_bo5_inter": gelo_blend_diff * is_bo5,
             "rd_diff": rd_a - rd_b,
+            "elo_mom_diff": self._elo_momentum(pa, dt) - self._elo_momentum(pb, dt),
+            "age_x_rd_diff": ((ag_a - 25.0) * (rd_a / 100.0)) - ((ag_b - 25.0) * (rd_b / 100.0)),
             "markov_slow_logit": logit(p_mk_slow),
             "markov_fast_logit": logit(p_mk_fast),
             "dom_ratio_diff": dom_a - dom_b,
@@ -562,6 +581,12 @@ class TourStateEngine:
         for p in (w, l):
             self.rd_all[p] = max(45.0, self.rd_all[p] * 0.94)
             self.rd_surf[p][surf] = max(55.0, self.rd_surf[p][surf] * 0.94)
+            if not hasattr(self, "elo_hist"):
+                self.elo_hist = {}
+            eh = self.elo_hist.setdefault(p, [])
+            eh.append((dt, self.elo_all[p]))
+            if len(eh) > 80:
+                self.elo_hist[p] = eh[-80:]
 
         # 2. Serve/Return & Yips updates
         w_svpt, l_svpt = r.get("w_svpt"), r.get("l_svpt")
