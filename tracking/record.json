@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 02:05 PM PST",
+  "updated_at": "2026-12-14 02:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -699,7 +699,7 @@
         "away_name": "Philadelphia 76ers",
         "home_name": "Orlando Magic",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -1.5,
         "prediction": 1.72
       },
       "2026-12-14|Washington Wizards|Boston Celtics": {
@@ -723,7 +723,7 @@
         "away_name": "Milwaukee Bucks",
         "home_name": "Dallas Mavericks",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 7.5,
         "prediction": 9.94
       },
       "2026-12-14|Golden State Warriors|Memphis Grizzlies": {
