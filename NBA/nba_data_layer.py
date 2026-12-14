@@ -1131,6 +1131,8 @@ class NbaDataLayer:
                         continue
                     if not allow_prior_season and ps.get("last_season") != cur_season and p_norm not in t_starters:
                         continue
+                    if p_norm in seen_norms:
+                        continue
 
                     seen_norms.add(p_norm)
                     st = t_inj.get(p_norm, "")
@@ -1197,27 +1199,15 @@ class NbaDataLayer:
             h_dscale = min(1.0, h_ts["talent_w"] / 4.0)
             a_dscale = min(1.0, a_ts["talent_w"] / 4.0)
 
-            # Pure injury deltas (tonight's lineup vs same roster at full strength) eliminate
-            # live roster-churn skew between 13-player healthy rosters and 19-player injured rosters.
-            h_off_inj = h_off_tal - h_full_off
-            h_def_inj = h_def_tal - h_full_def
-            a_off_inj = a_off_tal - a_full_off
-            a_def_inj = a_def_tal - a_full_def
+            h_off_delta = h_dscale * (h_off_tal - h_ts["avg_off_talent"])
+            h_def_delta = h_dscale * (h_def_tal - h_ts["avg_def_talent"])
+            a_off_delta = a_dscale * (a_off_tal - a_ts["avg_off_talent"])
+            a_def_delta = a_dscale * (a_def_tal - a_ts["avg_def_talent"])
 
-            h_off_delta = h_dscale * h_off_inj
-            h_def_delta = h_dscale * h_def_inj
-            a_off_delta = a_dscale * a_off_inj
-            a_def_delta = a_dscale * a_def_inj
+            h_inj_delta = (h_off_tal - h_full_off) + (h_def_tal - h_full_def)
+            a_inj_delta = (a_off_tal - a_full_off) + (a_def_tal - a_full_def)
 
-            h_live_off = (h_ts["avg_off_talent"] + h_off_inj) if h_ts["talent_w"] >= 4.0 else h_off_tal
-            h_live_def = (h_ts["avg_def_talent"] + h_def_inj) if h_ts["talent_w"] >= 4.0 else h_def_tal
-            a_live_off = (a_ts["avg_off_talent"] + a_off_inj) if a_ts["talent_w"] >= 4.0 else a_off_tal
-            a_live_def = (a_ts["avg_def_talent"] + a_def_inj) if a_ts["talent_w"] >= 4.0 else a_def_tal
-
-            h_inj_delta = h_off_inj + h_def_inj
-            a_inj_delta = a_off_inj + a_def_inj
-
-            net_talent_diff = (h_live_off + h_live_def) - (a_live_off + a_live_def)
+            net_talent_diff = (h_off_tal + h_def_tal) - (a_off_tal + a_def_tal)
             net_avail_delta_diff = (h_off_delta + h_def_delta) - (a_off_delta + a_def_delta)
             usg_gap_diff = (a_dscale * a_usg_gap) - (h_dscale * h_usg_gap)
 
