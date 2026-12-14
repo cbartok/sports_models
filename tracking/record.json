@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-14 10:05 AM PST",
+  "updated_at": "2026-12-14 10:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 302,
+        "w": 303,
         "l": 271,
         "p": 0
       },
       "edge_1": {
-        "w": 190,
+        "w": 191,
         "l": 163,
         "p": 0
       },
@@ -124,19 +124,19 @@
     },
     "tennis": {
       "all_ev": {
-        "w": 2,
+        "w": 3,
         "l": 5,
-        "units": -2.89
+        "units": -2.53
       },
       "ev_2_5": {
-        "w": 2,
+        "w": 3,
         "l": 5,
-        "units": -2.89
+        "units": -2.53
       },
       "ev_5_0": {
-        "w": 1,
+        "w": 2,
         "l": 5,
-        "units": -3.68
+        "units": -3.32
       }
     }
   },
@@ -189,14 +189,6 @@
         "neutral": 0,
         "spread": 9.5,
         "prediction": 8.11
-      },
-      "2026-12-14|Queens (NC)|Sacred Heart": {
-        "game_date": "2026-12-14",
-        "away_name": "Queens (NC)",
-        "home_name": "Sacred Heart",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -4.08
       },
       "2026-12-14|Santa Clara|McNeese State": {
         "game_date": "2026-12-14",
@@ -776,17 +768,6 @@
       }
     },
     "tennis": {
-      "wta_187591": {
-        "match_date": "2026-12-14",
-        "tour": "WTA",
-        "tournament": "Open BLS de Limoges",
-        "player_a": "Aneta Laboutkova",
-        "player_b": "Lisa Pigato",
-        "best_bet_side": "B",
-        "best_bet_player": "Lisa Pigato",
-        "best_ml": -276,
-        "best_ev": 0.0993
-      },
       "wta_187594": {
         "match_date": "2026-12-15",
         "tour": "WTA",

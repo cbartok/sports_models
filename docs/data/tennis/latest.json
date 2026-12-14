@@ -292,12 +292,12 @@
       "best_of": 3,
       "match_date": "2026-12-14",
       "start_time": "2026-12-14T16:30Z",
-      "status": "Live",
-      "status_detail": "3rd",
+      "status": "Final",
+      "status_detail": "Final",
       "player_a": "Aneta Laboutkova",
       "player_b": "Lisa Pigato",
-      "score": "6-4, 3-6, 3-4",
-      "winner_side": null,
+      "score": "6-4, 3-6, 4-6",
+      "winner_side": "B",
       "fav_side": "B",
       "fav_player": "Lisa Pigato",
       "fav_prob": 0.6882,
@@ -353,7 +353,7 @@
       "match_date": "2026-12-14",
       "start_time": "2026-12-14T18:00Z",
       "status": "Preview",
-      "status_detail": "12/14 - 1:20 PM EST",
+      "status_detail": "12/14 - 1:30 PM EST",
       "player_a": "Aneta Kucmova",
       "player_b": "Berfu Cengiz",
       "score": "",
@@ -1005,5 +1005,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-14 10:08 AM PST"
+  "scores_updated_at": "2026-12-14 10:28 AM PST"
 }
