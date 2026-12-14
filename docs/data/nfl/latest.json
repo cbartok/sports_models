@@ -49,9 +49,9 @@
         "S. Moore (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "9:44 - 3rd",
       "away_score": 13,
-      "home_score": 23,
+      "home_score": 30,
       "pick_result": null,
       "start_time_utc": "2026-12-14T01:20:00Z",
       "start_time_pt": "5:20 PM PT"
@@ -464,5 +464,5 @@
       "start_time_pt": "2:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 07:08 PM PST"
+  "scores_updated_at": "2026-12-13 07:28 PM PST"
 }
