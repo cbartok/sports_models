@@ -33,6 +33,96 @@ PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LATEST_JSON = os.path.join(REPO_ROOT, "docs", "data", "golf", "latest.json")
 
+# Weekly Outright Card Guardrails (per-golfer eligibility + portfolio cap)
+MIN_EV_PCT = 10.0            # minimum EV% when PGA shot-link SG splits are available
+MIN_EV_PCT_NO_SPLITS = 20.0  # higher EV% bar when SG splits (OTT/APP/ARG/Putt) are missing
+MIN_ROUNDS_SAMPLED = 24      # minimum historical rounds (~6-8 events)
+MAX_BOOK_ODDS = 15000        # cap extreme longshots (+15000 max)
+MIN_WIN_PROB = 0.0075        # minimum 0.75% model win probability
+CARD_MAX_PICKS = 6           # cap weekly outright card at top 6 qualified by Quarter-Kelly
+CARD_MAX_BUDGET_PCT = 4.0    # cap total weekly card exposure at 4.0% of bankroll
+
+
+def apply_card_guardrails(projections: list[dict]) -> dict:
+    """Annotate each golfer with guardrail eligibility and build the weekly Top-6 card."""
+    qualified: list[dict] = []
+
+    for p in projections:
+        ev = p.get("ev_pct")
+        odds = p.get("book_odds")
+        wp = float(p.get("model_win_prob") or 0.0)
+        rds = int(p.get("rounds_sampled") or 0)
+        has_splits = all(
+            p.get(k) is not None for k in ("sg_ott", "sg_app", "sg_arg", "sg_putt")
+        )
+
+        p["ev_qualified"] = False
+        p["ev_block_reason"] = None
+        p["on_card"] = False
+        p["card_rank"] = None
+        p["card_stake_pct"] = None
+
+        if ev is None or float(ev) <= 0 or odds is None:
+            continue
+
+        ev_val = float(ev)
+        odds_val = int(odds)
+        req_ev = MIN_EV_PCT if has_splits else MIN_EV_PCT_NO_SPLITS
+
+        if rds < MIN_ROUNDS_SAMPLED:
+            p["ev_block_reason"] = f"Low sample (<{MIN_ROUNDS_SAMPLED} rds)"
+        elif odds_val > MAX_BOOK_ODDS:
+            p["ev_block_reason"] = f"Longshot (>+{MAX_BOOK_ODDS})"
+        elif wp < MIN_WIN_PROB:
+            p["ev_block_reason"] = f"Win prob (<{MIN_WIN_PROB * 100:.2f}%)"
+        elif ev_val < req_ev:
+            p["ev_block_reason"] = (
+                f"No SG (<{int(MIN_EV_PCT_NO_SPLITS)}% EV)"
+                if not has_splits
+                else f"EV < {int(MIN_EV_PCT)}%"
+            )
+        else:
+            p["ev_qualified"] = True
+            qualified.append(p)
+
+    # Rank qualified golfers by Quarter-Kelly (balances edge against longshot variance)
+    qualified.sort(
+        key=lambda x: (
+            float(x.get("quarter_kelly_pct") or 0.0),
+            float(x.get("ev_pct") or 0.0),
+        ),
+        reverse=True,
+    )
+
+    card = qualified[:CARD_MAX_PICKS]
+    for p in qualified[CARD_MAX_PICKS:]:
+        p["ev_block_reason"] = f"Outside Top {CARD_MAX_PICKS}"
+
+    raw_budget = sum(float(p.get("quarter_kelly_pct") or 0.0) for p in card)
+    scale = (CARD_MAX_BUDGET_PCT / raw_budget) if raw_budget > CARD_MAX_BUDGET_PCT else 1.0
+    total_stake = 0.0
+    for idx, p in enumerate(card, start=1):
+        p["on_card"] = True
+        p["card_rank"] = idx
+        stake = round(float(p.get("quarter_kelly_pct") or 0.0) * scale, 2)
+        p["card_stake_pct"] = stake
+        total_stake += stake
+
+    return {
+        "qualified_count": len(qualified),
+        "card_count": len(card),
+        "card_budget_pct": round(total_stake, 2),
+        "card_rules": {
+            "min_ev_pct": MIN_EV_PCT,
+            "min_ev_pct_no_splits": MIN_EV_PCT_NO_SPLITS,
+            "min_rounds": MIN_ROUNDS_SAMPLED,
+            "max_book_odds": MAX_BOOK_ODDS,
+            "min_win_prob": MIN_WIN_PROB,
+            "max_picks": CARD_MAX_PICKS,
+            "max_budget_pct": CARD_MAX_BUDGET_PCT,
+        },
+    }
+
 
 def load_existing_payload(path: str) -> dict | None:
     if not os.path.exists(path):
@@ -137,8 +227,12 @@ def run_weekly_sync(force_remodel: bool = False, use_cache: bool = True) -> dict
             else None
         )
 
+    # Apply per-golfer guardrails & build Top-6 weekly outright card
+    card_meta = apply_card_guardrails(projections)
+
     # Summary KPIs for frontend header
     ev_plays = [p for p in projections if p["ev_pct"] is not None and p["ev_pct"] > 0]
+    card_plays = [p for p in projections if p.get("on_card")]
     top_ev = max(ev_plays, key=lambda x: x["ev_pct"]) if ev_plays else None
 
     payload = {
@@ -163,6 +257,10 @@ def run_weekly_sync(force_remodel: bool = False, use_cache: bool = True) -> dict
             },
             "field_size": len(projections),
             "positive_ev_count": len(ev_plays),
+            "qualified_ev_count": card_meta["qualified_count"],
+            "card_count": card_meta["card_count"],
+            "card_budget_pct": card_meta["card_budget_pct"],
+            "card_rules": card_meta["card_rules"],
             "top_ev_player": top_ev["name"] if top_ev else None,
             "top_ev_pct": top_ev["ev_pct"] if top_ev else None,
         },
@@ -172,7 +270,8 @@ def run_weekly_sync(force_remodel: bool = False, use_cache: bool = True) -> dict
     save_payload(LATEST_JSON, payload)
     print(
         f"[PUBLISHED] {payload['tournament']} ({len(projections)} players, "
-        f"{len(ev_plays)} +EV outrights, {payload['odds_book']} hold {hold_pct:.1f}%) -> {LATEST_JSON}"
+        f"{len(ev_plays)} +EV, {len(card_plays)} on Weekly Card [{card_meta['card_budget_pct']:.2f}% stake], "
+        f"{payload['odds_book']} hold {hold_pct:.1f}%) -> {LATEST_JSON}"
     )
     return payload
 

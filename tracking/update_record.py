@@ -173,6 +173,7 @@ def _empty_golf_totals():
         "events": 0,
         "ev_plays": {"w": 0, "l": 0, "units": 0.0, "expected_wins": 0.0},
         "ev_10_plus": {"w": 0, "l": 0, "units": 0.0, "expected_wins": 0.0},
+        "card_plays": {"w": 0, "l": 0, "units": 0.0, "expected_wins": 0.0},
         "top_10_winner": 0,
         "top_20_winner": 0,
         "winner_ranks": [],
@@ -645,6 +646,8 @@ def _grade_golf(record: dict, now_pt: datetime) -> tuple[int, int]:
                 "book_odds": int(p["book_odds"]),
                 "model_win_prob": float(p["model_win_prob"]),
                 "ev_pct": float(p["ev_pct"]),
+                "on_card": bool(p.get("on_card", False)),
+                "card_stake_pct": p.get("card_stake_pct"),
             }
             for p in players
             if p.get("ev_pct") is not None and float(p["ev_pct"]) > 0 and p.get("book_odds") is not None
@@ -815,6 +818,14 @@ def _grade_golf(record: dict, now_pt: datetime) -> tuple[int, int]:
                 b_10["units"] = round(b_10["units"] + profit, 2)
                 b_10["expected_wins"] = round(b_10["expected_wins"] + prob, 3)
 
+            if pick.get("on_card"):
+                b_card = totals.setdefault(
+                    "card_plays", {"w": 0, "l": 0, "units": 0.0, "expected_wins": 0.0}
+                )
+                b_card["w" if won else "l"] += 1
+                b_card["units"] = round(b_card["units"] + profit, 2)
+                b_card["expected_wins"] = round(b_card["expected_wins"] + prob, 3)
+
         logged_rows.append(
             {
                 "date": ev.get("start_date", ""),
@@ -892,10 +903,15 @@ def _write_markdown(record: dict):
     ]
 
     g = t["golf"]
+    g_card = g.get("card_plays", {"w": 0, "l": 0, "units": 0.0, "expected_wins": 0.0})
     g_pending_events = record["pending"]["golf"]
     pending_all_picks = sum(len(ev.get("picks", [])) for ev in g_pending_events.values())
     pending_10_picks = sum(
         sum(1 for p in ev.get("picks", []) if float(p.get("ev_pct", 0.0)) >= 10.0)
+        for ev in g_pending_events.values()
+    )
+    pending_card_picks = sum(
+        sum(1 for p in ev.get("picks", []) if p.get("on_card"))
         for ev in g_pending_events.values()
     )
 
@@ -924,8 +940,9 @@ def _write_markdown(record: dict):
         "",
         "| Tier | Actual Wins (Expected) | Units (ROI) | Pending Picks |",
         "| :--- | :---: | :---: | :---: |",
-        f"| **All +EV Plays (> 0%)** | {_fmt_golf_wins(g['ev_plays'])} | {_fmt_golf_units(g['ev_plays'])} | {pending_all_picks} ({len(g_pending_events)} event{'s' if len(g_pending_events) != 1 else ''}) |",
+        f"| **Weekly Card (Guarded Top-6)** | {_fmt_golf_wins(g_card)} | {_fmt_golf_units(g_card)} | {pending_card_picks} |",
         f"| **Strong +EV Plays (≥ 10%)** | {_fmt_golf_wins(g['ev_10_plus'])} | {_fmt_golf_units(g['ev_10_plus'])} | {pending_10_picks} |",
+        f"| **All +EV Plays (> 0%)** | {_fmt_golf_wins(g['ev_plays'])} | {_fmt_golf_units(g['ev_plays'])} | {pending_all_picks} ({len(g_pending_events)} event{'s' if len(g_pending_events) != 1 else ''}) |",
         "",
         f"*Tournaments Graded: {ev_cnt} · Top-10 Winner Capture: {t10_str} · Top-20 Winner Capture: {t20_str} · Median Winner Rank: {med_str}*",
     ]
