@@ -48,11 +48,11 @@
       "home_injuries": [
         "S. Moore (WR, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "2:00 - 4th",
-      "away_score": 34,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 40,
       "home_score": 37,
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-14T01:20:00Z",
       "start_time_pt": "5:20 PM PT"
     },
@@ -464,5 +464,5 @@
       "start_time_pt": "2:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 08:28 PM PST"
+  "scores_updated_at": "2026-12-13 08:48 PM PST"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 07:35 PM PST",
+  "updated_at": "2026-12-13 08:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -48,7 +48,7 @@
     "nfl": {
       "all": {
         "w": 17,
-        "l": 11,
+        "l": 12,
         "p": 0
       },
       "edge_1": {
@@ -102,22 +102,22 @@
     "nba": {
       "all": {
         "w": 20,
-        "l": 27,
+        "l": 28,
         "p": 0
       },
       "edge_1": {
         "w": 13,
-        "l": 18,
+        "l": 19,
         "p": 0
       },
       "edge_2": {
         "w": 5,
-        "l": 11,
+        "l": 12,
         "p": 0
       },
       "edge_3": {
         "w": 2,
-        "l": 7,
+        "l": 8,
         "p": 0
       }
     },
@@ -464,14 +464,6 @@
       }
     },
     "nfl": {
-      "2026-12-13|Buffalo|Green Bay": {
-        "game_date": "2026-12-13",
-        "away_name": "Buffalo",
-        "home_name": "Green Bay",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -1.72
-      },
       "2026-12-14|Pittsburgh|Jacksonville": {
         "game_date": "2026-12-14",
         "away_name": "Pittsburgh",
@@ -1324,16 +1316,7 @@
         }
       }
     },
-    "nba": {
-      "2026-12-13|New Orleans Pelicans|Sacramento Kings": {
-        "game_date": "2026-12-13",
-        "away_name": "New Orleans Pelicans",
-        "home_name": "Sacramento Kings",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -1.92
-      }
-    },
+    "nba": {},
     "tennis": {
       "wta_187591": {
         "match_date": "2026-12-14",

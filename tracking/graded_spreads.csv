@@ -564,8 +564,10 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-13,nba,Detroit Pistons,Indiana Pacers,0,-1.5,-0.7,0.8,108,122,14,W
 2026-12-13,nba,Houston Rockets,Chicago Bulls,0,-10.5,-11.96,-1.46,107,115,8,L
 2026-12-13,nba,LA Clippers,San Antonio Spurs,0,9.5,13.31,3.81,106,111,5,L
+2026-12-13,nba,New Orleans Pelicans,Sacramento Kings,0,-5.5,-1.92,3.58,122,110,-12,L
 2026-12-13,nba,Toronto Raptors,Oklahoma City Thunder,0,3.5,1.55,-1.95,110,116,6,L
 2026-12-13,nfl,Atlanta,Cleveland,0,3.0,7.0,4.0,13,27,14,W
+2026-12-13,nfl,Buffalo,Green Bay,0,-2.5,-1.72,0.78,40,37,-3,L
 2026-12-13,nfl,Chicago,Miami,0,-16.5,-11.1,5.4,29,23,-6,W
 2026-12-13,nfl,Denver,NY Jets,0,-3.0,-1.92,1.08,24,22,-2,W
 2026-12-13,nfl,Houston,Washington,0,-3.0,-0.58,2.42,19,22,3,W
