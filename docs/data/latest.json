@@ -267,9 +267,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "1:03 - 1st",
-      "away_score": 27,
-      "home_score": 33,
+      "status_detail": "18:39 - 2nd",
+      "away_score": 28,
+      "home_score": 41,
       "pick_result": null,
       "start_time_utc": "2026-12-14T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
@@ -323,11 +323,11 @@
         "C. Wiggins (G, Out)",
         "K. Toure (G, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "4:30 - 2nd",
-      "away_score": 33,
-      "home_score": 83,
-      "pick_result": null,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 42,
+      "home_score": 93,
+      "pick_result": "L",
       "start_time_utc": "2026-12-13T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
     },
@@ -435,10 +435,10 @@
       "home_injuries": [
         "M. Traore (F, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/13 - 8:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "19:21 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null,
       "start_time_utc": "2026-12-14T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
@@ -520,5 +520,5 @@
       "start_time_pt": "3:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 04:48 PM PST"
+  "scores_updated_at": "2026-12-13 05:08 PM PST"
 }
