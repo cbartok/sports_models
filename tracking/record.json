@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 09:05 AM PST",
+  "updated_at": "2026-12-14 09:35 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -708,7 +708,7 @@
         "home_name": "Orlando Magic",
         "neutral": 0,
         "spread": -2.5,
-        "prediction": 0.9
+        "prediction": 1.72
       },
       "2026-12-14|Washington Wizards|Boston Celtics": {
         "game_date": "2026-12-14",
@@ -716,7 +716,7 @@
         "home_name": "Boston Celtics",
         "neutral": 0,
         "spread": 8.5,
-        "prediction": 12.24
+        "prediction": 9.41
       },
       "2026-12-14|Miami Heat|Chicago Bulls": {
         "game_date": "2026-12-14",
@@ -724,7 +724,7 @@
         "home_name": "Chicago Bulls",
         "neutral": 0,
         "spread": -8.5,
-        "prediction": -6.29
+        "prediction": -6.31
       },
       "2026-12-14|Milwaukee Bucks|Dallas Mavericks": {
         "game_date": "2026-12-14",
@@ -732,7 +732,7 @@
         "home_name": "Dallas Mavericks",
         "neutral": 0,
         "spread": 7.5,
-        "prediction": 9.16
+        "prediction": 8.73
       },
       "2026-12-14|Golden State Warriors|Memphis Grizzlies": {
         "game_date": "2026-12-14",
