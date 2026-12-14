@@ -262,11 +262,11 @@
         "N. Pritchett (CB, Out)",
         "J. Reed (DT, Doubtful)"
       ],
-      "game_state": "Live",
-      "status_detail": "1:24 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 10,
       "home_score": 38,
-      "pick_result": null,
+      "pick_result": "L",
       "start_time_utc": "2026-12-13T21:25:00Z",
       "start_time_pt": "1:25 PM PT"
     },
@@ -464,5 +464,5 @@
       "start_time_pt": "2:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 04:28 PM PST"
+  "scores_updated_at": "2026-12-13 04:48 PM PST"
 }
