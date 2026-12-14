@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-13 04:05 PM PST",
+  "updated_at": "2026-12-13 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 298,
-        "l": 267,
+        "w": 300,
+        "l": 269,
         "p": 0
       },
       "edge_1": {
-        "w": 189,
-        "l": 161,
+        "w": 190,
+        "l": 162,
         "p": 0
       },
       "edge_2": {
         "w": 93,
-        "l": 75,
+        "l": 76,
         "p": 0
       },
       "edge_3": {
@@ -157,30 +157,6 @@
         "spread": 40.5,
         "prediction": 37.86
       },
-      "2026-12-13|North Dakota State|Illinois State": {
-        "game_date": "2026-12-13",
-        "away_name": "North Dakota State",
-        "home_name": "Illinois State",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 13.23
-      },
-      "2026-12-13|Pepperdine|Sacramento State": {
-        "game_date": "2026-12-13",
-        "away_name": "Pepperdine",
-        "home_name": "Sacramento State",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -1.77
-      },
-      "2026-12-13|Texas State|North Texas": {
-        "game_date": "2026-12-13",
-        "away_name": "Texas State",
-        "home_name": "North Texas",
-        "neutral": 1,
-        "spread": -3.5,
-        "prediction": -4.8
-      },
       "2026-12-13|UCLA|Washington": {
         "game_date": "2026-12-13",
         "away_name": "UCLA",
@@ -188,14 +164,6 @@
         "neutral": 0,
         "spread": -9.5,
         "prediction": -10.04
-      },
-      "2026-12-13|UT Arlington|Arkansas": {
-        "game_date": "2026-12-13",
-        "away_name": "UT Arlington",
-        "home_name": "Arkansas",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 22.73
       },
       "2026-12-13|Western Illinois|Iowa": {
         "game_date": "2026-12-13",
