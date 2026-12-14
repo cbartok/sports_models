@@ -89,7 +89,10 @@ def normalize_abbr(abbr: str) -> str:
 
 def normalize_name(name: str) -> str:
     """Normalize player names for fuzzy cross-source matching (ESPN <-> NBA Stats)."""
-    s = str(name or "").lower().strip()
+    import unicodedata
+    s = unicodedata.normalize("NFKD", str(name or ""))
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = s.lower().strip()
     for ch in (".", "'", "-", ","):
         s = s.replace(ch, "")
     parts = s.split()
