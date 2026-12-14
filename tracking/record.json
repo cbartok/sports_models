@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 02:35 PM PST",
+  "updated_at": "2026-12-14 03:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -684,7 +684,7 @@
         "home_name": "Charlotte Hornets",
         "neutral": 0,
         "spread": -1.5,
-        "prediction": -4.69
+        "prediction": -4.29
       },
       "2026-12-14|Brooklyn Nets|Detroit Pistons": {
         "game_date": "2026-12-14",
@@ -739,7 +739,7 @@
         "away_name": "New York Knicks",
         "home_name": "Houston Rockets",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 2.5,
         "prediction": 3.5
       },
       "2026-12-14|Atlanta Hawks|Phoenix Suns": {
