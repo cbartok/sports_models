@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 04:28 PM PST",
+  "updated_at": "2026-12-13 04:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -101,7 +101,7 @@
     },
     "nba": {
       "all": {
-        "w": 19,
+        "w": 20,
         "l": 25,
         "p": 0
       },
@@ -1366,14 +1366,6 @@
       }
     },
     "nba": {
-      "2026-12-13|Detroit Pistons|Indiana Pacers": {
-        "game_date": "2026-12-13",
-        "away_name": "Detroit Pistons",
-        "home_name": "Indiana Pacers",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.7
-      },
       "2026-12-13|Houston Rockets|Chicago Bulls": {
         "game_date": "2026-12-13",
         "away_name": "Houston Rockets",
@@ -1395,7 +1387,7 @@
         "away_name": "New Orleans Pelicans",
         "home_name": "Sacramento Kings",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -5.5,
         "prediction": -0.6
       }
     },

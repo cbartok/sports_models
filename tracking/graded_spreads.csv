@@ -557,6 +557,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-13,cbb,UT Arlington,Arkansas,0,23.5,22.73,-0.77,71,101,30,L
 2026-12-13,cbb,Western Carolina,Virginia,0,27.5,25.56,-1.94,54,92,38,L
 2026-12-13,nba,Boston Celtics,Brooklyn Nets,0,-7.5,-4.62,2.88,115,105,-10,L
+2026-12-13,nba,Detroit Pistons,Indiana Pacers,0,-1.5,-0.7,0.8,108,122,14,W
 2026-12-13,nba,Toronto Raptors,Oklahoma City Thunder,0,3.5,1.55,-1.95,110,116,6,L
 2026-12-13,nfl,Atlanta,Cleveland,0,3.0,7.0,4.0,13,27,14,W
 2026-12-13,nfl,Chicago,Miami,0,-16.5,-11.1,5.4,29,23,-6,W
