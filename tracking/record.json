@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 01:00 AM PST",
+  "updated_at": "2026-12-14 05:01 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -141,7 +141,96 @@
     }
   },
   "pending": {
-    "cbb": {},
+    "cbb": {
+      "2026-12-14|Arizona State|Oregon State": {
+        "game_date": "2026-12-14",
+        "away_name": "Arizona State",
+        "home_name": "Oregon State",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": 3.72
+      },
+      "2026-12-14|California Baptist|UC-Davis": {
+        "game_date": "2026-12-14",
+        "away_name": "California Baptist",
+        "home_name": "UC-Davis",
+        "neutral": 0,
+        "spread": 3.5,
+        "prediction": 4.08
+      },
+      "2026-12-14|College of Charleston|Belmont": {
+        "game_date": "2026-12-14",
+        "away_name": "College of Charleston",
+        "home_name": "Belmont",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": 1.9
+      },
+      "2026-12-14|Denver|Utah Tech": {
+        "game_date": "2026-12-14",
+        "away_name": "Denver",
+        "home_name": "Utah Tech",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": 0.83
+      },
+      "2026-12-14|Northern Colorado|Stanford": {
+        "game_date": "2026-12-14",
+        "away_name": "Northern Colorado",
+        "home_name": "Stanford",
+        "neutral": 0,
+        "spread": 21.5,
+        "prediction": 17.81
+      },
+      "2026-12-14|Northwestern State|UT-Martin": {
+        "game_date": "2026-12-14",
+        "away_name": "Northwestern State",
+        "home_name": "UT-Martin",
+        "neutral": 0,
+        "spread": 9.5,
+        "prediction": 8.11
+      },
+      "2026-12-14|Queens (NC)|Sacred Heart": {
+        "game_date": "2026-12-14",
+        "away_name": "Queens (NC)",
+        "home_name": "Sacred Heart",
+        "neutral": 0,
+        "spread": -5.5,
+        "prediction": -4.08
+      },
+      "2026-12-14|Santa Clara|McNeese State": {
+        "game_date": "2026-12-14",
+        "away_name": "Santa Clara",
+        "home_name": "McNeese State",
+        "neutral": 1,
+        "spread": -4.5,
+        "prediction": -3.13
+      },
+      "2026-12-14|Stetson|Cincinnati": {
+        "game_date": "2026-12-14",
+        "away_name": "Stetson",
+        "home_name": "Cincinnati",
+        "neutral": 0,
+        "spread": 30.5,
+        "prediction": 28.77
+      },
+      "2026-12-14|Towson|Howard": {
+        "game_date": "2026-12-14",
+        "away_name": "Towson",
+        "home_name": "Howard",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": 1.81
+      },
+      "2026-12-14|Winthrop|Wyoming": {
+        "game_date": "2026-12-14",
+        "away_name": "Winthrop",
+        "home_name": "Wyoming",
+        "neutral": 0,
+        "spread": 21.5,
+        "prediction": 20.13
+      }
+    },
     "cfb": {
       "2026-12-15|Buffalo|North Texas": {
         "game_date": "2026-12-15",
