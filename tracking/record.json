@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 05:01 AM PST",
+  "updated_at": "2026-12-14 05:04 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -559,7 +559,7 @@
         "away_name": "Pittsburgh",
         "home_name": "Jacksonville",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 6.0,
         "prediction": 8.12
       },
       "2026-12-17|San Francisco|LA Chargers": {
@@ -567,24 +567,120 @@
         "away_name": "San Francisco",
         "home_name": "LA Chargers",
         "neutral": 0,
-        "spread": -13.5,
-        "prediction": -11.5
+        "spread": -12.5,
+        "prediction": -11.12
       },
       "2026-12-19|Chicago|Buffalo": {
         "game_date": "2026-12-19",
         "away_name": "Chicago",
         "home_name": "Buffalo",
         "neutral": 0,
-        "spread": 1.5,
-        "prediction": 5.14
+        "spread": 2.5,
+        "prediction": 5.03
       },
       "2026-12-19|Seattle|Philadelphia": {
         "game_date": "2026-12-19",
         "away_name": "Seattle",
         "home_name": "Philadelphia",
         "neutral": 0,
-        "spread": -7.0,
-        "prediction": -8.46
+        "spread": -10.0,
+        "prediction": -11.16
+      },
+      "2026-12-20|Atlanta|Washington": {
+        "game_date": "2026-12-20",
+        "away_name": "Atlanta",
+        "home_name": "Washington",
+        "neutral": 0,
+        "spread": 6.0,
+        "prediction": 7.13
+      },
+      "2026-12-20|Baltimore|Pittsburgh": {
+        "game_date": "2026-12-20",
+        "away_name": "Baltimore",
+        "home_name": "Pittsburgh",
+        "neutral": 0,
+        "spread": 3.0,
+        "prediction": 4.39
+      },
+      "2026-12-20|Cincinnati|Carolina": {
+        "game_date": "2026-12-20",
+        "away_name": "Cincinnati",
+        "home_name": "Carolina",
+        "neutral": 0,
+        "spread": -3.5,
+        "prediction": -2.41
+      },
+      "2026-12-20|Cleveland|NY Giants": {
+        "game_date": "2026-12-20",
+        "away_name": "Cleveland",
+        "home_name": "NY Giants",
+        "neutral": 0,
+        "spread": 2.5,
+        "prediction": 1.14
+      },
+      "2026-12-20|Dallas|LA Rams": {
+        "game_date": "2026-12-20",
+        "away_name": "Dallas",
+        "home_name": "LA Rams",
+        "neutral": 0,
+        "spread": 4.5,
+        "prediction": 3.77
+      },
+      "2026-12-20|Denver|Las Vegas": {
+        "game_date": "2026-12-20",
+        "away_name": "Denver",
+        "home_name": "Las Vegas",
+        "neutral": 0,
+        "spread": -6.0,
+        "prediction": -6.2
+      },
+      "2026-12-20|Detroit|Minnesota": {
+        "game_date": "2026-12-20",
+        "away_name": "Detroit",
+        "home_name": "Minnesota",
+        "neutral": 0,
+        "spread": 3.5,
+        "prediction": -1.35
+      },
+      "2026-12-20|Indianapolis|Tennessee": {
+        "game_date": "2026-12-20",
+        "away_name": "Indianapolis",
+        "home_name": "Tennessee",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": -0.6
+      },
+      "2026-12-20|Jacksonville|Houston": {
+        "game_date": "2026-12-20",
+        "away_name": "Jacksonville",
+        "home_name": "Houston",
+        "neutral": 0,
+        "spread": -3.0,
+        "prediction": -4.81
+      },
+      "2026-12-20|Miami|Green Bay": {
+        "game_date": "2026-12-20",
+        "away_name": "Miami",
+        "home_name": "Green Bay",
+        "neutral": 0,
+        "spread": 14.5,
+        "prediction": 14.98
+      },
+      "2026-12-20|NY Jets|Arizona": {
+        "game_date": "2026-12-20",
+        "away_name": "NY Jets",
+        "home_name": "Arizona",
+        "neutral": 0,
+        "spread": -3.5,
+        "prediction": -2.25
+      },
+      "2026-12-20|New Orleans|Tampa Bay": {
+        "game_date": "2026-12-20",
+        "away_name": "New Orleans",
+        "home_name": "Tampa Bay",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 8.4
       }
     },
     "mlb": {},
