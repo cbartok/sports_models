@@ -23,7 +23,15 @@ from datetime import datetime
 from typing import Any
 from zoneinfo import ZoneInfo
 
-from data_sources import fetch_espn_rankings, fetch_espn_slate
+import pandas as pd
+
+from data_sources import (
+    fetch_espn_rankings,
+    fetch_espn_slate,
+    fetch_wta_player_itf_bridge,
+    get_wta_player_ids,
+    normalize_name,
+)
 from markov import FastMarkov
 from model import TennisEnsembleModel
 from odds import calc_ev, calc_kelly_fraction, format_american, power_devig_pair
@@ -137,16 +145,59 @@ def run_daily(slate_date: str | None = None, days_ahead: int = 2, rebuild: bool 
         "WTA": load_or_build_model("wta", markov, rebuild=rebuild),
     }
 
-    # Overlay live Top-150 ESPN rankings onto model state (zero API key)
+    # Overlay live Top-150 ESPN rankings + Top-1000 WTA rankings onto model state (zero API key)
+    live_ranks_by_tour: dict[str, dict[str, tuple[float, float]]] = {}
     if slate_date == now_pt.strftime("%Y-%m-%d"):
         for tour_key in ("ATP", "WTA"):
             ranks = fetch_espn_rankings(tour_key.lower())
             if ranks and models[tour_key].state is not None:
                 models[tour_key].state.apply_live_rankings(ranks, slate_date)
+                live_ranks_by_tour[tour_key] = ranks
 
     existing = load_existing_slate(slate_date)
     raw_matches = fetch_espn_slate("atp", slate_date=slate_date, days_ahead=days_ahead) + \
                   fetch_espn_slate("wta", slate_date=slate_date, days_ahead=days_ahead)
+
+    # Just-in-time WTA ITF W35+/WTA 125 player-tracking bridge for sparse-history players (rd > 85)
+    wta_state = models["WTA"].state
+    wta_pids = get_wta_player_ids()
+    if wta_state is not None and wta_pids:
+        sparse_players: dict[str, tuple[str, str]] = {}
+        slate_ts = pd.Timestamp(slate_date)
+        for m in raw_matches:
+            if m.get("tour") != "WTA" or m.get("status") in ("Live", "Final"):
+                continue
+            for pname in (m["player_a"], m["player_b"]):
+                pk, _ = wta_state.resolve_player_key(pname)
+                rd_eff, _ = wta_state._effective_rd(pk, m.get("surface", "Hard"), slate_ts)
+                if rd_eff > 85.0 and pk in wta_pids and pk not in sparse_players:
+                    sparse_players[pk] = (pname, wta_pids[pk])
+        if sparse_players:
+            cur_yr = slate_ts.year
+            bridge_frames = []
+            for pk, (pname, wta_pid) in sparse_players.items():
+                bdf = fetch_wta_player_itf_bridge(
+                    pname, wta_pid, years=(cur_yr - 1, cur_yr), before_date=slate_date
+                )
+                if not bdf.empty:
+                    bridge_frames.append(bdf)
+            if bridge_frames:
+                all_bridge = pd.concat(bridge_frames, ignore_index=True)
+                all_bridge["_wn"] = all_bridge["winner_name"].map(normalize_name)
+                all_bridge["_ln"] = all_bridge["loser_name"].map(normalize_name)
+                all_bridge = all_bridge.drop_duplicates(
+                    subset=["tourney_date", "_wn", "_ln"], keep="first"
+                ).sort_values(["tourney_date", "round_num"])
+                replayed = 0
+                for _, brow in all_bridge.iterrows():
+                    wta_state.update_from_match(brow)
+                    replayed += 1
+                if live_ranks_by_tour.get("WTA"):
+                    wta_state.apply_live_rankings(live_ranks_by_tour["WTA"], slate_date)
+                print(
+                    f"[TENNIS] WTA ITF bridge: replayed {replayed} tracking matches "
+                    f"for {len(sparse_players)} sparse-history player(s)."
+                )
 
     output_matches: list[dict[str, Any]] = []
     seen_ids: set[str] = set()

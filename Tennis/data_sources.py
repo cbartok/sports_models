@@ -310,6 +310,14 @@ def load_tour_history(
     return df
 
 
+_WTA_PLAYER_IDS: dict[str, str] = {}
+
+
+def get_wta_player_ids() -> dict[str, str]:
+    """Return {normalized_name: wta_player_id} populated by fetch_espn_rankings('wta')."""
+    return dict(_WTA_PLAYER_IDS)
+
+
 def fetch_espn_rankings(tour: str) -> dict[str, tuple[float, float]]:
     """Fetch live rankings & points (Top-150 ESPN for ATP/WTA + Top-1000 official WTA API)."""
     tour = tour.lower()
@@ -346,7 +354,9 @@ def fetch_espn_rankings(tour: str) -> dict[str, tuple[float, float]]:
                 if not isinstance(items, list) or not items:
                     break
                 for item in items:
-                    name = (item.get("player") or {}).get("fullName") or ""
+                    pl_obj = item.get("player") or {}
+                    name = pl_obj.get("fullName") or ""
+                    pid = pl_obj.get("id")
                     cur = item.get("ranking")
                     pts = item.get("points")
                     if name and cur is not None:
@@ -354,9 +364,122 @@ def fetch_espn_rankings(tour: str) -> dict[str, tuple[float, float]]:
                         r_val = float(cur)
                         p_val = float(pts) if pts is not None and float(pts) > 0 else max(10.0, 11000.0 * (r_val ** -0.78))
                         out[k] = (r_val, p_val)
+                        if pid is not None:
+                            _WTA_PLAYER_IDS[k] = str(pid)
             except Exception:
                 break
     return out
+
+
+def fetch_wta_player_itf_bridge(
+    player_name: str,
+    wta_pid: str,
+    years: tuple[int, ...] = (2025, 2026),
+    before_date: Any = None,
+    min_prize: int = 35000,
+) -> pd.DataFrame:
+    """
+    Fetch completed WTA 125 & ITF (W35+/W50+/W75+/W100) singles matches for a single player
+    from api.wtatennis.com strictly for player-tracking state updates (is_main=False).
+    """
+    if not wta_pid:
+        return pd.DataFrame()
+    cutoff = pd.Timestamp(before_date).normalize() if before_date is not None else None
+    rows: list[dict[str, Any]] = []
+    for yr in years:
+        try:
+            url = f"https://api.wtatennis.com/tennis/players/{wta_pid}/matches?year={yr}&page=0&pageSize=100"
+            resp = requests.get(url, headers=HTTP_HEADERS, timeout=12)
+            if resp.status_code != 200:
+                continue
+            matches = (resp.json() or {}).get("matches") or []
+        except Exception:
+            continue
+
+        for m in matches:
+            if m.get("s_d_flag") != "S":
+                continue
+            opp_obj = m.get("opponent")
+            if not isinstance(opp_obj, dict) or not opp_obj.get("fullName"):
+                continue
+            scores = str(m.get("scores") or "").strip()
+            if not scores:
+                continue
+            reason = str(m.get("reason_code") or "").strip().upper()
+            if reason in ("W/O", "WO", "DEF"):
+                continue
+            lvl_raw = str(m.get("TournamentLevel") or "").strip().upper()
+            prize = float(m.get("PrizeMoney") or 0)
+            if lvl_raw == "WTA 125":
+                lvl_code = "C"
+            elif lvl_raw == "ITF" and prize >= min_prize:
+                lvl_code = "F"
+            else:
+                continue
+
+            dt_val = pd.to_datetime(str(m.get("StartDate") or "")[:10], errors="coerce")
+            if pd.isna(dt_val):
+                continue
+            if cutoff is not None and dt_val.normalize() >= cutoff:
+                continue
+
+            w_flag = str(m.get("winner") or "").strip()
+            opp_name = str(opp_obj["fullName"]).strip()
+            if w_flag == "1":
+                w_name, l_name = player_name, opp_name
+                w_rk, l_rk = m.get("rank_1"), m.get("rank_2")
+            elif w_flag == "2":
+                w_name, l_name = opp_name, player_name
+                w_rk, l_rk = m.get("rank_2"), m.get("rank_1")
+            else:
+                continue
+
+            surf_raw = str(m.get("Surface") or "Hard").strip().title()
+            surf = surf_raw if surf_raw in ("Hard", "Clay", "Grass") else "Hard"
+            tname = str(m.get("TournamentName") or "ITF").strip()
+            rnd_raw = str(m.get("round_name") or "R32").strip().upper()
+            is_ret = reason in ("RET", "RETIRED")
+
+            rows.append({
+                "season": int(dt_val.year),
+                "is_main": False,
+                "tourney_id": f"wta_itf_{m.get('tourn_nbr', 0)}_{yr}",
+                "tourney_name": tname,
+                "surface": surf,
+                "indoor": "I" if infer_indoor(None, tname, surf) else "O",
+                "tourney_level": lvl_code,
+                "tourney_date": dt_val,
+                "tourney_key": f"{tname.lower()}_{surf.lower()}",
+                "round": rnd_raw,
+                "round_num": ROUND_ORDER.get(rnd_raw, 5),
+                "match_num": 0,
+                "best_of": 3,
+                "winner_name": w_name,
+                "loser_name": l_name,
+                "score": f"{scores} RET" if is_ret else scores,
+                "is_ret": is_ret,
+                "winner_rank": pd.to_numeric(w_rk, errors="coerce"),
+                "loser_rank": pd.to_numeric(l_rk, errors="coerce"),
+                "winner_rank_points": np.nan,
+                "loser_rank_points": np.nan,
+                "winner_age": np.nan,
+                "loser_age": np.nan,
+                "winner_ht": np.nan,
+                "loser_ht": np.nan,
+                "winner_hand": "",
+                "loser_hand": "",
+                "minutes": np.nan,
+                "w_ace": np.nan, "w_df": np.nan, "w_svpt": np.nan,
+                "w_1stIn": np.nan, "w_1stWon": np.nan, "w_2ndWon": np.nan,
+                "l_ace": np.nan, "l_df": np.nan, "l_svpt": np.nan,
+                "l_1stIn": np.nan, "l_1stWon": np.nan, "l_2ndWon": np.nan,
+            })
+
+    if not rows:
+        return pd.DataFrame()
+    df = pd.DataFrame(rows)
+    df = df.sort_values(["tourney_date", "round_num"]).reset_index(drop=True)
+    return df
 
 
 ESPN_ROUND_MAP = {
