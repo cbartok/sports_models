@@ -436,9 +436,9 @@
         "M. Traore (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "12:58 - 2nd",
-      "away_score": 65,
-      "home_score": 54,
+      "status_detail": "7:22 - 2nd",
+      "away_score": 77,
+      "home_score": 57,
       "pick_result": null,
       "start_time_utc": "2026-12-14T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
@@ -520,5 +520,5 @@
       "start_time_pt": "3:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 06:28 PM PST"
+  "scores_updated_at": "2026-12-13 06:48 PM PST"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 06:35 PM PST",
+  "updated_at": "2026-12-13 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,22 +102,22 @@
     "nba": {
       "all": {
         "w": 20,
-        "l": 26,
+        "l": 27,
         "p": 0
       },
       "edge_1": {
         "w": 13,
-        "l": 17,
+        "l": 18,
         "p": 0
       },
       "edge_2": {
         "w": 5,
-        "l": 10,
+        "l": 11,
         "p": 0
       },
       "edge_3": {
         "w": 2,
-        "l": 6,
+        "l": 7,
         "p": 0
       }
     },
@@ -1334,14 +1334,6 @@
       }
     },
     "nba": {
-      "2026-12-13|LA Clippers|San Antonio Spurs": {
-        "game_date": "2026-12-13",
-        "away_name": "LA Clippers",
-        "home_name": "San Antonio Spurs",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 13.31
-      },
       "2026-12-13|New Orleans Pelicans|Sacramento Kings": {
         "game_date": "2026-12-13",
         "away_name": "New Orleans Pelicans",
