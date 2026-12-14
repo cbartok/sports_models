@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:05 PM PST",
+  "updated_at": "2026-12-14 12:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -763,7 +763,7 @@
         "away_name": "New Orleans Pelicans",
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 7.5,
         "prediction": 7.89
       }
     },
