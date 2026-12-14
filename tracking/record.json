@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 05:04 AM PST",
+  "updated_at": "2026-12-14 06:33 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -238,14 +238,14 @@
         "home_name": "North Texas",
         "neutral": 1,
         "spread": 11.5,
-        "prediction": 12.38
+        "prediction": 12.33
       },
       "2026-12-15|Kennesaw State|Tulsa": {
         "game_date": "2026-12-15",
         "away_name": "Kennesaw State",
         "home_name": "Tulsa",
         "neutral": 1,
-        "spread": 6.5,
+        "spread": 6.0,
         "prediction": 12.89
       },
       "2026-12-16|South Alabama|Fresno State": {
@@ -261,7 +261,7 @@
         "away_name": "Cincinnati",
         "home_name": "Alabama",
         "neutral": 1,
-        "spread": 13.5,
+        "spread": 14.0,
         "prediction": 22.89
       },
       "2026-12-18|Indiana|Brigham Young": {
@@ -277,7 +277,7 @@
         "away_name": "UConn",
         "home_name": "Florida Atlantic",
         "neutral": 0,
-        "spread": -3.0,
+        "spread": -2.5,
         "prediction": 3.34
       },
       "2026-12-19|Boise State|Texas": {
@@ -285,8 +285,8 @@
         "away_name": "Boise State",
         "home_name": "Texas",
         "neutral": 0,
-        "spread": 20.5,
-        "prediction": 19.42
+        "spread": 18.5,
+        "prediction": 19.46
       },
       "2026-12-19|Iowa|Tennessee": {
         "game_date": "2026-12-19",
