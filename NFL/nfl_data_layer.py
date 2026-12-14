@@ -272,6 +272,8 @@ class NflDataLayer:
                 {
                     "game_id": str(ev["id"]),
                     "date": _format_short_date(game_dt),
+                    "start_time_utc": str(ev.get("date") or ""),
+                    "start_time_pt": game_dt.tz_convert("America/Los_Angeles").strftime("%-I:%M %p PT"),
                     "completed": completed,
                     "neutral": int(bool(comp.get("neutralSite", False))),
                     "away_abbr": away["team"].get("abbreviation", "").upper(),
@@ -424,6 +426,8 @@ class NflDataLayer:
                     "home_qb": hqb_name,
                     "starter_qb_out": bool(h_starter_out or a_starter_out),
                     "date": g["date"],
+                    "start_time_utc": str(g.get("start_time_utc") or ""),
+                    "start_time_pt": str(g.get("start_time_pt") or ""),
                     "neutral": int(g["neutral"]),
                     "away_short_rest": int(g["away_rest"] < 6) if pd.notna(g["away_rest"]) else 0,
                     "away_long_rest": int(g["away_rest"] > 10) if pd.notna(g["away_rest"]) else 0,

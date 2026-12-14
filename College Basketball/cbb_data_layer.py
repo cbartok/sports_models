@@ -474,6 +474,8 @@ class CbbDataLayer:
                     "game_id": str(ev["id"]),
                     "datetime": game_dt.tz_localize(None),
                     "date": _format_short_date(game_dt),
+                    "start_time_utc": str(ev.get("date") or ""),
+                    "start_time_pt": game_dt.tz_convert("America/Los_Angeles").strftime("%-I:%M %p PT"),
                     "completed": completed,
                     "neutral": int(is_neutral),
                     "away_id": str(away["team"]["id"]),
@@ -656,6 +658,14 @@ class CbbDataLayer:
         full_schedule["home_name"] = self.normalize_team_name(
             full_schedule["home_name"]
         )
+
+        self._last_game_times = {
+            (str(r["away_name"]), str(r["home_name"])): (
+                str(r.get("start_time_utc") or ""),
+                str(r.get("start_time_pt") or ""),
+            )
+            for _, r in full_schedule.iterrows()
+        }
 
         return full_schedule[
             [

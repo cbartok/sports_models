@@ -86,7 +86,9 @@ def predict_week(start_date=None, end_date=None, output_csv="nfl_predictions.csv
         rev_predictions = cal_slope * np.dot(flipped_preds, nfl_model.weights) + cal_intercept
         predictions[neutral_mask] = 0.5 * (predictions[neutral_mask] - rev_predictions)
 
-    cols = ["date", "away_name", "home_name", "neutral", "spread"] + [c for c in ("away_qb", "home_qb", "starter_qb_out") if c in data.columns]
+    cols = ["date", "away_name", "home_name", "neutral", "spread"] + [
+        c for c in ("start_time_utc", "start_time_pt", "away_qb", "home_qb", "starter_qb_out") if c in data.columns
+    ]
     results = data[cols].copy()
 
     # Empirically backtested (2014-2024, n=3,010) non-QB Fresh Starter Out adjustment (+0.79 pts/unit):

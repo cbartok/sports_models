@@ -139,6 +139,15 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
 
     results["is_bowl"] = [_is_bowl_date(d) for d in results["date"]]
     results["is_cfp"] = data["is_cfp"].fillna(0).astype(int).values if "is_cfp" in data.columns else 0
+    game_times = getattr(cfb_data, "_last_game_times", {})
+    results["start_time_utc"] = [
+        game_times.get((str(a), str(h)), ("", ""))[0]
+        for a, h in zip(results["away_name"], results["home_name"])
+    ]
+    results["start_time_pt"] = [
+        game_times.get((str(a), str(h)), ("", ""))[1]
+        for a, h in zip(results["away_name"], results["home_name"])
+    ]
 
     # Preserve first-seen open_spread from existing docs/data/cfb/latest.json to track bowl opt-out/portal line moves
     open_spread_map = {}

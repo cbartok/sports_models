@@ -165,10 +165,13 @@ def run_daily_slate(
             lineup_status = "OFF" if row.get("both_official") else "PROJ"
 
         diff_val = round(pred_val - float(spread_val), 2) if spread_val is not None else None
+        tip_pt_str = _format_pt_time(row.get("tip_utc"))
         output_records.append({
             "espn_id": eid,
             "date": slate_str,
-            "tip_pt": _format_pt_time(row.get("tip_utc")),
+            "tip_pt": tip_pt_str,
+            "start_time_utc": row.get("tip_utc", ""),
+            "start_time_pt": tip_pt_str,
             "status": row["status"],
             "game_state": row["status"],
             "status_detail": row.get("status_detail", ""),

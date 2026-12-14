@@ -201,9 +201,18 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
     results = results[results["date"] == date_label].drop_duplicates(
         subset=["away_name", "home_name"]
     )
+    game_times = getattr(cbb_data, "_last_game_times", {})
+    results["start_time_utc"] = [
+        game_times.get((str(a), str(h)), ("", ""))[0]
+        for a, h in zip(results["away_name"], results["home_name"])
+    ]
+    results["start_time_pt"] = [
+        game_times.get((str(a), str(h)), ("", ""))[1]
+        for a, h in zip(results["away_name"], results["home_name"])
+    ]
     results = results[
-        ["date", "away_name", "home_name", "neutral", "spread", "prediction", "difference"]
-    ].sort_values("away_name")
+        ["date", "start_time_utc", "start_time_pt", "away_name", "home_name", "neutral", "spread", "prediction", "difference"]
+    ].sort_values(["start_time_utc", "away_name"])
 
     results.to_csv(output_csv, index=False)
     return results

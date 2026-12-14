@@ -112,6 +112,8 @@ class CfbDataLayer:
             is_cfp = int("college football playoff" in notes_txt.lower() or "cfp " in notes_txt.lower())
             games.append({
                 "game_id": str(ev["id"]), "datetime": game_dt.tz_localize(None), "date": _format_short_date(game_dt),
+                "start_time_utc": str(ev.get("date") or ""),
+                "start_time_pt": game_dt.tz_convert("America/Los_Angeles").strftime("%-I:%M %p PT"),
                 "completed": completed, "neutral": int(bool(comp.get("neutralSite", False))),
                 "is_cfp": is_cfp,
                 "away_id": str(away["team"]["id"]), "away_abbr": away["team"].get("abbreviation", "").lower(),
@@ -196,6 +198,13 @@ class CfbDataLayer:
         full["home_long_rest"] = np.where(full["home_off_days"] > 10, 1, 0)
         full["away_name"] = self.normalize_team_name(full["away_name"])
         full["home_name"] = self.normalize_team_name(full["home_name"])
+        self._last_game_times = {
+            (str(r["away_name"]), str(r["home_name"])): (
+                str(r.get("start_time_utc") or ""),
+                str(r.get("start_time_pt") or ""),
+            )
+            for _, r in full.iterrows()
+        }
         return full[["away_abbr", "away_name", "home_abbr", "home_name", "date", "neutral", "is_cfp", "away_short_rest", "away_long_rest", "home_short_rest", "home_long_rest"]].reset_index(drop=True)
 
     def pull_historical_schedule(self, year):
