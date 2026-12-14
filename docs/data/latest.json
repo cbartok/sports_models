@@ -267,9 +267,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:23 - 1st",
-      "away_score": 6,
-      "home_score": 10,
+      "status_detail": "7:53 - 1st",
+      "away_score": 15,
+      "home_score": 28,
       "pick_result": null,
       "start_time_utc": "2026-12-14T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
@@ -324,9 +324,9 @@
         "K. Toure (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "17:04 - 2nd",
-      "away_score": 19,
-      "home_score": 49,
+      "status_detail": "11:47 - 2nd",
+      "away_score": 28,
+      "home_score": 68,
       "pick_result": null,
       "start_time_utc": "2026-12-13T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
@@ -512,13 +512,13 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:11 - 2nd",
-      "away_score": 27,
-      "home_score": 45,
+      "status_detail": "7:57 - 2nd",
+      "away_score": 42,
+      "home_score": 60,
       "pick_result": null,
       "start_time_utc": "2026-12-13T23:00:00Z",
       "start_time_pt": "3:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 04:08 PM PST"
+  "scores_updated_at": "2026-12-13 04:28 PM PST"
 }

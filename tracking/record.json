@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 04:08 PM PST",
+  "updated_at": "2026-12-13 04:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,17 +47,17 @@
     },
     "nfl": {
       "all": {
-        "w": 15,
+        "w": 17,
         "l": 10,
         "p": 0
       },
       "edge_1": {
-        "w": 10,
+        "w": 11,
         "l": 8,
         "p": 0
       },
       "edge_2": {
-        "w": 6,
+        "w": 7,
         "l": 6,
         "p": 0
       },
@@ -504,22 +504,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": -1.72
-      },
-      "2026-12-13|LA Chargers|Las Vegas": {
-        "game_date": "2026-12-13",
-        "away_name": "LA Chargers",
-        "home_name": "Las Vegas",
-        "neutral": 0,
-        "spread": 3.0,
-        "prediction": 0.72
-      },
-      "2026-12-13|LA Rams|San Francisco": {
-        "game_date": "2026-12-13",
-        "away_name": "LA Rams",
-        "home_name": "San Francisco",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 5.55
       },
       "2026-12-13|NY Giants|Seattle": {
         "game_date": "2026-12-13",
