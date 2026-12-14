@@ -156,7 +156,7 @@
       "tip_pt": "4:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "5:54 - 4th",
+      "status_detail": "3.6 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -164,8 +164,8 @@
       "home_abbr": "SAS",
       "away_name": "LA Clippers",
       "home_name": "San Antonio Spurs",
-      "away_score": 87,
-      "home_score": 84,
+      "away_score": 97,
+      "home_score": 97,
       "spread": 9.5,
       "prediction": 13.31,
       "difference": 3.81,
@@ -190,8 +190,8 @@
       "date": "2026-12-13",
       "tip_pt": "6:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/13 - 9:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "3:53 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -199,8 +199,8 @@
       "home_abbr": "SAC",
       "away_name": "New Orleans Pelicans",
       "home_name": "Sacramento Kings",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 18,
+      "home_score": 20,
       "spread": -5.5,
       "prediction": -1.92,
       "difference": 3.58,
@@ -219,5 +219,5 @@
       "start_time_pt": "6:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 06:08 PM PST"
+  "scores_updated_at": "2026-12-13 06:28 PM PST"
 }
