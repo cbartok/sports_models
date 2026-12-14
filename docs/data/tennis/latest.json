@@ -352,12 +352,12 @@
       "best_of": 3,
       "match_date": "2026-12-14",
       "start_time": "2026-12-14T18:00Z",
-      "status": "Live",
-      "status_detail": "2nd",
+      "status": "Final",
+      "status_detail": "Final",
       "player_a": "Aneta Kucmova",
       "player_b": "Berfu Cengiz",
-      "score": "6-2, 4-3",
-      "winner_side": null,
+      "score": "6-2, 6-3",
+      "winner_side": "A",
       "fav_side": "A",
       "fav_player": "Aneta Kucmova",
       "fav_prob": 0.5534,
@@ -1005,5 +1005,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-14 11:28 AM PST"
+  "scores_updated_at": "2026-12-14 11:48 AM PST"
 }
