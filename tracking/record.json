@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13 06:05 PM PST",
+  "updated_at": "2026-12-13 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 301,
-        "l": 270,
+        "l": 271,
         "p": 0
       },
       "edge_1": {
@@ -141,14 +141,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-13|Loyola Marymount|McNeese State": {
-        "game_date": "2026-12-13",
-        "away_name": "Loyola Marymount",
-        "home_name": "McNeese State",
-        "neutral": 1,
-        "spread": 3.5,
-        "prediction": 2.69
-      },
       "2026-12-13|UCLA|Washington": {
         "game_date": "2026-12-13",
         "away_name": "UCLA",
