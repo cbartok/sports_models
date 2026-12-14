@@ -267,9 +267,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:33 - 2nd",
-      "away_score": 35,
-      "home_score": 54,
+      "status_detail": "3:35 - 2nd",
+      "away_score": 48,
+      "home_score": 66,
       "pick_result": null,
       "start_time_utc": "2026-12-14T00:00:00Z",
       "start_time_pt": "4:00 PM PT"
@@ -436,9 +436,9 @@
         "M. Traore (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:32 - 1st",
-      "away_score": 21,
-      "home_score": 15,
+      "status_detail": "2:30 - 1st",
+      "away_score": 48,
+      "home_score": 34,
       "pick_result": null,
       "start_time_utc": "2026-12-14T01:00:00Z",
       "start_time_pt": "5:00 PM PT"
@@ -520,5 +520,5 @@
       "start_time_pt": "3:00 PM PT"
     }
   ],
-  "scores_updated_at": "2026-12-13 05:28 PM PST"
+  "scores_updated_at": "2026-12-13 05:48 PM PST"
 }
