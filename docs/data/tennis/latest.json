@@ -293,10 +293,10 @@
       "match_date": "2026-12-14",
       "start_time": "2026-12-14T16:30Z",
       "status": "Live",
-      "status_detail": "1st",
+      "status_detail": "2nd",
       "player_a": "Aneta Laboutkova",
       "player_b": "Lisa Pigato",
-      "score": "3-4",
+      "score": "6-4, 0-1",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Lisa Pigato",
@@ -1005,5 +1005,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-14 08:48 AM PST"
+  "scores_updated_at": "2026-12-14 09:08 AM PST"
 }
