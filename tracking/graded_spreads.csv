@@ -579,6 +579,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-13,nfl,New Orleans,Carolina,0,5.5,6.04,0.54,35,52,17,W
 2026-12-13,nfl,Tampa Bay,Baltimore,0,2.5,-1.25,-3.75,33,32,-1,W
 2026-12-13,nfl,Tennessee,Detroit,0,9.5,11.66,2.16,24,31,7,L
+2026-12-14,cbb,Arizona State,Oregon State,0,1.5,3.72,2.22,81,83,2,W
 2026-12-14,cbb,California Baptist,UC-Davis,0,3.5,4.08,0.58,53,71,18,W
 2026-12-14,cbb,College of Charleston,Belmont,0,-1.5,1.9,3.4,74,81,7,W
 2026-12-14,cbb,Denver,Utah Tech,0,1.5,0.83,-0.67,78,89,11,L

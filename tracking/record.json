@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-14 09:08 PM PST",
+  "updated_at": "2026-12-14 09:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 310,
+        "w": 311,
         "l": 273,
         "p": 0
       },
       "edge_1": {
-        "w": 197,
+        "w": 198,
         "l": 164,
         "p": 0
       },
       "edge_2": {
-        "w": 95,
+        "w": 96,
         "l": 78,
         "p": 0
       },
@@ -141,16 +141,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-14|Arizona State|Oregon State": {
-        "game_date": "2026-12-14",
-        "away_name": "Arizona State",
-        "home_name": "Oregon State",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 3.72
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-15|Buffalo|North Texas": {
         "game_date": "2026-12-15",
