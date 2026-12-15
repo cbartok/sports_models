@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 07:28 PM PST",
+  "updated_at": "2026-12-14 07:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,17 +102,17 @@
     },
     "nba": {
       "all": {
-        "w": 23,
+        "w": 24,
         "l": 30,
         "p": 0
       },
       "edge_1": {
-        "w": 16,
+        "w": 17,
         "l": 21,
         "p": 0
       },
       "edge_2": {
-        "w": 6,
+        "w": 7,
         "l": 14,
         "p": 0
       },
@@ -646,14 +646,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-14|Miami Heat|Chicago Bulls": {
-        "game_date": "2026-12-14",
-        "away_name": "Miami Heat",
-        "home_name": "Chicago Bulls",
-        "neutral": 0,
-        "spread": -8.5,
-        "prediction": -6.31
-      },
       "2026-12-14|Golden State Warriors|Memphis Grizzlies": {
         "game_date": "2026-12-14",
         "away_name": "Golden State Warriors",
