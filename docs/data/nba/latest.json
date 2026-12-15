@@ -370,8 +370,8 @@
       "start_time_utc": "2026-12-15T03:00:00Z",
       "start_time_pt": "7:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "35.1 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -380,7 +380,7 @@
       "away_name": "New Orleans Pelicans",
       "home_name": "Los Angeles Lakers",
       "away_score": 103,
-      "home_score": 109,
+      "home_score": 111,
       "spread": 7.5,
       "prediction": 7.92,
       "difference": 0.42,
@@ -394,8 +394,8 @@
         "Luka Don\u010di\u0107 (Out)"
       ],
       "away_injuries": [],
-      "pick_result": null
+      "pick_result": "W"
     }
   ],
-  "scores_updated_at": "2026-12-14 09:28 PM PST"
+  "scores_updated_at": "2026-12-14 09:48 PM PST"
 }

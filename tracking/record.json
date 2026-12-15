@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 09:28 PM PST",
+  "updated_at": "2026-12-14 09:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,7 +102,7 @@
     },
     "nba": {
       "all": {
-        "w": 26,
+        "w": 27,
         "l": 32,
         "p": 0
       },
@@ -588,16 +588,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-14|New Orleans Pelicans|Los Angeles Lakers": {
-        "game_date": "2026-12-14",
-        "away_name": "New Orleans Pelicans",
-        "home_name": "Los Angeles Lakers",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 7.92
-      }
-    },
+    "nba": {},
     "tennis": {
       "wta_187594": {
         "match_date": "2026-12-15",
