@@ -289,10 +289,10 @@
       "match_date": "2026-12-15",
       "start_time": "2026-12-15T16:00Z",
       "status": "Live",
-      "status_detail": "1st",
+      "status_detail": "2nd",
       "player_a": "Tamara Korpatsch",
       "player_b": "Anna-Lena Friedsam",
-      "score": "3-5",
+      "score": "3-6, 0-2",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Tamara Korpatsch",
@@ -761,5 +761,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-15 11:28 AM PST"
+  "scores_updated_at": "2026-12-15 11:48 AM PST"
 }
