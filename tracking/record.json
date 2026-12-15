@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-14 06:05 PM PST",
+  "updated_at": "2026-12-14 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 303,
-        "l": 271,
+        "w": 305,
+        "l": 272,
         "p": 0
       },
       "edge_1": {
-        "w": 191,
-        "l": 163,
+        "w": 193,
+        "l": 164,
         "p": 0
       },
       "edge_2": {
         "w": 93,
-        "l": 77,
+        "l": 78,
         "p": 0
       },
       "edge_3": {
         "w": 41,
-        "l": 30,
+        "l": 31,
         "p": 0
       }
     },
@@ -102,17 +102,17 @@
     },
     "nba": {
       "all": {
-        "w": 20,
+        "w": 21,
         "l": 28,
         "p": 0
       },
       "edge_1": {
-        "w": 13,
+        "w": 14,
         "l": 19,
         "p": 0
       },
       "edge_2": {
-        "w": 5,
+        "w": 6,
         "l": 12,
         "p": 0
       },
@@ -182,14 +182,6 @@
         "spread": 21.5,
         "prediction": 17.81
       },
-      "2026-12-14|Northwestern State|UT-Martin": {
-        "game_date": "2026-12-14",
-        "away_name": "Northwestern State",
-        "home_name": "UT-Martin",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 8.11
-      },
       "2026-12-14|Santa Clara|McNeese State": {
         "game_date": "2026-12-14",
         "away_name": "Santa Clara",
@@ -197,22 +189,6 @@
         "neutral": 1,
         "spread": -4.5,
         "prediction": -3.13
-      },
-      "2026-12-14|Stetson|Cincinnati": {
-        "game_date": "2026-12-14",
-        "away_name": "Stetson",
-        "home_name": "Cincinnati",
-        "neutral": 0,
-        "spread": 30.5,
-        "prediction": 28.77
-      },
-      "2026-12-14|Towson|Howard": {
-        "game_date": "2026-12-14",
-        "away_name": "Towson",
-        "home_name": "Howard",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 1.81
       },
       "2026-12-14|Winthrop|Wyoming": {
         "game_date": "2026-12-14",
@@ -693,14 +669,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 10.7
-      },
-      "2026-12-14|Philadelphia 76ers|Orlando Magic": {
-        "game_date": "2026-12-14",
-        "away_name": "Philadelphia 76ers",
-        "home_name": "Orlando Magic",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": 0.3
       },
       "2026-12-14|Washington Wizards|Boston Celtics": {
         "game_date": "2026-12-14",
