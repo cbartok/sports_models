@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-14 08:28 PM PST",
+  "updated_at": "2026-12-14 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 309,
+        "w": 310,
         "l": 273,
         "p": 0
       },
       "edge_1": {
-        "w": 196,
+        "w": 197,
         "l": 164,
         "p": 0
       },
       "edge_2": {
-        "w": 94,
+        "w": 95,
         "l": 78,
         "p": 0
       },
       "edge_3": {
-        "w": 42,
+        "w": 43,
         "l": 31,
         "p": 0
       }
@@ -149,14 +149,6 @@
         "neutral": 0,
         "spread": 1.5,
         "prediction": 3.72
-      },
-      "2026-12-14|Northern Colorado|Stanford": {
-        "game_date": "2026-12-14",
-        "away_name": "Northern Colorado",
-        "home_name": "Stanford",
-        "neutral": 0,
-        "spread": 21.5,
-        "prediction": 17.81
       }
     },
     "cfb": {

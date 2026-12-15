@@ -371,7 +371,7 @@
       "start_time_pt": "7:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "0.1 - 3rd",
+      "status_detail": "4:51 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -379,8 +379,8 @@
       "home_abbr": "LAL",
       "away_name": "New Orleans Pelicans",
       "home_name": "Los Angeles Lakers",
-      "away_score": 81,
-      "home_score": 79,
+      "away_score": 92,
+      "home_score": 102,
       "spread": 7.5,
       "prediction": 7.92,
       "difference": 0.42,
@@ -397,5 +397,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-14 08:48 PM PST"
+  "scores_updated_at": "2026-12-14 09:08 PM PST"
 }
