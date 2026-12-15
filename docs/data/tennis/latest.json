@@ -349,10 +349,10 @@
       "match_date": "2026-12-15",
       "start_time": "2026-12-15T17:30Z",
       "status": "Live",
-      "status_detail": "1st",
+      "status_detail": "2nd",
       "player_a": "Gina Feistel",
       "player_b": "Greet Minnen",
-      "score": "1-6",
+      "score": "1-6, 1-1",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Greet Minnen",
@@ -761,5 +761,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-15 12:48 PM PST"
+  "scores_updated_at": "2026-12-15 01:08 PM PST"
 }
