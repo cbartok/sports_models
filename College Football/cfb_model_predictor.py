@@ -123,7 +123,33 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
 
     results["qb_out_adj"] = qb_adjs
     results["qb_out_note"] = qb_notes
-    results["prediction"] = np.round(results["prediction"] + results["qb_out_adj"], 2)
+
+    # Backyard-only semi-home adjustment on neutral-site/bowl games (<=100 mi vs >=300 mi, capped +/-1.25 pts)
+    game_venues = getattr(cfb_data, "_last_game_venues", {})
+    semi_teams, semi_dists, semi_adjs = [], [], []
+    try:
+        import sys
+        shared_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "shared"))
+        if shared_dir not in sys.path:
+            sys.path.insert(0, shared_dir)
+        from semi_home import compute_semi_home
+
+        for a, h, n_flag in zip(results["away_name"], results["home_name"], results["neutral"]):
+            city, state_code = game_venues.get((str(a), str(h)), ("", ""))
+            sh = compute_semi_home(a, h, city, state_code, neutral=int(n_flag or 0))
+            semi_teams.append(sh["team"])
+            semi_dists.append(sh["dist_mi"])
+            semi_adjs.append(sh["adj"])
+    except Exception as exc:
+        print(f"[WARN] Semi-home adjustment skipped: {exc}")
+        semi_teams = [None] * len(results)
+        semi_dists = [None] * len(results)
+        semi_adjs = [0.0] * len(results)
+
+    results["semi_home_team"] = semi_teams
+    results["semi_home_dist_mi"] = semi_dists
+    results["semi_home_adj"] = semi_adjs
+    results["prediction"] = np.round(results["prediction"] + results["qb_out_adj"] + np.asarray(semi_adjs, dtype=float), 2)
     results["difference"] = np.round(results["prediction"] - results["spread"], 2)
 
     def _is_bowl_date(d_str):

@@ -114,6 +114,8 @@ class CfbDataLayer:
                 "game_id": str(ev["id"]), "datetime": game_dt.tz_localize(None), "date": _format_short_date(game_dt),
                 "start_time_utc": str(ev.get("date") or ""),
                 "start_time_pt": game_dt.tz_convert("America/Los_Angeles").strftime("%-I:%M %p PT"),
+                "venue_city": str(((comp.get("venue") or {}).get("address") or {}).get("city") or ""),
+                "venue_state": str(((comp.get("venue") or {}).get("address") or {}).get("state") or ""),
                 "completed": completed, "neutral": int(bool(comp.get("neutralSite", False))),
                 "is_cfp": is_cfp,
                 "away_id": str(away["team"]["id"]), "away_abbr": away["team"].get("abbreviation", "").lower(),
@@ -202,6 +204,13 @@ class CfbDataLayer:
             (str(r["away_name"]), str(r["home_name"])): (
                 str(r.get("start_time_utc") or ""),
                 str(r.get("start_time_pt") or ""),
+            )
+            for _, r in full.iterrows()
+        }
+        self._last_game_venues = {
+            (str(r["away_name"]), str(r["home_name"])): (
+                str(r.get("venue_city") or ""),
+                str(r.get("venue_state") or ""),
             )
             for _, r in full.iterrows()
         }

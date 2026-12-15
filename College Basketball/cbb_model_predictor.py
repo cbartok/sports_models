@@ -189,6 +189,33 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
 
     results = data[["away_name", "home_name", "date", "neutral", "spread"]].copy()
     results["prediction"] = np.round(predictions, 2)
+
+    # Backyard-only semi-home adjustment on neutral-site games (<=100 mi vs >=300 mi, capped +/-1.25 pts)
+    game_venues = getattr(cbb_data, "_last_game_venues", {})
+    semi_teams, semi_dists, semi_adjs = [], [], []
+    try:
+        import sys
+        shared_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "shared"))
+        if shared_dir not in sys.path:
+            sys.path.insert(0, shared_dir)
+        from semi_home import compute_semi_home
+
+        for a, h, n_flag in zip(results["away_name"], results["home_name"], results["neutral"]):
+            city, state_code = game_venues.get((str(a), str(h)), ("", ""))
+            sh = compute_semi_home(a, h, city, state_code, neutral=int(n_flag or 0))
+            semi_teams.append(sh["team"])
+            semi_dists.append(sh["dist_mi"])
+            semi_adjs.append(sh["adj"])
+    except Exception as exc:
+        print(f"[WARN] Semi-home adjustment skipped: {exc}")
+        semi_teams = [None] * len(results)
+        semi_dists = [None] * len(results)
+        semi_adjs = [0.0] * len(results)
+
+    results["semi_home_team"] = semi_teams
+    results["semi_home_dist_mi"] = semi_dists
+    results["semi_home_adj"] = semi_adjs
+    results["prediction"] = np.round(results["prediction"] + np.asarray(semi_adjs, dtype=float), 2)
     results["difference"] = np.round(results["prediction"] - results["spread"], 2)
 
     log_results = results.copy()
@@ -211,7 +238,11 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
         for a, h in zip(results["away_name"], results["home_name"])
     ]
     results = results[
-        ["date", "start_time_utc", "start_time_pt", "away_name", "home_name", "neutral", "spread", "prediction", "difference"]
+        [
+            "date", "start_time_utc", "start_time_pt", "away_name", "home_name",
+            "neutral", "semi_home_team", "semi_home_dist_mi", "semi_home_adj",
+            "spread", "prediction", "difference",
+        ]
     ].sort_values(["start_time_utc", "away_name"])
 
     results.to_csv(output_csv, index=False)
