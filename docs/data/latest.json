@@ -17,10 +17,10 @@
       "difference": 1.95,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/15 - 5:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:30 - 1st",
+      "away_score": 9,
+      "home_score": 9,
       "pick_result": null
     },
     {
@@ -40,10 +40,10 @@
         "Y. Steger (G, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/15 - 5:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "18:37 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -760,5 +760,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-15 09:28 AM PST"
+  "scores_updated_at": "2026-12-15 02:08 PM PST"
 }
