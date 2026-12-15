@@ -232,7 +232,7 @@
       "status_detail": "1st",
       "player_a": "Weronika Falkowska",
       "player_b": "Ekaterina Alexandrova",
-      "score": "3-3",
+      "score": "3-6",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Ekaterina Alexandrova",
@@ -761,5 +761,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-15 09:48 AM PST"
+  "scores_updated_at": "2026-12-15 10:08 AM PST"
 }
