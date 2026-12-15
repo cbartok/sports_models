@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 12:05 PM PST",
+  "updated_at": "2026-12-15 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -125,18 +125,18 @@
     "tennis": {
       "all_ev": {
         "w": 5,
-        "l": 5,
-        "units": 0.47
+        "l": 6,
+        "units": -0.53
       },
       "ev_2_5": {
         "w": 5,
-        "l": 5,
-        "units": 0.47
+        "l": 6,
+        "units": -0.53
       },
       "ev_5_0": {
         "w": 3,
-        "l": 5,
-        "units": -1.69
+        "l": 6,
+        "units": -2.69
       }
     }
   },
@@ -906,17 +906,6 @@
         "best_bet_player": "Sara Sorribes Tormo",
         "best_ml": 162,
         "best_ev": 0.6061
-      },
-      "wta_187593": {
-        "match_date": "2026-12-15",
-        "tour": "WTA",
-        "tournament": "Open BLS de Limoges",
-        "player_a": "Tamara Korpatsch",
-        "player_b": "Anna-Lena Friedsam",
-        "best_bet_side": "A",
-        "best_bet_player": "Tamara Korpatsch",
-        "best_ml": -112,
-        "best_ev": 0.31
       }
     }
   }
