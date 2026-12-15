@@ -1,13 +1,13 @@
 {
   "slate_date": "2026-12-15",
-  "updated_at": "2026-12-15 03:05 PM PST",
+  "updated_at": "2026-12-15 03:35 PM PST",
   "model_mode": "FULL",
   "games": [
     {
       "espn_id": "401910115",
       "date": "2026-12-15",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-16T01:00:00Z",
+      "start_time_utc": "2026-12-16T01:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -19,8 +19,8 @@
       "home_abbr": "CLE",
       "away_name": "San Antonio Spurs",
       "home_name": "Cleveland Cavaliers",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -5.5,
       "prediction": -7.33,
       "difference": -1.83,
@@ -37,14 +37,13 @@
         "Keldon Johnson (Out)",
         "De'Aaron Fox (Out)",
         "Dylan Harper (Q)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910116",
       "date": "2026-12-15",
       "tip_pt": "8:00 PM PT",
-      "start_time_utc": "2026-12-16T04:00:00Z",
+      "start_time_utc": "2026-12-16T04:00Z",
       "start_time_pt": "8:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -56,8 +55,8 @@
       "home_abbr": "POR",
       "away_name": "Denver Nuggets",
       "home_name": "Portland Trail Blazers",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -2.5,
       "prediction": -2.46,
       "difference": 0.04,
@@ -72,9 +71,7 @@
         "Jrue Holiday (Out)",
         "Damian Lillard (Out)"
       ],
-      "away_injuries": [],
-      "pick_result": null
+      "away_injuries": []
     }
-  ],
-  "scores_updated_at": "2026-12-15 03:08 PM PST"
+  ]
 }
