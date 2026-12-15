@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-14 07:35 PM PST",
+  "updated_at": "2026-12-14 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 306,
-        "l": 272,
+        "w": 307,
+        "l": 273,
         "p": 0
       },
       "edge_1": {
-        "w": 194,
+        "w": 195,
         "l": 164,
         "p": 0
       },
@@ -102,17 +102,17 @@
     },
     "nba": {
       "all": {
-        "w": 24,
+        "w": 25,
         "l": 30,
         "p": 0
       },
       "edge_1": {
-        "w": 17,
+        "w": 18,
         "l": 21,
         "p": 0
       },
       "edge_2": {
-        "w": 7,
+        "w": 8,
         "l": 14,
         "p": 0
       },
@@ -158,14 +158,6 @@
         "spread": 3.5,
         "prediction": 4.08
       },
-      "2026-12-14|Denver|Utah Tech": {
-        "game_date": "2026-12-14",
-        "away_name": "Denver",
-        "home_name": "Utah Tech",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 0.83
-      },
       "2026-12-14|Northern Colorado|Stanford": {
         "game_date": "2026-12-14",
         "away_name": "Northern Colorado",
@@ -181,14 +173,6 @@
         "neutral": 1,
         "spread": -4.5,
         "prediction": -3.13
-      },
-      "2026-12-14|Winthrop|Wyoming": {
-        "game_date": "2026-12-14",
-        "away_name": "Winthrop",
-        "home_name": "Wyoming",
-        "neutral": 0,
-        "spread": 21.5,
-        "prediction": 20.13
       }
     },
     "cfb": {
@@ -646,14 +630,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-14|Golden State Warriors|Memphis Grizzlies": {
-        "game_date": "2026-12-14",
-        "away_name": "Golden State Warriors",
-        "home_name": "Memphis Grizzlies",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 3.94
-      },
       "2026-12-14|New York Knicks|Houston Rockets": {
         "game_date": "2026-12-14",
         "away_name": "New York Knicks",
