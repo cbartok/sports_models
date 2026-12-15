@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 08:08 PM PST",
+  "updated_at": "2026-12-14 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,7 +103,7 @@
     "nba": {
       "all": {
         "w": 26,
-        "l": 30,
+        "l": 32,
         "p": 0
       },
       "edge_1": {
@@ -606,22 +606,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-14|Atlanta Hawks|Phoenix Suns": {
-        "game_date": "2026-12-14",
-        "away_name": "Atlanta Hawks",
-        "home_name": "Phoenix Suns",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.05
-      },
-      "2026-12-14|Minnesota Timberwolves|Utah Jazz": {
-        "game_date": "2026-12-14",
-        "away_name": "Minnesota Timberwolves",
-        "home_name": "Utah Jazz",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -6.27
-      },
       "2026-12-14|New Orleans Pelicans|Los Angeles Lakers": {
         "game_date": "2026-12-14",
         "away_name": "New Orleans Pelicans",
