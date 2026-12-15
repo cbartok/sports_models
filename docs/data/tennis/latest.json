@@ -228,12 +228,12 @@
       "best_of": 3,
       "match_date": "2026-12-15",
       "start_time": "2026-12-15T14:30Z",
-      "status": "Live",
-      "status_detail": "2nd",
+      "status": "Final",
+      "status_detail": "Final",
       "player_a": "Weronika Falkowska",
       "player_b": "Ekaterina Alexandrova",
-      "score": "3-6, 1-4",
-      "winner_side": null,
+      "score": "3-6, 3-6",
+      "winner_side": "B",
       "fav_side": "B",
       "fav_player": "Ekaterina Alexandrova",
       "fav_prob": 0.8327,
@@ -289,7 +289,7 @@
       "match_date": "2026-12-15",
       "start_time": "2026-12-15T16:00Z",
       "status": "Preview",
-      "status_detail": "12/15 - 1:45 PM EST",
+      "status_detail": "12/15 - 1:50 PM EST",
       "player_a": "Tamara Korpatsch",
       "player_b": "Anna-Lena Friedsam",
       "score": "",
@@ -761,5 +761,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-15 10:28 AM PST"
+  "scores_updated_at": "2026-12-15 10:48 AM PST"
 }
