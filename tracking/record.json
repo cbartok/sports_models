@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 09:48 PM PST",
+  "updated_at": "2026-12-15 12:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -622,6 +622,17 @@
         "best_bet_player": "Tamara Korpatsch",
         "best_ml": -112,
         "best_ev": 0.31
+      },
+      "wta_187590": {
+        "match_date": "2026-12-15",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Polina Iatcenko",
+        "player_b": "Mia Ristic",
+        "best_bet_side": "B",
+        "best_bet_player": "Mia Ristic",
+        "best_ml": 137,
+        "best_ev": 0.0383
       }
     }
   }
