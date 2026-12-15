@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-14 06:35 PM PST",
+  "updated_at": "2026-12-14 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 305,
+        "w": 306,
         "l": 272,
         "p": 0
       },
       "edge_1": {
-        "w": 193,
+        "w": 194,
         "l": 164,
         "p": 0
       },
       "edge_2": {
-        "w": 93,
+        "w": 94,
         "l": 78,
         "p": 0
       },
       "edge_3": {
-        "w": 41,
+        "w": 42,
         "l": 31,
         "p": 0
       }
@@ -103,17 +103,17 @@
     "nba": {
       "all": {
         "w": 21,
-        "l": 29,
+        "l": 30,
         "p": 0
       },
       "edge_1": {
         "w": 14,
-        "l": 20,
+        "l": 21,
         "p": 0
       },
       "edge_2": {
         "w": 6,
-        "l": 13,
+        "l": 14,
         "p": 0
       },
       "edge_3": {
@@ -157,14 +157,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 4.08
-      },
-      "2026-12-14|College of Charleston|Belmont": {
-        "game_date": "2026-12-14",
-        "away_name": "College of Charleston",
-        "home_name": "Belmont",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 1.9
       },
       "2026-12-14|Denver|Utah Tech": {
         "game_date": "2026-12-14",
@@ -654,14 +646,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-14|Brooklyn Nets|Detroit Pistons": {
-        "game_date": "2026-12-14",
-        "away_name": "Brooklyn Nets",
-        "home_name": "Detroit Pistons",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 10.7
-      },
       "2026-12-14|Washington Wizards|Boston Celtics": {
         "game_date": "2026-12-14",
         "away_name": "Washington Wizards",

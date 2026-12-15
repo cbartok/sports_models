@@ -23,9 +23,9 @@
         "P. Washington (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "3:44 - 2nd",
+      "status_detail": "Halftime",
       "away_score": 6,
-      "home_score": 10,
+      "home_score": 17,
       "pick_result": null,
       "start_time_utc": "2026-12-15T01:15:00Z",
       "start_time_pt": "5:15 PM PT"
@@ -479,5 +479,5 @@
       "start_time_pt": "10:00 AM PT"
     }
   ],
-  "scores_updated_at": "2026-12-14 06:28 PM PST"
+  "scores_updated_at": "2026-12-14 06:48 PM PST"
 }
