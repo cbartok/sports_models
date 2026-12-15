@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-14 07:48 PM PST",
+  "updated_at": "2026-12-14 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 307,
+        "w": 309,
         "l": 273,
         "p": 0
       },
       "edge_1": {
-        "w": 195,
+        "w": 196,
         "l": 164,
         "p": 0
       },
@@ -47,17 +47,17 @@
     },
     "nfl": {
       "all": {
-        "w": 17,
+        "w": 18,
         "l": 12,
         "p": 0
       },
       "edge_1": {
-        "w": 11,
+        "w": 12,
         "l": 9,
         "p": 0
       },
       "edge_2": {
-        "w": 7,
+        "w": 8,
         "l": 6,
         "p": 0
       },
@@ -102,7 +102,7 @@
     },
     "nba": {
       "all": {
-        "w": 25,
+        "w": 26,
         "l": 30,
         "p": 0
       },
@@ -150,14 +150,6 @@
         "spread": 1.5,
         "prediction": 3.72
       },
-      "2026-12-14|California Baptist|UC-Davis": {
-        "game_date": "2026-12-14",
-        "away_name": "California Baptist",
-        "home_name": "UC-Davis",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 4.08
-      },
       "2026-12-14|Northern Colorado|Stanford": {
         "game_date": "2026-12-14",
         "away_name": "Northern Colorado",
@@ -165,14 +157,6 @@
         "neutral": 0,
         "spread": 21.5,
         "prediction": 17.81
-      },
-      "2026-12-14|Santa Clara|McNeese State": {
-        "game_date": "2026-12-14",
-        "away_name": "Santa Clara",
-        "home_name": "McNeese State",
-        "neutral": 1,
-        "spread": -4.5,
-        "prediction": -3.13
       }
     },
     "cfb": {
@@ -498,14 +482,6 @@
       }
     },
     "nfl": {
-      "2026-12-14|Pittsburgh|Jacksonville": {
-        "game_date": "2026-12-14",
-        "away_name": "Pittsburgh",
-        "home_name": "Jacksonville",
-        "neutral": 0,
-        "spread": 6.0,
-        "prediction": 8.12
-      },
       "2026-12-17|San Francisco|LA Chargers": {
         "game_date": "2026-12-17",
         "away_name": "San Francisco",
@@ -630,14 +606,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-14|New York Knicks|Houston Rockets": {
-        "game_date": "2026-12-14",
-        "away_name": "New York Knicks",
-        "home_name": "Houston Rockets",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.46
-      },
       "2026-12-14|Atlanta Hawks|Phoenix Suns": {
         "game_date": "2026-12-14",
         "away_name": "Atlanta Hawks",
