@@ -1,4 +1,5 @@
 import os
+import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
@@ -292,9 +293,28 @@ class CfbDataLayer:
         url = f"https://www.teamrankings.com/college-football/{path}"
         if year is not None:
             url = f"{url}?date={year + 1}-02-01"
-        resp = self.session.get(url, timeout=15)
-        resp.raise_for_status()
-        table = BeautifulSoup(resp.text, "lxml").find("table", attrs={"class": "tr-table datatable scrollable"})
+        table = None
+        last_err = None
+        for attempt in range(4):
+            try:
+                resp = requests.get(url, headers=DEFAULT_HEADERS, timeout=20)
+                resp.raise_for_status()
+                soup = BeautifulSoup(resp.text, "lxml")
+                table = soup.find("table", attrs={"class": "tr-table datatable scrollable"})
+                if table is not None:
+                    break
+                title = soup.title.get_text(strip=True) if soup.title else "no title"
+                last_err = RuntimeError(
+                    f"Could not find TeamRankings table at {url} (status={resp.status_code}, title={title!r})"
+                )
+            except Exception as exc:
+                last_err = exc
+            if attempt < 3:
+                time.sleep(2 ** (attempt + 1))
+
+        if table is None:
+            raise last_err or RuntimeError(f"Could not find TeamRankings table at {url}")
+
         rows = [
             (tds[1], tds[2])
             for tr in table.find_all("tr")
@@ -326,7 +346,7 @@ class CfbDataLayer:
             ("stat/takeaways-per-game", "takeaways_per_game", False, False),
         ]
         results = {}
-        with ThreadPoolExecutor(max_workers=len(specs)) as pool:
+        with ThreadPoolExecutor(max_workers=min(3, len(specs))) as pool:
             fmap = {pool.submit(self._fetch_team_rankings_table, p, c, year, pct, sr): c for p, c, pct, sr in specs}
             for f in as_completed(fmap):
                 results[fmap[f]] = f.result()

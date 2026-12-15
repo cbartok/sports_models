@@ -1,5 +1,6 @@
 import os
 import re
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta
 
@@ -1049,13 +1050,27 @@ class CbbDataLayer:
         if year is not None:
             url = f"{url}?date={year}-05-01"
 
-        resp = self.session.get(url, timeout=15)
-        resp.raise_for_status()
-        soup = BeautifulSoup(resp.text, "lxml")
+        table = None
+        last_err = None
+        for attempt in range(4):
+            try:
+                resp = requests.get(url, headers=DEFAULT_HEADERS, timeout=20)
+                resp.raise_for_status()
+                soup = BeautifulSoup(resp.text, "lxml")
+                table = soup.find("table", attrs={"class": "tr-table datatable scrollable"})
+                if table is not None:
+                    break
+                title = soup.title.get_text(strip=True) if soup.title else "no title"
+                last_err = RuntimeError(
+                    f"Could not find TeamRankings table at {url} (status={resp.status_code}, title={title!r})"
+                )
+            except Exception as exc:
+                last_err = exc
+            if attempt < 3:
+                time.sleep(2 ** (attempt + 1))
 
-        table = soup.find("table", attrs={"class": "tr-table datatable scrollable"})
         if table is None:
-            raise RuntimeError(f"Could not find TeamRankings table at {url}")
+            raise last_err or RuntimeError(f"Could not find TeamRankings table at {url}")
 
         rows = []
         for tr in table.find_all("tr"):
@@ -1088,7 +1103,7 @@ class CbbDataLayer:
             specs = specs[:2]
 
         results = {}
-        with ThreadPoolExecutor(max_workers=len(specs)) as pool:
+        with ThreadPoolExecutor(max_workers=min(3, len(specs))) as pool:
             future_map = {
                 pool.submit(
                     self._fetch_team_rankings_table,
