@@ -585,6 +585,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-14,cbb,Stetson,Cincinnati,0,30.5,28.77,-1.73,64,89,25,W
 2026-12-14,cbb,Towson,Howard,0,-1.5,1.81,3.31,78,49,-29,L
 2026-12-14,nba,Brooklyn Nets,Detroit Pistons,0,8.5,10.7,2.2,108,106,-2,L
+2026-12-14,nba,Milwaukee Bucks,Dallas Mavericks,0,7.5,8.89,1.39,104,119,15,W
 2026-12-14,nba,Philadelphia 76ers,Orlando Magic,0,-2.5,0.3,2.8,101,133,32,W
 2026-12-14,nba,Toronto Raptors,Charlotte Hornets,0,-1.5,-4.29,-2.79,99,110,11,L
 2026-12-14,nba,Washington Wizards,Boston Celtics,0,7.5,8.7,1.2,103,134,31,W
