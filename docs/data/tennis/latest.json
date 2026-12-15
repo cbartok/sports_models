@@ -352,7 +352,7 @@
       "status_detail": "2nd",
       "player_a": "Gina Feistel",
       "player_b": "Greet Minnen",
-      "score": "1-6, 1-1",
+      "score": "1-6, 3-5",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Greet Minnen",
@@ -761,5 +761,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-15 01:08 PM PST"
+  "scores_updated_at": "2026-12-15 01:28 PM PST"
 }
