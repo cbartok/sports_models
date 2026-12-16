@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 09:48 PM PST",
+  "updated_at": "2026-12-15 11:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,7 +103,7 @@
     "nba": {
       "all": {
         "w": 28,
-        "l": 32,
+        "l": 33,
         "p": 0
       },
       "edge_1": {
@@ -580,16 +580,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-15|Denver Nuggets|Portland Trail Blazers": {
-        "game_date": "2026-12-15",
-        "away_name": "Denver Nuggets",
-        "home_name": "Portland Trail Blazers",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -1.99
-      }
-    },
+    "nba": {},
     "tennis": {
       "wta_187594": {
         "match_date": "2026-12-15",
