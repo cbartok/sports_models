@@ -354,7 +354,7 @@
       "status_detail": "1st",
       "player_a": "Maria Timofeeva",
       "player_b": "Greet Minnen",
-      "score": "0-4",
+      "score": "5-4",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Maria Timofeeva",
@@ -581,5 +581,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-16 12:08 PM PST"
+  "scores_updated_at": "2026-12-16 12:29 PM PST"
 }
