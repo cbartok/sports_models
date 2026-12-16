@@ -46,7 +46,7 @@
       "start_time_pt": "8:00 PM PT",
       "status": "Preview",
       "game_state": "Live",
-      "status_detail": "5:09 - 1st",
+      "status_detail": "9:55 - 2nd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -54,8 +54,8 @@
       "home_abbr": "POR",
       "away_name": "Denver Nuggets",
       "home_name": "Portland Trail Blazers",
-      "away_score": 12,
-      "home_score": 15,
+      "away_score": 31,
+      "home_score": 31,
       "spread": -2.5,
       "prediction": -1.99,
       "difference": 0.51,
@@ -73,5 +73,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-15 08:28 PM PST"
+  "scores_updated_at": "2026-12-15 08:48 PM PST"
 }
