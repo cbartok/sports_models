@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-15 04:08 PM PST",
+  "updated_at": "2026-12-15 04:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 312,
+        "w": 313,
         "l": 273,
         "p": 0
       },
       "edge_1": {
-        "w": 199,
+        "w": 200,
         "l": 164,
         "p": 0
       },
       "edge_2": {
-        "w": 96,
+        "w": 97,
         "l": 78,
         "p": 0
       },
       "edge_3": {
-        "w": 43,
+        "w": 44,
         "l": 31,
         "p": 0
       }
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-15|Siena|Monmouth": {
-        "game_date": "2026-12-15",
-        "away_name": "Siena",
-        "home_name": "Monmouth",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -1.7
-      },
       "2026-12-15|Stony Brook|Ohio State": {
         "game_date": "2026-12-15",
         "away_name": "Stony Brook",
