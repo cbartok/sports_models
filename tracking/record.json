@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 09:35 AM PST",
+  "updated_at": "2026-12-16 10:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -940,7 +940,7 @@
         "home_name": "Boston Celtics",
         "neutral": 0,
         "spread": 11.5,
-        "prediction": 14.38
+        "prediction": 14.29
       },
       "2026-12-16|LA Clippers|Charlotte Hornets": {
         "game_date": "2026-12-16",
@@ -979,8 +979,8 @@
         "away_name": "Dallas Mavericks",
         "home_name": "Brooklyn Nets",
         "neutral": 0,
-        "spread": -3.5,
-        "prediction": -5.05
+        "spread": -4.5,
+        "prediction": -4.9
       },
       "2026-12-16|San Antonio Spurs|Toronto Raptors": {
         "game_date": "2026-12-16",
@@ -995,7 +995,7 @@
         "away_name": "Utah Jazz",
         "home_name": "Chicago Bulls",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": -1.5,
         "prediction": 1.83
       },
       "2026-12-16|Miami Heat|Memphis Grizzlies": {
@@ -1036,7 +1036,7 @@
         "home_name": "Minnesota Timberwolves",
         "neutral": 0,
         "spread": 3.5,
-        "prediction": 1.77
+        "prediction": 1.21
       }
     },
     "tennis": {
