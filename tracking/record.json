@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 06:48 PM PST",
+  "updated_at": "2026-12-15 07:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -731,7 +731,7 @@
         "away_name": "Denver Nuggets",
         "home_name": "Portland Trail Blazers",
         "neutral": 0,
-        "spread": -3.5,
+        "spread": -2.5,
         "prediction": -2.46
       }
     },
