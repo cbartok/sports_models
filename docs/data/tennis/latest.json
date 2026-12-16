@@ -294,7 +294,7 @@
       "status_detail": "2nd",
       "player_a": "Liv Boulard",
       "player_b": "Lisa Pigato",
-      "score": "4-6, 0-0",
+      "score": "4-6, 1-2",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Lisa Pigato",
@@ -351,7 +351,7 @@
       "match_date": "2026-12-16",
       "start_time": "2026-12-16T18:00Z",
       "status": "Preview",
-      "status_detail": "12/16 - 2:30 PM EST",
+      "status_detail": "12/16 - 2:40 PM EST",
       "player_a": "Maria Timofeeva",
       "player_b": "Greet Minnen",
       "score": "",
@@ -581,5 +581,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-16 11:08 AM PST"
+  "scores_updated_at": "2026-12-16 11:28 AM PST"
 }
