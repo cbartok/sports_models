@@ -27,11 +27,11 @@
         "T. Richards (WR, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "2:02 - 4th",
-      "away_score": 29,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 35,
       "home_score": 44,
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "date": "Dec 15",
@@ -289,5 +289,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-15 09:28 PM PST"
+  "scores_updated_at": "2026-12-15 09:48 PM PST"
 }
