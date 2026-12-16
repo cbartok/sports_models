@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-15 07:08 PM PST",
+  "updated_at": "2026-12-15 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 322,
+        "w": 323,
         "l": 288,
         "p": 0
       },
       "edge_1": {
-        "w": 205,
+        "w": 206,
         "l": 175,
         "p": 0
       },
       "edge_2": {
-        "w": 100,
+        "w": 101,
         "l": 87,
         "p": 0
       },
       "edge_3": {
-        "w": 45,
+        "w": 46,
         "l": 34,
         "p": 0
       }
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-15|Jackson State|Tulsa": {
-        "game_date": "2026-12-15",
-        "away_name": "Jackson State",
-        "home_name": "Tulsa",
-        "neutral": 0,
-        "spread": 24.5,
-        "prediction": 19.68
-      },
       "2026-12-15|Pacific|New Mexico State": {
         "game_date": "2026-12-15",
         "away_name": "Pacific",

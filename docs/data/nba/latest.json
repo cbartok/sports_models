@@ -11,7 +11,7 @@
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "End of 3rd",
+      "status_detail": "5:05 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "CLE",
       "away_name": "San Antonio Spurs",
       "home_name": "Cleveland Cavaliers",
-      "away_score": 89,
-      "home_score": 87,
+      "away_score": 105,
+      "home_score": 105,
       "spread": -3.5,
       "prediction": -5.01,
       "difference": -1.51,
@@ -74,5 +74,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-15 07:08 PM PST"
+  "scores_updated_at": "2026-12-15 07:28 PM PST"
 }
