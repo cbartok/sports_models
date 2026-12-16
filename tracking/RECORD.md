@@ -1,6 +1,6 @@
 # Live Out-of-Sample Performance Record
 
-*Last updated: 2026-12-16 01:05 PM PST*
+*Last updated: 2026-12-16 01:28 PM PST*
 
 ## Spread Models (ATS: Wins–Losses–Pushes)
 
@@ -32,6 +32,6 @@
 
 | Tier | Record & Units | Pending |
 | :--- | :---: | :---: |
-| **All +EV Picks (> 0%)** | 6-6 (50.0%, +1.09u, +9.1% ROI) | 2 |
-| **+EV ≥ 2.5% Picks** | 6-6 (50.0%, +1.09u, +9.1% ROI) | — |
-| **+EV ≥ 5.0% Picks** | 4-6 (40.0%, -1.07u, -10.7% ROI) | — |
+| **All +EV Picks (> 0%)** | 6-7 (46.2%, +0.09u, +0.7% ROI) | 1 |
+| **+EV ≥ 2.5% Picks** | 6-7 (46.2%, +0.09u, +0.7% ROI) | — |
+| **+EV ≥ 5.0% Picks** | 4-7 (36.4%, -2.07u, -18.8% ROI) | — |
