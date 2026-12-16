@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-15 06:05 PM PST",
+  "updated_at": "2026-12-15 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 314,
-        "l": 273,
+        "w": 318,
+        "l": 279,
         "p": 0
       },
       "edge_1": {
-        "w": 200,
-        "l": 164,
+        "w": 204,
+        "l": 168,
         "p": 0
       },
       "edge_2": {
-        "w": 97,
-        "l": 78,
+        "w": 99,
+        "l": 80,
         "p": 0
       },
       "edge_3": {
-        "w": 44,
+        "w": 45,
         "l": 31,
         "p": 0
       }
     },
     "cfb": {
       "all": {
-        "w": 8,
+        "w": 9,
         "l": 3,
         "p": 0
       },
       "edge_1": {
-        "w": 7,
+        "w": 8,
         "l": 3,
         "p": 0
       },
       "edge_2": {
-        "w": 4,
+        "w": 5,
         "l": 2,
         "p": 0
       },
       "edge_3": {
-        "w": 2,
+        "w": 3,
         "l": 2,
         "p": 0
       }
@@ -142,38 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-15|Campbell|Duke": {
-        "game_date": "2026-12-15",
-        "away_name": "Campbell",
-        "home_name": "Duke",
-        "neutral": 0,
-        "spread": 31.5,
-        "prediction": 32.67
-      },
-      "2026-12-15|Central Connecticut|VCU": {
-        "game_date": "2026-12-15",
-        "away_name": "Central Connecticut",
-        "home_name": "VCU",
-        "neutral": 0,
-        "spread": 29.5,
-        "prediction": 26.81
-      },
-      "2026-12-15|Delaware|Duquesne": {
-        "game_date": "2026-12-15",
-        "away_name": "Delaware",
-        "home_name": "Duquesne",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 4.84
-      },
-      "2026-12-15|Delaware State|UConn": {
-        "game_date": "2026-12-15",
-        "away_name": "Delaware State",
-        "home_name": "UConn",
-        "neutral": 0,
-        "spread": 41.5,
-        "prediction": 38.67
-      },
       "2026-12-15|Drexel|Pitt": {
         "game_date": "2026-12-15",
         "away_name": "Drexel",
@@ -181,46 +149,6 @@
         "neutral": 0,
         "spread": 20.5,
         "prediction": 20.52
-      },
-      "2026-12-15|Indiana State|UIC": {
-        "game_date": "2026-12-15",
-        "away_name": "Indiana State",
-        "home_name": "UIC",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 10.05
-      },
-      "2026-12-15|Iona|Charlotte": {
-        "game_date": "2026-12-15",
-        "away_name": "Iona",
-        "home_name": "Charlotte",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 12.36
-      },
-      "2026-12-15|North Carolina Central|High Point": {
-        "game_date": "2026-12-15",
-        "away_name": "North Carolina Central",
-        "home_name": "High Point",
-        "neutral": 0,
-        "spread": 31.5,
-        "prediction": 30.28
-      },
-      "2026-12-15|Northern Kentucky|ETSU": {
-        "game_date": "2026-12-15",
-        "away_name": "Northern Kentucky",
-        "home_name": "ETSU",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 6.61
-      },
-      "2026-12-15|Texas-Rio Grande Valley|Dayton": {
-        "game_date": "2026-12-15",
-        "away_name": "Texas-Rio Grande Valley",
-        "home_name": "Dayton",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 13.38
       },
       "2026-12-15|UNC|NC State": {
         "game_date": "2026-12-15",
@@ -237,14 +165,6 @@
         "neutral": 0,
         "spread": 21.5,
         "prediction": 23.75
-      },
-      "2026-12-15|Youngstown State|Ole Miss": {
-        "game_date": "2026-12-15",
-        "away_name": "Youngstown State",
-        "home_name": "Ole Miss",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 24.77
       },
       "2026-12-15|Incarnate Word|Texas Tech": {
         "game_date": "2026-12-15",
@@ -407,14 +327,6 @@
         "neutral": 1,
         "spread": 12.5,
         "prediction": 13.49
-      },
-      "2026-12-15|Kennesaw State|Tulsa": {
-        "game_date": "2026-12-15",
-        "away_name": "Kennesaw State",
-        "home_name": "Tulsa",
-        "neutral": 1,
-        "spread": 4.0,
-        "prediction": 12.89
       },
       "2026-12-16|South Alabama|Fresno State": {
         "game_date": "2026-12-16",
