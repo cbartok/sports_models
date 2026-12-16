@@ -62,9 +62,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "12:17 - 2nd",
-      "away_score": 51,
-      "home_score": 64,
+      "status_detail": "5:39 - 2nd",
+      "away_score": 66,
+      "home_score": 83,
       "pick_result": null
     },
     {
@@ -83,9 +83,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:12 - 1st",
-      "away_score": 18,
-      "home_score": 24,
+      "status_detail": "0:06 - 1st",
+      "away_score": 29,
+      "home_score": 41,
       "pick_result": null
     },
     {
@@ -104,9 +104,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:25 - 1st",
-      "away_score": 5,
-      "home_score": 11,
+      "status_detail": "0:48 - 1st",
+      "away_score": 9,
+      "home_score": 30,
       "pick_result": null
     },
     {
@@ -125,9 +125,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:57 - 1st",
-      "away_score": 19,
-      "home_score": 12,
+      "status_detail": "0:27 - 1st",
+      "away_score": 35,
+      "home_score": 32,
       "pick_result": null
     },
     {
@@ -148,9 +148,9 @@
         "N. Khamenia (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "9:32 - 1st",
-      "away_score": 9,
-      "home_score": 34,
+      "status_detail": "0:38 - 1st",
+      "away_score": 21,
+      "home_score": 54,
       "pick_result": null
     },
     {
@@ -169,9 +169,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:37 - 1st",
-      "away_score": 19,
-      "home_score": 22,
+      "status_detail": "1:33 - 1st",
+      "away_score": 35,
+      "home_score": 38,
       "pick_result": null
     },
     {
@@ -190,9 +190,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:27 - 1st",
-      "away_score": 20,
-      "home_score": 18,
+      "status_detail": "0:45 - 1st",
+      "away_score": 30,
+      "home_score": 41,
       "pick_result": null
     },
     {
@@ -211,9 +211,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:53 - 1st",
-      "away_score": 19,
-      "home_score": 31,
+      "status_detail": "Halftime",
+      "away_score": 37,
+      "home_score": 46,
       "pick_result": null
     },
     {
@@ -232,9 +232,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:56 - 1st",
-      "away_score": 15,
-      "home_score": 25,
+      "status_detail": "Halftime",
+      "away_score": 21,
+      "home_score": 44,
       "pick_result": null
     },
     {
@@ -253,9 +253,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:36 - 1st",
-      "away_score": 13,
-      "home_score": 20,
+      "status_detail": "2:30 - 1st",
+      "away_score": 19,
+      "home_score": 34,
       "pick_result": null
     },
     {
@@ -276,9 +276,9 @@
         "M. Thomas (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:58 - 1st",
-      "away_score": 26,
-      "home_score": 11,
+      "status_detail": "Halftime",
+      "away_score": 37,
+      "home_score": 26,
       "pick_result": null
     },
     {
@@ -297,9 +297,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:08 - 1st",
-      "away_score": 14,
-      "home_score": 20,
+      "status_detail": "0:55 - 1st",
+      "away_score": 33,
+      "home_score": 27,
       "pick_result": null
     },
     {
@@ -320,9 +320,9 @@
         "S. Wilcher (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:53 - 1st",
-      "away_score": 15,
-      "home_score": 23,
+      "status_detail": "Halftime",
+      "away_score": 33,
+      "home_score": 31,
       "pick_result": null
     },
     {
@@ -341,9 +341,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:15 - 1st",
-      "away_score": 18,
-      "home_score": 29,
+      "status_detail": "Halftime",
+      "away_score": 31,
+      "home_score": 44,
       "pick_result": null
     },
     {
@@ -363,10 +363,10 @@
       "home_injuries": [
         "J. Toppin (F, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/15 - 7:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:44 - 1st",
+      "away_score": 6,
+      "home_score": 13,
       "pick_result": null
     },
     {
@@ -384,10 +384,10 @@
       "difference": -6.24,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/15 - 7:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:21 - 1st",
+      "away_score": 5,
+      "home_score": 17,
       "pick_result": null
     },
     {
@@ -405,10 +405,10 @@
       "difference": 2.44,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/15 - 7:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "14:26 - 1st",
+      "away_score": 9,
+      "home_score": 13,
       "pick_result": null
     },
     {
@@ -760,5 +760,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-15 04:28 PM PST"
+  "scores_updated_at": "2026-12-15 04:48 PM PST"
 }
