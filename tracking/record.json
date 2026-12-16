@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 03:35 PM PST",
+  "updated_at": "2026-12-15 04:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -883,8 +883,8 @@
         "away_name": "San Antonio Spurs",
         "home_name": "Cleveland Cavaliers",
         "neutral": 0,
-        "spread": -5.5,
-        "prediction": -7.33
+        "spread": -4.5,
+        "prediction": -6.42
       },
       "2026-12-15|Denver Nuggets|Portland Trail Blazers": {
         "game_date": "2026-12-15",
