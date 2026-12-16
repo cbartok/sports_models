@@ -350,18 +350,18 @@
       "best_of": 3,
       "match_date": "2026-12-16",
       "start_time": "2026-12-16T18:00Z",
-      "status": "Preview",
-      "status_detail": "12/16 - 2:50 PM EST",
+      "status": "Live",
+      "status_detail": "1st",
       "player_a": "Maria Timofeeva",
       "player_b": "Greet Minnen",
-      "score": "",
+      "score": "0-4",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Maria Timofeeva",
       "fav_prob": 0.5273,
       "fair_ml_a_str": "-112",
       "fair_ml_b_str": "+112",
-      "locked": false,
+      "locked": true,
       "win_prob_a": 0.5273,
       "win_prob_b": 0.4727,
       "fair_ml_a": -112,
@@ -581,5 +581,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-16 11:48 AM PST"
+  "scores_updated_at": "2026-12-16 12:08 PM PST"
 }
