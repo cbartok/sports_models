@@ -4,8 +4,8 @@
   "games": [
     {
       "date": "Dec 16",
-      "start_time_utc": "2026-12-16T23:00:00Z",
-      "start_time_pt": "3:00 PM PT",
+      "start_time_utc": "2026-12-17T00:00:00Z",
+      "start_time_pt": "4:00 PM PT",
       "away_name": "Alabama State",
       "home_name": "West Florida",
       "neutral": 0,
@@ -18,7 +18,7 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
-      "status_detail": "12/16 - 6:00 PM EST",
+      "status_detail": "12/16 - 7:00 PM EST",
       "away_score": null,
       "home_score": null,
       "pick_result": null
@@ -969,5 +969,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-16 08:08 AM PST"
+  "scores_updated_at": "2026-12-16 08:28 AM PST"
 }

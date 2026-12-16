@@ -231,10 +231,10 @@
       "match_date": "2026-12-16",
       "start_time": "2026-12-16T13:30Z",
       "status": "Live",
-      "status_detail": "1st",
+      "status_detail": "2nd",
       "player_a": "Jessika Ponchet",
       "player_b": "Amandine Monnot",
-      "score": "3-2",
+      "score": "6-4, 1-0",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Jessika Ponchet",
@@ -581,5 +581,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-16 08:08 AM PST"
+  "scores_updated_at": "2026-12-16 08:28 AM PST"
 }
