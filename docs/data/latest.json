@@ -41,9 +41,9 @@
         "M. Franklin (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "5:55 - 1st",
-      "away_score": 24,
-      "home_score": 26,
+      "status_detail": "Halftime",
+      "away_score": 35,
+      "home_score": 41,
       "pick_result": null
     },
     {
@@ -62,9 +62,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:37 - 1st",
-      "away_score": 23,
-      "home_score": 29,
+      "status_detail": "0:00 - 1st",
+      "away_score": 34,
+      "home_score": 41,
       "pick_result": null
     },
     {
@@ -82,10 +82,10 @@
       "difference": -0.44,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/16 - 6:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "12:40 - 1st",
+      "away_score": 10,
+      "home_score": 10,
       "pick_result": null
     },
     {
@@ -103,10 +103,10 @@
       "difference": 0.09,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/16 - 6:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "12:02 - 1st",
+      "away_score": 8,
+      "home_score": 16,
       "pick_result": null
     },
     {
@@ -126,10 +126,10 @@
       "home_injuries": [
         "V. Miller (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/16 - 6:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "12:54 - 1st",
+      "away_score": 16,
+      "home_score": 25,
       "pick_result": null
     },
     {
@@ -147,10 +147,10 @@
       "difference": 2.65,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/16 - 6:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "12:06 - 1st",
+      "away_score": 13,
+      "home_score": 16,
       "pick_result": null
     },
     {
@@ -170,10 +170,10 @@
       "home_injuries": [
         "R. Blums (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/16 - 6:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:12 - 1st",
+      "away_score": 11,
+      "home_score": 22,
       "pick_result": null
     },
     {
@@ -969,5 +969,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-16 03:28 PM PST"
+  "scores_updated_at": "2026-12-16 03:48 PM PST"
 }
