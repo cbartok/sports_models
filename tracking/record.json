@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-15 08:08 PM PST",
+  "updated_at": "2026-12-15 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 324,
-        "l": 292,
+        "l": 294,
         "p": 0
       },
       "edge_1": {
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-15|Pacific|New Mexico State": {
-        "game_date": "2026-12-15",
-        "away_name": "Pacific",
-        "home_name": "New Mexico State",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 0.65
-      },
-      "2026-12-15|Clemson|South Carolina": {
-        "game_date": "2026-12-15",
-        "away_name": "Clemson",
-        "home_name": "South Carolina",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 3.68
-      },
       "2026-12-15|Austin Peay|Seattle": {
         "game_date": "2026-12-15",
         "away_name": "Austin Peay",
