@@ -17,7 +17,7 @@
       "difference": 4.51,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-17T00:30Z",
+      "start_time_utc": "2026-12-17T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "open_spread": 5.5,
       "spread_move": -1.5,
@@ -28,7 +28,12 @@
       ],
       "home_injuries": [
         "B. Ramirez (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/16 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 18",
@@ -317,5 +322,6 @@
         "A. Hollins (WR, Out)"
       ]
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-16 08:08 AM PST"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 05:04 AM PST",
+  "updated_at": "2026-12-16 08:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -124,19 +124,19 @@
     },
     "tennis": {
       "all_ev": {
-        "w": 5,
+        "w": 6,
         "l": 6,
-        "units": -0.53
+        "units": 1.09
       },
       "ev_2_5": {
-        "w": 5,
+        "w": 6,
         "l": 6,
-        "units": -0.53
+        "units": 1.09
       },
       "ev_5_0": {
-        "w": 3,
+        "w": 4,
         "l": 6,
-        "units": -2.69
+        "units": -1.07
       }
     }
   },
@@ -935,17 +935,6 @@
     "golf": {},
     "nba": {},
     "tennis": {
-      "wta_187594": {
-        "match_date": "2026-12-15",
-        "tour": "WTA",
-        "tournament": "Open BLS de Limoges",
-        "player_a": "Elsa Jacquemot",
-        "player_b": "Sara Sorribes Tormo",
-        "best_bet_side": "B",
-        "best_bet_player": "Sara Sorribes Tormo",
-        "best_ml": 162,
-        "best_ev": 0.6061
-      },
       "wta_187609": {
         "match_date": "2026-12-16",
         "tour": "WTA",
