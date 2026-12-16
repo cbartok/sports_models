@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 05:05 PM PST",
+  "updated_at": "2026-12-15 05:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 313,
+        "w": 314,
         "l": 273,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-15|Stony Brook|Ohio State": {
-        "game_date": "2026-12-15",
-        "away_name": "Stony Brook",
-        "home_name": "Ohio State",
-        "neutral": 0,
-        "spread": 19.5,
-        "prediction": 19.94
-      },
       "2026-12-15|Campbell|Duke": {
         "game_date": "2026-12-15",
         "away_name": "Campbell",
