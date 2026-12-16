@@ -10,8 +10,8 @@
       "start_time_utc": "2026-12-16T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "15.7 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -36,7 +36,7 @@
         "De'Aaron Fox (Out)",
         "Dylan Harper (Out)"
       ],
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "espn_id": "401910116",
@@ -73,5 +73,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-15 07:48 PM PST"
+  "scores_updated_at": "2026-12-15 08:08 PM PST"
 }

@@ -602,6 +602,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-14,nba,Toronto Raptors,Charlotte Hornets,0,-1.5,-4.29,-2.79,99,110,11,L
 2026-12-14,nba,Washington Wizards,Boston Celtics,0,7.5,8.7,1.2,103,134,31,W
 2026-12-14,nfl,Pittsburgh,Jacksonville,0,6.0,8.12,2.12,9,27,18,W
+2026-12-15,cbb,Cal Poly,Colorado,0,16.5,14.95,-1.55,79,99,20,L
 2026-12-15,cbb,Campbell,Duke,0,31.5,32.67,1.17,69,80,11,L
 2026-12-15,cbb,Central Connecticut,VCU,0,29.5,26.81,-2.69,38,67,29,W
 2026-12-15,cbb,Delaware,Duquesne,0,8.5,4.84,-3.66,71,68,-3,W
@@ -609,10 +610,12 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-15,cbb,Drake,Evansville,0,-3.5,-0.39,3.11,79,74,-5,L
 2026-12-15,cbb,Drexel,Pitt,0,20.5,20.52,0.02,67,93,26,W
 2026-12-15,cbb,Florida A&M,Saint Louis,0,40.5,35.1,-5.4,51,93,42,L
+2026-12-15,cbb,Gardner-Webb,Wake Forest,0,32.5,29.34,-3.16,61,96,35,L
 2026-12-15,cbb,Incarnate Word,Texas Tech,0,34.5,33.91,-0.59,35,79,44,L
 2026-12-15,cbb,Indiana State,UIC,0,11.5,10.05,-1.45,64,79,15,L
 2026-12-15,cbb,Iona,Charlotte,0,13.5,12.36,-1.14,71,84,13,W
 2026-12-15,cbb,Jackson State,Tulsa,0,24.5,19.68,-4.82,66,86,20,W
+2026-12-15,cbb,Mercer,New Mexico,0,21.5,18.53,-2.97,77,92,15,W
 2026-12-15,cbb,Middle Tennessee,Auburn,1,22.5,19.94,-2.56,64,87,23,L
 2026-12-15,cbb,Milwaukee,Little Rock,0,4.5,2.38,-2.12,69,84,15,L
 2026-12-15,cbb,Mississippi Valley State,Mississippi State,0,32.5,26.26,-6.24,47,85,38,L
@@ -621,6 +624,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-15,cbb,North Alabama,Morehead State,0,-1.5,0.45,1.95,69,80,11,W
 2026-12-15,cbb,North Carolina Central,High Point,0,31.5,30.28,-1.22,58,86,28,W
 2026-12-15,cbb,Northern Kentucky,ETSU,0,7.5,6.61,-0.89,66,84,18,L
+2026-12-15,cbb,Sam Houston State,Omaha,0,-5.5,-6.55,-1.05,71,67,-4,L
 2026-12-15,cbb,Siena,Monmouth,0,-6.5,-1.7,4.8,78,77,-1,W
 2026-12-15,cbb,Stony Brook,Ohio State,0,19.5,19.94,0.44,76,99,23,W
 2026-12-15,cbb,Texas A&M-Commerce,Central Arkansas,0,12.5,14.94,2.44,87,93,6,L
@@ -628,5 +632,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-15,cbb,UC-San Diego,St. Thomas,0,5.5,5.86,0.36,63,81,18,W
 2026-12-15,cbb,UNC,NC State,1,1.5,-1.14,-2.64,86,84,-2,W
 2026-12-15,cbb,UNC Greensboro,Seton Hall,0,21.5,23.75,2.25,61,76,15,L
+2026-12-15,cbb,Weber State,BYU,0,33.5,33.48,-0.02,57,106,49,L
 2026-12-15,cbb,Youngstown State,Ole Miss,0,27.5,24.77,-2.73,64,94,30,L
 2026-12-15,cfb,Kennesaw State,Tulsa,1,4.0,12.89,8.89,23,29,6,W
+2026-12-15,nba,San Antonio Spurs,Cleveland Cavaliers,0,-3.5,-5.01,-1.51,117,113,-4,W

@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15 07:35 PM PST",
+  "updated_at": "2026-12-15 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 323,
-        "l": 288,
+        "w": 324,
+        "l": 292,
         "p": 0
       },
       "edge_1": {
-        "w": 206,
-        "l": 175,
+        "w": 207,
+        "l": 178,
         "p": 0
       },
       "edge_2": {
-        "w": 101,
-        "l": 87,
+        "w": 102,
+        "l": 88,
         "p": 0
       },
       "edge_3": {
         "w": 46,
-        "l": 34,
+        "l": 35,
         "p": 0
       }
     },
@@ -102,12 +102,12 @@
     },
     "nba": {
       "all": {
-        "w": 27,
+        "w": 28,
         "l": 32,
         "p": 0
       },
       "edge_1": {
-        "w": 18,
+        "w": 19,
         "l": 21,
         "p": 0
       },
@@ -150,22 +150,6 @@
         "spread": 1.5,
         "prediction": 0.65
       },
-      "2026-12-15|Sam Houston State|Omaha": {
-        "game_date": "2026-12-15",
-        "away_name": "Sam Houston State",
-        "home_name": "Omaha",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -6.55
-      },
-      "2026-12-15|Cal Poly|Colorado": {
-        "game_date": "2026-12-15",
-        "away_name": "Cal Poly",
-        "home_name": "Colorado",
-        "neutral": 0,
-        "spread": 16.5,
-        "prediction": 14.95
-      },
       "2026-12-15|Clemson|South Carolina": {
         "game_date": "2026-12-15",
         "away_name": "Clemson",
@@ -173,30 +157,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 3.68
-      },
-      "2026-12-15|Gardner-Webb|Wake Forest": {
-        "game_date": "2026-12-15",
-        "away_name": "Gardner-Webb",
-        "home_name": "Wake Forest",
-        "neutral": 0,
-        "spread": 32.5,
-        "prediction": 29.34
-      },
-      "2026-12-15|Mercer|New Mexico": {
-        "game_date": "2026-12-15",
-        "away_name": "Mercer",
-        "home_name": "New Mexico",
-        "neutral": 0,
-        "spread": 21.5,
-        "prediction": 18.53
-      },
-      "2026-12-15|Weber State|BYU": {
-        "game_date": "2026-12-15",
-        "away_name": "Weber State",
-        "home_name": "BYU",
-        "neutral": 0,
-        "spread": 33.5,
-        "prediction": 33.48
       },
       "2026-12-15|Austin Peay|Seattle": {
         "game_date": "2026-12-15",
@@ -654,14 +614,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-15|San Antonio Spurs|Cleveland Cavaliers": {
-        "game_date": "2026-12-15",
-        "away_name": "San Antonio Spurs",
-        "home_name": "Cleveland Cavaliers",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -5.01
-      },
       "2026-12-15|Denver Nuggets|Portland Trail Blazers": {
         "game_date": "2026-12-15",
         "away_name": "Denver Nuggets",
