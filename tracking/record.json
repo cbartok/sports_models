@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 08:28 PM PST",
+  "updated_at": "2026-12-15 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 324,
+        "w": 325,
         "l": 294,
         "p": 0
       },
@@ -141,16 +141,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-15|Austin Peay|Seattle": {
-        "game_date": "2026-12-15",
-        "away_name": "Austin Peay",
-        "home_name": "Seattle",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 15.4
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-15|Buffalo|North Texas": {
         "game_date": "2026-12-15",

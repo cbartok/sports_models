@@ -602,6 +602,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-14,nba,Toronto Raptors,Charlotte Hornets,0,-1.5,-4.29,-2.79,99,110,11,L
 2026-12-14,nba,Washington Wizards,Boston Celtics,0,7.5,8.7,1.2,103,134,31,W
 2026-12-14,nfl,Pittsburgh,Jacksonville,0,6.0,8.12,2.12,9,27,18,W
+2026-12-15,cbb,Austin Peay,Seattle,0,14.5,15.4,0.9,61,81,20,W
 2026-12-15,cbb,Cal Poly,Colorado,0,16.5,14.95,-1.55,79,99,20,L
 2026-12-15,cbb,Campbell,Duke,0,31.5,32.67,1.17,69,80,11,L
 2026-12-15,cbb,Central Connecticut,VCU,0,29.5,26.81,-2.69,38,67,29,W
