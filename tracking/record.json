@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-15 06:35 PM PST",
+  "updated_at": "2026-12-15 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 320,
-        "l": 282,
+        "l": 283,
         "p": 0
       },
       "edge_1": {
         "w": 205,
-        "l": 170,
+        "l": 171,
         "p": 0
       },
       "edge_2": {
         "w": 100,
-        "l": 82,
+        "l": 83,
         "p": 0
       },
       "edge_3": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-15|Texas A&M-Commerce|Central Arkansas": {
-        "game_date": "2026-12-15",
-        "away_name": "Texas A&M-Commerce",
-        "home_name": "Central Arkansas",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 14.94
-      },
       "2026-12-15|Drake|Evansville": {
         "game_date": "2026-12-15",
         "away_name": "Drake",
