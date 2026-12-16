@@ -41,9 +41,9 @@
         "M. Franklin (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "15:44 - 1st",
-      "away_score": 6,
-      "home_score": 6,
+      "status_detail": "5:55 - 1st",
+      "away_score": 24,
+      "home_score": 26,
       "pick_result": null
     },
     {
@@ -62,9 +62,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:26 - 1st",
-      "away_score": 10,
-      "home_score": 4,
+      "status_detail": "7:37 - 1st",
+      "away_score": 23,
+      "home_score": 29,
       "pick_result": null
     },
     {
@@ -969,5 +969,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-16 03:08 PM PST"
+  "scores_updated_at": "2026-12-16 03:28 PM PST"
 }
