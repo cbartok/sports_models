@@ -290,18 +290,18 @@
       "best_of": 3,
       "match_date": "2026-12-16",
       "start_time": "2026-12-16T16:30Z",
-      "status": "Preview",
-      "status_detail": "12/16 - 1:15 PM EST",
+      "status": "Live",
+      "status_detail": "1st",
       "player_a": "Liv Boulard",
       "player_b": "Lisa Pigato",
-      "score": "",
+      "score": "1-2",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Lisa Pigato",
       "fav_prob": 0.6737,
       "fair_ml_a_str": "+206",
       "fair_ml_b_str": "-206",
-      "locked": false,
+      "locked": true,
       "win_prob_a": 0.3263,
       "win_prob_b": 0.6737,
       "fair_ml_a": 206,
@@ -351,7 +351,7 @@
       "match_date": "2026-12-16",
       "start_time": "2026-12-16T18:00Z",
       "status": "Preview",
-      "status_detail": "12/16 - 2:00 PM EST",
+      "status_detail": "12/16 - 2:20 PM EST",
       "player_a": "Maria Timofeeva",
       "player_b": "Greet Minnen",
       "score": "",
@@ -581,5 +581,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-16 10:08 AM PST"
+  "scores_updated_at": "2026-12-16 10:28 AM PST"
 }
