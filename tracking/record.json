@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-15 04:05 PM PST",
+  "updated_at": "2026-12-15 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 311,
+        "w": 312,
         "l": 273,
         "p": 0
       },
       "edge_1": {
-        "w": 198,
+        "w": 199,
         "l": 164,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-15|North Alabama|Morehead State": {
-        "game_date": "2026-12-15",
-        "away_name": "North Alabama",
-        "home_name": "Morehead State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.45
-      },
       "2026-12-15|Siena|Monmouth": {
         "game_date": "2026-12-15",
         "away_name": "Siena",
