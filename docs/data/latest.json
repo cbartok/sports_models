@@ -599,9 +599,9 @@
         "G. Warren (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:01 - 2nd",
-      "away_score": 30,
-      "home_score": 41,
+      "status_detail": "4:54 - 2nd",
+      "away_score": 37,
+      "home_score": 47,
       "pick_result": null
     },
     {
@@ -620,9 +620,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:50 - 2nd",
-      "away_score": 48,
-      "home_score": 52,
+      "status_detail": "1:37 - 2nd",
+      "away_score": 66,
+      "home_score": 65,
       "pick_result": null
     },
     {
@@ -641,9 +641,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:27 - 2nd",
-      "away_score": 57,
-      "home_score": 69,
+      "status_detail": "4:42 - 2nd",
+      "away_score": 73,
+      "home_score": 88,
       "pick_result": null
     },
     {
@@ -668,9 +668,9 @@
         "M. Alessanco (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "13:05 - 2nd",
-      "away_score": 40,
-      "home_score": 40,
+      "status_detail": "6:54 - 2nd",
+      "away_score": 48,
+      "home_score": 50,
       "pick_result": null
     },
     {
@@ -689,9 +689,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:15 - 2nd",
-      "away_score": 46,
-      "home_score": 67,
+      "status_detail": "3:52 - 2nd",
+      "away_score": 51,
+      "home_score": 88,
       "pick_result": null
     },
     {
@@ -710,9 +710,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:17 - 2nd",
-      "away_score": 43,
-      "home_score": 52,
+      "status_detail": "7:43 - 2nd",
+      "away_score": 56,
+      "home_score": 75,
       "pick_result": null
     },
     {
@@ -733,9 +733,9 @@
         "C. Chandler (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "12:14 - 2nd",
-      "away_score": 45,
-      "home_score": 79,
+      "status_detail": "4:01 - 2nd",
+      "away_score": 52,
+      "home_score": 101,
       "pick_result": null
     },
     {
@@ -754,11 +754,11 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:59 - 1st",
-      "away_score": 14,
-      "home_score": 20,
+      "status_detail": "1:13 - 1st",
+      "away_score": 24,
+      "home_score": 33,
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-15 07:28 PM PST"
+  "scores_updated_at": "2026-12-15 07:48 PM PST"
 }
