@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 11:08 PM PST",
+  "updated_at": "2026-12-16 12:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -592,6 +592,28 @@
         "best_bet_player": "Sara Sorribes Tormo",
         "best_ml": 162,
         "best_ev": 0.6061
+      },
+      "wta_187609": {
+        "match_date": "2026-12-16",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Maria Timofeeva",
+        "player_b": "Greet Minnen",
+        "best_bet_side": "A",
+        "best_bet_player": "Maria Timofeeva",
+        "best_ml": 126,
+        "best_ev": 0.1917
+      },
+      "wta_187606": {
+        "match_date": "2026-12-17",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Jenny Lim",
+        "player_b": "Aneta Kucmova",
+        "best_bet_side": "B",
+        "best_bet_player": "Aneta Kucmova",
+        "best_ml": 167,
+        "best_ev": 0.7873
       }
     }
   }
