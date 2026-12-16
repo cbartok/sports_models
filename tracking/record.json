@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 02:35 PM PST",
+  "updated_at": "2026-12-16 03:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -947,7 +947,7 @@
         "away_name": "LA Clippers",
         "home_name": "Charlotte Hornets",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 4.5,
         "prediction": 2.69
       },
       "2026-12-16|Phoenix Suns|Detroit Pistons": {
@@ -956,7 +956,7 @@
         "home_name": "Detroit Pistons",
         "neutral": 0,
         "spread": 5.5,
-        "prediction": 3.4
+        "prediction": 4.88
       },
       "2026-12-16|Golden State Warriors|Indiana Pacers": {
         "game_date": "2026-12-16",
@@ -988,7 +988,7 @@
         "home_name": "Toronto Raptors",
         "neutral": 0,
         "spread": 4.5,
-        "prediction": 2.46
+        "prediction": 1.92
       },
       "2026-12-16|Utah Jazz|Chicago Bulls": {
         "game_date": "2026-12-16",
