@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15 06:08 PM PST",
+  "updated_at": "2026-12-15 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 318,
-        "l": 279,
+        "w": 320,
+        "l": 282,
         "p": 0
       },
       "edge_1": {
-        "w": 204,
-        "l": 168,
+        "w": 205,
+        "l": 170,
         "p": 0
       },
       "edge_2": {
-        "w": 99,
-        "l": 80,
+        "w": 100,
+        "l": 82,
         "p": 0
       },
       "edge_3": {
         "w": 45,
-        "l": 31,
+        "l": 32,
         "p": 0
       }
     },
@@ -142,46 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-15|Drexel|Pitt": {
-        "game_date": "2026-12-15",
-        "away_name": "Drexel",
-        "home_name": "Pitt",
-        "neutral": 0,
-        "spread": 20.5,
-        "prediction": 20.52
-      },
-      "2026-12-15|UNC|NC State": {
-        "game_date": "2026-12-15",
-        "away_name": "UNC",
-        "home_name": "NC State",
-        "neutral": 1,
-        "spread": 1.5,
-        "prediction": -1.14
-      },
-      "2026-12-15|UNC Greensboro|Seton Hall": {
-        "game_date": "2026-12-15",
-        "away_name": "UNC Greensboro",
-        "home_name": "Seton Hall",
-        "neutral": 0,
-        "spread": 21.5,
-        "prediction": 23.75
-      },
-      "2026-12-15|Incarnate Word|Texas Tech": {
-        "game_date": "2026-12-15",
-        "away_name": "Incarnate Word",
-        "home_name": "Texas Tech",
-        "neutral": 0,
-        "spread": 34.5,
-        "prediction": 33.91
-      },
-      "2026-12-15|Mississippi Valley State|Mississippi State": {
-        "game_date": "2026-12-15",
-        "away_name": "Mississippi Valley State",
-        "home_name": "Mississippi State",
-        "neutral": 0,
-        "spread": 32.5,
-        "prediction": 26.26
-      },
       "2026-12-15|Texas A&M-Commerce|Central Arkansas": {
         "game_date": "2026-12-15",
         "away_name": "Texas A&M-Commerce",
