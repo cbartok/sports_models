@@ -171,12 +171,12 @@
       "best_of": 3,
       "match_date": "2026-12-17",
       "start_time": "2026-12-17T15:30Z",
-      "status": "Live",
-      "status_detail": "2nd",
+      "status": "Final",
+      "status_detail": "Final",
       "player_a": "Mia Ristic",
       "player_b": "Ekaterina Alexandrova",
-      "score": "5-7, 1-1",
-      "winner_side": null,
+      "score": "5-7, 2-6",
+      "winner_side": "B",
       "fav_side": "B",
       "fav_player": "Ekaterina Alexandrova",
       "fav_prob": 0.7599,
@@ -472,5 +472,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-17 08:28 AM PST"
+  "scores_updated_at": "2026-12-17 08:48 AM PST"
 }
