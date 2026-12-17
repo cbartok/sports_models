@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-16 09:28 PM PST",
+  "updated_at": "2026-12-16 09:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 345,
+        "w": 346,
         "l": 317,
         "p": 0
       },
       "edge_1": {
-        "w": 218,
+        "w": 219,
         "l": 196,
         "p": 0
       },
       "edge_2": {
-        "w": 108,
+        "w": 109,
         "l": 97,
         "p": 0
       },
       "edge_3": {
-        "w": 49,
+        "w": 50,
         "l": 38,
         "p": 0
       }
@@ -141,16 +141,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-16|Southern|Oregon": {
-        "game_date": "2026-12-16",
-        "away_name": "Southern",
-        "home_name": "Oregon",
-        "neutral": 0,
-        "spread": 29.5,
-        "prediction": 25.95
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-18|Cincinnati|Alabama": {
         "game_date": "2026-12-18",

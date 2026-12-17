@@ -962,12 +962,12 @@
       "home_injuries": [
         "T. Bol Bowen (F, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "5:04 - 2nd",
-      "away_score": 72,
-      "home_score": 89,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 85,
+      "home_score": 100,
+      "pick_result": "W"
     }
   ],
-  "scores_updated_at": "2026-12-16 09:28 PM PST"
+  "scores_updated_at": "2026-12-16 09:48 PM PST"
 }
