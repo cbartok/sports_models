@@ -7,7 +7,7 @@
       "espn_id": "401910130",
       "date": "2026-12-17",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-18T00:00Z",
+      "start_time_utc": "2026-12-18T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -19,8 +19,8 @@
       "home_abbr": "IND",
       "away_name": "Portland Trail Blazers",
       "home_name": "Indiana Pacers",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -2.5,
       "prediction": 3.16,
       "difference": 5.66,
@@ -37,13 +37,14 @@
       "away_injuries": [
         "Jrue Holiday (Out)",
         "Damian Lillard (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910131",
       "date": "2026-12-17",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-18T00:00Z",
+      "start_time_utc": "2026-12-18T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -55,8 +56,8 @@
       "home_abbr": "PHI",
       "away_name": "Dallas Mavericks",
       "home_name": "Philadelphia 76ers",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 8.5,
       "prediction": 3.27,
       "difference": -5.23,
@@ -73,13 +74,14 @@
       "away_injuries": [
         "Kyrie Irving (Q)",
         "P.J. Washington (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910132",
       "date": "2026-12-17",
       "tip_pt": "6:00 PM PT",
-      "start_time_utc": "2026-12-18T02:00Z",
+      "start_time_utc": "2026-12-18T02:00:00Z",
       "start_time_pt": "6:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -91,8 +93,8 @@
       "home_abbr": "DEN",
       "away_name": "Atlanta Hawks",
       "home_name": "Denver Nuggets",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 4.5,
       "prediction": 7.67,
       "difference": 3.17,
@@ -106,7 +108,9 @@
       "away_injuries": [
         "Jalen Johnson (Out)",
         "CJ McCollum (Out)"
-      ]
+      ],
+      "pick_result": null
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-17 09:08 AM PST"
 }
