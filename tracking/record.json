@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 06:50 AM PST",
+  "updated_at": "2026-12-17 08:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -124,19 +124,19 @@
     },
     "tennis": {
       "all_ev": {
-        "w": 6,
+        "w": 7,
         "l": 7,
-        "units": 0.09
+        "units": 0.73
       },
       "ev_2_5": {
-        "w": 6,
+        "w": 7,
         "l": 7,
-        "units": 0.09
+        "units": 0.73
       },
       "ev_5_0": {
-        "w": 4,
+        "w": 5,
         "l": 7,
-        "units": -2.07
+        "units": -1.43
       }
     }
   },
@@ -687,17 +687,6 @@
     "golf": {},
     "nba": {},
     "tennis": {
-      "wta_187607": {
-        "match_date": "2026-12-17",
-        "tour": "WTA",
-        "tournament": "Open BLS de Limoges",
-        "player_a": "Anna-Lena Friedsam",
-        "player_b": "Jessika Ponchet",
-        "best_bet_side": "B",
-        "best_bet_player": "Jessika Ponchet",
-        "best_ml": -156,
-        "best_ev": 0.0562
-      },
       "wta_187604": {
         "match_date": "2026-12-18",
         "tour": "WTA",

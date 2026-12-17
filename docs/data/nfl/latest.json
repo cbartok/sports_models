@@ -8,7 +8,7 @@
       "home_name": "LA Chargers",
       "neutral": 0,
       "spread": -10.5,
-      "start_time_utc": "2026-12-18T01:15Z",
+      "start_time_utc": "2026-12-18T01:15:00Z",
       "start_time_pt": "5:15 PM PT",
       "away_qb": "Brock Purdy",
       "home_qb": "Justin Herbert",
@@ -22,7 +22,12 @@
       "home_injuries": [
         "D. Henley (LB, Out)",
         "K. Vidal (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/17 - 8:15 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 19",
@@ -312,5 +317,6 @@
       ],
       "home_injuries": []
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-17 08:08 AM PST"
 }
