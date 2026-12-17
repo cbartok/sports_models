@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 05:04 AM PST",
+  "updated_at": "2026-12-17 06:34 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -125,18 +125,18 @@
     "tennis": {
       "all_ev": {
         "w": 6,
-        "l": 7,
-        "units": 0.09
+        "l": 8,
+        "units": -0.91
       },
       "ev_2_5": {
         "w": 6,
-        "l": 7,
-        "units": 0.09
+        "l": 8,
+        "units": -0.91
       },
       "ev_5_0": {
         "w": 4,
-        "l": 7,
-        "units": -2.07
+        "l": 8,
+        "units": -3.07
       }
     }
   },
@@ -687,17 +687,6 @@
     "golf": {},
     "nba": {},
     "tennis": {
-      "wta_187606": {
-        "match_date": "2026-12-17",
-        "tour": "WTA",
-        "tournament": "Open BLS de Limoges",
-        "player_a": "Jenny Lim",
-        "player_b": "Aneta Kucmova",
-        "best_bet_side": "B",
-        "best_bet_player": "Aneta Kucmova",
-        "best_ml": 167,
-        "best_ev": 0.7873
-      },
       "wta_187607": {
         "match_date": "2026-12-17",
         "tour": "WTA",
@@ -708,6 +697,17 @@
         "best_bet_player": "Jessika Ponchet",
         "best_ml": -156,
         "best_ev": 0.0562
+      },
+      "wta_187604": {
+        "match_date": "2026-12-18",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Greet Minnen",
+        "player_b": "Lisa Pigato",
+        "best_bet_side": "B",
+        "best_bet_player": "Lisa Pigato",
+        "best_ml": 248,
+        "best_ev": 0.3241
       }
     }
   }
