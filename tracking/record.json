@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-16 08:08 PM PST",
+  "updated_at": "2026-12-16 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 342,
+        "w": 345,
         "l": 316,
         "p": 0
       },
       "edge_1": {
-        "w": 215,
+        "w": 218,
         "l": 195,
         "p": 0
       },
       "edge_2": {
-        "w": 107,
+        "w": 108,
         "l": 96,
         "p": 0
       },
       "edge_3": {
-        "w": 48,
+        "w": 49,
         "l": 37,
         "p": 0
       }
@@ -149,30 +149,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": 1.16
-      },
-      "2026-12-16|LIU|Louisville": {
-        "game_date": "2026-12-16",
-        "away_name": "LIU",
-        "home_name": "Louisville",
-        "neutral": 0,
-        "spread": 34.5,
-        "prediction": 30.99
-      },
-      "2026-12-16|Memphis|Texas": {
-        "game_date": "2026-12-16",
-        "away_name": "Memphis",
-        "home_name": "Texas",
-        "neutral": 0,
-        "spread": 15.5,
-        "prediction": 14.45
-      },
-      "2026-12-16|Portland|Utah": {
-        "game_date": "2026-12-16",
-        "away_name": "Portland",
-        "home_name": "Utah",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 8.74
       },
       "2026-12-16|Southern|Oregon": {
         "game_date": "2026-12-16",
