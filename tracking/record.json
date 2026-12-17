@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-16 06:05 PM PST",
+  "updated_at": "2026-12-16 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 329,
-        "l": 297,
+        "w": 333,
+        "l": 306,
         "p": 0
       },
       "edge_1": {
-        "w": 209,
-        "l": 180,
+        "w": 212,
+        "l": 187,
         "p": 0
       },
       "edge_2": {
-        "w": 103,
-        "l": 89,
+        "w": 105,
+        "l": 92,
         "p": 0
       },
       "edge_3": {
@@ -142,30 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-16|Alabama State|West Florida": {
-        "game_date": "2026-12-16",
-        "away_name": "Alabama State",
-        "home_name": "West Florida",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 5.84
-      },
-      "2026-12-16|Alabama|South Florida": {
-        "game_date": "2026-12-16",
-        "away_name": "Alabama",
-        "home_name": "South Florida",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -5.11
-      },
-      "2026-12-16|Albany (NY)|St. Bonaventure": {
-        "game_date": "2026-12-16",
-        "away_name": "Albany (NY)",
-        "home_name": "St. Bonaventure",
-        "neutral": 0,
-        "spread": 20.5,
-        "prediction": 20.66
-      },
       "2026-12-16|Alcorn State|Miami (FL)": {
         "game_date": "2026-12-16",
         "away_name": "Alcorn State",
@@ -173,14 +149,6 @@
         "neutral": 0,
         "spread": 47.5,
         "prediction": 42.54
-      },
-      "2026-12-16|Canisius|Syracuse": {
-        "game_date": "2026-12-16",
-        "away_name": "Canisius",
-        "home_name": "Syracuse",
-        "neutral": 0,
-        "spread": 32.5,
-        "prediction": 30.98
       },
       "2026-12-16|Charleston Southern|North Florida": {
         "game_date": "2026-12-16",
@@ -190,30 +158,6 @@
         "spread": 3.5,
         "prediction": 1.34
       },
-      "2026-12-16|Coastal Carolina|Georgia Southern": {
-        "game_date": "2026-12-16",
-        "away_name": "Coastal Carolina",
-        "home_name": "Georgia Southern",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 3.24
-      },
-      "2026-12-16|Florida International|UCF": {
-        "game_date": "2026-12-16",
-        "away_name": "Florida International",
-        "home_name": "UCF",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 17.1
-      },
-      "2026-12-16|Georgia State|James Madison": {
-        "game_date": "2026-12-16",
-        "away_name": "Georgia State",
-        "home_name": "James Madison",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 8.87
-      },
       "2026-12-16|Jacksonville|Florida State": {
         "game_date": "2026-12-16",
         "away_name": "Jacksonville",
@@ -221,22 +165,6 @@
         "neutral": 0,
         "spread": 23.5,
         "prediction": 21.29
-      },
-      "2026-12-16|Longwood|Elon": {
-        "game_date": "2026-12-16",
-        "away_name": "Longwood",
-        "home_name": "Elon",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 4.43
-      },
-      "2026-12-16|Maryland-Eastern Shore|St. Joseph's": {
-        "game_date": "2026-12-16",
-        "away_name": "Maryland-Eastern Shore",
-        "home_name": "St. Joseph's",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 25.05
       },
       "2026-12-16|Miami (OH)|Bowling Green State": {
         "game_date": "2026-12-16",
@@ -254,14 +182,6 @@
         "spread": 28.5,
         "prediction": 30.21
       },
-      "2026-12-16|Oakland|Toledo": {
-        "game_date": "2026-12-16",
-        "away_name": "Oakland",
-        "home_name": "Toledo",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 8.47
-      },
       "2026-12-16|Ohio|Ball State": {
         "game_date": "2026-12-16",
         "away_name": "Ohio",
@@ -277,30 +197,6 @@
         "neutral": 0,
         "spread": 2.5,
         "prediction": 2.54
-      },
-      "2026-12-16|Stetson|Wright State": {
-        "game_date": "2026-12-16",
-        "away_name": "Stetson",
-        "home_name": "Wright State",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 15.19
-      },
-      "2026-12-16|UNC Asheville|Queens (NC)": {
-        "game_date": "2026-12-16",
-        "away_name": "UNC Asheville",
-        "home_name": "Queens (NC)",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 7.86
-      },
-      "2026-12-16|USC Upstate|Butler": {
-        "game_date": "2026-12-16",
-        "away_name": "USC Upstate",
-        "home_name": "Butler",
-        "neutral": 0,
-        "spread": 22.5,
-        "prediction": 23.65
       },
       "2026-12-16|Lipscomb|Western Kentucky": {
         "game_date": "2026-12-16",

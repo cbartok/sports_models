@@ -642,9 +642,22 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-15,nba,Denver Nuggets,Portland Trail Blazers,0,-2.5,-1.99,0.51,120,111,-9,L
 2026-12-15,nba,San Antonio Spurs,Cleveland Cavaliers,0,-3.5,-5.01,-1.51,117,113,-4,W
 2026-12-16,cbb,Akron,Buffalo,0,-4.5,-4.94,-0.44,85,73,-12,W
+2026-12-16,cbb,Alabama,South Florida,0,-6.5,-5.11,1.39,102,91,-11,L
+2026-12-16,cbb,Alabama State,West Florida,0,3.5,5.84,2.34,58,57,-1,L
+2026-12-16,cbb,Albany (NY),St. Bonaventure,0,20.5,20.66,0.16,60,77,17,L
+2026-12-16,cbb,Canisius,Syracuse,0,32.5,30.98,-1.52,47,104,57,L
+2026-12-16,cbb,Coastal Carolina,Georgia Southern,0,2.5,3.24,0.74,90,77,-13,L
 2026-12-16,cbb,Dartmouth,Temple,0,10.5,10.59,0.09,66,81,15,W
+2026-12-16,cbb,Florida International,UCF,0,17.5,17.1,-0.4,85,76,-9,W
+2026-12-16,cbb,Georgia State,James Madison,0,7.5,8.87,1.37,66,71,5,L
+2026-12-16,cbb,Longwood,Elon,0,1.5,4.43,2.93,85,90,5,W
+2026-12-16,cbb,Maryland-Eastern Shore,St. Joseph's,0,27.5,25.05,-2.45,41,77,36,L
 2026-12-16,cbb,Norfolk State,Columbia,0,10.5,14.23,3.73,77,89,12,W
+2026-12-16,cbb,Oakland,Toledo,0,5.5,8.47,2.97,83,84,1,L
 2026-12-16,cbb,Sacred Heart,Georgetown,0,22.5,22.78,0.28,79,97,18,L
 2026-12-16,cbb,St. Peter's,Rutgers,0,22.5,25.15,2.65,67,85,18,L
+2026-12-16,cbb,Stetson,Wright State,0,17.5,15.19,-2.31,79,94,15,W
+2026-12-16,cbb,UNC Asheville,Queens (NC),0,9.5,7.86,-1.64,58,76,18,L
+2026-12-16,cbb,USC Upstate,Butler,0,22.5,23.65,1.15,48,88,40,W
 2026-12-16,cbb,UT-Martin,Penn State,0,8.5,10.05,1.55,67,85,18,W
 2026-12-16,cbb,West Georgia,Georgia,0,29.5,31.13,1.63,71,90,19,L
