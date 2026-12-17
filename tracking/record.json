@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 05:02 AM PST",
+  "updated_at": "2026-12-17 05:04 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -560,7 +560,7 @@
         "home_name": "LA Chargers",
         "neutral": 0,
         "spread": -10.5,
-        "prediction": -10.56
+        "prediction": -9.82
       },
       "2026-12-19|Chicago|Buffalo": {
         "game_date": "2026-12-19",
@@ -592,7 +592,7 @@
         "home_name": "Pittsburgh",
         "neutral": 0,
         "spread": 2.5,
-        "prediction": 1.81
+        "prediction": 1.57
       },
       "2026-12-20|Cincinnati|Carolina": {
         "game_date": "2026-12-20",
@@ -608,7 +608,7 @@
         "home_name": "NY Giants",
         "neutral": 0,
         "spread": 3.0,
-        "prediction": 0.93
+        "prediction": 0.69
       },
       "2026-12-20|Dallas|LA Rams": {
         "game_date": "2026-12-20",
@@ -623,7 +623,7 @@
         "away_name": "Denver",
         "home_name": "Las Vegas",
         "neutral": 0,
-        "spread": -6.5,
+        "spread": -7.0,
         "prediction": -6.2
       },
       "2026-12-20|Detroit|Minnesota": {
@@ -639,15 +639,15 @@
         "away_name": "Indianapolis",
         "home_name": "Tennessee",
         "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.39
+        "spread": -1.5,
+        "prediction": -1.05
       },
       "2026-12-20|Jacksonville|Houston": {
         "game_date": "2026-12-20",
         "away_name": "Jacksonville",
         "home_name": "Houston",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 3.0,
         "prediction": -2.81
       },
       "2026-12-20|Miami|Green Bay": {
@@ -656,14 +656,14 @@
         "home_name": "Green Bay",
         "neutral": 0,
         "spread": 13.5,
-        "prediction": 13.38
+        "prediction": 13.77
       },
       "2026-12-20|NY Jets|Arizona": {
         "game_date": "2026-12-20",
         "away_name": "NY Jets",
         "home_name": "Arizona",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -5.5,
         "prediction": -2.16
       },
       "2026-12-20|New Orleans|Tampa Bay": {
