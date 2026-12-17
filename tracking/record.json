@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 04:35 PM PST",
+  "updated_at": "2026-12-16 05:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1027,16 +1027,16 @@
         "away_name": "Milwaukee Bucks",
         "home_name": "Houston Rockets",
         "neutral": 0,
-        "spread": 15.5,
-        "prediction": 14.64
+        "spread": 16.5,
+        "prediction": 15.91
       },
       "2026-12-16|Los Angeles Lakers|Minnesota Timberwolves": {
         "game_date": "2026-12-16",
         "away_name": "Los Angeles Lakers",
         "home_name": "Minnesota Timberwolves",
         "neutral": 0,
-        "spread": 2.5,
-        "prediction": 0.75
+        "spread": -1.5,
+        "prediction": -1.02
       }
     },
     "tennis": {
