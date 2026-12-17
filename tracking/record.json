@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 09:48 PM PST",
+  "updated_at": "2026-12-17 12:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -584,6 +584,17 @@
         "best_bet_player": "Aneta Kucmova",
         "best_ml": 167,
         "best_ev": 0.7873
+      },
+      "wta_187607": {
+        "match_date": "2026-12-17",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Anna-Lena Friedsam",
+        "player_b": "Jessika Ponchet",
+        "best_bet_side": "B",
+        "best_bet_player": "Jessika Ponchet",
+        "best_ml": -156,
+        "best_ev": 0.0562
       }
     }
   }
