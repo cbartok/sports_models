@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 07:28 PM PST",
+  "updated_at": "2026-12-16 07:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,7 +102,7 @@
     },
     "nba": {
       "all": {
-        "w": 34,
+        "w": 35,
         "l": 36,
         "p": 0
       },
@@ -646,14 +646,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-16|Miami Heat|Memphis Grizzlies": {
-        "game_date": "2026-12-16",
-        "away_name": "Miami Heat",
-        "home_name": "Memphis Grizzlies",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.54
-      },
       "2026-12-16|New York Knicks|New Orleans Pelicans": {
         "game_date": "2026-12-16",
         "away_name": "New York Knicks",
