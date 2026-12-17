@@ -235,12 +235,12 @@
       "best_of": 3,
       "match_date": "2026-12-17",
       "start_time": "2026-12-17T17:00Z",
-      "status": "Live",
-      "status_detail": "2nd",
+      "status": "Final",
+      "status_detail": "Final",
       "player_a": "Sara Sorribes Tormo",
       "player_b": "Alice Tubello",
-      "score": "3-6, 1-2",
-      "winner_side": null,
+      "score": "3-6, 1-6",
+      "winner_side": "B",
       "fav_side": "B",
       "fav_player": "Alice Tubello",
       "fav_prob": 0.5032,
@@ -472,5 +472,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2026-12-17 10:08 AM PST"
+  "scores_updated_at": "2026-12-17 10:28 AM PST"
 }
