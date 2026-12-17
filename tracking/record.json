@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16 07:05 PM PST",
+  "updated_at": "2026-12-16 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 337,
-        "l": 311,
+        "w": 340,
+        "l": 313,
         "p": 0
       },
       "edge_1": {
-        "w": 214,
+        "w": 215,
         "l": 192,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-16|Bellarmine|Southern Indiana": {
-        "game_date": "2026-12-16",
-        "away_name": "Bellarmine",
-        "home_name": "Southern Indiana",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -1.35
-      },
       "2026-12-16|Louisiana-Monroe|Louisiana": {
         "game_date": "2026-12-16",
         "away_name": "Louisiana-Monroe",
@@ -157,38 +149,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 9.67
-      },
-      "2026-12-16|Mercyhurst|Northwestern": {
-        "game_date": "2026-12-16",
-        "away_name": "Mercyhurst",
-        "home_name": "Northwestern",
-        "neutral": 0,
-        "spread": 16.5,
-        "prediction": 16.87
-      },
-      "2026-12-16|Morehead State|Tennessee": {
-        "game_date": "2026-12-16",
-        "away_name": "Morehead State",
-        "home_name": "Tennessee",
-        "neutral": 0,
-        "spread": 31.5,
-        "prediction": 31.91
-      },
-      "2026-12-16|Oral Roberts|Oklahoma State": {
-        "game_date": "2026-12-16",
-        "away_name": "Oral Roberts",
-        "home_name": "Oklahoma State",
-        "neutral": 0,
-        "spread": 24.5,
-        "prediction": 24.26
-      },
-      "2026-12-16|South Alabama|Arkansas State": {
-        "game_date": "2026-12-16",
-        "away_name": "South Alabama",
-        "home_name": "Arkansas State",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 6.49
       },
       "2026-12-16|Winthrop|North Texas": {
         "game_date": "2026-12-16",

@@ -646,6 +646,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-16,cbb,Alabama State,West Florida,0,3.5,5.84,2.34,58,57,-1,L
 2026-12-16,cbb,Albany (NY),St. Bonaventure,0,20.5,20.66,0.16,60,77,17,L
 2026-12-16,cbb,Alcorn State,Miami (FL),0,47.5,42.54,-4.96,56,119,63,L
+2026-12-16,cbb,Bellarmine,Southern Indiana,0,-2.5,-1.35,1.15,67,74,7,W
 2026-12-16,cbb,Canisius,Syracuse,0,32.5,30.98,-1.52,47,104,57,L
 2026-12-16,cbb,Charleston Southern,North Florida,0,3.5,1.34,-2.16,86,91,5,L
 2026-12-16,cbb,Coastal Carolina,Georgia Southern,0,2.5,3.24,0.74,90,77,-13,L
@@ -656,13 +657,17 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-16,cbb,Lipscomb,Western Kentucky,0,14.5,13.42,-1.08,81,97,16,L
 2026-12-16,cbb,Longwood,Elon,0,1.5,4.43,2.93,85,90,5,W
 2026-12-16,cbb,Maryland-Eastern Shore,St. Joseph's,0,27.5,25.05,-2.45,41,77,36,L
+2026-12-16,cbb,Mercyhurst,Northwestern,0,16.5,16.87,0.37,67,75,8,L
 2026-12-16,cbb,Miami (OH),Bowling Green State,0,-1.5,-2.15,-0.65,86,83,-3,W
+2026-12-16,cbb,Morehead State,Tennessee,0,31.5,31.91,0.41,41,82,41,W
 2026-12-16,cbb,Norfolk State,Columbia,0,10.5,14.23,3.73,77,89,12,W
 2026-12-16,cbb,Northern Arizona,West Virginia,0,28.5,30.21,1.71,65,82,17,L
 2026-12-16,cbb,Oakland,Toledo,0,5.5,8.47,2.97,83,84,1,L
 2026-12-16,cbb,Ohio,Ball State,0,-4.5,-3.35,1.15,83,78,-5,L
 2026-12-16,cbb,Old Dominion,Marshall,0,2.5,2.54,0.04,75,88,13,W
+2026-12-16,cbb,Oral Roberts,Oklahoma State,0,24.5,24.26,-0.24,64,79,15,W
 2026-12-16,cbb,Sacred Heart,Georgetown,0,22.5,22.78,0.28,79,97,18,L
+2026-12-16,cbb,South Alabama,Arkansas State,0,6.5,6.49,-0.01,53,83,30,L
 2026-12-16,cbb,South Carolina State,Chattanooga,0,13.5,10.31,-3.19,63,74,11,W
 2026-12-16,cbb,St. Peter's,Rutgers,0,22.5,25.15,2.65,67,85,18,L
 2026-12-16,cbb,Stetson,Wright State,0,17.5,15.19,-2.31,79,94,15,W
