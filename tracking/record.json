@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 03:05 PM PST",
+  "updated_at": "2026-12-17 03:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -699,8 +699,8 @@
         "away_name": "Dallas Mavericks",
         "home_name": "Philadelphia 76ers",
         "neutral": 0,
-        "spread": 7.5,
-        "prediction": 3.41
+        "spread": 8.5,
+        "prediction": 4.84
       },
       "2026-12-17|Atlanta Hawks|Denver Nuggets": {
         "game_date": "2026-12-17",
