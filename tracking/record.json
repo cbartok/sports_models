@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16 07:48 PM PST",
+  "updated_at": "2026-12-16 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 342,
-        "l": 315,
+        "l": 316,
         "p": 0
       },
       "edge_1": {
         "w": 215,
-        "l": 194,
+        "l": 195,
         "p": 0
       },
       "edge_2": {
         "w": 107,
-        "l": 95,
+        "l": 96,
         "p": 0
       },
       "edge_3": {
         "w": 48,
-        "l": 36,
+        "l": 37,
         "p": 0
       }
     },
@@ -102,13 +102,13 @@
     },
     "nba": {
       "all": {
-        "w": 35,
-        "l": 36,
+        "w": 36,
+        "l": 37,
         "p": 0
       },
       "edge_1": {
         "w": 22,
-        "l": 23,
+        "l": 24,
         "p": 0
       },
       "edge_2": {
@@ -173,14 +173,6 @@
         "neutral": 0,
         "spread": 10.5,
         "prediction": 8.74
-      },
-      "2026-12-16|Utah Valley|Boise State": {
-        "game_date": "2026-12-16",
-        "away_name": "Utah Valley",
-        "home_name": "Boise State",
-        "neutral": 0,
-        "spread": 16.5,
-        "prediction": 13.28
       },
       "2026-12-16|Southern|Oregon": {
         "game_date": "2026-12-16",
@@ -622,22 +614,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-16|New York Knicks|New Orleans Pelicans": {
-        "game_date": "2026-12-16",
-        "away_name": "New York Knicks",
-        "home_name": "New Orleans Pelicans",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -7.57
-      },
-      "2026-12-16|Milwaukee Bucks|Houston Rockets": {
-        "game_date": "2026-12-16",
-        "away_name": "Milwaukee Bucks",
-        "home_name": "Houston Rockets",
-        "neutral": 0,
-        "spread": 16.5,
-        "prediction": 15.91
-      },
       "2026-12-16|Los Angeles Lakers|Minnesota Timberwolves": {
         "game_date": "2026-12-16",
         "away_name": "Los Angeles Lakers",

@@ -807,9 +807,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "4:05 - 2nd",
-      "away_score": 46,
-      "home_score": 48,
+      "status_detail": "End of 2nd",
+      "away_score": 54,
+      "home_score": 54,
       "pick_result": null
     },
     {
@@ -872,9 +872,9 @@
         "G. Dynes (C, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:31 - 2nd",
-      "away_score": 47,
-      "home_score": 66,
+      "status_detail": "End of 2nd",
+      "away_score": 57,
+      "home_score": 73,
       "pick_result": null
     },
     {
@@ -898,9 +898,9 @@
         "M. Lewis (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:01 - 2nd",
-      "away_score": 53,
-      "home_score": 60,
+      "status_detail": "4:02 - 2nd",
+      "away_score": 66,
+      "home_score": 73,
       "pick_result": null
     },
     {
@@ -919,9 +919,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "4:11 - 2nd",
-      "away_score": 53,
-      "home_score": 61,
+      "status_detail": "0:54 - 2nd",
+      "away_score": 63,
+      "home_score": 72,
       "pick_result": null
     },
     {
@@ -939,11 +939,11 @@
       "difference": -3.22,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "3:45 - 2nd",
-      "away_score": 48,
-      "home_score": 79,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 53,
+      "home_score": 87,
+      "pick_result": "L"
     },
     {
       "date": "Dec 16",
@@ -963,11 +963,11 @@
         "T. Bol Bowen (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "14:58 - 1st",
-      "away_score": 11,
-      "home_score": 13,
+      "status_detail": "7:52 - 1st",
+      "away_score": 28,
+      "home_score": 30,
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-16 07:48 PM PST"
+  "scores_updated_at": "2026-12-16 08:08 PM PST"
 }
