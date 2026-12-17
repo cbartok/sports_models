@@ -437,7 +437,7 @@
       "start_time_pt": "6:47 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "3:59 - 3rd",
+      "status_detail": "7:57 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -445,8 +445,8 @@
       "home_abbr": "MIN",
       "away_name": "Los Angeles Lakers",
       "home_name": "Minnesota Timberwolves",
-      "away_score": 86,
-      "home_score": 81,
+      "away_score": 105,
+      "home_score": 103,
       "spread": -1.5,
       "prediction": -1.75,
       "difference": -0.25,
@@ -466,5 +466,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-16 08:28 PM PST"
+  "scores_updated_at": "2026-12-16 08:48 PM PST"
 }

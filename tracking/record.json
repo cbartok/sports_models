@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16 08:28 PM PST",
+  "updated_at": "2026-12-16 08:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 345,
-        "l": 316,
+        "l": 317,
         "p": 0
       },
       "edge_1": {
         "w": 218,
-        "l": 195,
+        "l": 196,
         "p": 0
       },
       "edge_2": {
         "w": 108,
-        "l": 96,
+        "l": 97,
         "p": 0
       },
       "edge_3": {
         "w": 49,
-        "l": 37,
+        "l": 38,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-16|Louisiana Tech|Troy": {
-        "game_date": "2026-12-16",
-        "away_name": "Louisiana Tech",
-        "home_name": "Troy",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": 1.16
-      },
       "2026-12-16|Southern|Oregon": {
         "game_date": "2026-12-16",
         "away_name": "Southern",
