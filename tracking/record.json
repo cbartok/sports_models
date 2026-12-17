@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:05 AM PST",
+  "updated_at": "2026-12-17 10:35 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -692,7 +692,7 @@
         "home_name": "Indiana Pacers",
         "neutral": 0,
         "spread": -2.5,
-        "prediction": 3.16
+        "prediction": 1.51
       },
       "2026-12-17|Dallas Mavericks|Philadelphia 76ers": {
         "game_date": "2026-12-17",
@@ -700,7 +700,7 @@
         "home_name": "Philadelphia 76ers",
         "neutral": 0,
         "spread": 8.5,
-        "prediction": 3.13
+        "prediction": 3.65
       },
       "2026-12-17|Atlanta Hawks|Denver Nuggets": {
         "game_date": "2026-12-17",
