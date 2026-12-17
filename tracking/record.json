@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 01:00 AM PST",
+  "updated_at": "2026-12-17 05:01 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -141,7 +141,120 @@
     }
   },
   "pending": {
-    "cbb": {},
+    "cbb": {
+      "2026-12-17|Illinois State|Murray State": {
+        "game_date": "2026-12-17",
+        "away_name": "Illinois State",
+        "home_name": "Murray State",
+        "neutral": 0,
+        "spread": 9.5,
+        "prediction": 8.65
+      },
+      "2026-12-17|Coppin State|Liberty": {
+        "game_date": "2026-12-17",
+        "away_name": "Coppin State",
+        "home_name": "Liberty",
+        "neutral": 0,
+        "spread": 21.5,
+        "prediction": 18.79
+      },
+      "2026-12-17|Holy Cross|Texas A&M": {
+        "game_date": "2026-12-17",
+        "away_name": "Holy Cross",
+        "home_name": "Texas A&M",
+        "neutral": 0,
+        "spread": 41.5,
+        "prediction": 37.62
+      },
+      "2026-12-17|Manhattan|Wagner": {
+        "game_date": "2026-12-17",
+        "away_name": "Manhattan",
+        "home_name": "Wagner",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": 5.01
+      },
+      "2026-12-17|Mount St. Mary's|Nebraska": {
+        "game_date": "2026-12-17",
+        "away_name": "Mount St. Mary's",
+        "home_name": "Nebraska",
+        "neutral": 0,
+        "spread": 34.5,
+        "prediction": 36.4
+      },
+      "2026-12-17|Middle Tennessee|UAB": {
+        "game_date": "2026-12-17",
+        "away_name": "Middle Tennessee",
+        "home_name": "UAB",
+        "neutral": 0,
+        "spread": 5.5,
+        "prediction": 3.55
+      },
+      "2026-12-17|Grambling|Duke": {
+        "game_date": "2026-12-17",
+        "away_name": "Grambling",
+        "home_name": "Duke",
+        "neutral": 0,
+        "spread": 35.5,
+        "prediction": 36.81
+      },
+      "2026-12-17|Green Bay|North Dakota": {
+        "game_date": "2026-12-17",
+        "away_name": "Green Bay",
+        "home_name": "North Dakota",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": -0.37
+      },
+      "2026-12-17|North Carolina A&T|Howard": {
+        "game_date": "2026-12-17",
+        "away_name": "North Carolina A&T",
+        "home_name": "Howard",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 7.47
+      },
+      "2026-12-17|Nicholls State|Houston Christian": {
+        "game_date": "2026-12-17",
+        "away_name": "Nicholls State",
+        "home_name": "Houston Christian",
+        "neutral": 0,
+        "spread": 9.5,
+        "prediction": 8.93
+      },
+      "2026-12-17|Bethune-Cookman|Iowa": {
+        "game_date": "2026-12-17",
+        "away_name": "Bethune-Cookman",
+        "home_name": "Iowa",
+        "neutral": 0,
+        "spread": 26.5,
+        "prediction": 21.5
+      },
+      "2026-12-17|Idaho State|UC-Davis": {
+        "game_date": "2026-12-17",
+        "away_name": "Idaho State",
+        "home_name": "UC-Davis",
+        "neutral": 0,
+        "spread": 5.5,
+        "prediction": 7.6
+      },
+      "2026-12-17|Jackson State|Oklahoma": {
+        "game_date": "2026-12-17",
+        "away_name": "Jackson State",
+        "home_name": "Oklahoma",
+        "neutral": 0,
+        "spread": 26.5,
+        "prediction": 25.22
+      },
+      "2026-12-17|Cleveland State|Oregon State": {
+        "game_date": "2026-12-17",
+        "away_name": "Cleveland State",
+        "home_name": "Oregon State",
+        "neutral": 0,
+        "spread": 21.5,
+        "prediction": 23.35
+      }
+    },
     "cfb": {
       "2026-12-18|Cincinnati|Alabama": {
         "game_date": "2026-12-18",
