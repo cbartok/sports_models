@@ -134,7 +134,7 @@ class NflDataLayer:
     def _fetch_qb_week(self, year):
         url = NFLVERSE_PLAYER_WEEK_URL.format(year=year)
         cols = [
-            "season", "week", "player_id", "position",
+            "season", "week", "player_id", "player_display_name", "position",
             "passing_epa", "rushing_epa", "attempts", "sacks_suffered", "carries",
         ]
         try:
@@ -226,10 +226,14 @@ class NflDataLayer:
         qb_wks = qb_wks.sort_values(["player_id", "season", "week"])
 
         qb_lookup, qb_latest = {}, {}
+        qb_latest_by_name = {}
         for pid, grp in qb_wks.groupby("player_id"):
             dec_epa, dec_plays, last_yr = 0.0, 0.0, None
+            disp_name = ""
             for _, r in grp.iterrows():
                 yr, wk = int(r["season"]), int(r["week"])
+                if pd.notna(r.get("player_display_name")):
+                    disp_name = str(r["player_display_name"]).strip()
                 if last_yr is not None and yr > last_yr:
                     decay = 0.70 ** (yr - last_yr)
                     dec_epa *= decay
@@ -238,8 +242,13 @@ class NflDataLayer:
                 dec_epa += float(r["qb_epa"])
                 dec_plays += float(r["qb_plays"])
                 last_yr = yr
-            qb_latest[pid] = (dec_epa + QB_PRIOR_PLAYS * QB_PRIOR_EPA) / (dec_plays + QB_PRIOR_PLAYS)
+            latest_val = (dec_epa + QB_PRIOR_PLAYS * QB_PRIOR_EPA) / (dec_plays + QB_PRIOR_PLAYS)
+            qb_latest[pid] = latest_val
+            if disp_name:
+                nkey = "".join(ch for ch in disp_name.lower() if ch.isalnum())
+                qb_latest_by_name[nkey] = latest_val
 
+        self._qb_latest_by_name = qb_latest_by_name
         return off_cum, def_cum, qb_lookup, qb_latest
 
     def _fetch_espn_scoreboard_day(self, day_dt):
@@ -278,34 +287,60 @@ class NflDataLayer:
                     "neutral": int(bool(comp.get("neutralSite", False))),
                     "away_abbr": away["team"].get("abbreviation", "").upper(),
                     "home_abbr": home["team"].get("abbreviation", "").upper(),
+                    "away_espn_id": str(away["team"].get("id", "")),
+                    "home_espn_id": str(home["team"].get("id", "")),
                     "espn_spread": spread,
                 }
             )
         return games
 
-    def _fetch_espn_out_qbs(self):
-        """Return {canonical_team_name: set of lowercased Out/Doubtful QB last names} from ESPN."""
+    def _fetch_espn_qb_statuses(self):
+        """Return {canonical_team_name: {lowercased QB name/last_name: status}} for Out/Doubtful/Questionable QBs."""
+        prio = {"Out": 3, "Doubtful": 2, "Questionable": 1}
         try:
             data = self.session.get(f"{ESPN_NFL_BASE_URL}/injuries", timeout=15).json()
             out = {}
             for grp in data.get("injuries", []):
                 tname = grp.get("displayName", "").lower()
-                qbs = set()
+                qbs = {}
                 for inj in grp.get("injuries", []):
                     st = str(inj.get("status", ""))
-                    if st not in ("Out", "Doubtful"):
+                    if st not in prio:
                         continue
                     ath = inj.get("athlete", {})
                     if ath.get("position", {}).get("abbreviation") == "QB":
                         full = str(ath.get("displayName", "")).strip().lower()
                         if full:
-                            qbs.add(full)
-                            qbs.add(full.split()[-1])
+                            for key in (full, full.split()[-1]):
+                                prev = qbs.get(key)
+                                if prev is None or prio[st] > prio[prev]:
+                                    qbs[key] = st
                 if qbs:
                     out[tname] = qbs
             return out
         except Exception:
             return {}
+
+    def _fetch_espn_out_qbs(self):
+        """Return {canonical_team_name: set of lowercased Out/Doubtful QB names} from ESPN."""
+        statuses = self._fetch_espn_qb_statuses()
+        return {
+            tname: {k for k, st in qbs.items() if st in ("Out", "Doubtful")}
+            for tname, qbs in statuses.items()
+            if any(st in ("Out", "Doubtful") for st in qbs.values())
+        }
+
+    @staticmethod
+    def _get_qb_status(canonical_team, qb_name, espn_qb_statuses):
+        if not qb_name or not espn_qb_statuses:
+            return ""
+        c_low = str(canonical_team).lower().replace("la ", "los angeles ").replace("ny ", "new york ").strip()
+        q_low = str(qb_name).strip().lower()
+        q_last = q_low.split()[-1] if q_low else ""
+        for k, qbs in espn_qb_statuses.items():
+            if k.startswith(c_low):
+                return qbs.get(q_low) or qbs.get(q_last) or ""
+        return ""
 
     @staticmethod
     def _is_qb_out(canonical_team, qb_name, espn_out_qbs):
@@ -318,6 +353,36 @@ class NflDataLayer:
             if k.startswith(c_low):
                 return (q_low in qbs) or (q_last in qbs)
         return False
+
+    def _fetch_espn_backup_qb(self, team_espn_id, canonical_team, starter_qb_name, espn_qb_statuses):
+        """Return (backup_display_name, backup_shrunk_epa) from ESPN's live depth chart (falls back to QB_PRIOR_EPA)."""
+        if not team_espn_id:
+            return "", QB_PRIOR_EPA
+        try:
+            url = f"{ESPN_NFL_BASE_URL}/teams/{team_espn_id}/depthcharts"
+            data = self.session.get(url, timeout=10).json()
+            starter_norm = "".join(ch for ch in str(starter_qb_name).lower() if ch.isalnum())
+            starter_last = str(starter_qb_name).strip().lower().split()[-1] if starter_qb_name else ""
+            qb_by_name = getattr(self, "_qb_latest_by_name", {})
+            for item in data.get("items", []) or data.get("depthchart", []):
+                pos_map = item.get("positions", {})
+                if "qb" not in pos_map:
+                    continue
+                for ath in pos_map["qb"].get("athletes", []):
+                    bname = str(ath.get("displayName") or "").strip()
+                    if not bname:
+                        continue
+                    bnorm = "".join(ch for ch in bname.lower() if ch.isalnum())
+                    blast = bname.lower().split()[-1]
+                    if bnorm == starter_norm or (starter_last and blast == starter_last):
+                        continue
+                    bst = self._get_qb_status(canonical_team, bname, espn_qb_statuses)
+                    if bst in ("Out", "Doubtful"):
+                        continue
+                    return bname, float(qb_by_name.get(bnorm, QB_PRIOR_EPA))
+        except Exception:
+            pass
+        return "", QB_PRIOR_EPA
 
     def create_dataframe(self, start_day, end_day, include_completed=False):
         start_dt = pd.to_datetime(start_day).normalize()
@@ -369,7 +434,7 @@ class NflDataLayer:
 
         years = list(range(max(2009, season - 3), season + 1))
         off_cum, def_cum, qb_lookup, qb_latest = self._build_point_in_time_tables(years)
-        espn_out_qbs = self._fetch_espn_out_qbs()
+        espn_qb_statuses = self._fetch_espn_qb_statuses()
 
         # Build each team's completed-game starting-QB EPA history for this season (for qb_delta_diff)
         completed_s = nv_s[nv_s["home_score"].notna() & nv_s["away_score"].notna()].sort_values("week")
@@ -397,14 +462,32 @@ class NflDataLayer:
 
             hqb = qb_lookup.get((hqb_id, season, wk), qb_latest.get(hqb_id, QB_PRIOR_EPA))
             aqb = qb_lookup.get((aqb_id, season, wk), qb_latest.get(aqb_id, QB_PRIOR_EPA))
-            h_starter_out = self._is_qb_out(g["home_name"], hqb_name, espn_out_qbs)
-            a_starter_out = self._is_qb_out(g["away_name"], aqb_name, espn_out_qbs)
-            if h_starter_out:
-                hqb = QB_PRIOR_EPA
-                hqb_name = f"Backup ({hqb_name.split()[-1]} Out)"
-            if a_starter_out:
-                aqb = QB_PRIOR_EPA
-                aqb_name = f"Backup ({aqb_name.split()[-1]} Out)"
+            h_qb_status = self._get_qb_status(g["home_name"], hqb_name, espn_qb_statuses)
+            a_qb_status = self._get_qb_status(g["away_name"], aqb_name, espn_qb_statuses)
+            h_starter_out = h_qb_status in ("Out", "Doubtful")
+            a_starter_out = a_qb_status in ("Out", "Doubtful")
+            h_starter_q = h_qb_status == "Questionable"
+            a_starter_q = a_qb_status == "Questionable"
+            if h_starter_out or h_starter_q:
+                h_bname, h_bepa = self._fetch_espn_backup_qb(
+                    g.get("home_espn_id", ""), g["home_name"], hqb_name, espn_qb_statuses
+                )
+                if h_starter_out:
+                    hqb = h_bepa
+                    hqb_name = f"{h_bname or 'Backup'} ({hqb_name.split()[-1]} Out)"
+                else:
+                    hqb = 0.5 * hqb + 0.5 * h_bepa
+                    hqb_name = f"{hqb_name} / {h_bname} (50/50)" if h_bname else f"{hqb_name} (Q · 50/50)"
+            if a_starter_out or a_starter_q:
+                a_bname, a_bepa = self._fetch_espn_backup_qb(
+                    g.get("away_espn_id", ""), g["away_name"], aqb_name, espn_qb_statuses
+                )
+                if a_starter_out:
+                    aqb = a_bepa
+                    aqb_name = f"{a_bname or 'Backup'} ({aqb_name.split()[-1]} Out)"
+                else:
+                    aqb = 0.5 * aqb + 0.5 * a_bepa
+                    aqb_name = f"{aqb_name} / {a_bname} (50/50)" if a_bname else f"{aqb_name} (Q · 50/50)"
 
             h_prior_qbs = [q for rwk, q in season_qb_hist.get(ht, []) if rwk < wk]
             a_prior_qbs = [q for rwk, q in season_qb_hist.get(at, []) if rwk < wk]
@@ -425,6 +508,7 @@ class NflDataLayer:
                     "away_qb": aqb_name,
                     "home_qb": hqb_name,
                     "starter_qb_out": bool(h_starter_out or a_starter_out),
+                    "starter_qb_questionable": bool(h_starter_q or a_starter_q),
                     "date": g["date"],
                     "start_time_utc": str(g.get("start_time_utc") or ""),
                     "start_time_pt": str(g.get("start_time_pt") or ""),

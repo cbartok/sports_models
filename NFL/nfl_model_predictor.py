@@ -87,7 +87,7 @@ def predict_week(start_date=None, end_date=None, output_csv="nfl_predictions.csv
         predictions[neutral_mask] = 0.5 * (predictions[neutral_mask] - rev_predictions)
 
     cols = ["date", "away_name", "home_name", "neutral", "spread"] + [
-        c for c in ("start_time_utc", "start_time_pt", "away_qb", "home_qb", "starter_qb_out") if c in data.columns
+        c for c in ("start_time_utc", "start_time_pt", "away_qb", "home_qb", "starter_qb_out", "starter_qb_questionable") if c in data.columns
     ]
     results = data[cols].copy()
 
@@ -219,7 +219,7 @@ def _compute_nfl_fresh_starter_inj_scores(season_yr):
 
 
 def _fetch_espn_nfl_injuries(max_per_team=3):
-    """Fetch Out/Doubtful NFL injuries from ESPN (best-effort, never fails predictions)."""
+    """Fetch Out/Doubtful NFL injuries (plus Questionable QBs) from ESPN (best-effort, never fails predictions)."""
     try:
         import requests
         data = requests.get("https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries", timeout=15).json()
@@ -229,12 +229,13 @@ def _fetch_espn_nfl_injuries(max_per_team=3):
             items = []
             for inj in grp.get("injuries", []):
                 st = str(inj.get("status", ""))
-                if st not in ("Out", "Doubtful"):
-                    continue
                 ath = inj.get("athlete", {})
-                name = ath.get("shortName") or ath.get("displayName", "")
                 pos = ath.get("position", {}).get("abbreviation", "")
-                prio = (0 if pos == "QB" else 1, 0 if st == "Out" else 1)
+                if st not in ("Out", "Doubtful") and not (pos == "QB" and st == "Questionable"):
+                    continue
+                name = ath.get("shortName") or ath.get("displayName", "")
+                st_prio = 0 if st == "Out" else (1 if st == "Doubtful" else 2)
+                prio = (0 if pos == "QB" else 1, st_prio)
                 items.append((prio, f"{name} ({pos}, {st})"))
             items.sort(key=lambda x: x[0])
             out[tname] = [x[1] for x in items[:max_per_team]]
