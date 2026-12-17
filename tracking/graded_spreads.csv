@@ -668,6 +668,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-16,cbb,USC Upstate,Butler,0,22.5,23.65,1.15,48,88,40,W
 2026-12-16,cbb,UT-Martin,Penn State,0,8.5,10.05,1.55,67,85,18,W
 2026-12-16,cbb,West Georgia,Georgia,0,29.5,31.13,1.63,71,90,19,L
+2026-12-16,nba,Cleveland Cavaliers,Orlando Magic,0,2.5,2.28,-0.22,130,112,-18,W
 2026-12-16,nba,Golden State Warriors,Indiana Pacers,0,7.5,7.72,0.22,106,129,23,W
 2026-12-16,nba,LA Clippers,Charlotte Hornets,0,4.5,2.69,-1.81,86,109,23,L
 2026-12-16,nba,Phoenix Suns,Detroit Pistons,0,5.5,4.88,-0.62,120,108,-12,W
