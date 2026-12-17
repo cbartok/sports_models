@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-16 07:08 PM PST",
+  "updated_at": "2026-12-16 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 340,
-        "l": 313,
+        "w": 341,
+        "l": 314,
         "p": 0
       },
       "edge_1": {
         "w": 215,
-        "l": 192,
+        "l": 193,
         "p": 0
       },
       "edge_2": {
@@ -102,22 +102,22 @@
     },
     "nba": {
       "all": {
-        "w": 32,
-        "l": 35,
+        "w": 34,
+        "l": 36,
         "p": 0
       },
       "edge_1": {
-        "w": 20,
+        "w": 22,
         "l": 23,
         "p": 0
       },
       "edge_2": {
-        "w": 9,
+        "w": 11,
         "l": 15,
         "p": 0
       },
       "edge_3": {
-        "w": 2,
+        "w": 3,
         "l": 8,
         "p": 0
       }
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-16|Louisiana-Monroe|Louisiana": {
-        "game_date": "2026-12-16",
-        "away_name": "Louisiana-Monroe",
-        "home_name": "Louisiana",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 9.67
-      },
-      "2026-12-16|Winthrop|North Texas": {
-        "game_date": "2026-12-16",
-        "away_name": "Winthrop",
-        "home_name": "North Texas",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 13.92
-      },
       "2026-12-16|Louisiana Tech|Troy": {
         "game_date": "2026-12-16",
         "away_name": "Louisiana Tech",
@@ -662,22 +646,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-16|Dallas Mavericks|Brooklyn Nets": {
-        "game_date": "2026-12-16",
-        "away_name": "Dallas Mavericks",
-        "home_name": "Brooklyn Nets",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -3.53
-      },
-      "2026-12-16|Utah Jazz|Chicago Bulls": {
-        "game_date": "2026-12-16",
-        "away_name": "Utah Jazz",
-        "home_name": "Chicago Bulls",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 1.83
-      },
       "2026-12-16|Miami Heat|Memphis Grizzlies": {
         "game_date": "2026-12-16",
         "away_name": "Miami Heat",
@@ -693,14 +661,6 @@
         "neutral": 0,
         "spread": -6.5,
         "prediction": -7.57
-      },
-      "2026-12-16|Sacramento Kings|Oklahoma City Thunder": {
-        "game_date": "2026-12-16",
-        "away_name": "Sacramento Kings",
-        "home_name": "Oklahoma City Thunder",
-        "neutral": 0,
-        "spread": 15.5,
-        "prediction": 12.92
       },
       "2026-12-16|Milwaukee Bucks|Houston Rockets": {
         "game_date": "2026-12-16",

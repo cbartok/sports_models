@@ -188,8 +188,8 @@
       "start_time_utc": "2026-12-17T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "6.3 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -197,7 +197,7 @@
       "home_abbr": "BKN",
       "away_name": "Dallas Mavericks",
       "home_name": "Brooklyn Nets",
-      "away_score": 123,
+      "away_score": 124,
       "home_score": 118,
       "spread": -4.5,
       "prediction": -3.53,
@@ -214,7 +214,7 @@
       "away_injuries": [
         "P.J. Washington (Out)"
       ],
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "espn_id": "401910123",
@@ -261,8 +261,8 @@
       "start_time_utc": "2026-12-17T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "7:45 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -270,8 +270,8 @@
       "home_abbr": "CHI",
       "away_name": "Utah Jazz",
       "home_name": "Chicago Bulls",
-      "away_score": 76,
-      "home_score": 109,
+      "away_score": 96,
+      "home_score": 131,
       "spread": -1.5,
       "prediction": 1.83,
       "difference": 3.33,
@@ -288,7 +288,7 @@
         "Darryn Peterson (Out)",
         "Josh Green (Out)"
       ],
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "espn_id": "401910125",
@@ -298,7 +298,7 @@
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "5:10 - 4th",
+      "status_detail": "25.5 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -306,8 +306,8 @@
       "home_abbr": "MEM",
       "away_name": "Miami Heat",
       "home_name": "Memphis Grizzlies",
-      "away_score": 95,
-      "home_score": 100,
+      "away_score": 104,
+      "home_score": 110,
       "spread": -1.5,
       "prediction": -0.54,
       "difference": 0.96,
@@ -332,7 +332,7 @@
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "7:31 - 4th",
+      "status_detail": "3:29 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -340,8 +340,8 @@
       "home_abbr": "NOP",
       "away_name": "New York Knicks",
       "home_name": "New Orleans Pelicans",
-      "away_score": 96,
-      "home_score": 102,
+      "away_score": 105,
+      "home_score": 109,
       "spread": -6.5,
       "prediction": -7.57,
       "difference": -1.07,
@@ -364,8 +364,8 @@
       "start_time_utc": "2026-12-17T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "8:30 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -373,8 +373,8 @@
       "home_abbr": "OKC",
       "away_name": "Sacramento Kings",
       "home_name": "Oklahoma City Thunder",
-      "away_score": 79,
-      "home_score": 99,
+      "away_score": 102,
+      "home_score": 113,
       "spread": 15.5,
       "prediction": 12.92,
       "difference": -2.58,
@@ -391,7 +391,7 @@
         "Cason Wallace (Out)"
       ],
       "away_injuries": [],
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "espn_id": "401910128",
@@ -401,7 +401,7 @@
       "start_time_pt": "5:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "7:00 - 3rd",
+      "status_detail": "0.0 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -409,8 +409,8 @@
       "home_abbr": "HOU",
       "away_name": "Milwaukee Bucks",
       "home_name": "Houston Rockets",
-      "away_score": 53,
-      "home_score": 85,
+      "away_score": 66,
+      "home_score": 102,
       "spread": 16.5,
       "prediction": 15.91,
       "difference": -0.59,
@@ -437,7 +437,7 @@
       "start_time_pt": "6:47 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "2:21 - 1st",
+      "status_detail": "8:38 - 2nd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -445,8 +445,8 @@
       "home_abbr": "MIN",
       "away_name": "Los Angeles Lakers",
       "home_name": "Minnesota Timberwolves",
-      "away_score": 40,
-      "home_score": 24,
+      "away_score": 55,
+      "home_score": 39,
       "spread": -1.5,
       "prediction": -1.75,
       "difference": -0.25,
@@ -466,5 +466,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-16 07:08 PM PST"
+  "scores_updated_at": "2026-12-16 07:28 PM PST"
 }
