@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16 05:08 PM PST",
+  "updated_at": "2026-12-16 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 326,
+        "w": 327,
         "l": 295,
         "p": 0
       },
       "edge_1": {
-        "w": 208,
+        "w": 209,
         "l": 179,
         "p": 0
       },
@@ -181,14 +181,6 @@
         "neutral": 0,
         "spread": 22.5,
         "prediction": 25.15
-      },
-      "2026-12-16|UT-Martin|Penn State": {
-        "game_date": "2026-12-16",
-        "away_name": "UT-Martin",
-        "home_name": "Penn State",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 10.05
       },
       "2026-12-16|Alabama|South Florida": {
         "game_date": "2026-12-16",
