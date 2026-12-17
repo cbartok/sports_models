@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-16 05:05 PM PST",
+  "updated_at": "2026-12-16 05:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 325,
-        "l": 294,
+        "w": 326,
+        "l": 295,
         "p": 0
       },
       "edge_1": {
-        "w": 207,
-        "l": 178,
+        "w": 208,
+        "l": 179,
         "p": 0
       },
       "edge_2": {
-        "w": 102,
+        "w": 103,
         "l": 88,
         "p": 0
       },
       "edge_3": {
-        "w": 46,
+        "w": 47,
         "l": 35,
         "p": 0
       }
@@ -149,22 +149,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 5.84
-      },
-      "2026-12-16|Norfolk State|Columbia": {
-        "game_date": "2026-12-16",
-        "away_name": "Norfolk State",
-        "home_name": "Columbia",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 14.23
-      },
-      "2026-12-16|West Georgia|Georgia": {
-        "game_date": "2026-12-16",
-        "away_name": "West Georgia",
-        "home_name": "Georgia",
-        "neutral": 0,
-        "spread": 29.5,
-        "prediction": 31.13
       },
       "2026-12-16|Akron|Buffalo": {
         "game_date": "2026-12-16",
