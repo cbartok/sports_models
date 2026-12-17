@@ -674,4 +674,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-16,nba,Golden State Warriors,Indiana Pacers,0,7.5,7.72,0.22,106,129,23,W
 2026-12-16,nba,LA Clippers,Charlotte Hornets,0,4.5,2.69,-1.81,86,109,23,L
 2026-12-16,nba,Phoenix Suns,Detroit Pistons,0,5.5,4.88,-0.62,120,108,-12,W
+2026-12-16,nba,San Antonio Spurs,Toronto Raptors,0,-2.5,-4.85,-2.35,106,93,-13,W
 2026-12-16,nba,Washington Wizards,Boston Celtics,0,10.5,13.22,2.72,114,119,5,L
