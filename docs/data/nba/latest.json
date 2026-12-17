@@ -1,13 +1,13 @@
 {
   "slate_date": "2026-12-17",
-  "updated_at": "2026-12-17 10:35 AM PST",
+  "updated_at": "2026-12-17 11:05 AM PST",
   "model_mode": "FULL",
   "games": [
     {
       "espn_id": "401910130",
       "date": "2026-12-17",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-18T00:00:00Z",
+      "start_time_utc": "2026-12-18T00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -19,8 +19,8 @@
       "home_abbr": "IND",
       "away_name": "Portland Trail Blazers",
       "home_name": "Indiana Pacers",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -2.5,
       "prediction": 1.51,
       "difference": 4.01,
@@ -37,14 +37,13 @@
       "away_injuries": [
         "Jrue Holiday (Out)",
         "Damian Lillard (Out)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910131",
       "date": "2026-12-17",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-18T00:00:00Z",
+      "start_time_utc": "2026-12-18T00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -56,11 +55,11 @@
       "home_abbr": "PHI",
       "away_name": "Dallas Mavericks",
       "home_name": "Philadelphia 76ers",
-      "away_score": null,
-      "home_score": null,
-      "spread": 8.5,
+      "away_score": 0,
+      "home_score": 0,
+      "spread": 9.5,
       "prediction": 3.65,
-      "difference": -4.85,
+      "difference": -5.85,
       "home_off_delta": 0.36,
       "home_def_delta": -0.1,
       "away_off_delta": 0.94,
@@ -74,14 +73,13 @@
       "away_injuries": [
         "Kyrie Irving (Out)",
         "P.J. Washington (Out)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910132",
       "date": "2026-12-17",
       "tip_pt": "6:00 PM PT",
-      "start_time_utc": "2026-12-18T02:00:00Z",
+      "start_time_utc": "2026-12-18T02:00Z",
       "start_time_pt": "6:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -93,8 +91,8 @@
       "home_abbr": "DEN",
       "away_name": "Atlanta Hawks",
       "home_name": "Denver Nuggets",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": 4.5,
       "prediction": 7.67,
       "difference": 3.17,
@@ -108,9 +106,7 @@
       "away_injuries": [
         "Jalen Johnson (Out)",
         "CJ McCollum (Out)"
-      ],
-      "pick_result": null
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-17 10:48 AM PST"
+  ]
 }
