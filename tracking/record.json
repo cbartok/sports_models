@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-16 07:35 PM PST",
+  "updated_at": "2026-12-16 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 341,
-        "l": 314,
+        "w": 342,
+        "l": 315,
         "p": 0
       },
       "edge_1": {
         "w": 215,
-        "l": 193,
+        "l": 194,
         "p": 0
       },
       "edge_2": {
         "w": 107,
-        "l": 94,
+        "l": 95,
         "p": 0
       },
       "edge_3": {
@@ -25,22 +25,22 @@
     },
     "cfb": {
       "all": {
-        "w": 9,
+        "w": 10,
         "l": 4,
         "p": 0
       },
       "edge_1": {
-        "w": 8,
+        "w": 9,
         "l": 3,
         "p": 0
       },
       "edge_2": {
-        "w": 5,
+        "w": 6,
         "l": 2,
         "p": 0
       },
       "edge_3": {
-        "w": 3,
+        "w": 4,
         "l": 2,
         "p": 0
       }
@@ -150,22 +150,6 @@
         "spread": -2.5,
         "prediction": 1.16
       },
-      "2026-12-16|San Francisco|Texas State": {
-        "game_date": "2026-12-16",
-        "away_name": "San Francisco",
-        "home_name": "Texas State",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 10.52
-      },
-      "2026-12-16|Texas Southern|Minnesota": {
-        "game_date": "2026-12-16",
-        "away_name": "Texas Southern",
-        "home_name": "Minnesota",
-        "neutral": 0,
-        "spread": 30.5,
-        "prediction": 30.47
-      },
       "2026-12-16|LIU|Louisville": {
         "game_date": "2026-12-16",
         "away_name": "LIU",
@@ -208,14 +192,6 @@
       }
     },
     "cfb": {
-      "2026-12-16|South Alabama|Fresno State": {
-        "game_date": "2026-12-16",
-        "away_name": "South Alabama",
-        "home_name": "Fresno State",
-        "neutral": 1,
-        "spread": 4.0,
-        "prediction": 8.51
-      },
       "2026-12-18|Cincinnati|Alabama": {
         "game_date": "2026-12-18",
         "away_name": "Cincinnati",

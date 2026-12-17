@@ -668,15 +668,18 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-16,cbb,Old Dominion,Marshall,0,2.5,2.54,0.04,75,88,13,W
 2026-12-16,cbb,Oral Roberts,Oklahoma State,0,24.5,24.26,-0.24,64,79,15,W
 2026-12-16,cbb,Sacred Heart,Georgetown,0,22.5,22.78,0.28,79,97,18,L
+2026-12-16,cbb,San Francisco,Texas State,0,8.5,10.52,2.02,64,52,-12,L
 2026-12-16,cbb,South Alabama,Arkansas State,0,6.5,6.49,-0.01,53,83,30,L
 2026-12-16,cbb,South Carolina State,Chattanooga,0,13.5,10.31,-3.19,63,74,11,W
 2026-12-16,cbb,St. Peter's,Rutgers,0,22.5,25.15,2.65,67,85,18,L
 2026-12-16,cbb,Stetson,Wright State,0,17.5,15.19,-2.31,79,94,15,W
+2026-12-16,cbb,Texas Southern,Minnesota,0,30.5,30.47,-0.03,55,72,17,W
 2026-12-16,cbb,UNC Asheville,Queens (NC),0,9.5,7.86,-1.64,58,76,18,L
 2026-12-16,cbb,USC Upstate,Butler,0,22.5,23.65,1.15,48,88,40,W
 2026-12-16,cbb,UT-Martin,Penn State,0,8.5,10.05,1.55,67,85,18,W
 2026-12-16,cbb,West Georgia,Georgia,0,29.5,31.13,1.63,71,90,19,L
 2026-12-16,cbb,Winthrop,North Texas,0,14.5,13.92,-0.58,67,74,7,W
+2026-12-16,cfb,South Alabama,Fresno State,1,4.0,8.51,4.51,7,38,31,W
 2026-12-16,nba,Cleveland Cavaliers,Orlando Magic,0,2.5,2.28,-0.22,130,112,-18,W
 2026-12-16,nba,Dallas Mavericks,Brooklyn Nets,0,-4.5,-3.53,0.97,124,118,-6,L
 2026-12-16,nba,Golden State Warriors,Indiana Pacers,0,7.5,7.72,0.22,106,129,23,W
