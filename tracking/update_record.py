@@ -1116,15 +1116,29 @@ def _grade_tennis(record: dict, now_pt: datetime) -> tuple[int, int]:
         with open(latest_path, encoding="utf-8") as f:
             payload = json.load(f)
         for m in payload.get("matches", []):
-            if m.get("status") == "Final" or not m.get("best_bet_side") or not m.get("best_ev"):
+            mid = str(m.get("match_id") or "")
+            if not mid or mid in already_graded:
                 continue
-            if float(m["best_ev"]) <= 0:
+            status = m.get("status")
+            is_preview = (status == "Preview") and not m.get("locked")
+            has_live_odds = (m.get("ml_a") is not None) and (m.get("ml_b") is not None)
+            qualifies = (
+                status != "Final"
+                and bool(m.get("best_bet_side"))
+                and m.get("best_ev") is not None
+                and float(m["best_ev"]) > 0
+            )
+            if not qualifies:
+                # If still pre-match with live odds posted and no longer a qualifying pick
+                # (e.g., odds shifted away or uncertainty rose), drop the stale pending pick.
+                if is_preview and has_live_odds and mid in pending:
+                    pending.pop(mid, None)
                 continue
             pick_ml = m["ml_a"] if m["best_bet_side"] == "A" else m["ml_b"]
             if pick_ml is None:
                 continue
-            mid = str(m["match_id"])
-            if mid not in pending and mid not in already_graded:
+            is_new = mid not in pending
+            if is_new or is_preview:
                 pending[mid] = {
                     "match_date": m.get("match_date", now_pt.strftime("%Y-%m-%d")),
                     "tour": m.get("tour", ""),
@@ -1136,7 +1150,8 @@ def _grade_tennis(record: dict, now_pt: datetime) -> tuple[int, int]:
                     "best_ml": int(pick_ml),
                     "best_ev": float(m["best_ev"]),
                 }
-                added += 1
+                if is_new:
+                    added += 1
 
     return graded_count, added
 
