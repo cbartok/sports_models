@@ -17,10 +17,10 @@
       "difference": -0.85,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/17 - 6:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:31 - 1st",
+      "away_score": 10,
+      "home_score": 9,
       "pick_result": null
     },
     {
@@ -306,5 +306,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-17 08:08 AM PST"
+  "scores_updated_at": "2026-12-17 03:08 PM PST"
 }
