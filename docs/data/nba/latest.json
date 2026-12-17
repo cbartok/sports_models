@@ -7,11 +7,11 @@
       "espn_id": "401910117",
       "date": "2026-12-16",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-17T00:00Z",
+      "start_time_utc": "2026-12-17T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "4:36 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "BOS",
       "away_name": "Washington Wizards",
       "home_name": "Boston Celtics",
-      "away_score": 105,
-      "home_score": 104,
+      "away_score": 114,
+      "home_score": 119,
       "spread": 10.5,
       "prediction": 13.22,
       "difference": 2.72,
@@ -37,13 +37,14 @@
       ],
       "away_injuries": [
         "Justin Champagnie (Out)"
-      ]
+      ],
+      "pick_result": "L"
     },
     {
       "espn_id": "401910118",
       "date": "2026-12-16",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-17T00:00Z",
+      "start_time_utc": "2026-12-17T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -69,13 +70,14 @@
       "home_injuries": [
         "Kon Knueppel (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": "L"
     },
     {
       "espn_id": "401910119",
       "date": "2026-12-16",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-17T00:00Z",
+      "start_time_utc": "2026-12-17T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -105,13 +107,14 @@
       ],
       "away_injuries": [
         "Collin Gillespie (Out)"
-      ]
+      ],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910120",
       "date": "2026-12-16",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-17T00:00Z",
+      "start_time_utc": "2026-12-17T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -141,13 +144,14 @@
       "away_injuries": [
         "De'Anthony Melton (Out)",
         "Stephen Curry (Out)"
-      ]
+      ],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910121",
       "date": "2026-12-16",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-17T00:00Z",
+      "start_time_utc": "2026-12-17T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -174,17 +178,18 @@
         "Franz Wagner (Out)",
         "Paolo Banchero (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910122",
       "date": "2026-12-16",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2026-12-17T00:30Z",
+      "start_time_utc": "2026-12-17T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "7:20 - 4th",
+      "status_detail": "3:14 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -192,8 +197,8 @@
       "home_abbr": "BKN",
       "away_name": "Dallas Mavericks",
       "home_name": "Brooklyn Nets",
-      "away_score": 102,
-      "home_score": 95,
+      "away_score": 110,
+      "home_score": 100,
       "spread": -4.5,
       "prediction": -3.53,
       "difference": 0.97,
@@ -208,17 +213,18 @@
       ],
       "away_injuries": [
         "P.J. Washington (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910123",
       "date": "2026-12-16",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2026-12-17T00:30Z",
+      "start_time_utc": "2026-12-17T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "7:24 - 4th",
+      "status_detail": "4:07 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -226,8 +232,8 @@
       "home_abbr": "TOR",
       "away_name": "San Antonio Spurs",
       "home_name": "Toronto Raptors",
-      "away_score": 98,
-      "home_score": 80,
+      "away_score": 101,
+      "home_score": 86,
       "spread": -2.5,
       "prediction": -4.85,
       "difference": -2.35,
@@ -245,17 +251,18 @@
       "away_injuries": [
         "Keldon Johnson (Out)",
         "De'Aaron Fox (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910124",
       "date": "2026-12-16",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-17T01:00Z",
+      "start_time_utc": "2026-12-17T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "10:05 - 3rd",
+      "status_detail": "2:41 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -263,8 +270,8 @@
       "home_abbr": "CHI",
       "away_name": "Utah Jazz",
       "home_name": "Chicago Bulls",
-      "away_score": 51,
-      "home_score": 77,
+      "away_score": 67,
+      "home_score": 96,
       "spread": -1.5,
       "prediction": 1.83,
       "difference": 3.33,
@@ -280,17 +287,18 @@
       "away_injuries": [
         "Darryn Peterson (Out)",
         "Josh Green (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910125",
       "date": "2026-12-16",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-17T01:00Z",
+      "start_time_utc": "2026-12-17T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "7:43 - 3rd",
+      "status_detail": "53.2 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -298,8 +306,8 @@
       "home_abbr": "MEM",
       "away_name": "Miami Heat",
       "home_name": "Memphis Grizzlies",
-      "away_score": 64,
-      "home_score": 69,
+      "away_score": 73,
+      "home_score": 78,
       "spread": -1.5,
       "prediction": -0.54,
       "difference": 0.96,
@@ -313,17 +321,18 @@
         "Ty Jerome (Out)",
         "Cameron Boozer (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null
     },
     {
       "espn_id": "401910126",
       "date": "2026-12-16",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-17T01:00Z",
+      "start_time_utc": "2026-12-17T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "6:46 - 3rd",
+      "status_detail": "2:49 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -331,8 +340,8 @@
       "home_abbr": "NOP",
       "away_name": "New York Knicks",
       "home_name": "New Orleans Pelicans",
-      "away_score": 69,
-      "home_score": 70,
+      "away_score": 79,
+      "home_score": 83,
       "spread": -6.5,
       "prediction": -7.57,
       "difference": -1.07,
@@ -345,17 +354,18 @@
       "home_injuries": [],
       "away_injuries": [
         "Miles McBride (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910127",
       "date": "2026-12-16",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-17T01:00Z",
+      "start_time_utc": "2026-12-17T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "7:23 - 3rd",
+      "status_detail": "3:02 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -363,8 +373,8 @@
       "home_abbr": "OKC",
       "away_name": "Sacramento Kings",
       "home_name": "Oklahoma City Thunder",
-      "away_score": 52,
-      "home_score": 69,
+      "away_score": 64,
+      "home_score": 77,
       "spread": 15.5,
       "prediction": 12.92,
       "difference": -2.58,
@@ -380,17 +390,18 @@
         "Jalen Williams (Out)",
         "Cason Wallace (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null
     },
     {
       "espn_id": "401910128",
       "date": "2026-12-16",
       "tip_pt": "5:30 PM PT",
-      "start_time_utc": "2026-12-17T01:30Z",
+      "start_time_utc": "2026-12-17T01:30:00Z",
       "start_time_pt": "5:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "2:05 - 2nd",
+      "status_detail": "Halftime",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -398,8 +409,8 @@
       "home_abbr": "HOU",
       "away_name": "Milwaukee Bucks",
       "home_name": "Houston Rockets",
-      "away_score": 37,
-      "home_score": 62,
+      "away_score": 43,
+      "home_score": 69,
       "spread": 16.5,
       "prediction": 15.91,
       "difference": -0.59,
@@ -415,17 +426,18 @@
         "Myles Turner (Out)",
         "Jaime Jaquez Jr. (Out)",
         "Nate Ament (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910129",
       "date": "2026-12-16",
       "tip_pt": "6:30 PM PT",
-      "start_time_utc": "2026-12-17T02:30Z",
-      "start_time_pt": "6:30 PM PT",
+      "start_time_utc": "2026-12-17T02:47:00Z",
+      "start_time_pt": "6:47 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/16 - 9:30 PM EST",
+      "game_state": "Live",
+      "status_detail": "11:40 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -450,7 +462,9 @@
         "Bones Hyland (Out)",
         "Joan Beringer (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-16 06:48 PM PST"
 }

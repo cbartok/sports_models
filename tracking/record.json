@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-16 06:35 PM PST",
+  "updated_at": "2026-12-16 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 336,
-        "l": 310,
+        "w": 337,
+        "l": 311,
         "p": 0
       },
       "edge_1": {
-        "w": 213,
-        "l": 191,
+        "w": 214,
+        "l": 192,
         "p": 0
       },
       "edge_2": {
-        "w": 106,
+        "w": 107,
         "l": 94,
         "p": 0
       },
       "edge_3": {
-        "w": 47,
+        "w": 48,
         "l": 36,
         "p": 0
       }
@@ -103,17 +103,17 @@
     "nba": {
       "all": {
         "w": 31,
-        "l": 34,
+        "l": 35,
         "p": 0
       },
       "edge_1": {
         "w": 19,
-        "l": 22,
+        "l": 23,
         "p": 0
       },
       "edge_2": {
         "w": 8,
-        "l": 14,
+        "l": 15,
         "p": 0
       },
       "edge_3": {
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-16|Lipscomb|Western Kentucky": {
-        "game_date": "2026-12-16",
-        "away_name": "Lipscomb",
-        "home_name": "Western Kentucky",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 13.42
-      },
-      "2026-12-16|South Carolina State|Chattanooga": {
-        "game_date": "2026-12-16",
-        "away_name": "South Carolina State",
-        "home_name": "Chattanooga",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 10.31
-      },
       "2026-12-16|Bellarmine|Southern Indiana": {
         "game_date": "2026-12-16",
         "away_name": "Bellarmine",
@@ -718,14 +702,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-16|Washington Wizards|Boston Celtics": {
-        "game_date": "2026-12-16",
-        "away_name": "Washington Wizards",
-        "home_name": "Boston Celtics",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 13.22
-      },
       "2026-12-16|Dallas Mavericks|Brooklyn Nets": {
         "game_date": "2026-12-16",
         "away_name": "Dallas Mavericks",
