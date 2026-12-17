@@ -1,33 +1,29 @@
 {
   "slate_date": "2026-12-17",
-  "updated_at": "2026-12-17 05:04 AM PST",
+  "updated_at": "2026-12-17 10:51 AM PST",
   "games": [
     {
       "date": "Dec 17",
       "away_name": "San Francisco",
       "home_name": "LA Chargers",
       "neutral": 0,
-      "spread": -10.5,
-      "start_time_utc": "2026-12-18T01:15:00Z",
+      "spread": -10.0,
+      "start_time_utc": "2026-12-18T01:15Z",
       "start_time_pt": "5:15 PM PT",
       "away_qb": "Brock Purdy",
       "home_qb": "Justin Herbert",
       "starter_qb_out": false,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": 0.74,
       "prediction": -9.82,
-      "difference": 0.68,
+      "difference": 0.18,
       "away_injuries": [
         "D. Lenoir (CB, Out)"
       ],
       "home_injuries": [
         "D. Henley (LB, Out)",
         "K. Vidal (RB, Out)"
-      ],
-      "game_state": "Preview",
-      "status_detail": "12/17 - 8:15 PM EST",
-      "away_score": null,
-      "home_score": null,
-      "pick_result": null
+      ]
     },
     {
       "date": "Dec 19",
@@ -40,6 +36,7 @@
       "away_qb": "Caleb Williams",
       "home_qb": "Josh Allen",
       "starter_qb_out": false,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": 0.38,
       "prediction": 5.13,
       "difference": 2.13,
@@ -47,7 +44,9 @@
         "C. Loveland (TE, Out)",
         "C. Lewis (CB, Doubtful)"
       ],
-      "home_injuries": []
+      "home_injuries": [
+        "K. Latu (TE, Out)"
+      ]
     },
     {
       "date": "Dec 19",
@@ -60,6 +59,7 @@
       "away_qb": "Sam Darnold",
       "home_qb": "Joe Milton III",
       "starter_qb_out": false,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": 0.45,
       "prediction": -9.33,
       "difference": 2.17,
@@ -79,6 +79,7 @@
       "away_qb": "Andy Dalton",
       "home_qb": "Jayden Daniels",
       "starter_qb_out": false,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": -0.33,
       "prediction": 7.42,
       "difference": 1.92,
@@ -98,13 +99,13 @@
       "away_qb": "Jacoby Brissett",
       "home_qb": "Mason Rudolph",
       "starter_qb_out": false,
-      "non_qb_inj_adj": -0.24,
-      "prediction": 1.57,
-      "difference": -0.93,
+      "starter_qb_questionable": false,
+      "non_qb_inj_adj": 0.0,
+      "prediction": 1.81,
+      "difference": -0.69,
       "away_injuries": [],
       "home_injuries": [
-        "D. Kent (CB, Out)",
-        "Z. Frazier (C, Doubtful)"
+        "D. Kent (CB, Out)"
       ]
     },
     {
@@ -118,6 +119,7 @@
       "away_qb": "Joe Burrow",
       "home_qb": "Bryce Young",
       "starter_qb_out": false,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": -0.42,
       "prediction": -2.27,
       "difference": 1.23,
@@ -138,12 +140,13 @@
       "away_qb": "Shedeur Sanders",
       "home_qb": "J.J. McCarthy",
       "starter_qb_out": false,
-      "non_qb_inj_adj": -0.24,
-      "prediction": 0.69,
-      "difference": -2.31,
+      "starter_qb_questionable": false,
+      "non_qb_inj_adj": -0.47,
+      "prediction": 0.46,
+      "difference": -2.54,
       "away_injuries": [],
       "home_injuries": [
-        "B. Hudson (C, Doubtful)"
+        "B. Hudson (C, Out)"
       ]
     },
     {
@@ -157,6 +160,7 @@
       "away_qb": "Dak Prescott",
       "home_qb": "Matthew Stafford",
       "starter_qb_out": false,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": 0.0,
       "prediction": 4.4,
       "difference": 0.9,
@@ -176,6 +180,7 @@
       "away_qb": "Bo Nix",
       "home_qb": "Fernando Mendoza",
       "starter_qb_out": false,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": 0.0,
       "prediction": -6.2,
       "difference": 0.8,
@@ -193,6 +198,7 @@
       "away_qb": "Jared Goff",
       "home_qb": "Kirk Cousins",
       "starter_qb_out": false,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": 1.46,
       "prediction": 0.18,
       "difference": -4.32,
@@ -214,6 +220,7 @@
       "away_qb": "Anthony Richardson",
       "home_qb": "Cam Ward",
       "starter_qb_out": false,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": 0.0,
       "prediction": -1.05,
       "difference": 0.45,
@@ -228,13 +235,16 @@
       "spread": 3.0,
       "start_time_utc": "2026-12-20T18:00Z",
       "start_time_pt": "10:00 AM PT",
-      "away_qb": "Trevor Lawrence",
+      "away_qb": "Trevor Lawrence / Quinn Ewers (50/50)",
       "home_qb": "C.J. Stroud",
       "starter_qb_out": false,
+      "starter_qb_questionable": true,
       "non_qb_inj_adj": 0.0,
-      "prediction": -2.81,
-      "difference": -5.81,
-      "away_injuries": [],
+      "prediction": 0.2,
+      "difference": -2.8,
+      "away_injuries": [
+        "T. Lawrence (QB, Questionable)"
+      ],
       "home_injuries": []
     },
     {
@@ -248,6 +258,7 @@
       "away_qb": "Kyle McCord",
       "home_qb": "Jordan Love",
       "starter_qb_out": false,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": -0.76,
       "prediction": 13.77,
       "difference": 0.27,
@@ -268,13 +279,16 @@
       "away_qb": "Geno Smith",
       "home_qb": "Kedon Slovis",
       "starter_qb_out": false,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": 0.0,
       "prediction": -2.16,
       "difference": 3.34,
       "away_injuries": [
         "T. Baron (DE, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [
+        "C. Beck (QB, Questionable)"
+      ]
     },
     {
       "date": "Dec 20",
@@ -287,6 +301,7 @@
       "away_qb": "Spencer Rattler",
       "home_qb": "Baker Mayfield",
       "starter_qb_out": false,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": 0.0,
       "prediction": 8.02,
       "difference": 1.52,
@@ -304,19 +319,21 @@
       "spread": 10.5,
       "start_time_utc": "2026-12-22T01:15Z",
       "start_time_pt": "5:15 PM PT",
-      "away_qb": "Tommy DeVito",
-      "home_qb": "Patrick Mahomes",
+      "away_qb": "Tommy DeVito / Behren Morton (50/50)",
+      "home_qb": "Patrick Mahomes / Justin Fields (50/50)",
       "starter_qb_out": false,
+      "starter_qb_questionable": true,
       "non_qb_inj_adj": 0.0,
-      "prediction": 12.33,
-      "difference": 1.83,
+      "prediction": 10.26,
+      "difference": -0.24,
       "away_injuries": [
         "D. Maye (QB, Out)",
-        "H. Landry III (LB, Out)",
-        "C. Lomu (OT, Doubtful)"
+        "T. DeVito (QB, Questionable)",
+        "H. Landry III (LB, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [
+        "P. Mahomes (QB, Questionable)"
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-17 08:08 AM PST"
+  ]
 }
