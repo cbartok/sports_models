@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 11:35 AM PST",
+  "updated_at": "2026-12-17 12:02 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -720,8 +720,19 @@
         "player_b": "Lisa Pigato",
         "best_bet_side": "B",
         "best_bet_player": "Lisa Pigato",
-        "best_ml": 248,
-        "best_ev": 0.3241
+        "best_ml": 230,
+        "best_ev": 0.2556
+      },
+      "wta_187605": {
+        "match_date": "2026-12-18",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Jessika Ponchet",
+        "player_b": "Joanna Garland",
+        "best_bet_side": "A",
+        "best_bet_player": "Jessika Ponchet",
+        "best_ml": 179,
+        "best_ev": 0.3808
       }
     }
   }
