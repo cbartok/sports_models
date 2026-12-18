@@ -1,35 +1,7 @@
 {
-  "slate_date": "2026-12-17",
-  "updated_at": "2026-12-17 10:51 AM PST",
+  "slate_date": "2026-12-18",
+  "updated_at": "2026-12-18 05:04 AM PST",
   "games": [
-    {
-      "date": "Dec 17",
-      "away_name": "San Francisco",
-      "home_name": "LA Chargers",
-      "neutral": 0,
-      "spread": -10.0,
-      "start_time_utc": "2026-12-18T01:15:00Z",
-      "start_time_pt": "5:15 PM PT",
-      "away_qb": "Brock Purdy",
-      "home_qb": "Justin Herbert",
-      "starter_qb_out": false,
-      "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.74,
-      "prediction": -9.82,
-      "difference": 0.18,
-      "away_injuries": [
-        "D. Lenoir (CB, Out)"
-      ],
-      "home_injuries": [
-        "D. Henley (LB, Out)",
-        "K. Vidal (RB, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 31,
-      "home_score": 21,
-      "pick_result": "P"
-    },
     {
       "date": "Dec 19",
       "away_name": "Chicago",
@@ -42,12 +14,13 @@
       "home_qb": "Josh Allen",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.38,
-      "prediction": 5.13,
-      "difference": 2.13,
+      "non_qb_inj_adj": 0.0,
+      "prediction": 4.75,
+      "difference": 1.75,
       "away_injuries": [
-        "C. Loveland (TE, Out)",
-        "C. Lewis (CB, Doubtful)"
+        "C. Lewis (CB, Out)",
+        "O. Trapilo (OT, Out)",
+        "C. Phillips III (CB, Out)"
       ],
       "home_injuries": [
         "K. Latu (TE, Out)"
@@ -65,13 +38,19 @@
       "home_qb": "Joe Milton III",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.45,
-      "prediction": -9.33,
-      "difference": 2.17,
+      "non_qb_inj_adj": -0.55,
+      "prediction": -10.33,
+      "difference": 1.17,
       "away_injuries": [
+        "N. Pritchett (CB, Out)",
+        "D. Lawrence (LB, Out)",
         "T. Okada (S, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [
+        "K. Ringo (CB, Out)",
+        "R. Woolen (CB, Out)",
+        "D. Cooper (WR, Out)"
+      ]
     },
     {
       "date": "Dec 20",
@@ -121,17 +100,20 @@
       "spread": -3.5,
       "start_time_utc": "2026-12-20T18:00Z",
       "start_time_pt": "10:00 AM PT",
-      "away_qb": "Joe Burrow",
+      "away_qb": "Joe Burrow / Joe Flacco (50/50)",
       "home_qb": "Bryce Young",
       "starter_qb_out": false,
-      "starter_qb_questionable": false,
-      "non_qb_inj_adj": -0.42,
-      "prediction": -2.27,
-      "difference": 1.23,
-      "away_injuries": [],
+      "starter_qb_questionable": true,
+      "non_qb_inj_adj": -0.54,
+      "prediction": 0.45,
+      "difference": 3.95,
+      "away_injuries": [
+        "J. Burrow (QB, Questionable)"
+      ],
       "home_injuries": [
+        "I. Ekwonu (OT, Out)",
         "D. Lloyd (LB, Out)",
-        "I. Ekwonu (OT, Out)"
+        "D. Waller (TE, Doubtful)"
       ]
     },
     {
@@ -146,13 +128,11 @@
       "home_qb": "J.J. McCarthy",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -0.47,
-      "prediction": 0.46,
-      "difference": -2.54,
+      "non_qb_inj_adj": 0.0,
+      "prediction": 0.93,
+      "difference": -2.07,
       "away_injuries": [],
-      "home_injuries": [
-        "B. Hudson (C, Out)"
-      ]
+      "home_injuries": []
     },
     {
       "date": "Dec 20",
@@ -237,7 +217,7 @@
       "away_name": "Jacksonville",
       "home_name": "Houston",
       "neutral": 0,
-      "spread": 3.0,
+      "spread": 3.5,
       "start_time_utc": "2026-12-20T18:00Z",
       "start_time_pt": "10:00 AM PT",
       "away_qb": "Trevor Lawrence / Quinn Ewers (50/50)",
@@ -246,7 +226,7 @@
       "starter_qb_questionable": true,
       "non_qb_inj_adj": 0.0,
       "prediction": 0.2,
-      "difference": -2.8,
+      "difference": -3.3,
       "away_injuries": [
         "T. Lawrence (QB, Questionable)"
       ],
@@ -325,21 +305,40 @@
       "start_time_utc": "2026-12-22T01:15Z",
       "start_time_pt": "5:15 PM PT",
       "away_qb": "Tommy DeVito / Behren Morton (50/50)",
-      "home_qb": "Patrick Mahomes / Justin Fields (50/50)",
+      "home_qb": "Patrick Mahomes",
       "starter_qb_out": false,
       "starter_qb_questionable": true,
       "non_qb_inj_adj": 0.0,
-      "prediction": 10.26,
-      "difference": -0.24,
+      "prediction": 12.55,
+      "difference": 2.05,
       "away_injuries": [
         "D. Maye (QB, Out)",
         "T. DeVito (QB, Questionable)",
         "H. Landry III (LB, Out)"
       ],
+      "home_injuries": []
+    },
+    {
+      "date": "Dec 24",
+      "away_name": "Houston",
+      "home_name": "Philadelphia",
+      "neutral": 0,
+      "spread": -6.5,
+      "start_time_utc": "2026-12-25T01:15Z",
+      "start_time_pt": "5:15 PM PT",
+      "away_qb": "C.J. Stroud",
+      "home_qb": "Joe Milton III",
+      "starter_qb_out": false,
+      "starter_qb_questionable": false,
+      "non_qb_inj_adj": -1.29,
+      "prediction": -8.34,
+      "difference": -1.84,
+      "away_injuries": [],
       "home_injuries": [
-        "P. Mahomes (QB, Questionable)"
+        "K. Ringo (CB, Out)",
+        "R. Woolen (CB, Out)",
+        "D. Cooper (WR, Out)"
       ]
     }
-  ],
-  "scores_updated_at": "2026-12-17 08:28 PM PST"
+  ]
 }
