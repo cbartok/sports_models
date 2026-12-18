@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 05:01 AM PST",
+  "updated_at": "2026-12-18 05:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -421,7 +421,7 @@
         "away_name": "UConn",
         "home_name": "Florida Atlantic",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -1.5,
         "prediction": 3.33
       },
       "2026-12-19|Boise State|Texas": {
@@ -429,7 +429,7 @@
         "away_name": "Boise State",
         "home_name": "Texas",
         "neutral": 0,
-        "spread": 18.5,
+        "spread": 17.5,
         "prediction": 19.39
       },
       "2026-12-19|Iowa|Tennessee": {
@@ -437,7 +437,7 @@
         "away_name": "Iowa",
         "home_name": "Tennessee",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 4.0,
         "prediction": 4.21
       },
       "2026-12-19|Texas Tech|Miami (FL)": {
@@ -445,7 +445,7 @@
         "away_name": "Texas Tech",
         "home_name": "Miami (FL)",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 7.0,
         "prediction": 13.0
       },
       "2026-12-21|Appalachian State|Middle Tennessee State": {
@@ -453,7 +453,7 @@
         "away_name": "Appalachian State",
         "home_name": "Middle Tennessee State",
         "neutral": 1,
-        "spread": -6.0,
+        "spread": -6.5,
         "prediction": -1.61
       },
       "2026-12-21|Western Michigan|Texas State": {
@@ -469,7 +469,7 @@
         "away_name": "Arizona State",
         "home_name": "Washington",
         "neutral": 1,
-        "spread": 6.0,
+        "spread": 8.5,
         "prediction": 8.02
       },
       "2026-12-22|Delaware|Miami (OH)": {
@@ -501,7 +501,7 @@
         "away_name": "Louisiana",
         "home_name": "Jacksonville State",
         "neutral": 1,
-        "spread": -3.0,
+        "spread": -2.5,
         "prediction": -1.42
       },
       "2026-12-23|Stanford|Oregon State": {
@@ -517,7 +517,7 @@
         "away_name": "UTSA",
         "home_name": "Air Force",
         "neutral": 1,
-        "spread": 8.5,
+        "spread": 9.5,
         "prediction": -1.0
       },
       "2026-12-24|San Diego State|UNLV": {
@@ -526,7 +526,7 @@
         "home_name": "UNLV",
         "neutral": 1,
         "spread": 2.5,
-        "prediction": 0.96
+        "prediction": 0.89
       },
       "2026-12-24|Wyoming|Tulane": {
         "game_date": "2026-12-24",
@@ -534,7 +534,7 @@
         "home_name": "Tulane",
         "neutral": 1,
         "spread": -2.5,
-        "prediction": 0.03
+        "prediction": -0.02
       },
       "2026-12-26|Illinois|North Carolina": {
         "game_date": "2026-12-26",
