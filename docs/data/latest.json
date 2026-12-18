@@ -18,9 +18,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:40 - 2nd",
-      "away_score": 54,
-      "home_score": 76,
+      "status_detail": "End of 2nd",
+      "away_score": 69,
+      "home_score": 95,
       "pick_result": null
     },
     {
@@ -41,9 +41,9 @@
         "D. Claussen (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 32,
-      "home_score": 41,
+      "status_detail": "15:38 - 2nd",
+      "away_score": 36,
+      "home_score": 52,
       "pick_result": null
     },
     {
@@ -62,9 +62,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "0:00 - 1st",
-      "away_score": 36,
-      "home_score": 42,
+      "status_detail": "17:41 - 2nd",
+      "away_score": 38,
+      "home_score": 46,
       "pick_result": null
     },
     {
@@ -83,9 +83,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 33,
-      "home_score": 27,
+      "status_detail": "15:30 - 2nd",
+      "away_score": 38,
+      "home_score": 33,
       "pick_result": null
     },
     {
@@ -106,9 +106,9 @@
         "J. Lanier (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 20,
-      "home_score": 57,
+      "status_detail": "15:36 - 2nd",
+      "away_score": 26,
+      "home_score": 69,
       "pick_result": null
     },
     {
@@ -127,9 +127,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "12:14 - 1st",
-      "away_score": 20,
-      "home_score": 9,
+      "status_detail": "3:33 - 1st",
+      "away_score": 36,
+      "home_score": 25,
       "pick_result": null
     },
     {
@@ -147,10 +147,10 @@
       "difference": 1.31,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/17 - 8:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:37 - 1st",
+      "away_score": 4,
+      "home_score": 9,
       "pick_result": null
     },
     {
@@ -171,10 +171,10 @@
         "J. Edwards (G, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/17 - 8:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "17:08 - 1st",
+      "away_score": 4,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -192,10 +192,10 @@
       "difference": 0.97,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/17 - 8:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "19:26 - 1st",
+      "away_score": 2,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -306,5 +306,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-17 04:48 PM PST"
+  "scores_updated_at": "2026-12-17 05:08 PM PST"
 }
