@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 06:02 PM PST",
+  "updated_at": "2026-12-17 06:06 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -683,7 +683,7 @@
         "away_name": "Atlanta Hawks",
         "home_name": "Denver Nuggets",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 3.5,
         "prediction": 7.67
       }
     },
