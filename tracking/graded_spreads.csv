@@ -705,3 +705,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-17,cbb,Manhattan,Wagner,0,1.5,5.01,3.51,81,71,-10,L
 2026-12-17,cbb,Middle Tennessee,UAB,0,5.5,3.55,-1.95,83,70,-13,W
 2026-12-17,cbb,Mount St. Mary's,Nebraska,0,34.5,36.4,1.9,47,105,58,W
+2026-12-17,nba,Dallas Mavericks,Philadelphia 76ers,0,7.5,4.84,-2.66,108,111,3,W
+2026-12-17,nba,Portland Trail Blazers,Indiana Pacers,0,-1.5,1.73,3.23,108,100,-8,L

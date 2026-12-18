@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 06:28 PM PST",
+  "updated_at": "2026-12-17 06:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,23 +102,23 @@
     },
     "nba": {
       "all": {
-        "w": 37,
-        "l": 37,
+        "w": 38,
+        "l": 38,
         "p": 0
       },
       "edge_1": {
-        "w": 22,
-        "l": 24,
+        "w": 23,
+        "l": 25,
         "p": 0
       },
       "edge_2": {
-        "w": 11,
-        "l": 15,
+        "w": 12,
+        "l": 16,
         "p": 0
       },
       "edge_3": {
         "w": 3,
-        "l": 8,
+        "l": 9,
         "p": 0
       }
     },
@@ -638,22 +638,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-17|Portland Trail Blazers|Indiana Pacers": {
-        "game_date": "2026-12-17",
-        "away_name": "Portland Trail Blazers",
-        "home_name": "Indiana Pacers",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 1.73
-      },
-      "2026-12-17|Dallas Mavericks|Philadelphia 76ers": {
-        "game_date": "2026-12-17",
-        "away_name": "Dallas Mavericks",
-        "home_name": "Philadelphia 76ers",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 4.84
-      },
       "2026-12-17|Atlanta Hawks|Denver Nuggets": {
         "game_date": "2026-12-17",
         "away_name": "Atlanta Hawks",
