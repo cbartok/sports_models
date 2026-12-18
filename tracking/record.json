@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 05:48 PM PST",
+  "updated_at": "2026-12-17 06:02 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -696,8 +696,8 @@
         "player_b": "Lisa Pigato",
         "best_bet_side": "B",
         "best_bet_player": "Lisa Pigato",
-        "best_ml": 230,
-        "best_ev": 0.2556
+        "best_ml": 231,
+        "best_ev": 0.2595
       },
       "wta_187605": {
         "match_date": "2026-12-18",
@@ -707,8 +707,8 @@
         "player_b": "Joanna Garland",
         "best_bet_side": "A",
         "best_bet_player": "Jessika Ponchet",
-        "best_ml": 179,
-        "best_ev": 0.3808
+        "best_ml": 186,
+        "best_ev": 0.4154
       }
     }
   }
