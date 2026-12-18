@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 11:48 AM PST",
+  "updated_at": "2026-12-18 12:02 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -911,6 +911,18 @@
         "prediction": 12.66
       }
     },
-    "tennis": {}
+    "tennis": {
+      "wta_187616": {
+        "match_date": "2026-12-19",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Greet Minnen",
+        "player_b": "Joanna Garland",
+        "best_bet_side": "A",
+        "best_bet_player": "Greet Minnen",
+        "best_ml": 128,
+        "best_ev": 0.5406
+      }
+    }
   }
 }
