@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-17 06:06 PM PST",
+  "updated_at": "2026-12-17 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 348,
+        "w": 349,
         "l": 318,
         "p": 0
       },
       "edge_1": {
-        "w": 221,
+        "w": 222,
         "l": 196,
         "p": 0
       },
       "edge_2": {
-        "w": 110,
+        "w": 111,
         "l": 97,
         "p": 0
       },
       "edge_3": {
-        "w": 50,
+        "w": 51,
         "l": 38,
         "p": 0
       }
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-17|Holy Cross|Texas A&M": {
-        "game_date": "2026-12-17",
-        "away_name": "Holy Cross",
-        "home_name": "Texas A&M",
-        "neutral": 0,
-        "spread": 41.5,
-        "prediction": 37.62
-      },
       "2026-12-17|Manhattan|Wagner": {
         "game_date": "2026-12-17",
         "away_name": "Manhattan",
