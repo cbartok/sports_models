@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17 05:05 PM PST",
+  "updated_at": "2026-12-17 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 346,
-        "l": 317,
+        "l": 318,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-17|Illinois State|Murray State": {
-        "game_date": "2026-12-17",
-        "away_name": "Illinois State",
-        "home_name": "Murray State",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 8.65
-      },
       "2026-12-17|Coppin State|Liberty": {
         "game_date": "2026-12-17",
         "away_name": "Coppin State",

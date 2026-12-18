@@ -11,7 +11,7 @@
       "start_time_pt": "4:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "9:16 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "IND",
       "away_name": "Portland Trail Blazers",
       "home_name": "Indiana Pacers",
-      "away_score": 62,
-      "home_score": 47,
+      "away_score": 65,
+      "home_score": 57,
       "spread": -1.5,
       "prediction": 1.73,
       "difference": 3.23,
@@ -48,7 +48,7 @@
       "start_time_pt": "4:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "8:10 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -56,8 +56,8 @@
       "home_abbr": "PHI",
       "away_name": "Dallas Mavericks",
       "home_name": "Philadelphia 76ers",
-      "away_score": 55,
-      "home_score": 59,
+      "away_score": 67,
+      "home_score": 66,
       "spread": 7.5,
       "prediction": 4.84,
       "difference": -2.66,
@@ -109,5 +109,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-17 05:08 PM PST"
+  "scores_updated_at": "2026-12-17 05:28 PM PST"
 }
