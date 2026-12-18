@@ -699,11 +699,14 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-16,nba,San Antonio Spurs,Toronto Raptors,0,-2.5,-4.85,-2.35,106,93,-13,W
 2026-12-16,nba,Utah Jazz,Chicago Bulls,0,-1.5,1.83,3.33,96,131,35,W
 2026-12-16,nba,Washington Wizards,Boston Celtics,0,10.5,13.22,2.72,114,119,5,L
+2026-12-17,cbb,Bethune-Cookman,Iowa,0,26.5,21.5,-5.0,58,66,8,W
 2026-12-17,cbb,Coppin State,Liberty,0,21.5,18.79,-2.71,62,81,19,W
 2026-12-17,cbb,Grambling,Duke,0,35.5,36.81,1.31,64,99,35,L
 2026-12-17,cbb,Green Bay,North Dakota,0,1.5,-0.37,-1.87,80,87,7,L
 2026-12-17,cbb,Holy Cross,Texas A&M,0,41.5,37.62,-3.88,70,86,16,W
+2026-12-17,cbb,Idaho State,UC-Davis,0,5.5,7.6,2.1,58,83,25,W
 2026-12-17,cbb,Illinois State,Murray State,0,9.5,8.65,-0.85,69,95,26,L
+2026-12-17,cbb,Jackson State,Oklahoma,0,26.5,25.22,-1.28,58,100,42,L
 2026-12-17,cbb,Manhattan,Wagner,0,1.5,5.01,3.51,81,71,-10,L
 2026-12-17,cbb,Middle Tennessee,UAB,0,5.5,3.55,-1.95,83,70,-13,W
 2026-12-17,cbb,Mount St. Mary's,Nebraska,0,34.5,36.4,1.9,47,105,58,W

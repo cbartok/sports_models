@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-17 07:35 PM PST",
+  "updated_at": "2026-12-17 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 351,
-        "l": 322,
+        "w": 353,
+        "l": 323,
         "p": 0
       },
       "edge_1": {
-        "w": 223,
-        "l": 199,
+        "w": 225,
+        "l": 200,
         "p": 0
       },
       "edge_2": {
-        "w": 111,
+        "w": 113,
         "l": 98,
         "p": 0
       },
       "edge_3": {
-        "w": 51,
+        "w": 52,
         "l": 39,
         "p": 0
       }
@@ -142,30 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-17|Bethune-Cookman|Iowa": {
-        "game_date": "2026-12-17",
-        "away_name": "Bethune-Cookman",
-        "home_name": "Iowa",
-        "neutral": 0,
-        "spread": 26.5,
-        "prediction": 21.5
-      },
-      "2026-12-17|Idaho State|UC-Davis": {
-        "game_date": "2026-12-17",
-        "away_name": "Idaho State",
-        "home_name": "UC-Davis",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 7.6
-      },
-      "2026-12-17|Jackson State|Oklahoma": {
-        "game_date": "2026-12-17",
-        "away_name": "Jackson State",
-        "home_name": "Oklahoma",
-        "neutral": 0,
-        "spread": 26.5,
-        "prediction": 25.22
-      },
       "2026-12-17|Cleveland State|Oregon State": {
         "game_date": "2026-12-17",
         "away_name": "Cleveland State",
