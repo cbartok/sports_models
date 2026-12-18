@@ -26,11 +26,11 @@
         "A. Walker (WR, Out)",
         "R. Coleman-Williams (WR, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "2:00 - 4th",
-      "away_score": 20,
-      "home_score": 34,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 27,
+      "home_score": 37,
+      "pick_result": "L"
     },
     {
       "date": "Dec 18",
@@ -464,5 +464,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-18 02:48 PM PST"
+  "scores_updated_at": "2026-12-18 03:08 PM PST"
 }

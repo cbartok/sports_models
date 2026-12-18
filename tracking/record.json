@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 03:05 PM PST",
+  "updated_at": "2026-12-18 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -26,22 +26,22 @@
     "cfb": {
       "all": {
         "w": 10,
-        "l": 5,
+        "l": 6,
         "p": 0
       },
       "edge_1": {
         "w": 9,
-        "l": 4,
+        "l": 5,
         "p": 0
       },
       "edge_2": {
         "w": 6,
-        "l": 3,
+        "l": 4,
         "p": 0
       },
       "edge_3": {
         "w": 4,
-        "l": 3,
+        "l": 4,
         "p": 0
       }
     },
@@ -384,14 +384,6 @@
       }
     },
     "cfb": {
-      "2026-12-18|Cincinnati|Alabama": {
-        "game_date": "2026-12-18",
-        "away_name": "Cincinnati",
-        "home_name": "Alabama",
-        "neutral": 1,
-        "spread": 16.5,
-        "prediction": 22.89
-      },
       "2026-12-18|Indiana|Brigham Young": {
         "game_date": "2026-12-18",
         "away_name": "Indiana",

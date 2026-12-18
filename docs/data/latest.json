@@ -62,9 +62,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:13 - 2nd",
-      "away_score": 45,
-      "home_score": 62,
+      "status_detail": "8:53 - 2nd",
+      "away_score": 56,
+      "home_score": 82,
       "pick_result": null
     },
     {
@@ -85,9 +85,9 @@
         "G. Nesmith (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 20,
-      "home_score": 43,
+      "status_detail": "17:13 - 2nd",
+      "away_score": 24,
+      "home_score": 47,
       "pick_result": null
     },
     {
@@ -112,9 +112,9 @@
         "P. Moody (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:59 - 1st",
-      "away_score": 8,
-      "home_score": 20,
+      "status_detail": "3:52 - 1st",
+      "away_score": 12,
+      "home_score": 41,
       "pick_result": null
     },
     {
@@ -134,10 +134,10 @@
       "home_injuries": [
         "B. Fland (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/18 - 6:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:23 - 1st",
+      "away_score": 10,
+      "home_score": 2,
       "pick_result": null
     },
     {
@@ -696,5 +696,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-18 02:48 PM PST"
+  "scores_updated_at": "2026-12-18 03:08 PM PST"
 }
