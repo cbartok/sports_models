@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 08:08 PM PST",
+  "updated_at": "2026-12-17 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -49,7 +49,7 @@
       "all": {
         "w": 18,
         "l": 12,
-        "p": 0
+        "p": 1
       },
       "edge_1": {
         "w": 12,
@@ -103,22 +103,22 @@
     "nba": {
       "all": {
         "w": 38,
-        "l": 38,
+        "l": 39,
         "p": 0
       },
       "edge_1": {
         "w": 23,
-        "l": 25,
+        "l": 26,
         "p": 0
       },
       "edge_2": {
         "w": 12,
-        "l": 16,
+        "l": 17,
         "p": 0
       },
       "edge_3": {
         "w": 3,
-        "l": 9,
+        "l": 10,
         "p": 0
       }
     },
@@ -450,14 +450,6 @@
       }
     },
     "nfl": {
-      "2026-12-17|San Francisco|LA Chargers": {
-        "game_date": "2026-12-17",
-        "away_name": "San Francisco",
-        "home_name": "LA Chargers",
-        "neutral": 0,
-        "spread": -10.0,
-        "prediction": -9.82
-      },
       "2026-12-19|Chicago|Buffalo": {
         "game_date": "2026-12-19",
         "away_name": "Chicago",
@@ -581,16 +573,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-17|Atlanta Hawks|Denver Nuggets": {
-        "game_date": "2026-12-17",
-        "away_name": "Atlanta Hawks",
-        "home_name": "Denver Nuggets",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 7.67
-      }
-    },
+    "nba": {},
     "tennis": {
       "wta_187604": {
         "match_date": "2026-12-18",

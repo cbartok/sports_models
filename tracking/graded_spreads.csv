@@ -712,5 +712,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-17,cbb,Mount St. Mary's,Nebraska,0,34.5,36.4,1.9,47,105,58,W
 2026-12-17,cbb,Nicholls State,Houston Christian,0,9.5,8.93,-0.57,61,85,24,L
 2026-12-17,cbb,North Carolina A&T,Howard,0,6.5,7.47,0.97,56,82,26,W
+2026-12-17,nba,Atlanta Hawks,Denver Nuggets,0,3.5,7.67,4.17,122,115,-7,L
 2026-12-17,nba,Dallas Mavericks,Philadelphia 76ers,0,7.5,4.84,-2.66,108,111,3,W
 2026-12-17,nba,Portland Trail Blazers,Indiana Pacers,0,-1.5,1.73,3.23,108,100,-8,L
+2026-12-17,nfl,San Francisco,LA Chargers,0,-10.0,-9.82,0.18,31,21,-10,P
