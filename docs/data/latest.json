@@ -62,9 +62,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:31 - 1st",
-      "away_score": 21,
-      "home_score": 44,
+      "status_detail": "16:13 - 2nd",
+      "away_score": 45,
+      "home_score": 62,
       "pick_result": null
     },
     {
@@ -85,9 +85,9 @@
         "G. Nesmith (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "15:39 - 1st",
-      "away_score": 7,
-      "home_score": 8,
+      "status_detail": "Halftime",
+      "away_score": 20,
+      "home_score": 43,
       "pick_result": null
     },
     {
@@ -111,10 +111,10 @@
         "V. Karvala (F, Out)",
         "P. Moody (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/18 - 5:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:59 - 1st",
+      "away_score": 8,
+      "home_score": 20,
       "pick_result": null
     },
     {
@@ -696,5 +696,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-18 02:08 PM PST"
+  "scores_updated_at": "2026-12-18 02:48 PM PST"
 }
