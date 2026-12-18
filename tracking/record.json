@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-17 05:35 PM PST",
+  "updated_at": "2026-12-17 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 346,
+        "w": 348,
         "l": 318,
         "p": 0
       },
       "edge_1": {
-        "w": 219,
+        "w": 221,
         "l": 196,
         "p": 0
       },
       "edge_2": {
-        "w": 109,
+        "w": 110,
         "l": 97,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-17|Coppin State|Liberty": {
-        "game_date": "2026-12-17",
-        "away_name": "Coppin State",
-        "home_name": "Liberty",
-        "neutral": 0,
-        "spread": 21.5,
-        "prediction": 18.79
-      },
       "2026-12-17|Holy Cross|Texas A&M": {
         "game_date": "2026-12-17",
         "away_name": "Holy Cross",
@@ -165,14 +157,6 @@
         "neutral": 0,
         "spread": 1.5,
         "prediction": 5.01
-      },
-      "2026-12-17|Mount St. Mary's|Nebraska": {
-        "game_date": "2026-12-17",
-        "away_name": "Mount St. Mary's",
-        "home_name": "Nebraska",
-        "neutral": 0,
-        "spread": 34.5,
-        "prediction": 36.4
       },
       "2026-12-17|Middle Tennessee|UAB": {
         "game_date": "2026-12-17",

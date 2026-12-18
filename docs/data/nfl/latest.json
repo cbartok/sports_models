@@ -25,9 +25,9 @@
         "K. Vidal (RB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "10:36 - 1st",
-      "away_score": 6,
-      "home_score": 0,
+      "status_detail": "1:40 - 1st",
+      "away_score": 14,
+      "home_score": 7,
       "pick_result": null
     },
     {
@@ -341,5 +341,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-17 05:28 PM PST"
+  "scores_updated_at": "2026-12-17 05:48 PM PST"
 }
