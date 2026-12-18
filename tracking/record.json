@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 02:05 PM PST",
+  "updated_at": "2026-12-18 02:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -828,7 +828,7 @@
         "home_name": "Toronto Raptors",
         "neutral": 0,
         "spread": -2.5,
-        "prediction": 0.86
+        "prediction": 1.0
       },
       "2026-12-18|Utah Jazz|Boston Celtics": {
         "game_date": "2026-12-18",
@@ -883,7 +883,7 @@
         "away_name": "Los Angeles Lakers",
         "home_name": "Minnesota Timberwolves",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": 2.5,
         "prediction": 1.42
       },
       "2026-12-18|Sacramento Kings|New Orleans Pelicans": {
