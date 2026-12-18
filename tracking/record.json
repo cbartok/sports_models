@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 01:08 PM PST",
+  "updated_at": "2026-12-18 01:36 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -811,7 +811,7 @@
         "away_name": "Oklahoma City Thunder",
         "home_name": "Charlotte Hornets",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -3.5,
         "prediction": -3.85
       },
       "2026-12-18|New York Knicks|Washington Wizards": {
@@ -843,7 +843,7 @@
         "away_name": "Orlando Magic",
         "home_name": "Brooklyn Nets",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -3.5,
         "prediction": -1.85
       },
       "2026-12-18|Cleveland Cavaliers|Detroit Pistons": {
