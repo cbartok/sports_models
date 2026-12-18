@@ -27,7 +27,7 @@
         "R. Coleman-Williams (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "0:08 - 2nd",
+      "status_detail": "Halftime",
       "away_score": 3,
       "home_score": 13,
       "pick_result": null
@@ -464,5 +464,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-18 01:08 PM PST"
+  "scores_updated_at": "2026-12-18 01:28 PM PST"
 }
