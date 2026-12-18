@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 12:36 PM PST",
+  "updated_at": "2026-12-18 01:06 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -891,7 +891,7 @@
         "away_name": "Los Angeles Lakers",
         "home_name": "Minnesota Timberwolves",
         "neutral": 0,
-        "spread": 2.5,
+        "spread": 1.5,
         "prediction": 1.42
       },
       "2026-12-18|Sacramento Kings|New Orleans Pelicans": {
