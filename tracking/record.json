@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 03:35 PM PST",
+  "updated_at": "2026-12-18 03:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 354,
-        "l": 325,
+        "l": 326,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-18|Colorado State|Nevada": {
-        "game_date": "2026-12-18",
-        "away_name": "Colorado State",
-        "home_name": "Nevada",
-        "neutral": 1,
-        "spread": 4.5,
-        "prediction": 4.17
-      },
       "2026-12-18|Southern Indiana|Vanderbilt": {
         "game_date": "2026-12-18",
         "away_name": "Southern Indiana",
