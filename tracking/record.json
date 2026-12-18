@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-18 01:06 PM PST",
+  "updated_at": "2026-12-18 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 354,
-        "l": 324,
+        "l": 325,
         "p": 0
       },
       "edge_1": {
         "w": 226,
-        "l": 200,
+        "l": 201,
         "p": 0
       },
       "edge_2": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-18|Florida Atlantic|Loyola (IL)": {
-        "game_date": "2026-12-18",
-        "away_name": "Florida Atlantic",
-        "home_name": "Loyola (IL)",
-        "neutral": 1,
-        "spread": 2.5,
-        "prediction": 1.26
-      },
       "2026-12-18|Colorado State|Nevada": {
         "game_date": "2026-12-18",
         "away_name": "Colorado State",
