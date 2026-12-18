@@ -62,9 +62,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "12:52 - 1st",
-      "away_score": 17,
-      "home_score": 14,
+      "status_detail": "6:31 - 1st",
+      "away_score": 21,
+      "home_score": 44,
       "pick_result": null
     },
     {
@@ -84,10 +84,10 @@
       "home_injuries": [
         "G. Nesmith (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/18 - 5:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:39 - 1st",
+      "away_score": 7,
+      "home_score": 8,
       "pick_result": null
     },
     {
@@ -696,5 +696,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-18 01:48 PM PST"
+  "scores_updated_at": "2026-12-18 02:08 PM PST"
 }
