@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-17 07:05 PM PST",
+  "updated_at": "2026-12-17 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 350,
-        "l": 319,
+        "w": 351,
+        "l": 322,
         "p": 0
       },
       "edge_1": {
         "w": 223,
-        "l": 197,
+        "l": 199,
         "p": 0
       },
       "edge_2": {
@@ -142,38 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-17|Grambling|Duke": {
-        "game_date": "2026-12-17",
-        "away_name": "Grambling",
-        "home_name": "Duke",
-        "neutral": 0,
-        "spread": 35.5,
-        "prediction": 36.81
-      },
-      "2026-12-17|Green Bay|North Dakota": {
-        "game_date": "2026-12-17",
-        "away_name": "Green Bay",
-        "home_name": "North Dakota",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.37
-      },
-      "2026-12-17|North Carolina A&T|Howard": {
-        "game_date": "2026-12-17",
-        "away_name": "North Carolina A&T",
-        "home_name": "Howard",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 7.47
-      },
-      "2026-12-17|Nicholls State|Houston Christian": {
-        "game_date": "2026-12-17",
-        "away_name": "Nicholls State",
-        "home_name": "Houston Christian",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 8.93
-      },
       "2026-12-17|Bethune-Cookman|Iowa": {
         "game_date": "2026-12-17",
         "away_name": "Bethune-Cookman",
