@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 11:35 AM PST",
+  "updated_at": "2026-12-18 11:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -26,22 +26,22 @@
     "cfb": {
       "all": {
         "w": 10,
-        "l": 4,
+        "l": 5,
         "p": 0
       },
       "edge_1": {
         "w": 9,
-        "l": 3,
+        "l": 4,
         "p": 0
       },
       "edge_2": {
         "w": 6,
-        "l": 2,
+        "l": 3,
         "p": 0
       },
       "edge_3": {
         "w": 4,
-        "l": 2,
+        "l": 3,
         "p": 0
       }
     },
@@ -407,14 +407,6 @@
         "neutral": 0,
         "spread": -1.5,
         "prediction": -0.54
-      },
-      "2026-12-18|UConn|Florida Atlantic": {
-        "game_date": "2026-12-18",
-        "away_name": "UConn",
-        "home_name": "Florida Atlantic",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 3.33
       },
       "2026-12-19|Boise State|Texas": {
         "game_date": "2026-12-19",
