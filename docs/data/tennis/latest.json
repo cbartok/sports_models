@@ -168,12 +168,12 @@
       "best_of": 3,
       "match_date": "2026-12-18",
       "start_time": "2026-12-18T15:30Z",
-      "status": "Live",
-      "status_detail": "2nd",
+      "status": "Final",
+      "status_detail": "Final",
       "player_a": "Alice Tubello",
       "player_b": "Ekaterina Alexandrova",
-      "score": "4-6, 2-5",
-      "winner_side": null,
+      "score": "4-6, 2-6",
+      "winner_side": "B",
       "fav_side": "B",
       "fav_player": "Ekaterina Alexandrova",
       "fav_prob": 0.7106,
@@ -281,5 +281,5 @@
       "best_kelly": 0.0145
     }
   ],
-  "scores_updated_at": "2026-12-18 08:48 AM PST"
+  "scores_updated_at": "2026-12-18 09:08 AM PST"
 }
