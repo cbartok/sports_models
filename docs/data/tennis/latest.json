@@ -169,10 +169,10 @@
       "match_date": "2026-12-18",
       "start_time": "2026-12-18T15:30Z",
       "status": "Live",
-      "status_detail": "1st",
+      "status_detail": "2nd",
       "player_a": "Alice Tubello",
       "player_b": "Ekaterina Alexandrova",
-      "score": "4-5",
+      "score": "4-6, 2-2",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Ekaterina Alexandrova",
@@ -281,5 +281,5 @@
       "best_kelly": 0.0145
     }
   ],
-  "scores_updated_at": "2026-12-18 08:08 AM PST"
+  "scores_updated_at": "2026-12-18 08:28 AM PST"
 }
