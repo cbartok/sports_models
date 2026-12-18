@@ -172,7 +172,7 @@
       "status_detail": "2nd",
       "player_a": "Alice Tubello",
       "player_b": "Ekaterina Alexandrova",
-      "score": "4-6, 2-2",
+      "score": "4-6, 2-5",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Ekaterina Alexandrova",
@@ -281,5 +281,5 @@
       "best_kelly": 0.0145
     }
   ],
-  "scores_updated_at": "2026-12-18 08:28 AM PST"
+  "scores_updated_at": "2026-12-18 08:48 AM PST"
 }
