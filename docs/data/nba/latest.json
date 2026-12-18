@@ -1,13 +1,13 @@
 {
   "slate_date": "2026-12-17",
-  "updated_at": "2026-12-17 07:05 PM PST",
+  "updated_at": "2026-12-17 07:35 PM PST",
   "model_mode": "FULL",
   "games": [
     {
       "espn_id": "401910130",
       "date": "2026-12-17",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-18T00:00:00Z",
+      "start_time_utc": "2026-12-18T00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -37,14 +37,13 @@
       "away_injuries": [
         "Jrue Holiday (Out)",
         "Damian Lillard (Out)"
-      ],
-      "pick_result": "L"
+      ]
     },
     {
       "espn_id": "401910131",
       "date": "2026-12-17",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-18T00:00:00Z",
+      "start_time_utc": "2026-12-18T00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -71,18 +70,17 @@
       "away_injuries": [
         "Kyrie Irving (Out)",
         "P.J. Washington (Out)"
-      ],
-      "pick_result": "W"
+      ]
     },
     {
       "espn_id": "401910132",
       "date": "2026-12-17",
       "tip_pt": "6:00 PM PT",
-      "start_time_utc": "2026-12-18T02:00:00Z",
+      "start_time_utc": "2026-12-18T02:00Z",
       "start_time_pt": "6:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "8:02 - 3rd",
+      "status_detail": "5:17 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -90,24 +88,23 @@
       "home_abbr": "DEN",
       "away_name": "Atlanta Hawks",
       "home_name": "Denver Nuggets",
-      "away_score": 65,
-      "home_score": 75,
+      "away_score": 73,
+      "home_score": 81,
       "spread": 3.5,
       "prediction": 7.67,
       "difference": 4.17,
       "home_off_delta": 0.88,
       "home_def_delta": 0.4,
-      "away_off_delta": -0.93,
-      "away_def_delta": -0.66,
+      "away_off_delta": -0.41,
+      "away_def_delta": -1.0,
       "home_inj_delta": 0.35,
-      "away_inj_delta": -1.73,
+      "away_inj_delta": -1.55,
       "home_injuries": [],
       "away_injuries": [
         "Jalen Johnson (Out)",
-        "CJ McCollum (Out)"
-      ],
-      "pick_result": null
+        "CJ McCollum (Out)",
+        "Aaron Wiggins (Out)"
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-17 07:28 PM PST"
+  ]
 }
