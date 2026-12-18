@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-17 06:08 PM PST",
+  "updated_at": "2026-12-17 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 349,
-        "l": 318,
+        "w": 350,
+        "l": 319,
         "p": 0
       },
       "edge_1": {
-        "w": 222,
-        "l": 196,
+        "w": 223,
+        "l": 197,
         "p": 0
       },
       "edge_2": {
         "w": 111,
-        "l": 97,
+        "l": 98,
         "p": 0
       },
       "edge_3": {
         "w": 51,
-        "l": 38,
+        "l": 39,
         "p": 0
       }
     },
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-17|Manhattan|Wagner": {
-        "game_date": "2026-12-17",
-        "away_name": "Manhattan",
-        "home_name": "Wagner",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 5.01
-      },
-      "2026-12-17|Middle Tennessee|UAB": {
-        "game_date": "2026-12-17",
-        "away_name": "Middle Tennessee",
-        "home_name": "UAB",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 3.55
-      },
       "2026-12-17|Grambling|Duke": {
         "game_date": "2026-12-17",
         "away_name": "Grambling",
