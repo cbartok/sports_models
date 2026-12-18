@@ -17,7 +17,7 @@
       "difference": 6.39,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-18T19:30Z",
+      "start_time_utc": "2026-12-18T19:30:00Z",
       "start_time_pt": "11:30 AM PT",
       "open_spread": 13.5,
       "spread_move": 3.0,
@@ -25,7 +25,12 @@
       "home_injuries": [
         "A. Walker (WR, Out)",
         "R. Coleman-Williams (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/18 - 2:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 18",
@@ -42,12 +47,17 @@
       "difference": 0.96,
       "is_bowl": 1,
       "is_cfp": 1,
-      "start_time_utc": "2026-12-19T01:00Z",
+      "start_time_utc": "2026-12-19T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "open_spread": 1.5,
       "spread_move": -3.0,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/18 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 18",
@@ -64,14 +74,19 @@
       "difference": 4.83,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-18T16:00Z",
+      "start_time_utc": "2026-12-18T16:00:00Z",
       "start_time_pt": "8:00 AM PT",
       "open_spread": -3.0,
       "spread_move": 1.5,
       "away_injuries": [
         "J. Brown (WR, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Live",
+      "status_detail": "11:12 - 1st",
+      "away_score": 0,
+      "home_score": 0,
+      "pick_result": null
     },
     {
       "date": "Dec 19",
@@ -448,5 +463,6 @@
         "J. McClure (RB, Out)"
       ]
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-18 08:08 AM PST"
 }
