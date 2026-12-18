@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 10:35 AM PST",
+  "updated_at": "2026-12-18 11:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 354,
-        "l": 323,
+        "l": 324,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-18|Charlotte|UIC": {
-        "game_date": "2026-12-18",
-        "away_name": "Charlotte",
-        "home_name": "UIC",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.96
-      },
       "2026-12-18|Florida Atlantic|Loyola (IL)": {
         "game_date": "2026-12-18",
         "away_name": "Florida Atlantic",

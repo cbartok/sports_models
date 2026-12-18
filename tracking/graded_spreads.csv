@@ -717,3 +717,4 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-17,nba,Dallas Mavericks,Philadelphia 76ers,0,7.5,4.84,-2.66,108,111,3,W
 2026-12-17,nba,Portland Trail Blazers,Indiana Pacers,0,-1.5,1.73,3.23,108,100,-8,L
 2026-12-17,nfl,San Francisco,LA Chargers,0,-10.0,-9.82,0.18,31,21,-10,P
+2026-12-18,cbb,Charlotte,UIC,0,1.5,1.96,0.46,67,63,-4,L
