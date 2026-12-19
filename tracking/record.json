@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-19 12:05 PM PST",
+  "updated_at": "2026-12-19 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 373,
-        "l": 341,
+        "w": 375,
+        "l": 344,
         "p": 0
       },
       "edge_1": {
         "w": 240,
-        "l": 210,
+        "l": 211,
         "p": 0
       },
       "edge_2": {
         "w": 117,
-        "l": 101,
+        "l": 102,
         "p": 0
       },
       "edge_3": {
         "w": 52,
-        "l": 39,
+        "l": 40,
         "p": 0
       }
     },
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Ball State|Miami (OH)": {
-        "game_date": "2026-12-19",
-        "away_name": "Ball State",
-        "home_name": "Miami (OH)",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 12.07
-      },
-      "2026-12-19|Monmouth|Penn": {
-        "game_date": "2026-12-19",
-        "away_name": "Monmouth",
-        "home_name": "Penn",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 8.38
-      },
       "2026-12-19|Murray State|Indiana State": {
         "game_date": "2026-12-19",
         "away_name": "Murray State",
@@ -173,30 +157,6 @@
         "neutral": 0,
         "spread": -3.5,
         "prediction": -2.57
-      },
-      "2026-12-19|South Carolina|Maryland": {
-        "game_date": "2026-12-19",
-        "away_name": "South Carolina",
-        "home_name": "Maryland",
-        "neutral": 1,
-        "spread": 5.5,
-        "prediction": 4.86
-      },
-      "2026-12-19|Stonehill|UMass": {
-        "game_date": "2026-12-19",
-        "away_name": "Stonehill",
-        "home_name": "UMass",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 12.55
-      },
-      "2026-12-19|Tennessee Tech|The Citadel": {
-        "game_date": "2026-12-19",
-        "away_name": "Tennessee Tech",
-        "home_name": "The Citadel",
-        "neutral": 0,
-        "spread": -13.5,
-        "prediction": -7.49
       },
       "2026-12-19|Eastern Michigan|Louisville": {
         "game_date": "2026-12-19",
