@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 07:28 PM PST",
+  "updated_at": "2026-12-18 07:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,17 +102,17 @@
     },
     "nba": {
       "all": {
-        "w": 42,
-        "l": 43,
+        "w": 45,
+        "l": 44,
         "p": 0
       },
       "edge_1": {
-        "w": 27,
+        "w": 29,
         "l": 29,
         "p": 0
       },
       "edge_2": {
-        "w": 15,
+        "w": 16,
         "l": 20,
         "p": 0
       },
@@ -621,40 +621,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-18|LA Clippers|Miami Heat": {
-        "game_date": "2026-12-18",
-        "away_name": "LA Clippers",
-        "home_name": "Miami Heat",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 9.96
-      },
-      "2026-12-18|Los Angeles Lakers|Minnesota Timberwolves": {
-        "game_date": "2026-12-18",
-        "away_name": "Los Angeles Lakers",
-        "home_name": "Minnesota Timberwolves",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.72
-      },
-      "2026-12-18|Sacramento Kings|New Orleans Pelicans": {
-        "game_date": "2026-12-18",
-        "away_name": "Sacramento Kings",
-        "home_name": "New Orleans Pelicans",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 6.8
-      },
-      "2026-12-18|Chicago Bulls|San Antonio Spurs": {
-        "game_date": "2026-12-18",
-        "away_name": "Chicago Bulls",
-        "home_name": "San Antonio Spurs",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 12.75
-      }
-    },
+    "nba": {},
     "tennis": {
       "wta_187616": {
         "match_date": "2026-12-19",
