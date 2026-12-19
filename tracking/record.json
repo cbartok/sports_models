@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-19 01:35 PM PST",
+  "updated_at": "2026-12-19 01:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 383,
+        "w": 384,
         "l": 352,
         "p": 0
       },
       "edge_1": {
-        "w": 245,
+        "w": 246,
         "l": 215,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Texas Southern|Texas State": {
-        "game_date": "2026-12-19",
-        "away_name": "Texas Southern",
-        "home_name": "Texas State",
-        "neutral": 0,
-        "spread": 20.5,
-        "prediction": 21.86
-      },
       "2026-12-19|UNC|Kentucky": {
         "game_date": "2026-12-19",
         "away_name": "UNC",
