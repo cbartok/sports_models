@@ -765,6 +765,8 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-18,nba,Sacramento Kings,New Orleans Pelicans,0,8.5,6.8,-1.7,123,112,-11,W
 2026-12-18,nba,Utah Jazz,Boston Celtics,0,12.5,14.37,1.87,129,144,15,W
 2026-12-19,cbb,Abilene Christian,Stetson,0,-2.5,1.16,3.66,84,87,3,W
+2026-12-19,cbb,Alabama A&M,Tennessee State,0,13.5,11.44,-2.06,63,81,18,L
+2026-12-19,cbb,Albany (NY),Drexel,0,9.5,12.87,3.37,69,74,5,L
 2026-12-19,cbb,Appalachian State,Louisiana Tech,0,3.5,0.03,-3.47,51,47,-4,W
 2026-12-19,cbb,Ball State,Miami (OH),0,12.5,12.07,-0.43,54,85,31,L
 2026-12-19,cbb,Bellarmine,Austin Peay,0,6.5,5.15,-1.35,72,65,-7,W
@@ -779,8 +781,10 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-19,cbb,James Madison,Southern Miss,0,-3.5,-4.66,-1.16,83,55,-28,W
 2026-12-19,cbb,Kansas,Ohio State,1,-6.5,-7.87,-1.37,90,82,-8,W
 2026-12-19,cbb,Kennesaw State,South Florida,0,9.5,9.96,0.46,90,82,-8,L
+2026-12-19,cbb,LSU New Orleans,Houston Christian,0,7.5,9.33,1.83,67,91,24,W
 2026-12-19,cbb,Lafayette,Penn State,0,13.5,16.26,2.76,45,68,23,W
 2026-12-19,cbb,Lindenwood,Kansas City,0,5.5,3.13,-2.37,75,80,5,W
+2026-12-19,cbb,Marshall,Louisiana,0,-2.5,-2.44,0.06,69,75,6,W
 2026-12-19,cbb,Maryland-Eastern Shore,Hampton,0,14.5,13.74,-0.76,49,58,9,W
 2026-12-19,cbb,Mercer,Chattanooga,0,3.5,2.74,-0.76,79,73,-6,W
 2026-12-19,cbb,Mercyhurst,St. Bonaventure,0,14.5,15.58,1.08,67,64,-3,L
@@ -788,6 +792,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-19,cbb,Morgan State,Longwood,0,13.5,14.55,1.05,68,90,22,W
 2026-12-19,cbb,Murray State,Indiana State,0,-16.5,-12.74,3.76,99,72,-27,L
 2026-12-19,cbb,Presbyterian,Navy,0,-4.5,-3.19,1.31,71,60,-11,L
+2026-12-19,cbb,Queens (NC),North Alabama,0,-5.5,-5.28,0.22,84,68,-16,L
 2026-12-19,cbb,Radford,UNC Wilmington,0,10.5,9.79,-0.71,64,92,28,L
 2026-12-19,cbb,Rhode Island,Northeastern,0,-3.5,-2.57,0.93,87,76,-11,L
 2026-12-19,cbb,Rice,Denver,0,-1.5,0.35,1.85,81,83,2,W
@@ -801,9 +806,11 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-19,cbb,Texas Southern,Texas State,0,20.5,21.86,1.36,55,102,47,W
 2026-12-19,cbb,Towson,George Mason,1,5.5,4.84,-0.66,56,66,10,L
 2026-12-19,cbb,UNC,Kentucky,1,1.5,-0.3,-1.8,74,105,31,L
+2026-12-19,cbb,UNC Greensboro,ETSU,0,9.5,8.53,-0.97,67,73,6,W
 2026-12-19,cbb,VCU,Mississippi State,1,-1.5,-0.68,0.82,86,90,4,W
 2026-12-19,cbb,West Florida,West Georgia,0,4.5,2.46,-2.04,66,74,8,L
 2026-12-19,cbb,West Virginia,Wake Forest,1,-6.5,-6.37,0.13,83,69,-14,L
 2026-12-19,cbb,Western Carolina,Furman,0,6.5,6.0,-0.5,60,78,18,L
+2026-12-19,cbb,Wisconsin,Auburn,1,6.5,7.86,1.36,74,60,-14,L
 2026-12-19,cbb,Wright State,Temple,0,1.5,-1.34,-2.84,78,85,7,L
 2026-12-19,cfb,Iowa,Tennessee,0,4.0,4.17,0.17,25,24,-1,L

@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-19 03:08 PM PST",
+  "updated_at": "2026-12-19 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 394,
-        "l": 357,
+        "w": 397,
+        "l": 361,
         "p": 0
       },
       "edge_1": {
-        "w": 254,
-        "l": 217,
+        "w": 255,
+        "l": 220,
         "p": 0
       },
       "edge_2": {
         "w": 123,
-        "l": 105,
+        "l": 107,
         "p": 0
       },
       "edge_3": {
         "w": 55,
-        "l": 41,
+        "l": 42,
         "p": 0
       }
     },
@@ -142,54 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Alabama A&M|Tennessee State": {
-        "game_date": "2026-12-19",
-        "away_name": "Alabama A&M",
-        "home_name": "Tennessee State",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 11.44
-      },
-      "2026-12-19|Albany (NY)|Drexel": {
-        "game_date": "2026-12-19",
-        "away_name": "Albany (NY)",
-        "home_name": "Drexel",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 12.87
-      },
-      "2026-12-19|Marshall|Louisiana": {
-        "game_date": "2026-12-19",
-        "away_name": "Marshall",
-        "home_name": "Louisiana",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -2.44
-      },
-      "2026-12-19|Queens (NC)|North Alabama": {
-        "game_date": "2026-12-19",
-        "away_name": "Queens (NC)",
-        "home_name": "North Alabama",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -5.28
-      },
-      "2026-12-19|UNC Greensboro|ETSU": {
-        "game_date": "2026-12-19",
-        "away_name": "UNC Greensboro",
-        "home_name": "ETSU",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 8.53
-      },
-      "2026-12-19|Wisconsin|Auburn": {
-        "game_date": "2026-12-19",
-        "away_name": "Wisconsin",
-        "home_name": "Auburn",
-        "neutral": 1,
-        "spread": 6.5,
-        "prediction": 7.86
-      },
       "2026-12-19|Coastal Carolina|Troy": {
         "game_date": "2026-12-19",
         "away_name": "Coastal Carolina",
@@ -205,14 +157,6 @@
         "neutral": 0,
         "spread": 27.5,
         "prediction": 26.97
-      },
-      "2026-12-19|LSU New Orleans|Houston Christian": {
-        "game_date": "2026-12-19",
-        "away_name": "LSU New Orleans",
-        "home_name": "Houston Christian",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 9.33
       },
       "2026-12-19|Lamar|Texas A&M-Corpus Christi": {
         "game_date": "2026-12-19",

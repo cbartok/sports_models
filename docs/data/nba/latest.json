@@ -10,8 +10,8 @@
       "start_time_utc": "2026-12-19T23:00:00Z",
       "start_time_pt": "3:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/19 - 6:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "2:59 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "CHA",
       "away_name": "Portland Trail Blazers",
       "home_name": "Charlotte Hornets",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 17,
+      "home_score": 17,
       "spread": -4.5,
       "prediction": -2.56,
       "difference": 1.94,
@@ -152,5 +152,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-19 03:08 PM PST"
+  "scores_updated_at": "2026-12-19 03:28 PM PST"
 }
