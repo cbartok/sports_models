@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-18 06:05 PM PST",
+  "updated_at": "2026-12-18 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 354,
-        "l": 331,
+        "w": 358,
+        "l": 332,
         "p": 0
       },
       "edge_1": {
-        "w": 226,
-        "l": 203,
+        "w": 229,
+        "l": 204,
         "p": 0
       },
       "edge_2": {
-        "w": 113,
+        "w": 114,
         "l": 98,
         "p": 0
       },
@@ -150,30 +150,6 @@
         "spread": -1.5,
         "prediction": 0.12
       },
-      "2026-12-18|Drake|Davidson": {
-        "game_date": "2026-12-18",
-        "away_name": "Drake",
-        "home_name": "Davidson",
-        "neutral": 1,
-        "spread": 3.5,
-        "prediction": 5.39
-      },
-      "2026-12-18|Fairleigh Dickinson|Loyola (MD)": {
-        "game_date": "2026-12-18",
-        "away_name": "Fairleigh Dickinson",
-        "home_name": "Loyola (MD)",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -3.88
-      },
-      "2026-12-18|Georgia State|Pitt": {
-        "game_date": "2026-12-18",
-        "away_name": "Georgia State",
-        "home_name": "Pitt",
-        "neutral": 0,
-        "spread": 19.5,
-        "prediction": 19.4
-      },
       "2026-12-18|Le Moyne|St. Peter's": {
         "game_date": "2026-12-18",
         "away_name": "Le Moyne",
@@ -182,14 +158,6 @@
         "spread": 5.5,
         "prediction": 3.95
       },
-      "2026-12-18|Northern Colorado|College of Charleston": {
-        "game_date": "2026-12-18",
-        "away_name": "Northern Colorado",
-        "home_name": "College of Charleston",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 10.06
-      },
       "2026-12-18|SIU-Edwardsville|Valparaiso": {
         "game_date": "2026-12-18",
         "away_name": "SIU-Edwardsville",
@@ -197,14 +165,6 @@
         "neutral": 0,
         "spread": 12.5,
         "prediction": 11.28
-      },
-      "2026-12-18|South Dakota State|Eastern Kentucky": {
-        "game_date": "2026-12-18",
-        "away_name": "South Dakota State",
-        "home_name": "Eastern Kentucky",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -2.15
       },
       "2026-12-18|William & Mary|Richmond": {
         "game_date": "2026-12-18",
