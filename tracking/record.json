@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 12:02 PM PST",
+  "updated_at": "2026-12-19 12:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1220,14 +1220,14 @@
         "home_name": "Dallas Mavericks",
         "neutral": 0,
         "spread": 6.5,
-        "prediction": 5.07
+        "prediction": 6.08
       },
       "2026-12-19|Los Angeles Lakers|Denver Nuggets": {
         "game_date": "2026-12-19",
         "away_name": "Los Angeles Lakers",
         "home_name": "Denver Nuggets",
         "neutral": 0,
-        "spread": 5.5,
+        "spread": 7.5,
         "prediction": 1.81
       }
     },
