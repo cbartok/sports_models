@@ -1,10 +1,10 @@
 {
   "slate_date": "2026-12-19",
-  "updated_at": "2026-12-19 06:02 AM PST",
+  "updated_at": "2026-12-19 12:02 PM PST",
   "counts": {
-    "total": 2,
+    "total": 3,
     "atp": 0,
-    "wta": 2,
+    "wta": 3,
     "with_odds": 2
   },
   "model_meta": {
@@ -38,6 +38,70 @@
     }
   },
   "matches": [
+    {
+      "match_id": "wta_187618",
+      "tour": "WTA",
+      "tournament": "Open BLS de Limoges",
+      "surface": "Hard",
+      "indoor": true,
+      "round": "Final",
+      "best_of": 3,
+      "match_date": "2026-12-20",
+      "start_time": "2026-12-20T14:30Z",
+      "status": "Preview",
+      "status_detail": "12/20 - 9:30 AM EST",
+      "player_a": "Joanna Garland",
+      "player_b": "Ekaterina Alexandrova",
+      "score": "",
+      "winner_side": null,
+      "fav_side": "B",
+      "fav_player": "Ekaterina Alexandrova",
+      "fav_prob": 0.7481,
+      "fair_ml_a_str": "+297",
+      "fair_ml_b_str": "-297",
+      "locked": false,
+      "win_prob_a": 0.2519,
+      "win_prob_b": 0.7481,
+      "fair_ml_a": 297,
+      "fair_ml_b": -297,
+      "known_a": true,
+      "known_b": true,
+      "elo_a": 1372.0,
+      "elo_b": 1600.6,
+      "surf_elo_a": 1330.8,
+      "surf_elo_b": 1520.9,
+      "rd_a": 45.6,
+      "rd_b": 45.7,
+      "rank_a": 137,
+      "rank_b": 32,
+      "markov_prob_a": 0.1535,
+      "spw_proj_a": 57.1,
+      "spw_proj_b": 65.1,
+      "straight_sets_a": 0.0613,
+      "straight_sets_b": 0.5662,
+      "h2h": "0-0",
+      "flags_a": [
+        "Rust (46d off)"
+      ],
+      "flags_b": [
+        "Rust (53d off)"
+      ],
+      "ml_a": null,
+      "ml_b": null,
+      "ml_a_str": "N/A",
+      "ml_b_str": "N/A",
+      "odds_provider": null,
+      "mkt_prob_a": null,
+      "mkt_prob_b": null,
+      "ev_a": null,
+      "ev_b": null,
+      "kelly_a": null,
+      "kelly_b": null,
+      "best_bet_side": null,
+      "best_bet_player": null,
+      "best_ev": null,
+      "best_kelly": null
+    },
     {
       "match_id": "wta_187617",
       "tour": "WTA",
@@ -162,6 +226,5 @@
       "best_ev": 0.5271,
       "best_kelly": 0.03
     }
-  ],
-  "scores_updated_at": "2026-12-19 11:28 AM PST"
+  ]
 }
