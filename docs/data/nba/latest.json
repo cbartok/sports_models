@@ -7,7 +7,7 @@
       "espn_id": "401910133",
       "date": "2026-12-18",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-19T00:00Z",
+      "start_time_utc": "2026-12-19T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -40,13 +40,14 @@
         "Ajay Mitchell (Q)",
         "Chet Holmgren (Out)",
         "Jalen Williams (Out)"
-      ]
+      ],
+      "pick_result": "L"
     },
     {
       "espn_id": "401910135",
       "date": "2026-12-18",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-19T00:00Z",
+      "start_time_utc": "2026-12-19T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -76,13 +77,14 @@
       "away_injuries": [
         "Miles McBride (Out)",
         "Landry Shamet (Out)"
-      ]
+      ],
+      "pick_result": "L"
     },
     {
       "espn_id": "401910139",
       "date": "2026-12-18",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-19T00:00Z",
+      "start_time_utc": "2026-12-19T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -114,13 +116,14 @@
       "away_injuries": [
         "De'Anthony Melton (Out)",
         "Draymond Green (Out)"
-      ]
+      ],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910136",
       "date": "2026-12-18",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2026-12-19T00:30Z",
+      "start_time_utc": "2026-12-19T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -150,13 +153,14 @@
       "away_injuries": [
         "Darryn Peterson (Out)",
         "Josh Green (Out)"
-      ]
+      ],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910137",
       "date": "2026-12-18",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2026-12-19T00:30Z",
+      "start_time_utc": "2026-12-19T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -187,13 +191,14 @@
         "Franz Wagner (Out)",
         "Paolo Banchero (Out)",
         "Wendell Carter Jr. (Out)"
-      ]
+      ],
+      "pick_result": "L"
     },
     {
       "espn_id": "401910138",
       "date": "2026-12-18",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2026-12-19T00:30Z",
+      "start_time_utc": "2026-12-19T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -221,13 +226,14 @@
         "Cade Cunningham (Out)",
         "Paul Reed (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910134",
       "date": "2026-12-18",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-19T01:00Z",
+      "start_time_utc": "2026-12-19T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -256,13 +262,14 @@
       ],
       "away_injuries": [
         "Brandon Ingram (Q)"
-      ]
+      ],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910140",
       "date": "2026-12-18",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-19T01:00Z",
+      "start_time_utc": "2026-12-19T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -289,13 +296,14 @@
         "Ty Jerome (Out)",
         "Cameron Boozer (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": "L"
     },
     {
       "espn_id": "401910141",
       "date": "2026-12-18",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-19T01:00Z",
+      "start_time_utc": "2026-12-19T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -327,13 +335,14 @@
       "away_injuries": [
         "Collin Gillespie (Out)",
         "Dillon Brooks (Q)"
-      ]
+      ],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910142",
       "date": "2026-12-18",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-19T01:00Z",
+      "start_time_utc": "2026-12-19T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -363,13 +372,14 @@
       ],
       "away_injuries": [
         "Matisse Thybulle (Q)"
-      ]
+      ],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910143",
       "date": "2026-12-18",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-19T01:00Z",
+      "start_time_utc": "2026-12-19T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -395,13 +405,14 @@
       "home_injuries": [],
       "away_injuries": [
         "Keegan Murray (Out)"
-      ]
+      ],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910144",
       "date": "2026-12-18",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-19T01:00Z",
+      "start_time_utc": "2026-12-19T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -430,7 +441,9 @@
       ],
       "away_injuries": [
         "Caleb Wilson (Out)"
-      ]
+      ],
+      "pick_result": "L"
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-18 07:48 PM PST"
 }

@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-18 07:35 PM PST",
+  "updated_at": "2026-12-18 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 365,
-        "l": 336,
+        "l": 337,
         "p": 0
       },
       "edge_1": {
         "w": 234,
-        "l": 206,
+        "l": 207,
         "p": 0
       },
       "edge_2": {
         "w": 115,
-        "l": 99,
+        "l": 100,
         "p": 0
       },
       "edge_3": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-18|Alabama State|Air Force": {
-        "game_date": "2026-12-18",
-        "away_name": "Alabama State",
-        "home_name": "Air Force",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 6.88
-      },
       "2026-12-18|Pepperdine|Montana": {
         "game_date": "2026-12-18",
         "away_name": "Pepperdine",
