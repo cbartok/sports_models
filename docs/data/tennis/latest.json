@@ -48,12 +48,12 @@
       "best_of": 3,
       "match_date": "2026-12-19",
       "start_time": "2026-12-19T15:30Z",
-      "status": "Live",
-      "status_detail": "2nd",
+      "status": "Final",
+      "status_detail": "Final",
       "player_a": "Zhang Shuai",
       "player_b": "Ekaterina Alexandrova",
-      "score": "5-7, 1-3",
-      "winner_side": null,
+      "score": "5-7, 3-6",
+      "winner_side": "B",
       "fav_side": "B",
       "fav_player": "Ekaterina Alexandrova",
       "fav_prob": 0.6882,
@@ -163,5 +163,5 @@
       "best_kelly": 0.03
     }
   ],
-  "scores_updated_at": "2026-12-19 08:48 AM PST"
+  "scores_updated_at": "2026-12-19 09:08 AM PST"
 }
