@@ -764,12 +764,16 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-18,nba,Phoenix Suns,Milwaukee Bucks,0,-7.5,-5.45,2.05,119,113,-6,W
 2026-12-18,nba,Sacramento Kings,New Orleans Pelicans,0,8.5,6.8,-1.7,123,112,-11,W
 2026-12-18,nba,Utah Jazz,Boston Celtics,0,12.5,14.37,1.87,129,144,15,W
+2026-12-19,cbb,Abilene Christian,Stetson,0,-2.5,1.16,3.66,84,87,3,W
 2026-12-19,cbb,Ball State,Miami (OH),0,12.5,12.07,-0.43,54,85,31,L
 2026-12-19,cbb,Bowling Green State,Akron,0,8.5,10.13,1.63,77,91,14,W
+2026-12-19,cbb,Buffalo,Ohio,0,5.5,6.07,0.57,73,79,6,W
 2026-12-19,cbb,Chicago State,South Dakota,0,8.5,7.11,-1.39,53,71,18,L
 2026-12-19,cbb,Coppin State,St. Joseph's,0,23.5,19.78,-3.72,56,72,16,W
 2026-12-19,cbb,Eastern Michigan,Louisville,0,24.5,22.7,-1.8,55,61,6,W
 2026-12-19,cbb,Kansas,Ohio State,1,-6.5,-7.87,-1.37,90,82,-8,W
+2026-12-19,cbb,Kennesaw State,South Florida,0,9.5,9.96,0.46,90,82,-8,L
+2026-12-19,cbb,Lafayette,Penn State,0,13.5,16.26,2.76,45,68,23,W
 2026-12-19,cbb,Maryland-Eastern Shore,Hampton,0,14.5,13.74,-0.76,49,58,9,W
 2026-12-19,cbb,Mercer,Chattanooga,0,3.5,2.74,-0.76,79,73,-6,W
 2026-12-19,cbb,Mercyhurst,St. Bonaventure,0,14.5,15.58,1.08,67,64,-3,L

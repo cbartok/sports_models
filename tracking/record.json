@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-19 01:08 PM PST",
+  "updated_at": "2026-12-19 01:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 380,
-        "l": 351,
+        "w": 383,
+        "l": 352,
         "p": 0
       },
       "edge_1": {
-        "w": 243,
+        "w": 245,
         "l": 215,
         "p": 0
       },
       "edge_2": {
-        "w": 118,
+        "w": 120,
         "l": 105,
         "p": 0
       },
       "edge_3": {
-        "w": 53,
+        "w": 54,
         "l": 41,
         "p": 0
       }
@@ -142,38 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Abilene Christian|Stetson": {
-        "game_date": "2026-12-19",
-        "away_name": "Abilene Christian",
-        "home_name": "Stetson",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": 1.16
-      },
-      "2026-12-19|Buffalo|Ohio": {
-        "game_date": "2026-12-19",
-        "away_name": "Buffalo",
-        "home_name": "Ohio",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.07
-      },
-      "2026-12-19|Kennesaw State|South Florida": {
-        "game_date": "2026-12-19",
-        "away_name": "Kennesaw State",
-        "home_name": "South Florida",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 9.96
-      },
-      "2026-12-19|Lafayette|Penn State": {
-        "game_date": "2026-12-19",
-        "away_name": "Lafayette",
-        "home_name": "Penn State",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 16.26
-      },
       "2026-12-19|Texas Southern|Texas State": {
         "game_date": "2026-12-19",
         "away_name": "Texas Southern",
