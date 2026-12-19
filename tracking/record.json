@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 06:02 AM PST",
+  "updated_at": "2026-12-19 09:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1237,7 +1237,40 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {},
+    "nba": {
+      "2026-12-19|Portland Trail Blazers|Charlotte Hornets": {
+        "game_date": "2026-12-19",
+        "away_name": "Portland Trail Blazers",
+        "home_name": "Charlotte Hornets",
+        "neutral": 0,
+        "spread": -4.5,
+        "prediction": -1.76
+      },
+      "2026-12-19|Orlando Magic|Atlanta Hawks": {
+        "game_date": "2026-12-19",
+        "away_name": "Orlando Magic",
+        "home_name": "Atlanta Hawks",
+        "neutral": 0,
+        "spread": 4.5,
+        "prediction": 2.56
+      },
+      "2026-12-19|Chicago Bulls|Dallas Mavericks": {
+        "game_date": "2026-12-19",
+        "away_name": "Chicago Bulls",
+        "home_name": "Dallas Mavericks",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 4.82
+      },
+      "2026-12-19|Los Angeles Lakers|Denver Nuggets": {
+        "game_date": "2026-12-19",
+        "away_name": "Los Angeles Lakers",
+        "home_name": "Denver Nuggets",
+        "neutral": 0,
+        "spread": 5.5,
+        "prediction": 1.81
+      }
+    },
     "tennis": {
       "wta_187616": {
         "match_date": "2026-12-19",
