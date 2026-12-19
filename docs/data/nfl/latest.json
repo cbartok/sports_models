@@ -8,7 +8,7 @@
       "home_name": "Buffalo",
       "neutral": 0,
       "spread": 3.0,
-      "start_time_utc": "2026-12-20T01:20Z",
+      "start_time_utc": "2026-12-20T01:20:00Z",
       "start_time_pt": "5:20 PM PT",
       "away_qb": "Caleb Williams",
       "home_qb": "Josh Allen",
@@ -24,7 +24,12 @@
       ],
       "home_injuries": [
         "K. Latu (TE, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/19 - 8:20 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 19",
@@ -32,7 +37,7 @@
       "home_name": "Philadelphia",
       "neutral": 0,
       "spread": -11.5,
-      "start_time_utc": "2026-12-19T22:00Z",
+      "start_time_utc": "2026-12-19T22:00:00Z",
       "start_time_pt": "2:00 PM PT",
       "away_qb": "Sam Darnold",
       "home_qb": "Joe Milton III",
@@ -50,7 +55,12 @@
         "K. Ringo (CB, Out)",
         "R. Woolen (CB, Out)",
         "D. Cooper (WR, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/19 - 5:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 20",
@@ -448,5 +458,6 @@
         "T. Okada (S, Out)"
       ]
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-19 08:08 AM PST"
 }
