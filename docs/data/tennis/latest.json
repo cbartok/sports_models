@@ -111,10 +111,10 @@
       "match_date": "2026-12-19",
       "start_time": "2026-12-19T17:30Z",
       "status": "Live",
-      "status_detail": "1st",
+      "status_detail": "2nd",
       "player_a": "Greet Minnen",
       "player_b": "Joanna Garland",
-      "score": "3-4",
+      "score": "5-7, 0-1",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Greet Minnen",
@@ -163,5 +163,5 @@
       "best_kelly": 0.03
     }
   ],
-  "scores_updated_at": "2026-12-19 10:08 AM PST"
+  "scores_updated_at": "2026-12-19 10:28 AM PST"
 }
