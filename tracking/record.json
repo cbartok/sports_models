@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-18 05:05 PM PST",
+  "updated_at": "2026-12-18 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 354,
-        "l": 328,
+        "l": 330,
         "p": 0
       },
       "edge_1": {
         "w": 226,
-        "l": 202,
+        "l": 203,
         "p": 0
       },
       "edge_2": {
@@ -149,22 +149,6 @@
         "neutral": 1,
         "spread": 10.5,
         "prediction": 10.86
-      },
-      "2026-12-18|Binghamton|Niagara": {
-        "game_date": "2026-12-18",
-        "away_name": "Binghamton",
-        "home_name": "Niagara",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.77
-      },
-      "2026-12-18|New Haven|Stony Brook": {
-        "game_date": "2026-12-18",
-        "away_name": "New Haven",
-        "home_name": "Stony Brook",
-        "neutral": 0,
-        "spread": 15.5,
-        "prediction": 14.25
       },
       "2026-12-18|Campbell|East Carolina": {
         "game_date": "2026-12-18",
