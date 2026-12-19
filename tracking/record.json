@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 09:28 PM PST",
+  "updated_at": "2026-12-18 10:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 369,
+        "w": 370,
         "l": 339,
         "p": 0
       },
@@ -141,16 +141,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-18|Southern|Pacific": {
-        "game_date": "2026-12-18",
-        "away_name": "Southern",
-        "home_name": "Pacific",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 13.66
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-19|Boise State|Texas": {
         "game_date": "2026-12-19",
