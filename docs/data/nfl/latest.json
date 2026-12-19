@@ -1,6 +1,6 @@
 {
-  "slate_date": "2026-12-18",
-  "updated_at": "2026-12-18 05:04 AM PST",
+  "slate_date": "2026-12-19",
+  "updated_at": "2026-12-19 05:04 AM PST",
   "games": [
     {
       "date": "Dec 19",
@@ -64,11 +64,14 @@
       "home_qb": "Jayden Daniels",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -0.33,
-      "prediction": 7.42,
-      "difference": 1.92,
-      "away_injuries": [],
+      "non_qb_inj_adj": -0.78,
+      "prediction": 6.97,
+      "difference": 1.47,
+      "away_injuries": [
+        "B. Bowman Jr. (CB, Out)"
+      ],
       "home_injuries": [
+        "C. Omenihu (DE, Out)",
         "D. Brown (WR, Out)"
       ]
     },
@@ -84,12 +87,18 @@
       "home_qb": "Mason Rudolph",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.0,
-      "prediction": 1.81,
-      "difference": -0.69,
-      "away_injuries": [],
+      "non_qb_inj_adj": 0.72,
+      "prediction": 2.53,
+      "difference": 0.03,
+      "away_injuries": [
+        "K. Martin (CB, Out)",
+        "D. Walker (WR, Out)",
+        "N. Wiggins (CB, Out)"
+      ],
       "home_injuries": [
-        "D. Kent (CB, Out)"
+        "J. Sawyer (LB, Out)",
+        "D. Kent (CB, Out)",
+        "S. Murphy-Bunting (CB, Out)"
       ]
     },
     {
@@ -100,20 +109,18 @@
       "spread": -3.5,
       "start_time_utc": "2026-12-20T18:00Z",
       "start_time_pt": "10:00 AM PT",
-      "away_qb": "Joe Burrow / Joe Flacco (50/50)",
+      "away_qb": "Joe Burrow",
       "home_qb": "Bryce Young",
       "starter_qb_out": false,
-      "starter_qb_questionable": true,
-      "non_qb_inj_adj": -0.54,
-      "prediction": 0.45,
-      "difference": 3.95,
-      "away_injuries": [
-        "J. Burrow (QB, Questionable)"
-      ],
+      "starter_qb_questionable": false,
+      "non_qb_inj_adj": -0.86,
+      "prediction": -2.71,
+      "difference": 0.79,
+      "away_injuries": [],
       "home_injuries": [
         "I. Ekwonu (OT, Out)",
-        "D. Lloyd (LB, Out)",
-        "D. Waller (TE, Doubtful)"
+        "P. Jones II (LB, Out)",
+        "F. Franks (TE, Out)"
       ]
     },
     {
@@ -128,11 +135,17 @@
       "home_qb": "J.J. McCarthy",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.0,
-      "prediction": 0.93,
-      "difference": -2.07,
-      "away_injuries": [],
-      "home_injuries": []
+      "non_qb_inj_adj": -1.03,
+      "prediction": -0.1,
+      "difference": -3.1,
+      "away_injuries": [
+        "M. Hall Jr. (DT, Out)",
+        "Q. Judkins (RB, Out)"
+      ],
+      "home_injuries": [
+        "F. Mauigoa (OT, Out)",
+        "D. Mooney (WR, Out)"
+      ]
     },
     {
       "date": "Dec 20",
@@ -146,12 +159,13 @@
       "home_qb": "Matthew Stafford",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.0,
-      "prediction": 4.4,
-      "difference": 0.9,
+      "non_qb_inj_adj": -0.63,
+      "prediction": 3.77,
+      "difference": 0.27,
       "away_injuries": [],
       "home_injuries": [
-        "O. Speights (LB, Doubtful)"
+        "J. Wallace (CB, Out)",
+        "O. Speights (LB, Out)"
       ]
     },
     {
@@ -166,10 +180,12 @@
       "home_qb": "Fernando Mendoza",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.0,
-      "prediction": -6.2,
-      "difference": 0.8,
-      "away_injuries": [],
+      "non_qb_inj_adj": 0.26,
+      "prediction": -5.94,
+      "difference": 1.06,
+      "away_injuries": [
+        "J. Cooper (LB, Out)"
+      ],
       "home_injuries": []
     },
     {
@@ -184,13 +200,13 @@
       "home_qb": "Kirk Cousins",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 1.46,
-      "prediction": 0.18,
-      "difference": -4.32,
+      "non_qb_inj_adj": 1.62,
+      "prediction": 0.34,
+      "difference": -4.16,
       "away_injuries": [
         "G. Manu (OT, Out)",
-        "D. Cochran (OT, Out)",
-        "B. Miller (OT, Out)"
+        "T. Lacy (DT, Out)",
+        "S. Vaki (RB, Out)"
       ],
       "home_injuries": []
     },
@@ -209,8 +225,14 @@
       "non_qb_inj_adj": 0.0,
       "prediction": -1.05,
       "difference": 0.45,
-      "away_injuries": [],
-      "home_injuries": []
+      "away_injuries": [
+        "A. Key (DE, Out)",
+        "D. Ogletree (TE, Out)",
+        "W. Mallory (TE, Out)"
+      ],
+      "home_injuries": [
+        "T. Jones (DE, Out)"
+      ]
     },
     {
       "date": "Dec 20",
@@ -220,37 +242,43 @@
       "spread": 3.5,
       "start_time_utc": "2026-12-20T18:00Z",
       "start_time_pt": "10:00 AM PT",
-      "away_qb": "Trevor Lawrence / Quinn Ewers (50/50)",
+      "away_qb": "Quinn Ewers (Lawrence Out)",
       "home_qb": "C.J. Stroud",
-      "starter_qb_out": false,
-      "starter_qb_questionable": true,
-      "non_qb_inj_adj": 0.0,
-      "prediction": 0.2,
-      "difference": -3.3,
+      "starter_qb_out": true,
+      "starter_qb_questionable": false,
+      "non_qb_inj_adj": -0.43,
+      "prediction": 2.54,
+      "difference": -0.96,
       "away_injuries": [
-        "T. Lawrence (QB, Questionable)"
+        "T. Lawrence (QB, Out)",
+        "J. McLeod (LB, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [
+        "E. Ingram (G, Out)",
+        "M. Klein (TE, Out)"
+      ]
     },
     {
       "date": "Dec 20",
       "away_name": "Miami",
       "home_name": "Green Bay",
       "neutral": 0,
-      "spread": 13.5,
+      "spread": 14.0,
       "start_time_utc": "2026-12-20T18:00Z",
       "start_time_pt": "10:00 AM PT",
       "away_qb": "Kyle McCord",
       "home_qb": "Jordan Love",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -0.76,
-      "prediction": 13.77,
-      "difference": 0.27,
-      "away_injuries": [],
+      "non_qb_inj_adj": -0.9,
+      "prediction": 13.63,
+      "difference": -0.37,
+      "away_injuries": [
+        "D. Trader Jr. (S, Doubtful)"
+      ],
       "home_injuries": [
-        "B. Cisse (CB, Out)",
-        "K. Brooks (DT, Doubtful)"
+        "K. Brooks (DT, Out)",
+        "B. Cisse (CB, Out)"
       ]
     },
     {
@@ -287,14 +315,19 @@
       "home_qb": "Baker Mayfield",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.0,
-      "prediction": 8.02,
-      "difference": 1.52,
+      "non_qb_inj_adj": 0.06,
+      "prediction": 8.08,
+      "difference": 1.58,
       "away_injuries": [
         "T. Shough (QB, Out)",
-        "B. Brown (WR, Out)"
+        "M. Emerson Jr. (CB, Out)",
+        "P. Werner (LB, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [
+        "J. Skule (OT, Out)",
+        "A. Winfield Jr. (S, Out)",
+        "B. Irving (RB, Out)"
+      ]
     },
     {
       "date": "Dec 21",
@@ -330,14 +363,89 @@
       "home_qb": "Joe Milton III",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -1.29,
-      "prediction": -8.34,
-      "difference": -1.84,
-      "away_injuries": [],
+      "non_qb_inj_adj": -0.86,
+      "prediction": -7.91,
+      "difference": -1.41,
+      "away_injuries": [
+        "E. Ingram (G, Out)",
+        "M. Klein (TE, Out)"
+      ],
       "home_injuries": [
         "K. Ringo (CB, Out)",
         "R. Woolen (CB, Out)",
         "D. Cooper (WR, Out)"
+      ]
+    },
+    {
+      "date": "Dec 25",
+      "away_name": "Buffalo",
+      "home_name": "Denver",
+      "neutral": 0,
+      "spread": -2.5,
+      "start_time_utc": "2026-12-25T21:30Z",
+      "start_time_pt": "1:30 PM PT",
+      "away_qb": "Josh Allen",
+      "home_qb": "Bo Nix",
+      "starter_qb_out": false,
+      "starter_qb_questionable": false,
+      "non_qb_inj_adj": -0.26,
+      "prediction": -3.75,
+      "difference": -1.25,
+      "away_injuries": [
+        "K. Latu (TE, Out)"
+      ],
+      "home_injuries": [
+        "J. Cooper (LB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 25",
+      "away_name": "Green Bay",
+      "home_name": "Chicago",
+      "neutral": 0,
+      "spread": 4.5,
+      "start_time_utc": "2026-12-25T18:00Z",
+      "start_time_pt": "10:00 AM PT",
+      "away_qb": "Jordan Love",
+      "home_qb": "Caleb Williams",
+      "starter_qb_out": false,
+      "starter_qb_questionable": false,
+      "non_qb_inj_adj": 0.9,
+      "prediction": 2.55,
+      "difference": -1.95,
+      "away_injuries": [
+        "K. Brooks (DT, Out)",
+        "B. Cisse (CB, Out)"
+      ],
+      "home_injuries": [
+        "C. Lewis (CB, Out)",
+        "O. Trapilo (OT, Out)",
+        "C. Phillips III (CB, Out)"
+      ]
+    },
+    {
+      "date": "Dec 25",
+      "away_name": "LA Rams",
+      "home_name": "Seattle",
+      "neutral": 0,
+      "spread": 4.5,
+      "start_time_utc": "2026-12-26T01:15Z",
+      "start_time_pt": "5:15 PM PT",
+      "away_qb": "Matthew Stafford",
+      "home_qb": "Sam Darnold",
+      "starter_qb_out": false,
+      "starter_qb_questionable": false,
+      "non_qb_inj_adj": -0.11,
+      "prediction": 2.32,
+      "difference": -2.18,
+      "away_injuries": [
+        "J. Wallace (CB, Out)",
+        "O. Speights (LB, Out)"
+      ],
+      "home_injuries": [
+        "N. Pritchett (CB, Out)",
+        "D. Lawrence (LB, Out)",
+        "T. Okada (S, Out)"
       ]
     }
   ]
