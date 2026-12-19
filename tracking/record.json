@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-18 04:08 PM PST",
+  "updated_at": "2026-12-18 04:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 354,
-        "l": 327,
+        "l": 328,
         "p": 0
       },
       "edge_1": {
         "w": 226,
-        "l": 201,
+        "l": 202,
         "p": 0
       },
       "edge_2": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-18|Missouri|Indiana": {
-        "game_date": "2026-12-18",
-        "away_name": "Missouri",
-        "home_name": "Indiana",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 7.78
-      },
       "2026-12-18|Grand Canyon|Florida": {
         "game_date": "2026-12-18",
         "away_name": "Grand Canyon",
