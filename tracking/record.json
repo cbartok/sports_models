@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-19 03:05 PM PST",
+  "updated_at": "2026-12-19 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 392,
-        "l": 354,
+        "w": 394,
+        "l": 357,
         "p": 0
       },
       "edge_1": {
-        "w": 252,
+        "w": 254,
         "l": 217,
         "p": 0
       },
       "edge_2": {
-        "w": 122,
+        "w": 123,
         "l": 105,
         "p": 0
       },
       "edge_3": {
-        "w": 54,
+        "w": 55,
         "l": 41,
         "p": 0
       }
@@ -150,30 +150,6 @@
         "spread": 13.5,
         "prediction": 11.44
       },
-      "2026-12-19|SMU|UNLV": {
-        "game_date": "2026-12-19",
-        "away_name": "SMU",
-        "home_name": "UNLV",
-        "neutral": 1,
-        "spread": -7.5,
-        "prediction": -6.23
-      },
-      "2026-12-19|Towson|George Mason": {
-        "game_date": "2026-12-19",
-        "away_name": "Towson",
-        "home_name": "George Mason",
-        "neutral": 1,
-        "spread": 5.5,
-        "prediction": 4.84
-      },
-      "2026-12-19|West Virginia|Wake Forest": {
-        "game_date": "2026-12-19",
-        "away_name": "West Virginia",
-        "home_name": "Wake Forest",
-        "neutral": 1,
-        "spread": -6.5,
-        "prediction": -6.37
-      },
       "2026-12-19|Albany (NY)|Drexel": {
         "game_date": "2026-12-19",
         "away_name": "Albany (NY)",
@@ -181,14 +157,6 @@
         "neutral": 0,
         "spread": 9.5,
         "prediction": 12.87
-      },
-      "2026-12-19|Appalachian State|Louisiana Tech": {
-        "game_date": "2026-12-19",
-        "away_name": "Appalachian State",
-        "home_name": "Louisiana Tech",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 0.03
       },
       "2026-12-19|Marshall|Louisiana": {
         "game_date": "2026-12-19",
@@ -213,14 +181,6 @@
         "neutral": 0,
         "spread": 9.5,
         "prediction": 8.53
-      },
-      "2026-12-19|Western Carolina|Furman": {
-        "game_date": "2026-12-19",
-        "away_name": "Western Carolina",
-        "home_name": "Furman",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 6.0
       },
       "2026-12-19|Wisconsin|Auburn": {
         "game_date": "2026-12-19",
