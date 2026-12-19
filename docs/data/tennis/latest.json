@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-19",
-  "updated_at": "2026-12-19 12:02 AM PST",
+  "updated_at": "2026-12-19 06:02 AM PST",
   "counts": {
     "total": 2,
     "atp": 0,
@@ -84,21 +84,21 @@
       "flags_b": [
         "Rust (52d off)"
       ],
-      "ml_a": 127,
-      "ml_b": -149,
-      "ml_a_str": "+127",
-      "ml_b_str": "-149",
+      "ml_a": 190,
+      "ml_b": -221,
+      "ml_a_str": "+190",
+      "ml_b_str": "-221",
       "odds_provider": "Pinnacle",
-      "mkt_prob_a": 0.4196,
-      "mkt_prob_b": 0.5804,
-      "ev_a": -0.2922,
-      "ev_b": 0.1501,
+      "mkt_prob_a": 0.3254,
+      "mkt_prob_b": 0.6746,
+      "ev_a": -0.0958,
+      "ev_b": -0.0004,
       "kelly_a": 0.0,
-      "kelly_b": 0.03,
-      "best_bet_side": "B",
-      "best_bet_player": "Ekaterina Alexandrova",
-      "best_ev": 0.1501,
-      "best_kelly": 0.03
+      "kelly_b": 0.0,
+      "best_bet_side": null,
+      "best_bet_player": null,
+      "best_ev": null,
+      "best_kelly": null
     },
     {
       "match_id": "wta_187616",
@@ -146,20 +146,20 @@
       "flags_b": [
         "Rust (45d off)"
       ],
-      "ml_a": 127,
-      "ml_b": -149,
-      "ml_a_str": "+127",
-      "ml_b_str": "-149",
+      "ml_a": 126,
+      "ml_b": -145,
+      "ml_a_str": "+126",
+      "ml_b_str": "-145",
       "odds_provider": "Pinnacle",
-      "mkt_prob_a": 0.4196,
-      "mkt_prob_b": 0.5804,
-      "ev_a": 0.5338,
-      "ev_b": -0.458,
+      "mkt_prob_a": 0.4241,
+      "mkt_prob_b": 0.5759,
+      "ev_a": 0.5271,
+      "ev_b": -0.452,
       "kelly_a": 0.03,
       "kelly_b": 0.0,
       "best_bet_side": "A",
       "best_bet_player": "Greet Minnen",
-      "best_ev": 0.5338,
+      "best_ev": 0.5271,
       "best_kelly": 0.03
     }
   ]
