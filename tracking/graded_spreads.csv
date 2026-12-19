@@ -717,6 +717,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-17,nba,Dallas Mavericks,Philadelphia 76ers,0,7.5,4.84,-2.66,108,111,3,W
 2026-12-17,nba,Portland Trail Blazers,Indiana Pacers,0,-1.5,1.73,3.23,108,100,-8,L
 2026-12-17,nfl,San Francisco,LA Chargers,0,-10.0,-9.82,0.18,31,21,-10,P
+2026-12-18,cbb,Belmont,Bradley,0,-2.5,-3.87,-1.37,75,68,-7,W
 2026-12-18,cbb,Binghamton,Niagara,0,1.5,1.77,0.27,91,82,-9,L
 2026-12-18,cbb,Campbell,East Carolina,0,-1.5,0.12,1.62,89,80,-9,L
 2026-12-18,cbb,Charlotte,UIC,0,1.5,1.96,0.46,67,63,-4,L
@@ -738,12 +739,15 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-18,cbb,South Carolina State,Wichita State,0,26.5,26.13,-0.37,65,91,26,W
 2026-12-18,cbb,South Dakota State,Eastern Kentucky,0,-3.5,-2.15,1.35,69,62,-7,L
 2026-12-18,cbb,Southern Indiana,Vanderbilt,0,38.5,38.91,0.41,66,93,27,L
+2026-12-18,cbb,Utah Tech,UC-Riverside,0,4.5,4.54,0.04,97,93,-4,L
 2026-12-18,cbb,William & Mary,Richmond,0,6.5,8.71,2.21,96,87,-9,L
 2026-12-18,cfb,Cincinnati,Alabama,1,16.5,22.89,6.39,27,37,10,L
 2026-12-18,cfb,UConn,Florida Atlantic,0,-1.5,3.33,4.83,42,17,-25,L
 2026-12-18,nba,Cleveland Cavaliers,Detroit Pistons,0,-1.5,3.04,4.54,109,118,9,W
 2026-12-18,nba,Golden State Warriors,Toronto Raptors,0,-3.5,1.51,5.01,112,115,3,W
+2026-12-18,nba,Houston Rockets,Memphis Grizzlies,0,-5.5,-3.22,2.28,131,104,-27,L
 2026-12-18,nba,New York Knicks,Washington Wizards,0,-9.5,-12.21,-2.71,105,108,3,L
 2026-12-18,nba,Oklahoma City Thunder,Charlotte Hornets,0,-3.5,-3.85,-0.35,109,121,12,L
 2026-12-18,nba,Orlando Magic,Brooklyn Nets,0,-3.5,-1.09,2.41,101,97,-4,L
+2026-12-18,nba,Phoenix Suns,Milwaukee Bucks,0,-7.5,-5.45,2.05,119,113,-6,W
 2026-12-18,nba,Utah Jazz,Boston Celtics,0,12.5,14.37,1.87,129,144,15,W

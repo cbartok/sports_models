@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18 07:08 PM PST",
+  "updated_at": "2026-12-18 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 364,
-        "l": 335,
+        "w": 365,
+        "l": 336,
         "p": 0
       },
       "edge_1": {
-        "w": 233,
+        "w": 234,
         "l": 206,
         "p": 0
       },
@@ -102,18 +102,18 @@
     },
     "nba": {
       "all": {
-        "w": 41,
-        "l": 42,
+        "w": 42,
+        "l": 43,
         "p": 0
       },
       "edge_1": {
-        "w": 26,
-        "l": 28,
+        "w": 27,
+        "l": 29,
         "p": 0
       },
       "edge_2": {
-        "w": 14,
-        "l": 19,
+        "w": 15,
+        "l": 20,
         "p": 0
       },
       "edge_3": {
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-18|Belmont|Bradley": {
-        "game_date": "2026-12-18",
-        "away_name": "Belmont",
-        "home_name": "Bradley",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -3.87
-      },
-      "2026-12-18|Utah Tech|UC-Riverside": {
-        "game_date": "2026-12-18",
-        "away_name": "Utah Tech",
-        "home_name": "UC-Riverside",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 4.54
-      },
       "2026-12-18|Alabama State|Air Force": {
         "game_date": "2026-12-18",
         "away_name": "Alabama State",
@@ -645,22 +629,6 @@
         "neutral": 0,
         "spread": 9.5,
         "prediction": 9.96
-      },
-      "2026-12-18|Houston Rockets|Memphis Grizzlies": {
-        "game_date": "2026-12-18",
-        "away_name": "Houston Rockets",
-        "home_name": "Memphis Grizzlies",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -3.22
-      },
-      "2026-12-18|Phoenix Suns|Milwaukee Bucks": {
-        "game_date": "2026-12-18",
-        "away_name": "Phoenix Suns",
-        "home_name": "Milwaukee Bucks",
-        "neutral": 0,
-        "spread": -7.5,
-        "prediction": -5.45
       },
       "2026-12-18|Los Angeles Lakers|Minnesota Timberwolves": {
         "game_date": "2026-12-18",
