@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 10:08 PM PST",
+  "updated_at": "2026-12-19 12:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -558,8 +558,19 @@
         "player_b": "Joanna Garland",
         "best_bet_side": "A",
         "best_bet_player": "Greet Minnen",
-        "best_ml": 117,
-        "best_ev": 0.4663
+        "best_ml": 127,
+        "best_ev": 0.5338
+      },
+      "wta_187617": {
+        "match_date": "2026-12-19",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Zhang Shuai",
+        "player_b": "Ekaterina Alexandrova",
+        "best_bet_side": "B",
+        "best_bet_player": "Ekaterina Alexandrova",
+        "best_ml": -149,
+        "best_ev": 0.1501
       }
     }
   }
