@@ -197,11 +197,11 @@
       "difference": 1.62,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "End of OT",
+      "game_state": "Final",
+      "status_detail": "Final/OT",
       "away_score": 89,
       "home_score": 80,
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "date": "Dec 18",
@@ -367,11 +367,11 @@
       "home_injuries": [
         "J. McCaffery (F, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "0:21 - OT",
-      "away_score": 94,
-      "home_score": 84,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final/OT",
+      "away_score": 96,
+      "home_score": 87,
+      "pick_result": "L"
     },
     {
       "date": "Dec 18",
@@ -411,11 +411,11 @@
       "home_injuries": [
         "N. Hill (F, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "0:00 - 2nd",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 65,
       "home_score": 91,
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "date": "Dec 18",
@@ -433,9 +433,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:42 - 2nd",
-      "away_score": 55,
-      "home_score": 58,
+      "status_detail": "3:45 - 2nd",
+      "away_score": 68,
+      "home_score": 66,
       "pick_result": null
     },
     {
@@ -454,9 +454,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:02 - 2nd",
-      "away_score": 51,
-      "home_score": 75,
+      "status_detail": "4:54 - 2nd",
+      "away_score": 68,
+      "home_score": 95,
       "pick_result": null
     },
     {
@@ -477,9 +477,9 @@
         "M. Gilhool (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:01 - 2nd",
-      "away_score": 51,
-      "home_score": 61,
+      "status_detail": "5:01 - 2nd",
+      "away_score": 67,
+      "home_score": 76,
       "pick_result": null
     },
     {
@@ -498,9 +498,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:44 - 2nd",
-      "away_score": 45,
-      "home_score": 40,
+      "status_detail": "3:22 - 2nd",
+      "away_score": 55,
+      "home_score": 56,
       "pick_result": null
     },
     {
@@ -519,9 +519,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:31 - 2nd",
-      "away_score": 54,
-      "home_score": 43,
+      "status_detail": "3:11 - 2nd",
+      "away_score": 73,
+      "home_score": 70,
       "pick_result": null
     },
     {
@@ -540,9 +540,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "1:24 - 1st",
-      "away_score": 41,
-      "home_score": 53,
+      "status_detail": "Halftime",
+      "away_score": 46,
+      "home_score": 58,
       "pick_result": null
     },
     {
@@ -561,9 +561,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:48 - 1st",
-      "away_score": 23,
-      "home_score": 17,
+      "status_detail": "Halftime",
+      "away_score": 32,
+      "home_score": 28,
       "pick_result": null
     },
     {
@@ -582,9 +582,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:36 - 1st",
-      "away_score": 11,
-      "home_score": 30,
+      "status_detail": "2:20 - 1st",
+      "away_score": 32,
+      "home_score": 49,
       "pick_result": null
     },
     {
@@ -605,10 +605,10 @@
         "K. Toure (G, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/18 - 9:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "14:32 - 1st",
+      "away_score": 7,
+      "home_score": 8,
       "pick_result": null
     },
     {
@@ -696,5 +696,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-18 06:28 PM PST"
+  "scores_updated_at": "2026-12-18 06:48 PM PST"
 }

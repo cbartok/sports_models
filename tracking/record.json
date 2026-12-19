@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-18 06:35 PM PST",
+  "updated_at": "2026-12-18 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 360,
-        "l": 333,
+        "w": 361,
+        "l": 335,
         "p": 0
       },
       "edge_1": {
         "w": 231,
-        "l": 204,
+        "l": 206,
         "p": 0
       },
       "edge_2": {
         "w": 114,
-        "l": 98,
+        "l": 99,
         "p": 0
       },
       "edge_3": {
@@ -142,30 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-18|Campbell|East Carolina": {
-        "game_date": "2026-12-18",
-        "away_name": "Campbell",
-        "home_name": "East Carolina",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.12
-      },
-      "2026-12-18|William & Mary|Richmond": {
-        "game_date": "2026-12-18",
-        "away_name": "William & Mary",
-        "home_name": "Richmond",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 8.71
-      },
-      "2026-12-18|South Carolina State|Wichita State": {
-        "game_date": "2026-12-18",
-        "away_name": "South Carolina State",
-        "home_name": "Wichita State",
-        "neutral": 0,
-        "spread": 26.5,
-        "prediction": 26.13
-      },
       "2026-12-18|Belmont|Bradley": {
         "game_date": "2026-12-18",
         "away_name": "Belmont",
