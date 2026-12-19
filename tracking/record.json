@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-19 11:08 AM PST",
+  "updated_at": "2026-12-19 11:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 370,
+        "w": 373,
         "l": 341,
         "p": 0
       },
       "edge_1": {
-        "w": 237,
+        "w": 240,
         "l": 210,
         "p": 0
       },
       "edge_2": {
-        "w": 116,
+        "w": 117,
         "l": 101,
         "p": 0
       },
@@ -125,47 +125,23 @@
     "tennis": {
       "all_ev": {
         "w": 7,
-        "l": 9,
-        "units": -1.27
+        "l": 10,
+        "units": -2.27
       },
       "ev_2_5": {
         "w": 7,
-        "l": 9,
-        "units": -1.27
+        "l": 10,
+        "units": -2.27
       },
       "ev_5_0": {
         "w": 5,
-        "l": 9,
-        "units": -3.43
+        "l": 10,
+        "units": -4.43
       }
     }
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Kansas|Ohio State": {
-        "game_date": "2026-12-19",
-        "away_name": "Kansas",
-        "home_name": "Ohio State",
-        "neutral": 1,
-        "spread": -6.5,
-        "prediction": -7.87
-      },
-      "2026-12-19|Seton Hall|Georgetown": {
-        "game_date": "2026-12-19",
-        "away_name": "Seton Hall",
-        "home_name": "Georgetown",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 0.27
-      },
-      "2026-12-19|Syracuse|Providence": {
-        "game_date": "2026-12-19",
-        "away_name": "Syracuse",
-        "home_name": "Providence",
-        "neutral": 1,
-        "spread": 3.5,
-        "prediction": 2.35
-      },
       "2026-12-19|Ball State|Miami (OH)": {
         "game_date": "2026-12-19",
         "away_name": "Ball State",
@@ -1255,18 +1231,6 @@
         "prediction": 1.81
       }
     },
-    "tennis": {
-      "wta_187616": {
-        "match_date": "2026-12-19",
-        "tour": "WTA",
-        "tournament": "Open BLS de Limoges",
-        "player_a": "Greet Minnen",
-        "player_b": "Joanna Garland",
-        "best_bet_side": "A",
-        "best_bet_player": "Greet Minnen",
-        "best_ml": 126,
-        "best_ev": 0.5271
-      }
-    }
+    "tennis": {}
   }
 }
