@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 02:35 PM PST",
+  "updated_at": "2026-12-19 03:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -947,8 +947,8 @@
         "away_name": "Orlando Magic",
         "home_name": "Atlanta Hawks",
         "neutral": 0,
-        "spread": 4.5,
-        "prediction": 2.56
+        "spread": 3.5,
+        "prediction": 2.2
       },
       "2026-12-19|Chicago Bulls|Dallas Mavericks": {
         "game_date": "2026-12-19",
