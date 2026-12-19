@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-19 12:08 PM PST",
+  "updated_at": "2026-12-19 12:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 375,
-        "l": 344,
+        "l": 346,
         "p": 0
       },
       "edge_1": {
         "w": 240,
-        "l": 211,
+        "l": 212,
         "p": 0
       },
       "edge_2": {
         "w": 117,
-        "l": 102,
+        "l": 103,
         "p": 0
       },
       "edge_3": {
         "w": 52,
-        "l": 40,
+        "l": 41,
         "p": 0
       }
     },
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Murray State|Indiana State": {
-        "game_date": "2026-12-19",
-        "away_name": "Murray State",
-        "home_name": "Indiana State",
-        "neutral": 0,
-        "spread": -16.5,
-        "prediction": -12.74
-      },
-      "2026-12-19|Rhode Island|Northeastern": {
-        "game_date": "2026-12-19",
-        "away_name": "Rhode Island",
-        "home_name": "Northeastern",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -2.57
-      },
       "2026-12-19|Eastern Michigan|Louisville": {
         "game_date": "2026-12-19",
         "away_name": "Eastern Michigan",
