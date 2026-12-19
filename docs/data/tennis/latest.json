@@ -52,7 +52,7 @@
       "status_detail": "2nd",
       "player_a": "Zhang Shuai",
       "player_b": "Ekaterina Alexandrova",
-      "score": "5-7, 0-0",
+      "score": "5-7, 1-3",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Ekaterina Alexandrova",
@@ -163,5 +163,5 @@
       "best_kelly": 0.03
     }
   ],
-  "scores_updated_at": "2026-12-19 08:28 AM PST"
+  "scores_updated_at": "2026-12-19 08:48 AM PST"
 }
