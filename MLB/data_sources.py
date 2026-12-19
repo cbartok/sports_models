@@ -17,6 +17,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 BASE_URL = "https://statsapi.mlb.com/api/v1"
+VALID_GAME_TYPES = {"R", "F", "D", "L", "W"}  # Regular season + postseason (excludes Spring Training / Exhibition)
 CACHE_DIR = Path(__file__).parent / "cache"
 PROJ_DIR = Path(__file__).parent / "projections"
 
@@ -54,16 +55,26 @@ def load_savant_data(season: int) -> dict[str, dict]:
         tasks.append((yr, w, "oaa", f"https://baseballsavant.mlb.com/leaderboard/outs_above_average?type=Fielder&startYear={yr}&endYear={yr}&split=yes&team=&range=year&min=1&pos=&roles=&viz=hide&csv=true"))
         tasks.append((yr, w, "framing", f"https://baseballsavant.mlb.com/leaderboard/catcher-framing?year={yr}&csv=true"))
 
+    failed_fetches: list[str] = []
+
     def _get(item):
         yr, w, kind, url = item
         try:
             df = _fetch_csv_cached(url, f"savant_{kind}_{yr}.csv")
             return (yr, w, kind, df)
-        except Exception:
+        except Exception as exc:
+            failed_fetches.append(f"{kind}_{yr} ({exc})")
             return (yr, w, kind, pd.DataFrame())
 
-    with ThreadPoolExecutor(max_workers=10) as pool:
+    with ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(_get, tasks))
+
+    if failed_fetches:
+        print(
+            f"  [WARN] Baseball Savant: {len(failed_fetches)}/{len(tasks)} CSV fetches failed: "
+            + ", ".join(failed_fetches[:5])
+            + (" ..." if len(failed_fetches) > 5 else "")
+        )
 
     bat_acc, pit_acc, bsr_acc, oaa_acc, frm_acc = {}, {}, {}, {}, {}
 
@@ -236,6 +247,8 @@ def get_all_recent_pitch_loads(target_date: str) -> dict[int, dict]:
     for d in sched.get("dates", []):
         game_date = d.get("date", "")
         for g in d.get("games", []):
+            if g.get("gameType") not in VALID_GAME_TYPES:
+                continue
             if g.get("status", {}).get("abstractGameState") != "Final":
                 continue
             pk = g["gamePk"]
@@ -273,6 +286,8 @@ def get_projected_lineup_for_team(
     recent_games = []
     for d in sched.get("dates", []):
         for g in d.get("games", []):
+            if g.get("gameType") not in VALID_GAME_TYPES:
+                continue
             if g.get("status", {}).get("abstractGameState") == "Final":
                 recent_games.append(g)
 

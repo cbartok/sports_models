@@ -9,6 +9,7 @@ from datetime import date, datetime
 from data_sources import (
     BASE_URL,
     SESSION,
+    VALID_GAME_TYPES,
     fetch_people_platoon_and_meta,
     get_all_recent_pitch_loads,
     get_projected_lineup_for_team,
@@ -16,7 +17,14 @@ from data_sources import (
     load_fangraphs_projections,
     load_savant_data,
 )
-from odds import calc_ev, calc_kelly_fraction, fetch_espn_mlb_odds, fetch_live_mlb_odds, strip_vig
+from odds import (
+    calc_ev,
+    calc_kelly_fraction,
+    fetch_espn_mlb_odds,
+    fetch_live_mlb_odds,
+    match_odds_for_game,
+    strip_vig,
+)
 
 LG_RUNS_PER_GAME = 4.45
 LG_RUNS_PER_PA = 0.118
@@ -386,38 +394,60 @@ def get_team_bullpen_rate(
     exclude_ids = exclude_ids or set()
     weighted_sum = 0.0
     total_weight = 0.0
+    in_season_count = 0
+    unpitched_candidates: list[dict] = []
+
+    def _avail_weight(pid: int) -> float:
+        load = fatigued_loads.get(pid, {"pitches": 0, "days_pitched": 0})
+        recent_pitches = load["pitches"]
+        days_pitched = load["days_pitched"]
+        if days_pitched >= 2:
+            return 0.10
+        if recent_pitches >= 30:
+            return 0.25
+        if recent_pitches >= 15:
+            return 0.60
+        return 1.00
 
     for p in roster:
         pid = p["id"]
         if pid in exclude_ids:
             continue
-        p_stat = p["stat"]
-        if not p_stat:
-            continue
-
+        p_stat = p.get("stat") or {}
         gp = p_stat.get("gamesPlayed", 0)
         gs = p_stat.get("gamesStarted", 0)
-        if gp == 0 or gs > gp * 0.5:
+
+        if gp == 0:
+            unpitched_candidates.append(p)
+            continue
+        if gs > gp * 0.5:
             continue
 
         rate = estimate_pitcher_run_rate(pid, p_stat, savant, fg_proj, prior_ip=25.0)
-        load = fatigued_loads.get(pid, {"pitches": 0, "days_pitched": 0})
-        recent_pitches = load["pitches"]
-        days_pitched = load["days_pitched"]
-
-        if days_pitched >= 2:
-            avail_weight = 0.10
-        elif recent_pitches >= 30:
-            avail_weight = 0.25
-        elif recent_pitches >= 15:
-            avail_weight = 0.60
-        else:
-            avail_weight = 1.00
-
         ip = max(5.0, parse_ip(p_stat.get("inningsPitched", "0")))
-        w = ip * avail_weight
+        w = ip * _avail_weight(pid)
         weighted_sum += rate * w
         total_weight += w
+        in_season_count += 1
+
+    # Early-season / Opening Day fallback: include active-roster relievers with gp == 0
+    # using multi-year Statcast Marcel xERA / FanGraphs SIERA instead of collapsing to 4.10.
+    if in_season_count < 4 and unpitched_candidates:
+        for p in unpitched_candidates:
+            pid = p["id"]
+            fg_p = fg_proj["pit"].get(pid)
+            if fg_p is not None:
+                if fg_p.get("gs", 0.0) >= 3.0:
+                    continue
+            else:
+                sav_p = savant["pit_xera"].get(pid)
+                if sav_p and sav_p.get("eff_ip", 0.0) > 200.0:
+                    continue
+
+            rate = estimate_pitcher_run_rate(pid, p.get("stat") or {}, savant, fg_proj, prior_ip=25.0)
+            w = 5.0 * _avail_weight(pid)
+            weighted_sum += rate * w
+            total_weight += w
 
     return (weighted_sum / total_weight) if total_weight > 0 else LG_ERA_FIP
 
@@ -457,9 +487,10 @@ def run_date(
     sched = SESSION.get(
         f"{BASE_URL}/schedule?sportId=1&date={target_date}&hydrate=venue,team,probablePitcher", timeout=20
     ).json()
-    games = sched.get("dates", [{}])[0].get("games", [])
+    raw_games = sched.get("dates", [{}])[0].get("games", []) if sched.get("dates") else []
+    games = [g for g in raw_games if g.get("gameType") in VALID_GAME_TYPES]
     if not games:
-        print(f"No MLB games found for {target_date}.")
+        print(f"No regular/postseason MLB games found for {target_date}.")
         return set(), 0
 
     recent_loads = get_all_recent_pitch_loads(target_date)
@@ -656,6 +687,7 @@ def run_date(
             "game_pk": pk,
             "away": away_m["abbr"],
             "home": home_m["abbr"],
+            "game_time_utc": g.get("gameDate", ""),
             "p_away": p_away,
             "p_home": p_home,
             "both_official": both_official,
@@ -704,7 +736,7 @@ def run_date(
 
         plays = []
         for gr in official_games:
-            mkt = odds_map.get((gr["away"], gr["home"]))
+            mkt = match_odds_for_game(odds_map, gr["away"], gr["home"], gr.get("game_time_utc"))
             if not mkt:
                 continue
             for side_label, prob, best_pair, nv_prob in [

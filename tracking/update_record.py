@@ -569,7 +569,9 @@ def _grade_mlb(record: dict, now_pt: datetime) -> tuple[int, int]:
             if g.get("lineup_status") != "official" or g.get("best_ml") is None or g.get("game_state") == "Final":
                 continue
             pk_str = str(g["game_pk"])
-            if pk_str not in pending:
+            is_preview = g.get("game_state") == "Preview"
+            if is_preview or pk_str not in pending:
+                is_new = pk_str not in pending
                 pending[pk_str] = {
                     "game_date": sdate,
                     "away_abbr": g["away_abbr"],
@@ -578,7 +580,8 @@ def _grade_mlb(record: dict, now_pt: datetime) -> tuple[int, int]:
                     "best_ml": int(g["best_ml"]),
                     "best_ev": float(g["best_ev"]),
                 }
-                added += 1
+                if is_new:
+                    added += 1
 
     return graded_count, added
 

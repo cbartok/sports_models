@@ -21,6 +21,7 @@ from zoneinfo import ZoneInfo
 from data_sources import (
     BASE_URL,
     SESSION,
+    VALID_GAME_TYPES,
     fetch_people_platoon_and_meta,
     get_all_recent_pitch_loads,
     get_projected_lineup_for_team,
@@ -44,7 +45,7 @@ from model import (
     is_opener_pitcher,
     to_american_odds,
 )
-from odds import calc_ev, calc_kelly_fraction, fetch_espn_mlb_odds
+from odds import calc_ev, calc_kelly_fraction, fetch_espn_mlb_odds, match_odds_for_game, strip_vig
 
 PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
 
@@ -197,6 +198,7 @@ def _model_games(
                 "tid": tid,
                 "abbr": t_abbr,
                 "name": t_name,
+                "sp_id": sp_id,
                 "pitch_raa_allowed": pitch_raa_allowed,
                 "primary_hand": primary_hand,
                 "sp_label": sp_label,
@@ -237,11 +239,13 @@ def _model_games(
             team_metrics[side] = {
                 "abbr": pitching_plans[side]["abbr"],
                 "name": pitching_plans[side]["name"],
+                "sp_id": pitching_plans[side]["sp_id"],
                 "off_raa": off_raa,
                 "pitch_raa_allowed": pitching_plans[side]["pitch_raa_allowed"],
                 "def_raa": def_raa,
                 "sp_label": pitching_plans[side]["sp_label"],
                 "is_official": is_official,
+                "lineup_ids": [int(pid) for pid in official_order] if is_official else [],
             }
 
         away_m, home_m = team_metrics["away"], team_metrics["home"]
@@ -273,6 +277,10 @@ def _model_games(
             "home_name": home_m["name"],
             "away_sp": away_m["sp_label"],
             "home_sp": home_m["sp_label"],
+            "away_sp_id": away_m["sp_id"],
+            "home_sp_id": home_m["sp_id"],
+            "away_lineup_ids": away_m["lineup_ids"],
+            "home_lineup_ids": home_m["lineup_ids"],
             "venue": venue_name,
             "park_factor": round(pf, 2),
             "lineup_status": "official" if both_official else "projected",
@@ -329,7 +337,8 @@ def sync_mlb_slate(
         f"{BASE_URL}/schedule?sportId=1&date={slate_date}&hydrate=venue,team,probablePitcher",
         timeout=20,
     ).json()
-    raw_games = sched.get("dates", [{}])[0].get("games", []) if sched.get("dates") else []
+    all_raw_games = sched.get("dates", [{}])[0].get("games", []) if sched.get("dates") else []
+    raw_games = [g for g in all_raw_games if g.get("gameType") in VALID_GAME_TYPES]
 
     if not raw_games and not existing_by_pk:
         payload = {
@@ -341,7 +350,7 @@ def sync_mlb_slate(
             os.makedirs(os.path.dirname(json_path), exist_ok=True)
             with open(json_path, "w", encoding="utf-8") as f:
                 json.dump(payload, f, indent=2)
-        print(f"No MLB games scheduled for {slate_date}.")
+        print(f"No regular/postseason MLB games scheduled for {slate_date}.")
         return payload
 
     games_needing_model: list[tuple[dict, dict]] = []
@@ -382,12 +391,33 @@ def sync_mlb_slate(
 
         preview_pks.add(pk)
 
-        if prev.get("lineup_status") != "official":
-            box = SESSION.get(f"{BASE_URL}/game/{pk}/boxscore", timeout=20).json()
-            away_ord = box["teams"]["away"].get("battingOrder", [])[:9]
-            home_ord = box["teams"]["home"].get("battingOrder", [])[:9]
-            if len(away_ord) >= 9 and len(home_ord) >= 9:
-                games_needing_model.append((g, box))
+        box = SESSION.get(f"{BASE_URL}/game/{pk}/boxscore", timeout=20).json()
+        away_ord = [int(pid) for pid in box["teams"]["away"].get("battingOrder", [])[:9]]
+        home_ord = [int(pid) for pid in box["teams"]["home"].get("battingOrder", [])[:9]]
+        away_pitchers = box["teams"]["away"].get("pitchers", [])
+        home_pitchers = box["teams"]["home"].get("pitchers", [])
+        cur_away_sp_id = away_pitchers[0] if away_pitchers else g.get("teams", {}).get("away", {}).get("probablePitcher", {}).get("id")
+        cur_home_sp_id = home_pitchers[0] if home_pitchers else g.get("teams", {}).get("home", {}).get("probablePitcher", {}).get("id")
+
+        became_official = prev.get("lineup_status") != "official" and len(away_ord) >= 9 and len(home_ord) >= 9
+        sp_changed = (
+            ("away_sp_id" in prev and cur_away_sp_id != prev.get("away_sp_id"))
+            or ("home_sp_id" in prev and cur_home_sp_id != prev.get("home_sp_id"))
+            or ("away_sp_id" not in prev and str(prev.get("away_sp", "")).startswith("TBD") and cur_away_sp_id is not None)
+            or ("home_sp_id" not in prev and str(prev.get("home_sp", "")).startswith("TBD") and cur_home_sp_id is not None)
+        )
+        lineup_scratched = (
+            prev.get("lineup_status") == "official"
+            and len(away_ord) >= 9
+            and len(home_ord) >= 9
+            and (
+                ("away_lineup_ids" in prev and away_ord != prev.get("away_lineup_ids"))
+                or ("home_lineup_ids" in prev and home_ord != prev.get("home_lineup_ids"))
+            )
+        )
+
+        if became_official or sp_changed or lineup_scratched:
+            games_needing_model.append((g, box))
 
     print(
         f"MLB {slate_date}: {len(raw_games)} scheduled | "
@@ -400,14 +430,23 @@ def sync_mlb_slate(
         modeled = _model_games(slate_date, season, games_needing_model)
         for pk, rec in modeled.items():
             prev = existing_by_pk.get(pk)
-            if prev and prev.get("book_away_ml") is not None:
-                for k in (
-                    "odds_provider", "book_away_ml", "book_home_ml",
-                    "no_vig_away", "no_vig_home", "ev_away", "ev_home",
-                    "kelly_away", "kelly_home", "best_side", "best_ml",
-                    "best_ev", "best_kelly",
-                ):
-                    rec[k] = prev.get(k)
+            if prev and prev.get("book_away_ml") is not None and prev.get("book_home_ml") is not None:
+                # Recompute EV/Kelly against the freshly modeled probabilities in case
+                # the subsequent ESPN odds fetch misses this game transiently.
+                a_ml = int(prev["book_away_ml"])
+                h_ml = int(prev["book_home_ml"])
+                provider = prev.get("odds_provider") or "DraftKings"
+                nv_a = prev.get("no_vig_away")
+                nv_h = prev.get("no_vig_home")
+                if nv_a is None or nv_h is None:
+                    nv_a, nv_h = strip_vig(a_ml, h_ml)
+                prev_mkt = {
+                    "best_away": (a_ml, provider),
+                    "best_home": (h_ml, provider),
+                    "no_vig_away": nv_a,
+                    "no_vig_home": nv_h,
+                }
+                _apply_odds(rec, prev_mkt, kelly_mult=kelly_mult)
             existing_by_pk[pk] = rec
 
     for pk, meta in live_meta_by_pk.items():
@@ -421,7 +460,12 @@ def sync_mlb_slate(
             rec = existing_by_pk.get(pk)
             if not rec:
                 continue
-            mkt = odds_map.get((rec["away_abbr"], rec["home_abbr"]))
+            mkt = match_odds_for_game(
+                odds_map,
+                rec["away_abbr"],
+                rec["home_abbr"],
+                rec.get("game_time_utc"),
+            )
             _apply_odds(rec, mkt, kelly_mult=kelly_mult)
 
     games_out = sorted(

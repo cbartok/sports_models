@@ -4,10 +4,19 @@ Default provider: ESPN Core API (DraftKings moneylines, free, no API key).
 Optional provider: The Odds API (multi-book, requires ODDS_API_KEY).
 """
 
+from datetime import datetime
 import os
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 ODDS_API_URL = "https://api.the-odds-api.com/v4/sports/baseball_mlb/odds"
+
+SESSION = requests.Session()
+SESSION.mount(
+    "https://",
+    HTTPAdapter(max_retries=Retry(total=4, backoff_factor=0.5, status_forcelist=[429, 500, 502, 503, 504])),
+)
 
 TEAM_NAME_TO_ABBR = {
     "Arizona Diamondbacks": "AZ",
@@ -93,12 +102,72 @@ def calc_kelly_fraction(
     return min(max_stake, kelly_mult * full_kelly)
 
 
+def _parse_utc_ts(iso_str: str | None) -> float | None:
+    if not iso_str:
+        return None
+    try:
+        return datetime.fromisoformat(iso_str.replace("Z", "+00:00")).timestamp()
+    except Exception:
+        return None
+
+
+def _register_odds_entry(
+    odds_map: dict[tuple[str, str], dict],
+    key: tuple[str, str],
+    entry: dict,
+) -> None:
+    existing = odds_map.get(key)
+    if existing is None:
+        wrapped = dict(entry)
+        wrapped["_games"] = [dict(entry)]
+        odds_map[key] = wrapped
+    else:
+        existing["_games"].append(dict(entry))
+
+
+def match_odds_for_game(
+    odds_map: dict[tuple[str, str], dict],
+    away_abbr: str,
+    home_abbr: str,
+    game_time_utc: str | None = None,
+) -> dict | None:
+    entry = odds_map.get((away_abbr, home_abbr))
+    if not entry:
+        return None
+    games = entry.get("_games")
+    if not games or len(games) == 1:
+        return games[0] if games else entry
+
+    target_ts = _parse_utc_ts(game_time_utc)
+    if target_ts is None:
+        return games[0]
+
+    best = None
+    best_diff = float("inf")
+    for g in games:
+        g_ts = _parse_utc_ts(g.get("commence_time"))
+        if g_ts is None:
+            continue
+        diff = abs(g_ts - target_ts)
+        if diff < best_diff:
+            best_diff = diff
+            best = g
+    return best if best is not None else games[0]
+
+
 def fetch_espn_mlb_odds(target_date: str) -> dict[tuple[str, str], dict]:
     date_compact = target_date.replace("-", "")
     sb_url = f"https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates={date_compact}"
-    sb = requests.get(sb_url, timeout=15).json()
+    try:
+        resp = SESSION.get(sb_url, timeout=15)
+        resp.raise_for_status()
+        sb = resp.json()
+    except Exception as exc:
+        print(f"  [WARN] ESPN Odds API scoreboard fetch failed for {target_date}: {exc}")
+        return {}
 
     odds_map: dict[tuple[str, str], dict] = {}
+    loaded_count = 0
     for ev in sb.get("events", []):
         eid = ev.get("id")
         comps = ev.get("competitions", [])
@@ -119,7 +188,9 @@ def fetch_espn_mlb_odds(target_date: str) -> dict[tuple[str, str], dict]:
 
         core_url = f"https://sports.core.api.espn.com/v2/sports/baseball/leagues/mlb/events/{eid}/competitions/{eid}/odds"
         try:
-            core = requests.get(core_url, timeout=15).json()
+            c_resp = SESSION.get(core_url, timeout=15)
+            c_resp.raise_for_status()
+            core = c_resp.json()
         except Exception:
             continue
 
@@ -136,16 +207,23 @@ def fetch_espn_mlb_odds(target_date: str) -> dict[tuple[str, str], dict]:
         away_ml, home_ml = int(away_ml), int(home_ml)
         provider = item.get("provider", {}).get("name", "DraftKings")
         nv_a, nv_h = strip_vig(away_ml, home_ml)
+        commence_time = comps[0].get("date") or ev.get("date")
 
-        odds_map[(away_abbr, home_abbr)] = {
-            "best_away": (away_ml, provider),
-            "best_home": (home_ml, provider),
-            "no_vig_away": nv_a,
-            "no_vig_home": nv_h,
-            "sharp_source": provider,
-        }
+        _register_odds_entry(
+            odds_map,
+            (away_abbr, home_abbr),
+            {
+                "best_away": (away_ml, provider),
+                "best_home": (home_ml, provider),
+                "no_vig_away": nv_a,
+                "no_vig_home": nv_h,
+                "sharp_source": provider,
+                "commence_time": commence_time,
+            },
+        )
+        loaded_count += 1
 
-    print(f"  ESPN Odds API: loaded {len(odds_map)} MLB game moneylines for {target_date}")
+    print(f"  ESPN Odds API: loaded {loaded_count} MLB game moneylines for {target_date}")
     return odds_map
 
 
@@ -162,7 +240,7 @@ def fetch_live_mlb_odds(api_key: str | None = None, regions: str = "us") -> dict
         "markets": "h2h",
         "oddsFormat": "american",
     }
-    resp = requests.get(ODDS_API_URL, params=params, timeout=20)
+    resp = SESSION.get(ODDS_API_URL, params=params, timeout=20)
     resp.raise_for_status()
     events = resp.json()
 
@@ -219,12 +297,17 @@ def fetch_live_mlb_odds(api_key: str | None = None, regions: str = "us") -> dict
             nv_h = sum(x[1] for x in nv_list) / len(nv_list)
             sharp_source = f"Consensus ({len(nv_list)} books)"
 
-        odds_map[(away_abbr, home_abbr)] = {
-            "best_away": (best_away[1], best_away[2]),
-            "best_home": (best_home[1], best_home[2]),
-            "no_vig_away": nv_a,
-            "no_vig_home": nv_h,
-            "sharp_source": sharp_source,
-        }
+        _register_odds_entry(
+            odds_map,
+            (away_abbr, home_abbr),
+            {
+                "best_away": (best_away[1], best_away[2]),
+                "best_home": (best_home[1], best_home[2]),
+                "no_vig_away": nv_a,
+                "no_vig_home": nv_h,
+                "sharp_source": sharp_source,
+                "commence_time": ev.get("commence_time"),
+            },
+        )
 
     return odds_map
