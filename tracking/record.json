@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 06:48 PM PST",
+  "updated_at": "2026-12-18 07:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,22 +102,22 @@
     },
     "nba": {
       "all": {
-        "w": 38,
+        "w": 41,
         "l": 41,
         "p": 0
       },
       "edge_1": {
-        "w": 23,
+        "w": 26,
         "l": 27,
         "p": 0
       },
       "edge_2": {
-        "w": 12,
+        "w": 14,
         "l": 18,
         "p": 0
       },
       "edge_3": {
-        "w": 3,
+        "w": 5,
         "l": 10,
         "p": 0
       }
@@ -662,22 +662,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-18|Golden State Warriors|Toronto Raptors": {
-        "game_date": "2026-12-18",
-        "away_name": "Golden State Warriors",
-        "home_name": "Toronto Raptors",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": 1.51
-      },
-      "2026-12-18|Utah Jazz|Boston Celtics": {
-        "game_date": "2026-12-18",
-        "away_name": "Utah Jazz",
-        "home_name": "Boston Celtics",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 14.37
-      },
       "2026-12-18|Orlando Magic|Brooklyn Nets": {
         "game_date": "2026-12-18",
         "away_name": "Orlando Magic",
@@ -685,14 +669,6 @@
         "neutral": 0,
         "spread": -3.5,
         "prediction": -1.09
-      },
-      "2026-12-18|Cleveland Cavaliers|Detroit Pistons": {
-        "game_date": "2026-12-18",
-        "away_name": "Cleveland Cavaliers",
-        "home_name": "Detroit Pistons",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 3.04
       },
       "2026-12-18|LA Clippers|Miami Heat": {
         "game_date": "2026-12-18",

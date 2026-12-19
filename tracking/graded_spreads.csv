@@ -738,5 +738,8 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-18,cbb,William & Mary,Richmond,0,6.5,8.71,2.21,96,87,-9,L
 2026-12-18,cfb,Cincinnati,Alabama,1,16.5,22.89,6.39,27,37,10,L
 2026-12-18,cfb,UConn,Florida Atlantic,0,-1.5,3.33,4.83,42,17,-25,L
+2026-12-18,nba,Cleveland Cavaliers,Detroit Pistons,0,-1.5,3.04,4.54,109,118,9,W
+2026-12-18,nba,Golden State Warriors,Toronto Raptors,0,-3.5,1.51,5.01,112,115,3,W
 2026-12-18,nba,New York Knicks,Washington Wizards,0,-9.5,-12.21,-2.71,105,108,3,L
 2026-12-18,nba,Oklahoma City Thunder,Charlotte Hornets,0,-3.5,-3.85,-0.35,109,121,12,L
+2026-12-18,nba,Utah Jazz,Boston Celtics,0,12.5,14.37,1.87,129,144,15,W
