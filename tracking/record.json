@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 05:35 PM PST",
+  "updated_at": "2026-12-18 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 354,
-        "l": 330,
+        "l": 331,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-18|Grand Canyon|Florida": {
-        "game_date": "2026-12-18",
-        "away_name": "Grand Canyon",
-        "home_name": "Florida",
-        "neutral": 1,
-        "spread": 10.5,
-        "prediction": 10.86
-      },
       "2026-12-18|Campbell|East Carolina": {
         "game_date": "2026-12-18",
         "away_name": "Campbell",
