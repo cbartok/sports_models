@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-18 08:28 PM PST",
+  "updated_at": "2026-12-18 08:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 366,
+        "w": 367,
         "l": 338,
         "p": 0
       },
       "edge_1": {
-        "w": 234,
+        "w": 235,
         "l": 208,
         "p": 0
       },
       "edge_2": {
-        "w": 115,
+        "w": 116,
         "l": 101,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-18|Iowa State|Missouri State": {
-        "game_date": "2026-12-18",
-        "away_name": "Iowa State",
-        "home_name": "Missouri State",
-        "neutral": 1,
-        "spread": -30.5,
-        "prediction": -27.67
-      },
       "2026-12-18|Iona|Saint Mary's": {
         "game_date": "2026-12-18",
         "away_name": "Iona",
