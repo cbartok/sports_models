@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 06:28 PM PST",
+  "updated_at": "2026-12-18 06:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,17 +103,17 @@
     "nba": {
       "all": {
         "w": 38,
-        "l": 40,
+        "l": 41,
         "p": 0
       },
       "edge_1": {
         "w": 23,
-        "l": 26,
+        "l": 27,
         "p": 0
       },
       "edge_2": {
         "w": 12,
-        "l": 17,
+        "l": 18,
         "p": 0
       },
       "edge_3": {
@@ -686,14 +686,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-18|New York Knicks|Washington Wizards": {
-        "game_date": "2026-12-18",
-        "away_name": "New York Knicks",
-        "home_name": "Washington Wizards",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -12.21
-      },
       "2026-12-18|Golden State Warriors|Toronto Raptors": {
         "game_date": "2026-12-18",
         "away_name": "Golden State Warriors",

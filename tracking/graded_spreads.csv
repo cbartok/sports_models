@@ -735,4 +735,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-18,cbb,Southern Indiana,Vanderbilt,0,38.5,38.91,0.41,66,93,27,L
 2026-12-18,cfb,Cincinnati,Alabama,1,16.5,22.89,6.39,27,37,10,L
 2026-12-18,cfb,UConn,Florida Atlantic,0,-1.5,3.33,4.83,42,17,-25,L
+2026-12-18,nba,New York Knicks,Washington Wizards,0,-9.5,-12.21,-2.71,105,108,3,L
 2026-12-18,nba,Oklahoma City Thunder,Charlotte Hornets,0,-3.5,-3.85,-0.35,109,121,12,L
