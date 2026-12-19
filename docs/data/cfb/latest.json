@@ -58,10 +58,10 @@
         "W. Moe Jr. (OG, Out)",
         "J. Harmon (LB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/19 - 12:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "8:03 - 1st",
+      "away_score": 3,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -393,5 +393,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-19 08:08 AM PST"
+  "scores_updated_at": "2026-12-19 09:28 AM PST"
 }

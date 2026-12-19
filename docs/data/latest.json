@@ -18,9 +18,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "18:29 - 1st",
-      "away_score": 0,
-      "home_score": 2,
+      "status_detail": "9:24 - 1st",
+      "away_score": 8,
+      "home_score": 17,
       "pick_result": null
     },
     {
@@ -42,10 +42,10 @@
         "G. Mordini (F, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/19 - 12:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:47 - 1st",
+      "away_score": 21,
+      "home_score": 12,
       "pick_result": null
     },
     {
@@ -64,9 +64,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:49 - 1st",
-      "away_score": 6,
-      "home_score": 2,
+      "status_detail": "7:11 - 1st",
+      "away_score": 16,
+      "home_score": 20,
       "pick_result": null
     },
     {
@@ -89,9 +89,9 @@
         "V. Miller (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "17:04 - 1st",
-      "away_score": 6,
-      "home_score": 5,
+      "status_detail": "10:26 - 1st",
+      "away_score": 19,
+      "home_score": 17,
       "pick_result": null
     },
     {
@@ -114,9 +114,9 @@
         "C. Walters (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "19:15 - 1st",
-      "away_score": 3,
-      "home_score": 0,
+      "status_detail": "11:02 - 1st",
+      "away_score": 15,
+      "home_score": 11,
       "pick_result": null
     },
     {
@@ -1819,5 +1819,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-19 09:08 AM PST"
+  "scores_updated_at": "2026-12-19 09:28 AM PST"
 }
