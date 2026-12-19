@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18 09:08 PM PST",
+  "updated_at": "2026-12-18 09:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 368,
-        "l": 338,
+        "w": 369,
+        "l": 339,
         "p": 0
       },
       "edge_1": {
-        "w": 236,
+        "w": 237,
         "l": 208,
         "p": 0
       },
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-18|New Mexico|UC-Irvine": {
-        "game_date": "2026-12-18",
-        "away_name": "New Mexico",
-        "home_name": "UC-Irvine",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -3.24
-      },
-      "2026-12-18|San Jose State|Stanford": {
-        "game_date": "2026-12-18",
-        "away_name": "San Jose State",
-        "home_name": "Stanford",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 11.63
-      },
       "2026-12-18|Southern|Pacific": {
         "game_date": "2026-12-18",
         "away_name": "Southern",
