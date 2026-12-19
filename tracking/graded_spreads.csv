@@ -742,8 +742,10 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-18,cbb,South Dakota State,Eastern Kentucky,0,-3.5,-2.15,1.35,69,62,-7,L
 2026-12-18,cbb,Southern Indiana,Vanderbilt,0,38.5,38.91,0.41,66,93,27,L
 2026-12-18,cbb,Utah Tech,UC-Riverside,0,4.5,4.54,0.04,97,93,-4,L
+2026-12-18,cbb,Weber State,UCSB,0,19.5,20.11,0.61,79,103,24,W
 2026-12-18,cbb,William & Mary,Richmond,0,6.5,8.71,2.21,96,87,-9,L
 2026-12-18,cfb,Cincinnati,Alabama,1,16.5,22.89,6.39,27,37,10,L
+2026-12-18,cfb,Indiana,Brigham Young,0,-1.5,-0.54,0.96,21,31,10,W
 2026-12-18,cfb,UConn,Florida Atlantic,0,-1.5,3.33,4.83,42,17,-25,L
 2026-12-18,nba,Chicago Bulls,San Antonio Spurs,0,12.5,12.75,0.25,111,107,-4,L
 2026-12-18,nba,Cleveland Cavaliers,Detroit Pistons,0,-1.5,3.04,4.54,109,118,9,W

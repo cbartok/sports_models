@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 08:08 PM PST",
+  "updated_at": "2026-12-18 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 365,
+        "w": 366,
         "l": 338,
         "p": 0
       },
@@ -25,7 +25,7 @@
     },
     "cfb": {
       "all": {
-        "w": 10,
+        "w": 11,
         "l": 6,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-18|Weber State|UCSB": {
-        "game_date": "2026-12-18",
-        "away_name": "Weber State",
-        "home_name": "UCSB",
-        "neutral": 0,
-        "spread": 19.5,
-        "prediction": 20.11
-      },
       "2026-12-18|Iowa State|Missouri State": {
         "game_date": "2026-12-18",
         "away_name": "Iowa State",
@@ -192,14 +184,6 @@
       }
     },
     "cfb": {
-      "2026-12-18|Indiana|Brigham Young": {
-        "game_date": "2026-12-18",
-        "away_name": "Indiana",
-        "home_name": "Brigham Young",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.54
-      },
       "2026-12-19|Boise State|Texas": {
         "game_date": "2026-12-19",
         "away_name": "Boise State",
