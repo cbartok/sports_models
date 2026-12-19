@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-18 07:05 PM PST",
+  "updated_at": "2026-12-18 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 361,
+        "w": 364,
         "l": 335,
         "p": 0
       },
       "edge_1": {
-        "w": 231,
+        "w": 233,
         "l": 206,
         "p": 0
       },
       "edge_2": {
-        "w": 114,
+        "w": 115,
         "l": 99,
         "p": 0
       },
@@ -103,17 +103,17 @@
     "nba": {
       "all": {
         "w": 41,
-        "l": 41,
+        "l": 42,
         "p": 0
       },
       "edge_1": {
         "w": 26,
-        "l": 27,
+        "l": 28,
         "p": 0
       },
       "edge_2": {
         "w": 14,
-        "l": 18,
+        "l": 19,
         "p": 0
       },
       "edge_3": {
@@ -149,30 +149,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": -3.87
-      },
-      "2026-12-18|High Point|LSU": {
-        "game_date": "2026-12-18",
-        "away_name": "High Point",
-        "home_name": "LSU",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 8.32
-      },
-      "2026-12-18|Little Rock|Kansas State": {
-        "game_date": "2026-12-18",
-        "away_name": "Little Rock",
-        "home_name": "Kansas State",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 12.42
-      },
-      "2026-12-18|Northern Iowa|Southern Illinois": {
-        "game_date": "2026-12-18",
-        "away_name": "Northern Iowa",
-        "home_name": "Southern Illinois",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 6.17
       },
       "2026-12-18|Utah Tech|UC-Riverside": {
         "game_date": "2026-12-18",
@@ -662,14 +638,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-18|Orlando Magic|Brooklyn Nets": {
-        "game_date": "2026-12-18",
-        "away_name": "Orlando Magic",
-        "home_name": "Brooklyn Nets",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -1.09
-      },
       "2026-12-18|LA Clippers|Miami Heat": {
         "game_date": "2026-12-18",
         "away_name": "LA Clippers",
