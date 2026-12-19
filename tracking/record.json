@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18 08:48 PM PST",
+  "updated_at": "2026-12-18 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 367,
+        "w": 368,
         "l": 338,
         "p": 0
       },
       "edge_1": {
-        "w": 235,
+        "w": 236,
         "l": 208,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-18|Iona|Saint Mary's": {
-        "game_date": "2026-12-18",
-        "away_name": "Iona",
-        "home_name": "Saint Mary's",
-        "neutral": 0,
-        "spread": 21.5,
-        "prediction": 19.69
-      },
       "2026-12-18|New Mexico|UC-Irvine": {
         "game_date": "2026-12-18",
         "away_name": "New Mexico",
