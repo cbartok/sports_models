@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-19 03:35 PM PST",
+  "updated_at": "2026-12-19 03:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 397,
-        "l": 361,
+        "w": 399,
+        "l": 367,
         "p": 0
       },
       "edge_1": {
-        "w": 255,
-        "l": 220,
+        "w": 256,
+        "l": 224,
         "p": 0
       },
       "edge_2": {
-        "w": 123,
-        "l": 107,
+        "w": 124,
+        "l": 108,
         "p": 0
       },
       "edge_3": {
@@ -142,46 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Coastal Carolina|Troy": {
-        "game_date": "2026-12-19",
-        "away_name": "Coastal Carolina",
-        "home_name": "Troy",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 4.23
-      },
-      "2026-12-19|Jacksonville|USC": {
-        "game_date": "2026-12-19",
-        "away_name": "Jacksonville",
-        "home_name": "USC",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 26.97
-      },
-      "2026-12-19|Lamar|Texas A&M-Corpus Christi": {
-        "game_date": "2026-12-19",
-        "away_name": "Lamar",
-        "home_name": "Texas A&M-Corpus Christi",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.55
-      },
-      "2026-12-19|McNeese State|Northwestern State": {
-        "game_date": "2026-12-19",
-        "away_name": "McNeese State",
-        "home_name": "Northwestern State",
-        "neutral": 0,
-        "spread": -8.5,
-        "prediction": -6.14
-      },
-      "2026-12-19|Morehead State|UNC Asheville": {
-        "game_date": "2026-12-19",
-        "away_name": "Morehead State",
-        "home_name": "UNC Asheville",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 7.04
-      },
       "2026-12-19|Old Dominion|South Alabama": {
         "game_date": "2026-12-19",
         "away_name": "Old Dominion",
@@ -189,30 +149,6 @@
         "neutral": 0,
         "spread": -1.5,
         "prediction": -1.89
-      },
-      "2026-12-19|Quinnipiac|UCLA": {
-        "game_date": "2026-12-19",
-        "away_name": "Quinnipiac",
-        "home_name": "UCLA",
-        "neutral": 0,
-        "spread": 34.5,
-        "prediction": 32.86
-      },
-      "2026-12-19|Sacramento State|Fresno State": {
-        "game_date": "2026-12-19",
-        "away_name": "Sacramento State",
-        "home_name": "Fresno State",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.46
-      },
-      "2026-12-19|Virginia Tech|UCF": {
-        "game_date": "2026-12-19",
-        "away_name": "Virginia Tech",
-        "home_name": "UCF",
-        "neutral": 1,
-        "spread": -1.5,
-        "prediction": -3.38
       },
       "2026-12-19|Gonzaga|Michigan State": {
         "game_date": "2026-12-19",

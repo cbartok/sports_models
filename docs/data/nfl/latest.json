@@ -57,9 +57,9 @@
         "D. Cooper (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "13:50 - 3rd",
-      "away_score": 6,
-      "home_score": 10,
+      "status_detail": "6:10 - 3rd",
+      "away_score": 9,
+      "home_score": 17,
       "pick_result": null
     },
     {
@@ -459,5 +459,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-19 03:28 PM PST"
+  "scores_updated_at": "2026-12-19 03:48 PM PST"
 }
