@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-19 11:05 AM PST",
+  "updated_at": "2026-12-19 11:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 370,
-        "l": 339,
+        "l": 341,
         "p": 0
       },
       "edge_1": {
         "w": 237,
-        "l": 208,
+        "l": 210,
         "p": 0
       },
       "edge_2": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Chicago State|South Dakota": {
-        "game_date": "2026-12-19",
-        "away_name": "Chicago State",
-        "home_name": "South Dakota",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 7.11
-      },
       "2026-12-19|Kansas|Ohio State": {
         "game_date": "2026-12-19",
         "away_name": "Kansas",
@@ -157,14 +149,6 @@
         "neutral": 1,
         "spread": -6.5,
         "prediction": -7.87
-      },
-      "2026-12-19|Mercyhurst|St. Bonaventure": {
-        "game_date": "2026-12-19",
-        "away_name": "Mercyhurst",
-        "home_name": "St. Bonaventure",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 15.58
       },
       "2026-12-19|Seton Hall|Georgetown": {
         "game_date": "2026-12-19",
