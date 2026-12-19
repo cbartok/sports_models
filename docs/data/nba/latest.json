@@ -1,13 +1,13 @@
 {
   "slate_date": "2026-12-19",
-  "updated_at": "2026-12-19 10:35 AM PST",
+  "updated_at": "2026-12-19 11:05 AM PST",
   "model_mode": "FULL",
   "games": [
     {
       "espn_id": "401910145",
       "date": "2026-12-19",
       "tip_pt": "3:00 PM PT",
-      "start_time_utc": "2026-12-19T23:00:00Z",
+      "start_time_utc": "2026-12-19T23:00Z",
       "start_time_pt": "3:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -19,8 +19,8 @@
       "home_abbr": "CHA",
       "away_name": "Portland Trail Blazers",
       "home_name": "Charlotte Hornets",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -3.5,
       "prediction": -1.76,
       "difference": 1.74,
@@ -37,14 +37,13 @@
       "away_injuries": [
         "Jrue Holiday (Out)",
         "Damian Lillard (Out)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910146",
       "date": "2026-12-19",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-20T00:00:00Z",
+      "start_time_utc": "2026-12-20T00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -56,8 +55,8 @@
       "home_abbr": "ATL",
       "away_name": "Orlando Magic",
       "home_name": "Atlanta Hawks",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": 4.5,
       "prediction": 2.56,
       "difference": -1.94,
@@ -76,14 +75,13 @@
         "Franz Wagner (Out)",
         "Paolo Banchero (Out)",
         "Wendell Carter Jr. (Q)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910147",
       "date": "2026-12-19",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-20T01:00:00Z",
+      "start_time_utc": "2026-12-20T01:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -95,8 +93,8 @@
       "home_abbr": "DAL",
       "away_name": "Chicago Bulls",
       "home_name": "Dallas Mavericks",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": 6.5,
       "prediction": 4.82,
       "difference": -1.68,
@@ -112,14 +110,13 @@
       ],
       "away_injuries": [
         "Caleb Wilson (Out)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910148",
       "date": "2026-12-19",
       "tip_pt": "6:00 PM PT",
-      "start_time_utc": "2026-12-20T02:00:00Z",
+      "start_time_utc": "2026-12-20T02:00Z",
       "start_time_pt": "6:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -131,8 +128,8 @@
       "home_abbr": "DEN",
       "away_name": "Los Angeles Lakers",
       "home_name": "Denver Nuggets",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": 5.5,
       "prediction": 1.81,
       "difference": -3.69,
@@ -147,9 +144,7 @@
       ],
       "away_injuries": [
         "Matisse Thybulle (Q)"
-      ],
-      "pick_result": null
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-19 10:48 AM PST"
+  ]
 }
