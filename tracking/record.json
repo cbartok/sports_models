@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18 06:08 PM PST",
+  "updated_at": "2026-12-18 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 358,
-        "l": 332,
+        "w": 360,
+        "l": 333,
         "p": 0
       },
       "edge_1": {
-        "w": 229,
+        "w": 231,
         "l": 204,
         "p": 0
       },
@@ -103,7 +103,7 @@
     "nba": {
       "all": {
         "w": 38,
-        "l": 39,
+        "l": 40,
         "p": 0
       },
       "edge_1": {
@@ -150,22 +150,6 @@
         "spread": -1.5,
         "prediction": 0.12
       },
-      "2026-12-18|Le Moyne|St. Peter's": {
-        "game_date": "2026-12-18",
-        "away_name": "Le Moyne",
-        "home_name": "St. Peter's",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 3.95
-      },
-      "2026-12-18|SIU-Edwardsville|Valparaiso": {
-        "game_date": "2026-12-18",
-        "away_name": "SIU-Edwardsville",
-        "home_name": "Valparaiso",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 11.28
-      },
       "2026-12-18|William & Mary|Richmond": {
         "game_date": "2026-12-18",
         "away_name": "William & Mary",
@@ -173,14 +157,6 @@
         "neutral": 0,
         "spread": 6.5,
         "prediction": 8.71
-      },
-      "2026-12-18|Mississippi Valley State|Tulane": {
-        "game_date": "2026-12-18",
-        "away_name": "Mississippi Valley State",
-        "home_name": "Tulane",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 14.02
       },
       "2026-12-18|South Carolina State|Wichita State": {
         "game_date": "2026-12-18",
@@ -710,14 +686,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-18|Oklahoma City Thunder|Charlotte Hornets": {
-        "game_date": "2026-12-18",
-        "away_name": "Oklahoma City Thunder",
-        "home_name": "Charlotte Hornets",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -3.85
-      },
       "2026-12-18|New York Knicks|Washington Wizards": {
         "game_date": "2026-12-18",
         "away_name": "New York Knicks",
