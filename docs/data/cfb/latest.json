@@ -22,9 +22,7 @@
       "open_spread": 20.5,
       "spread_move": -3.0,
       "away_injuries": [],
-      "home_injuries": [
-        "T. Goosby (OG, Out)"
-      ],
+      "home_injuries": [],
       "game_state": "Preview",
       "status_detail": "12/19 - 3:30 PM EST",
       "away_score": null,
@@ -50,14 +48,8 @@
       "start_time_pt": "9:00 AM PT",
       "open_spread": 4.0,
       "spread_move": 0.0,
-      "away_injuries": [
-        "H. Brown (QB, Out)"
-      ],
-      "home_injuries": [
-        "B. Brady (LS, Out)",
-        "W. Moe Jr. (OG, Out)",
-        "J. Harmon (LB, Out)"
-      ],
+      "away_injuries": [],
+      "home_injuries": [],
       "game_state": "Live",
       "status_detail": "3:03 - 1st",
       "away_score": 9,
@@ -83,15 +75,8 @@
       "start_time_pt": "4:30 PM PT",
       "open_spread": 7.0,
       "spread_move": 0.5,
-      "away_injuries": [
-        "D. Lee Jr. (WR, Out)",
-        "C. Dickey (RB, Out)"
-      ],
-      "home_injuries": [
-        "J. Moore (WR, Out)",
-        "C. Brown (RB, Out)",
-        "L. Gilbert (TE, Out)"
-      ],
+      "away_injuries": [],
+      "home_injuries": [],
       "game_state": "Preview",
       "status_detail": "12/19 - 7:30 PM EST",
       "away_score": null,
@@ -117,9 +102,7 @@
       "start_time_pt": "8:00 AM PT",
       "open_spread": -6.0,
       "spread_move": -1.0,
-      "away_injuries": [
-        "M. Singleton (QB, Out)"
-      ],
+      "away_injuries": [],
       "home_injuries": []
     },
     {
@@ -142,9 +125,7 @@
       "open_spread": 13.5,
       "spread_move": 0.0,
       "away_injuries": [],
-      "home_injuries": [
-        "C. Snodgrass (TE, Out)"
-      ]
+      "home_injuries": []
     },
     {
       "date": "Dec 22",
@@ -165,16 +146,8 @@
       "start_time_pt": "5:30 PM PT",
       "open_spread": 6.0,
       "spread_move": 3.5,
-      "away_injuries": [
-        "H. Hassmann (WR, Out)",
-        "L. Rawls (CB, Out)",
-        "K. Anderson (TE, Out)"
-      ],
-      "home_injuries": [
-        "C. Christian (S, Out)",
-        "J. Limar (RB, Out)",
-        "Q. Carr (RB, Out)"
-      ]
+      "away_injuries": [],
+      "home_injuries": []
     },
     {
       "date": "Dec 22",
@@ -195,15 +168,8 @@
       "start_time_pt": "10:30 AM PT",
       "open_spread": -3.0,
       "spread_move": 0.0,
-      "away_injuries": [
-        "T. Salazer (WR, Out)",
-        "G. Spiller (RB, Out)"
-      ],
-      "home_injuries": [
-        "D. McComb (QB, Out)",
-        "T. Gotkowski (QB, Out)",
-        "C. Ross (TE, Out)"
-      ]
+      "away_injuries": [],
+      "home_injuries": []
     },
     {
       "date": "Dec 22",
@@ -224,14 +190,8 @@
       "start_time_pt": "2:00 PM PT",
       "open_spread": 7.5,
       "spread_move": 3.0,
-      "away_injuries": [
-        "T. Kelleher (TE, Out)",
-        "K. Gilbert Jr. (WR, Out)",
-        "T. Jones (WR, Out)"
-      ],
-      "home_injuries": [
-        "A. Hollins (WR, Out)"
-      ]
+      "away_injuries": [],
+      "home_injuries": []
     },
     {
       "date": "Dec 23",
@@ -252,14 +212,8 @@
       "start_time_pt": "6:00 PM PT",
       "open_spread": -3.0,
       "spread_move": 0.0,
-      "away_injuries": [
-        "J. Marshall (RB, Out)"
-      ],
-      "home_injuries": [
-        "J. Layne (QB, Out)",
-        "T. Walsh (TE, Out)",
-        "S. Miller (WR, Out)"
-      ]
+      "away_injuries": [],
+      "home_injuries": []
     },
     {
       "date": "Dec 23",
@@ -280,14 +234,8 @@
       "start_time_pt": "11:00 AM PT",
       "open_spread": -3.0,
       "spread_move": 0.0,
-      "away_injuries": [
-        "D. Smith (RB, Out)"
-      ],
-      "home_injuries": [
-        "F. Baret Jr. (WR, Out)",
-        "A. Watkins (WR, Out)",
-        "A. Paul (RB, Out)"
-      ]
+      "away_injuries": [],
+      "home_injuries": []
     },
     {
       "date": "Dec 23",
@@ -308,10 +256,7 @@
       "start_time_pt": "4:30 PM PT",
       "open_spread": 2.5,
       "spread_move": -1.0,
-      "away_injuries": [
-        "N. Prongos (OG, Out)",
-        "L. Bironas (K, Out)"
-      ],
+      "away_injuries": [],
       "home_injuries": []
     },
     {
@@ -333,12 +278,8 @@
       "start_time_pt": "2:30 PM PT",
       "open_spread": 8.5,
       "spread_move": 1.0,
-      "away_injuries": [
-        "B. Donnell (RB, Out)"
-      ],
-      "home_injuries": [
-        "L. Szarka (QB, Out)"
-      ]
+      "away_injuries": [],
+      "home_injuries": []
     },
     {
       "date": "Dec 24",
@@ -360,9 +301,7 @@
       "open_spread": 2.5,
       "spread_move": 0.0,
       "away_injuries": [],
-      "home_injuries": [
-        "D. Irvin Jr. (WR, Out)"
-      ]
+      "home_injuries": []
     },
     {
       "date": "Dec 24",
@@ -383,14 +322,8 @@
       "start_time_pt": "11:30 AM PT",
       "open_spread": -2.5,
       "spread_move": 1.0,
-      "away_injuries": [
-        "T. Hasselbeck (QB, Out)",
-        "D. Hubbard (RB, Out)",
-        "T. Nystrom (WR, Out)"
-      ],
-      "home_injuries": [
-        "J. McClure (RB, Out)"
-      ]
+      "away_injuries": [],
+      "home_injuries": []
     }
   ],
   "scores_updated_at": "2026-12-19 09:48 AM PST"

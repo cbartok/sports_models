@@ -306,8 +306,30 @@ def upload_to_google_sheets(
 
 
 
-def _fetch_covers_injuries(url, max_per_team=3):
-    """Fetch Out/Doubtful injuries from Covers.com (best-effort, never fails predictions)."""
+def _is_covers_entry_fresh(status, today, max_age_days=14):
+    """Return False if a Covers status contains a report date older than max_age_days."""
+    import re
+    from datetime import timedelta
+    m = re.search(r"\(\s*(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun),\s*([A-Z][a-z]{2}\s+\d{1,2})\s*\)", str(status))
+    if not m:
+        return True
+    mon_day = m.group(1)
+    parsed = None
+    for yr in (today.year, today.year - 1):
+        try:
+            cand = datetime.strptime(f"{yr} {mon_day}", "%Y %b %d").date()
+        except ValueError:
+            continue
+        if cand <= today + timedelta(days=1):
+            parsed = cand
+            break
+    if parsed is None:
+        return False
+    return (today - parsed).days <= max_age_days
+
+
+def _fetch_covers_injuries(url, max_per_team=3, max_age_days=14):
+    """Fetch fresh Out/Doubtful injuries from Covers.com (best-effort, never fails predictions)."""
     try:
         import requests
         from bs4 import BeautifulSoup
@@ -315,6 +337,7 @@ def _fetch_covers_injuries(url, max_per_team=3):
         resp = requests.get(url, headers=hdr, timeout=15)
         resp.raise_for_status()
         soup = BeautifulSoup(resp.text, "lxml")
+        today = datetime.now(PACIFIC_TZ).date()
         parsed, cur = {}, None
         for tb in soup.find_all("table"):
             rows = [[" ".join(td.get_text(" ", strip=True).split()) for td in tr.find_all(["th", "td"])] for tr in tb.find_all("tr")]
@@ -329,7 +352,7 @@ def _fetch_covers_injuries(url, max_per_team=3):
                     if len(row) >= 3:
                         player, pos, status = row[0], row[1], row[2]
                         sl = status.lower()
-                        if sl.startswith("out") or sl.startswith("doubtful"):
+                        if (sl.startswith("out") or sl.startswith("doubtful")) and _is_covers_entry_fresh(status, today, max_age_days=max_age_days):
                             st = "Out" if sl.startswith("out") else "Doubtful"
                             prio = (0 if pos == "QB" else 1, 0 if st == "Out" else 1)
                             items.append((prio, f"{player} ({pos}, {st})"))
