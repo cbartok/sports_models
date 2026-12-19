@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 05:48 PM PST",
+  "updated_at": "2026-12-18 06:02 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -856,8 +856,8 @@
         "player_b": "Joanna Garland",
         "best_bet_side": "A",
         "best_bet_player": "Greet Minnen",
-        "best_ml": 128,
-        "best_ev": 0.5406
+        "best_ml": 117,
+        "best_ev": 0.4663
       }
     }
   }
