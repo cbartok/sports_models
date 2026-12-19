@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-19 02:05 PM PST",
+  "updated_at": "2026-12-19 02:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 384,
-        "l": 352,
+        "w": 389,
+        "l": 354,
         "p": 0
       },
       "edge_1": {
-        "w": 246,
-        "l": 215,
+        "w": 251,
+        "l": 217,
         "p": 0
       },
       "edge_2": {
-        "w": 120,
+        "w": 121,
         "l": 105,
         "p": 0
       },
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|UNC|Kentucky": {
-        "game_date": "2026-12-19",
-        "away_name": "UNC",
-        "home_name": "Kentucky",
-        "neutral": 1,
-        "spread": 1.5,
-        "prediction": -0.3
-      },
-      "2026-12-19|Bellarmine|Austin Peay": {
-        "game_date": "2026-12-19",
-        "away_name": "Bellarmine",
-        "home_name": "Austin Peay",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 5.15
-      },
       "2026-12-19|Butler|Georgia Tech": {
         "game_date": "2026-12-19",
         "away_name": "Butler",
@@ -166,30 +150,6 @@
         "spread": -7.5,
         "prediction": -8.39
       },
-      "2026-12-19|Eastern Illinois|Northern Illinois": {
-        "game_date": "2026-12-19",
-        "away_name": "Eastern Illinois",
-        "home_name": "Northern Illinois",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 15.59
-      },
-      "2026-12-19|Georgia Southern|Arkansas State": {
-        "game_date": "2026-12-19",
-        "away_name": "Georgia Southern",
-        "home_name": "Arkansas State",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 12.09
-      },
-      "2026-12-19|James Madison|Southern Miss": {
-        "game_date": "2026-12-19",
-        "away_name": "James Madison",
-        "home_name": "Southern Miss",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -4.66
-      },
       "2026-12-19|Lindenwood|Kansas City": {
         "game_date": "2026-12-19",
         "away_name": "Lindenwood",
@@ -197,22 +157,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 3.13
-      },
-      "2026-12-19|Morgan State|Longwood": {
-        "game_date": "2026-12-19",
-        "away_name": "Morgan State",
-        "home_name": "Longwood",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 14.55
-      },
-      "2026-12-19|Rice|Denver": {
-        "game_date": "2026-12-19",
-        "away_name": "Rice",
-        "home_name": "Denver",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.35
       },
       "2026-12-19|VCU|Mississippi State": {
         "game_date": "2026-12-19",

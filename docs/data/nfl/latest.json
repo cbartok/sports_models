@@ -56,10 +56,10 @@
         "R. Woolen (CB, Out)",
         "D. Cooper (WR, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/19 - 5:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:11 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -459,5 +459,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-19 08:08 AM PST"
+  "scores_updated_at": "2026-12-19 02:08 PM PST"
 }
