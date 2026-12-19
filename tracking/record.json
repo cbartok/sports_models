@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 01:48 PM PST",
+  "updated_at": "2026-12-19 02:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -1020,7 +1020,7 @@
         "home_name": "Charlotte Hornets",
         "neutral": 0,
         "spread": -4.5,
-        "prediction": -1.76
+        "prediction": -2.56
       },
       "2026-12-19|Orlando Magic|Atlanta Hawks": {
         "game_date": "2026-12-19",
@@ -1043,7 +1043,7 @@
         "away_name": "Los Angeles Lakers",
         "home_name": "Denver Nuggets",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 7.5,
         "prediction": 5.61
       }
     },
