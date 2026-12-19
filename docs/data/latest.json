@@ -18,9 +18,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "12:40 - 2nd",
-      "away_score": 36,
-      "home_score": 42,
+      "status_detail": "5:26 - 2nd",
+      "away_score": 44,
+      "home_score": 57,
       "pick_result": null
     },
     {
@@ -43,9 +43,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:00 - 2nd",
-      "away_score": 51,
-      "home_score": 41,
+      "status_detail": "9:21 - 2nd",
+      "away_score": 65,
+      "home_score": 49,
       "pick_result": null
     },
     {
@@ -64,9 +64,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "5:51 - 2nd",
-      "away_score": 49,
-      "home_score": 52,
+      "status_detail": "0:29 - 2nd",
+      "away_score": 63,
+      "home_score": 62,
       "pick_result": null
     },
     {
@@ -89,9 +89,9 @@
         "V. Miller (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "13:30 - 2nd",
-      "away_score": 41,
-      "home_score": 46,
+      "status_detail": "6:59 - 2nd",
+      "away_score": 53,
+      "home_score": 51,
       "pick_result": null
     },
     {
@@ -114,9 +114,9 @@
         "C. Walters (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "15:36 - 2nd",
-      "away_score": 48,
-      "home_score": 31,
+      "status_detail": "9:53 - 2nd",
+      "away_score": 59,
+      "home_score": 43,
       "pick_result": null
     },
     {
@@ -135,9 +135,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:46 - 1st",
-      "away_score": 11,
-      "home_score": 28,
+      "status_detail": "1:12 - 1st",
+      "away_score": 21,
+      "home_score": 46,
       "pick_result": null
     },
     {
@@ -156,9 +156,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:55 - 1st",
-      "away_score": 20,
-      "home_score": 18,
+      "status_detail": "0:00 - 1st",
+      "away_score": 29,
+      "home_score": 31,
       "pick_result": null
     },
     {
@@ -177,9 +177,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:53 - 1st",
-      "away_score": 14,
-      "home_score": 10,
+      "status_detail": "3:53 - 1st",
+      "away_score": 37,
+      "home_score": 19,
       "pick_result": null
     },
     {
@@ -198,9 +198,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:08 - 1st",
-      "away_score": 15,
-      "home_score": 16,
+      "status_detail": "0:39 - 1st",
+      "away_score": 36,
+      "home_score": 32,
       "pick_result": null
     },
     {
@@ -223,9 +223,9 @@
         "L. Sotell (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:29 - 1st",
-      "away_score": 18,
-      "home_score": 12,
+      "status_detail": "Halftime",
+      "away_score": 34,
+      "home_score": 29,
       "pick_result": null
     },
     {
@@ -244,9 +244,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:31 - 1st",
-      "away_score": 20,
-      "home_score": 22,
+      "status_detail": "Halftime",
+      "away_score": 26,
+      "home_score": 36,
       "pick_result": null
     },
     {
@@ -265,9 +265,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:47 - 1st",
-      "away_score": 26,
-      "home_score": 14,
+      "status_detail": "2:00 - 1st",
+      "away_score": 48,
+      "home_score": 29,
       "pick_result": null
     },
     {
@@ -289,10 +289,10 @@
         "S. Trimble (G, Out)",
         "I. Ellis (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/19 - 1:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "14:17 - 1st",
+      "away_score": 7,
+      "home_score": 9,
       "pick_result": null
     },
     {
@@ -1819,5 +1819,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-19 10:28 AM PST"
+  "scores_updated_at": "2026-12-19 10:48 AM PST"
 }
