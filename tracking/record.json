@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 03:08 PM PST",
+  "updated_at": "2026-12-20 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 424,
+        "w": 425,
         "l": 390,
         "p": 0
       },
@@ -102,13 +102,13 @@
     },
     "nba": {
       "all": {
-        "w": 47,
-        "l": 47,
+        "w": 48,
+        "l": 48,
         "p": 0
       },
       "edge_1": {
         "w": 30,
-        "l": 31,
+        "l": 32,
         "p": 0
       },
       "edge_2": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Marist|Tennessee": {
-        "game_date": "2026-12-20",
-        "away_name": "Marist",
-        "home_name": "Tennessee",
-        "neutral": 0,
-        "spread": 29.5,
-        "prediction": 29.16
-      },
       "2026-12-20|Portland State|Oregon": {
         "game_date": "2026-12-20",
         "away_name": "Portland State",
@@ -574,22 +566,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-20|Houston Rockets|Toronto Raptors": {
-        "game_date": "2026-12-20",
-        "away_name": "Houston Rockets",
-        "home_name": "Toronto Raptors",
-        "neutral": 0,
-        "spread": -8.5,
-        "prediction": -9.62
-      },
-      "2026-12-20|Phoenix Suns|Memphis Grizzlies": {
-        "game_date": "2026-12-20",
-        "away_name": "Phoenix Suns",
-        "home_name": "Memphis Grizzlies",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 4.98
-      },
       "2026-12-20|Utah Jazz|Cleveland Cavaliers": {
         "game_date": "2026-12-20",
         "away_name": "Utah Jazz",
