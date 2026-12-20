@@ -48,18 +48,18 @@
       "best_of": 3,
       "match_date": "2026-12-20",
       "start_time": "2026-12-20T14:30Z",
-      "status": "Preview",
-      "status_detail": "12/20 - 9:30 AM EST",
+      "status": "Live",
+      "status_detail": "2nd",
       "player_a": "Joanna Garland",
       "player_b": "Ekaterina Alexandrova",
-      "score": "",
+      "score": "6-7(5), 1-1",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Ekaterina Alexandrova",
       "fav_prob": 0.7357,
       "fair_ml_a_str": "+278",
       "fair_ml_b_str": "-278",
-      "locked": false,
+      "locked": true,
       "win_prob_a": 0.2643,
       "win_prob_b": 0.7357,
       "fair_ml_a": 278,
@@ -98,5 +98,6 @@
       "best_ev": 0.149,
       "best_kelly": 0.03
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-20 08:08 AM PST"
 }
