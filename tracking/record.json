@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-20 01:05 PM PST",
+  "updated_at": "2026-12-20 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 418,
-        "l": 382,
+        "w": 419,
+        "l": 388,
         "p": 0
       },
       "edge_1": {
-        "w": 263,
-        "l": 233,
+        "w": 264,
+        "l": 238,
         "p": 0
       },
       "edge_2": {
-        "w": 127,
-        "l": 114,
+        "w": 128,
+        "l": 115,
         "p": 0
       },
       "edge_3": {
         "w": 57,
-        "l": 43,
+        "l": 44,
         "p": 0
       }
     },
@@ -47,23 +47,23 @@
     },
     "nfl": {
       "all": {
-        "w": 20,
-        "l": 12,
+        "w": 22,
+        "l": 14,
         "p": 1
       },
       "edge_1": {
         "w": 14,
-        "l": 9,
+        "l": 11,
         "p": 0
       },
       "edge_2": {
         "w": 8,
-        "l": 6,
+        "l": 7,
         "p": 0
       },
       "edge_3": {
         "w": 4,
-        "l": 4,
+        "l": 5,
         "p": 0
       }
     },
@@ -142,46 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Alcorn State|Minnesota": {
-        "game_date": "2026-12-20",
-        "away_name": "Alcorn State",
-        "home_name": "Minnesota",
-        "neutral": 0,
-        "spread": 36.5,
-        "prediction": 35.36
-      },
-      "2026-12-20|Central Connecticut|Fordham": {
-        "game_date": "2026-12-20",
-        "away_name": "Central Connecticut",
-        "home_name": "Fordham",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 15.55
-      },
-      "2026-12-20|Gardner-Webb|Georgia": {
-        "game_date": "2026-12-20",
-        "away_name": "Gardner-Webb",
-        "home_name": "Georgia",
-        "neutral": 0,
-        "spread": 30.5,
-        "prediction": 32.47
-      },
-      "2026-12-20|Idaho State|North Dakota State": {
-        "game_date": "2026-12-20",
-        "away_name": "Idaho State",
-        "home_name": "North Dakota State",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 6.95
-      },
-      "2026-12-20|Lehigh|Florida International": {
-        "game_date": "2026-12-20",
-        "away_name": "Lehigh",
-        "home_name": "Florida International",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 8.29
-      },
       "2026-12-20|Niagara|Duquesne": {
         "game_date": "2026-12-20",
         "away_name": "Niagara",
@@ -189,22 +149,6 @@
         "neutral": 0,
         "spread": 16.5,
         "prediction": 15.92
-      },
-      "2026-12-20|Sacred Heart|Dartmouth": {
-        "game_date": "2026-12-20",
-        "away_name": "Sacred Heart",
-        "home_name": "Dartmouth",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 5.5
-      },
-      "2026-12-20|Vermont|Robert Morris": {
-        "game_date": "2026-12-20",
-        "away_name": "Vermont",
-        "home_name": "Robert Morris",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 2.25
       },
       "2026-12-20|Jackson State|Saint Louis": {
         "game_date": "2026-12-20",
@@ -594,14 +538,6 @@
       }
     },
     "nfl": {
-      "2026-12-20|Atlanta|Washington": {
-        "game_date": "2026-12-20",
-        "away_name": "Atlanta",
-        "home_name": "Washington",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 7.29
-      },
       "2026-12-20|Baltimore|Pittsburgh": {
         "game_date": "2026-12-20",
         "away_name": "Baltimore",
@@ -609,22 +545,6 @@
         "neutral": 0,
         "spread": 2.5,
         "prediction": 2.53
-      },
-      "2026-12-20|Cincinnati|Carolina": {
-        "game_date": "2026-12-20",
-        "away_name": "Cincinnati",
-        "home_name": "Carolina",
-        "neutral": 0,
-        "spread": -3.0,
-        "prediction": -2.71
-      },
-      "2026-12-20|Cleveland|NY Giants": {
-        "game_date": "2026-12-20",
-        "away_name": "Cleveland",
-        "home_name": "NY Giants",
-        "neutral": 0,
-        "spread": 3.0,
-        "prediction": -0.1
       },
       "2026-12-20|Dallas|LA Rams": {
         "game_date": "2026-12-20",
@@ -665,14 +585,6 @@
         "neutral": 0,
         "spread": 3.5,
         "prediction": 2.54
-      },
-      "2026-12-20|Miami|Green Bay": {
-        "game_date": "2026-12-20",
-        "away_name": "Miami",
-        "home_name": "Green Bay",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 13.9
       },
       "2026-12-20|NY Jets|Arizona": {
         "game_date": "2026-12-20",

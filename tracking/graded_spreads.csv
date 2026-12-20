@@ -856,11 +856,22 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-19,nba,Portland Trail Blazers,Charlotte Hornets,0,-4.5,-2.56,1.94,119,108,-11,L
 2026-12-19,nfl,Chicago,Buffalo,0,3.0,4.75,1.75,28,34,6,W
 2026-12-19,nfl,Seattle,Philadelphia,0,-11.5,-10.33,1.17,25,17,-8,W
+2026-12-20,cbb,Alcorn State,Minnesota,0,36.5,35.36,-1.14,59,113,54,L
 2026-12-20,cbb,Army,Rutgers,0,22.5,25.31,2.81,54,85,31,W
 2026-12-20,cbb,Boston University,UMass-Lowell,0,-1.5,3.28,4.78,84,61,-23,L
+2026-12-20,cbb,Central Connecticut,Fordham,0,17.5,15.55,-1.95,57,75,18,L
 2026-12-20,cbb,Delaware,Bryant,0,-2.5,-5.13,-2.63,94,99,5,L
+2026-12-20,cbb,Gardner-Webb,Georgia,0,30.5,32.47,1.97,50,71,21,L
 2026-12-20,cbb,Houston,Florida State,1,-12.5,-12.23,0.27,81,70,-11,W
+2026-12-20,cbb,Idaho State,North Dakota State,0,7.5,6.95,-0.55,68,89,21,L
+2026-12-20,cbb,Lehigh,Florida International,0,9.5,8.29,-1.21,71,93,22,L
 2026-12-20,cbb,Manhattan,New Hampshire,0,1.5,3.93,2.43,64,55,-9,L
 2026-12-20,cbb,New Haven,Boston College,0,24.5,22.83,-1.67,46,82,36,L
 2026-12-20,cbb,Northwestern,Oklahoma State,1,15.5,13.11,-2.39,71,96,25,L
+2026-12-20,cbb,Sacred Heart,Dartmouth,0,3.5,5.5,2.0,63,89,26,W
 2026-12-20,cbb,Siena,Colgate,0,-3.5,0.39,3.89,82,102,20,W
+2026-12-20,cbb,Vermont,Robert Morris,0,-1.5,2.25,3.75,74,43,-31,L
+2026-12-20,nfl,Atlanta,Washington,0,5.5,7.29,1.79,22,21,-1,L
+2026-12-20,nfl,Cincinnati,Carolina,0,-3.0,-2.71,0.29,20,45,25,W
+2026-12-20,nfl,Cleveland,NY Giants,0,3.0,-0.1,-3.1,13,21,8,L
+2026-12-20,nfl,Miami,Green Bay,0,13.5,13.9,0.4,7,28,21,W

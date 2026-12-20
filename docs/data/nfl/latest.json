@@ -23,11 +23,11 @@
       "home_injuries": [
         "C. Omenihu (DE, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "2:00 - 4th",
-      "away_score": 14,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 22,
       "home_score": 21,
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "date": "Dec 20",
@@ -54,9 +54,9 @@
         "S. Murphy-Bunting (CB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "5:53 - 4th",
-      "away_score": 10,
-      "home_score": 10,
+      "status_detail": "End of OT",
+      "away_score": 13,
+      "home_score": 13,
       "pick_result": null
     },
     {
@@ -80,11 +80,11 @@
         "P. Jones II (LB, Out)",
         "D. Lloyd (LB, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "7:59 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 20,
       "home_score": 45,
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "date": "Dec 20",
@@ -109,11 +109,11 @@
         "F. Mauigoa (OT, Out)",
         "D. Mooney (WR, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "2:34 - 4th",
-      "away_score": 10,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 13,
       "home_score": 21,
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "date": "Dec 20",
@@ -216,7 +216,7 @@
         "T. Jones (DE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:34 - 4th",
+      "status_detail": "0:17 - 4th",
       "away_score": 14,
       "home_score": 20,
       "pick_result": null
@@ -245,7 +245,7 @@
         "M. Klein (TE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:20 - 4th",
+      "status_detail": "2:00 - 4th",
       "away_score": 16,
       "home_score": 10,
       "pick_result": null
@@ -272,11 +272,11 @@
       "home_injuries": [
         "B. Cisse (CB, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "0:36 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 7,
       "home_score": 28,
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "date": "Dec 20",
@@ -299,10 +299,10 @@
       "home_injuries": [
         "C. Beck (QB, Questionable)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 4:05 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "14:18 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -331,8 +331,8 @@
         "A. Winfield Jr. (S, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:20 - 4th",
-      "away_score": 25,
+      "status_detail": "1:46 - 4th",
+      "away_score": 31,
       "home_score": 20,
       "pick_result": null
     },
@@ -498,5 +498,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-20 12:48 PM PST"
+  "scores_updated_at": "2026-12-20 01:08 PM PST"
 }
