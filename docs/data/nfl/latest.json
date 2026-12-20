@@ -24,9 +24,9 @@
         "C. Omenihu (DE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:17 - 3rd",
-      "away_score": 0,
-      "home_score": 7,
+      "status_detail": "0:58 - 3rd",
+      "away_score": 14,
+      "home_score": 14,
       "pick_result": null
     },
     {
@@ -54,7 +54,7 @@
         "S. Murphy-Bunting (CB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "13:20 - 3rd",
+      "status_detail": "3:49 - 3rd",
       "away_score": 7,
       "home_score": 10,
       "pick_result": null
@@ -81,7 +81,7 @@
         "D. Lloyd (LB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "9:23 - 3rd",
       "away_score": 13,
       "home_score": 31,
       "pick_result": null
@@ -110,9 +110,9 @@
         "D. Mooney (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "10:47 - 3rd",
+      "status_detail": "3:44 - 3rd",
       "away_score": 10,
-      "home_score": 0,
+      "home_score": 7,
       "pick_result": null
     },
     {
@@ -216,7 +216,7 @@
         "T. Jones (DE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "7:05 - 3rd",
       "away_score": 7,
       "home_score": 20,
       "pick_result": null
@@ -245,7 +245,7 @@
         "M. Klein (TE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "10:13 - 3rd",
       "away_score": 13,
       "home_score": 3,
       "pick_result": null
@@ -273,7 +273,7 @@
         "B. Cisse (CB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:42 - 3rd",
+      "status_detail": "4:09 - 3rd",
       "away_score": 7,
       "home_score": 14,
       "pick_result": null
@@ -331,9 +331,9 @@
         "A. Winfield Jr. (S, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "12:01 - 3rd",
-      "away_score": 6,
-      "home_score": 10,
+      "status_detail": "4:00 - 3rd",
+      "away_score": 12,
+      "home_score": 17,
       "pick_result": null
     },
     {
@@ -498,5 +498,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-20 11:48 AM PST"
+  "scores_updated_at": "2026-12-20 12:08 PM PST"
 }

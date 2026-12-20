@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-20 12:06 PM PST",
+  "updated_at": "2026-12-20 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 417,
-        "l": 379,
+        "l": 381,
         "p": 0
       },
       "edge_1": {
         "w": 263,
-        "l": 230,
+        "l": 232,
         "p": 0
       },
       "edge_2": {
         "w": 127,
-        "l": 111,
+        "l": 113,
         "p": 0
       },
       "edge_3": {
@@ -157,22 +157,6 @@
         "neutral": 1,
         "spread": -12.5,
         "prediction": -12.23
-      },
-      "2026-12-20|Manhattan|New Hampshire": {
-        "game_date": "2026-12-20",
-        "away_name": "Manhattan",
-        "home_name": "New Hampshire",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 3.93
-      },
-      "2026-12-20|Northwestern|Oklahoma State": {
-        "game_date": "2026-12-20",
-        "away_name": "Northwestern",
-        "home_name": "Oklahoma State",
-        "neutral": 1,
-        "spread": 15.5,
-        "prediction": 13.11
       },
       "2026-12-20|Alcorn State|Minnesota": {
         "game_date": "2026-12-20",
