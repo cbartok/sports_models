@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 06:05 PM PST",
+  "updated_at": "2026-12-19 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 409,
+        "w": 410,
         "l": 371,
         "p": 0
       },
@@ -149,14 +149,6 @@
         "neutral": 1,
         "spread": 6.5,
         "prediction": 5.26
-      },
-      "2026-12-19|Sam Houston State|Utah": {
-        "game_date": "2026-12-19",
-        "away_name": "Sam Houston State",
-        "home_name": "Utah",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 3.78
       },
       "2026-12-19|Washington State|Seattle": {
         "game_date": "2026-12-19",
