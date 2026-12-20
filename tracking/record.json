@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 05:08 PM PST",
+  "updated_at": "2026-12-19 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 407,
+        "w": 408,
         "l": 370,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|San Francisco|George Washington": {
-        "game_date": "2026-12-19",
-        "away_name": "San Francisco",
-        "home_name": "George Washington",
-        "neutral": 1,
-        "spread": 6.5,
-        "prediction": 6.45
-      },
       "2026-12-19|Arkansas|Arizona": {
         "game_date": "2026-12-19",
         "away_name": "Arkansas",
