@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 08:28 PM PST",
+  "updated_at": "2026-12-19 08:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,12 +47,12 @@
     },
     "nfl": {
       "all": {
-        "w": 19,
+        "w": 20,
         "l": 12,
         "p": 1
       },
       "edge_1": {
-        "w": 13,
+        "w": 14,
         "l": 9,
         "p": 0
       },
@@ -102,7 +102,7 @@
     },
     "nba": {
       "all": {
-        "w": 45,
+        "w": 46,
         "l": 47,
         "p": 0
       },
@@ -418,14 +418,6 @@
       }
     },
     "nfl": {
-      "2026-12-19|Chicago|Buffalo": {
-        "game_date": "2026-12-19",
-        "away_name": "Chicago",
-        "home_name": "Buffalo",
-        "neutral": 0,
-        "spread": 3.0,
-        "prediction": 4.75
-      },
       "2026-12-20|Atlanta|Washington": {
         "game_date": "2026-12-20",
         "away_name": "Atlanta",
@@ -565,16 +557,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-19|Los Angeles Lakers|Denver Nuggets": {
-        "game_date": "2026-12-19",
-        "away_name": "Los Angeles Lakers",
-        "home_name": "Denver Nuggets",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 6.37
-      }
-    },
+    "nba": {},
     "tennis": {
       "wta_187618": {
         "match_date": "2026-12-20",
