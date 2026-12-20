@@ -12,6 +12,8 @@ import cbb_model_builder as cmb
 from cbb_model_builder import EnsembleModel  # noqa: F401 (kept for pickle compatibility)
 
 PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
+BIG_SPREAD_THRESHOLD = 25.0
+BIG_SPREAD_EARLY_SCALE = 1.0392  # Historically fit 1-param tail scale on |close| >= 20 early-PIT games
 
 
 def create_ensemble_fit_table(model_list, features):
@@ -168,15 +170,38 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
                 early_model, model_data.loc[pit_valid], cmb.EARLY_FEATURE_COLUMNS
             )
         predictions = 0.5 * pred_full + 0.5 * pred_early
+        big_mask = (model_data["spread"].abs().to_numpy(dtype=float, na_value=0.0) >= BIG_SPREAD_THRESHOLD) & pit_valid
+        if np.any(big_mask):
+            predictions[big_mask] = pred_early[big_mask] * BIG_SPREAD_EARLY_SCALE
+            print(f"Applied 25+ blowout override (pred_early * {BIG_SPREAD_EARLY_SCALE:.4f}) to {int(np.sum(big_mask))} games.")
     else:
         resolved_model = model_path or ("cbb_model.pickle" if use_full else "cbb_early_model.pickle")
         feature_cols = cmb.FEATURE_COLUMNS if use_full else cmb.EARLY_FEATURE_COLUMNS
         cbb_model = cmb.import_cbb_model(file_name=resolved_model)
         predictions = _predict_with_symmetry(cbb_model, model_data, feature_cols)
+        big_mask = model_data["spread"].abs().to_numpy(dtype=float, na_value=0.0) >= BIG_SPREAD_THRESHOLD
         if use_full:
-            pred_full = predictions
+            pred_full = predictions.copy()
+            if np.any(big_mask) and model_path is None:
+                try:
+                    early_model = cmb.import_cbb_model(file_name="cbb_early_model.pickle")
+                    model_data = cbb_data._merge_early_pit_features(model_data, target_date=todays_date)
+                    pit_valid = model_data[cmb.EARLY_FEATURE_COLUMNS].notna().all(axis=1).to_numpy()
+                    apply_mask = big_mask & pit_valid
+                    if np.any(apply_mask):
+                        pred_early = pred_full.copy()
+                        pred_early[apply_mask] = _predict_with_symmetry(
+                            early_model, model_data.loc[apply_mask], cmb.EARLY_FEATURE_COLUMNS
+                        )
+                        predictions[apply_mask] = pred_early[apply_mask] * BIG_SPREAD_EARLY_SCALE
+                        print(f"Applied 25+ blowout override (pred_early * {BIG_SPREAD_EARLY_SCALE:.4f}) to {int(np.sum(apply_mask))} games.")
+                except Exception as exc:
+                    print(f"[WARN] Could not apply 25+ early-PIT override: {exc}")
         else:
-            pred_early = predictions
+            pred_early = predictions.copy()
+            if np.any(big_mask):
+                predictions[big_mask] = pred_early[big_mask] * BIG_SPREAD_EARLY_SCALE
+                print(f"Applied 25+ blowout override (pred_early * {BIG_SPREAD_EARLY_SCALE:.4f}) to {int(np.sum(big_mask))} games.")
             # Best-effort live KenPom capture during Nov 1-25 so opening-week PIT logs include KenPom too
             try:
                 kp = cbb_data.pull_ken_pom_data(year=None)
