@@ -190,7 +190,7 @@ def predict_games(target_date=None, model_path=None, output_csv="cbb_predictions
     results = data[["away_name", "home_name", "date", "neutral", "spread"]].copy()
     results["prediction"] = np.round(predictions, 2)
 
-    # Backyard-only semi-home adjustment on neutral-site games (<=100 mi vs >=300 mi, capped +/-1.25 pts)
+    # Backyard-only semi-home adjustment on neutral-site games (<=150 mi vs >=300 mi, capped +/-1.25 pts)
     game_venues = getattr(cbb_data, "_last_game_venues", {})
     semi_teams, semi_dists, semi_adjs = [], [], []
     try:

@@ -124,7 +124,7 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
     results["qb_out_adj"] = qb_adjs
     results["qb_out_note"] = qb_notes
 
-    # Backyard-only semi-home adjustment on neutral-site/bowl games (<=100 mi vs >=300 mi, capped +/-1.25 pts)
+    # Backyard-only semi-home adjustment on neutral-site/bowl games (<=150 mi vs >=300 mi, capped +/-1.25 pts)
     game_venues = getattr(cfb_data, "_last_game_venues", {})
     semi_teams, semi_dists, semi_adjs = [], [], []
     try:

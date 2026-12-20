@@ -2,7 +2,7 @@
 Backyard-only Semi-Home adjustment for CBB and CFB neutral-site games.
 
 Triggers ONLY when a neutral-site game is genuinely in one team's backyard:
-  - Closest team campus <= 100 miles from the venue, AND
+  - Closest team campus <= 150 miles from the venue, AND
   - Opponent campus >= 300 miles from the venue.
 
 Adjustment is smooth, symmetric (sign-flips if Home/Away are swapped), and
@@ -18,7 +18,7 @@ import math
 import os
 from functools import lru_cache
 
-BACKYARD_MAX_DIST_MI = 100.0
+BACKYARD_MAX_DIST_MI = 150.0
 BACKYARD_OPP_MIN_DIST_MI = 300.0
 SEMI_HOME_K = 0.35
 SEMI_HOME_CAP = 1.25
