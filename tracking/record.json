@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 02:28 PM PST",
+  "updated_at": "2026-12-20 02:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,12 +102,12 @@
     },
     "nba": {
       "all": {
-        "w": 46,
+        "w": 47,
         "l": 47,
         "p": 0
       },
       "edge_1": {
-        "w": 29,
+        "w": 30,
         "l": 31,
         "p": 0
       },
@@ -598,14 +598,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-20|Washington Wizards|Brooklyn Nets": {
-        "game_date": "2026-12-20",
-        "away_name": "Washington Wizards",
-        "home_name": "Brooklyn Nets",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.58
-      },
       "2026-12-20|Houston Rockets|Toronto Raptors": {
         "game_date": "2026-12-20",
         "away_name": "Houston Rockets",
@@ -636,7 +628,7 @@
         "home_name": "Miami Heat",
         "neutral": 0,
         "spread": 14.5,
-        "prediction": 15.1
+        "prediction": 15.17
       },
       "2026-12-20|Oklahoma City Thunder|Atlanta Hawks": {
         "game_date": "2026-12-20",
@@ -644,7 +636,7 @@
         "home_name": "Atlanta Hawks",
         "neutral": 0,
         "spread": -1.5,
-        "prediction": 0.72
+        "prediction": 0.71
       },
       "2026-12-20|San Antonio Spurs|New Orleans Pelicans": {
         "game_date": "2026-12-20",
@@ -652,7 +644,7 @@
         "home_name": "New Orleans Pelicans",
         "neutral": 0,
         "spread": -10.5,
-        "prediction": -10.1
+        "prediction": -10.05
       },
       "2026-12-20|Detroit Pistons|Boston Celtics": {
         "game_date": "2026-12-20",
@@ -660,7 +652,7 @@
         "home_name": "Boston Celtics",
         "neutral": 0,
         "spread": 9.5,
-        "prediction": 10.07
+        "prediction": 10.06
       },
       "2026-12-20|Golden State Warriors|Milwaukee Bucks": {
         "game_date": "2026-12-20",
@@ -676,7 +668,7 @@
         "home_name": "LA Clippers",
         "neutral": 0,
         "spread": -4.5,
-        "prediction": -6.33
+        "prediction": -6.34
       }
     },
     "tennis": {}
