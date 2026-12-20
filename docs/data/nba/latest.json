@@ -10,8 +10,8 @@
       "start_time_utc": "2026-12-20T20:00:00Z",
       "start_time_pt": "12:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/20 - 3:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "3:07 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "BKN",
       "away_name": "Washington Wizards",
       "home_name": "Brooklyn Nets",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 21,
+      "home_score": 15,
       "spread": 1.5,
       "prediction": 2.58,
       "difference": 1.08,
@@ -365,5 +365,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-20 12:08 PM PST"
+  "scores_updated_at": "2026-12-20 12:28 PM PST"
 }

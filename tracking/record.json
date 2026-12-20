@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 12:08 PM PST",
+  "updated_at": "2026-12-20 12:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 417,
+        "w": 418,
         "l": 381,
         "p": 0
       },
@@ -149,14 +149,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": -5.13
-      },
-      "2026-12-20|Houston|Florida State": {
-        "game_date": "2026-12-20",
-        "away_name": "Houston",
-        "home_name": "Florida State",
-        "neutral": 1,
-        "spread": -12.5,
-        "prediction": -12.23
       },
       "2026-12-20|Alcorn State|Minnesota": {
         "game_date": "2026-12-20",

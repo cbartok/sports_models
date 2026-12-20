@@ -102,9 +102,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "1:39 - OT",
-      "away_score": 74,
-      "home_score": 77,
+      "status_detail": "0:56 - 2OT",
+      "away_score": 84,
+      "home_score": 92,
       "pick_result": null
     },
     {
@@ -125,11 +125,11 @@
         "A. Robinson II (G, Out)",
         "S. Abaev (F, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "1:14 - 2nd",
-      "away_score": 76,
-      "home_score": 63,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 81,
+      "home_score": 70,
+      "pick_result": "W"
     },
     {
       "date": "Dec 20",
@@ -189,9 +189,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "17:50 - 2nd",
-      "away_score": 29,
-      "home_score": 60,
+      "status_detail": "10:09 - 2nd",
+      "away_score": 43,
+      "home_score": 82,
       "pick_result": null
     },
     {
@@ -210,9 +210,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:58 - 2nd",
-      "away_score": 30,
-      "home_score": 38,
+      "status_detail": "8:52 - 2nd",
+      "away_score": 37,
+      "home_score": 52,
       "pick_result": null
     },
     {
@@ -231,9 +231,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:49 - 2nd",
-      "away_score": 31,
-      "home_score": 42,
+      "status_detail": "8:22 - 2nd",
+      "away_score": 40,
+      "home_score": 56,
       "pick_result": null
     },
     {
@@ -252,9 +252,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "17:34 - 2nd",
-      "away_score": 32,
-      "home_score": 49,
+      "status_detail": "10:16 - 2nd",
+      "away_score": 49,
+      "home_score": 63,
       "pick_result": null
     },
     {
@@ -273,9 +273,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:51 - 2nd",
-      "away_score": 41,
-      "home_score": 60,
+      "status_detail": "11:14 - 2nd",
+      "away_score": 53,
+      "home_score": 72,
       "pick_result": null
     },
     {
@@ -294,9 +294,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 35,
-      "home_score": 33,
+      "status_detail": "12:19 - 2nd",
+      "away_score": 53,
+      "home_score": 45,
       "pick_result": null
     },
     {
@@ -315,9 +315,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:49 - 2nd",
-      "away_score": 19,
-      "home_score": 57,
+      "status_detail": "9:08 - 2nd",
+      "away_score": 43,
+      "home_score": 73,
       "pick_result": null
     },
     {
@@ -336,9 +336,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "17:43 - 2nd",
-      "away_score": 35,
-      "home_score": 26,
+      "status_detail": "10:57 - 2nd",
+      "away_score": 53,
+      "home_score": 30,
       "pick_result": null
     },
     {
@@ -357,9 +357,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "18:15 - 1st",
-      "away_score": 0,
-      "home_score": 2,
+      "status_detail": "10:21 - 1st",
+      "away_score": 6,
+      "home_score": 18,
       "pick_result": null
     },
     {
@@ -378,9 +378,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:58 - 1st",
-      "away_score": 1,
-      "home_score": 9,
+      "status_detail": "9:23 - 1st",
+      "away_score": 11,
+      "home_score": 23,
       "pick_result": null
     },
     {
@@ -401,9 +401,9 @@
         "C. Mallory (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "17:41 - 1st",
-      "away_score": 2,
-      "home_score": 5,
+      "status_detail": "9:24 - 1st",
+      "away_score": 16,
+      "home_score": 20,
       "pick_result": null
     },
     {
@@ -701,5 +701,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-20 12:08 PM PST"
+  "scores_updated_at": "2026-12-20 12:28 PM PST"
 }
