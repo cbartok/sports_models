@@ -101,11 +101,11 @@
       "difference": -2.63,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "0:56 - 2OT",
-      "away_score": 84,
-      "home_score": 92,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final/2OT",
+      "away_score": 94,
+      "home_score": 99,
+      "pick_result": "L"
     },
     {
       "date": "Dec 20",
@@ -189,9 +189,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:09 - 2nd",
-      "away_score": 43,
-      "home_score": 82,
+      "status_detail": "2:52 - 2nd",
+      "away_score": 49,
+      "home_score": 102,
       "pick_result": null
     },
     {
@@ -210,9 +210,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:52 - 2nd",
-      "away_score": 37,
-      "home_score": 52,
+      "status_detail": "0:11 - 2nd",
+      "away_score": 57,
+      "home_score": 75,
       "pick_result": null
     },
     {
@@ -231,9 +231,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:22 - 2nd",
-      "away_score": 40,
-      "home_score": 56,
+      "status_detail": "1:47 - 2nd",
+      "away_score": 47,
+      "home_score": 69,
       "pick_result": null
     },
     {
@@ -252,9 +252,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:16 - 2nd",
-      "away_score": 49,
-      "home_score": 63,
+      "status_detail": "0:56 - 2nd",
+      "away_score": 68,
+      "home_score": 86,
       "pick_result": null
     },
     {
@@ -273,9 +273,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:14 - 2nd",
-      "away_score": 53,
-      "home_score": 72,
+      "status_detail": "3:46 - 2nd",
+      "away_score": 65,
+      "home_score": 89,
       "pick_result": null
     },
     {
@@ -294,9 +294,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "12:19 - 2nd",
-      "away_score": 53,
-      "home_score": 45,
+      "status_detail": "6:38 - 2nd",
+      "away_score": 65,
+      "home_score": 56,
       "pick_result": null
     },
     {
@@ -315,9 +315,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:08 - 2nd",
-      "away_score": 43,
-      "home_score": 73,
+      "status_detail": "0:59 - 2nd",
+      "away_score": 61,
+      "home_score": 87,
       "pick_result": null
     },
     {
@@ -336,9 +336,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:57 - 2nd",
-      "away_score": 53,
-      "home_score": 30,
+      "status_detail": "1:40 - 2nd",
+      "away_score": 74,
+      "home_score": 43,
       "pick_result": null
     },
     {
@@ -357,9 +357,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:21 - 1st",
-      "away_score": 6,
-      "home_score": 18,
+      "status_detail": "1:23 - 1st",
+      "away_score": 16,
+      "home_score": 36,
       "pick_result": null
     },
     {
@@ -378,9 +378,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:23 - 1st",
-      "away_score": 11,
-      "home_score": 23,
+      "status_detail": "3:32 - 1st",
+      "away_score": 18,
+      "home_score": 44,
       "pick_result": null
     },
     {
@@ -401,9 +401,9 @@
         "C. Mallory (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "9:24 - 1st",
-      "away_score": 16,
-      "home_score": 20,
+      "status_detail": "3:39 - 1st",
+      "away_score": 21,
+      "home_score": 26,
       "pick_result": null
     },
     {
@@ -701,5 +701,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-20 12:28 PM PST"
+  "scores_updated_at": "2026-12-20 12:48 PM PST"
 }
