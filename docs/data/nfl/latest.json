@@ -23,10 +23,10 @@
       "home_injuries": [
         "C. Omenihu (DE, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "12:29 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -53,10 +53,10 @@
         "D. Kent (CB, Out)",
         "S. Murphy-Bunting (CB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "13:25 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -80,10 +80,10 @@
         "P. Jones II (LB, Out)",
         "D. Lloyd (LB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "12:11 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -109,10 +109,10 @@
         "F. Mauigoa (OT, Out)",
         "D. Mooney (WR, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:59 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -215,10 +215,10 @@
       "home_injuries": [
         "T. Jones (DE, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:39 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -244,10 +244,10 @@
         "E. Ingram (G, Out)",
         "M. Klein (TE, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "12:59 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -272,10 +272,10 @@
       "home_injuries": [
         "B. Cisse (CB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:07 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -330,10 +330,10 @@
         "J. Skule (OT, Out)",
         "A. Winfield Jr. (S, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "14:12 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -498,5 +498,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-20 08:08 AM PST"
+  "scores_updated_at": "2026-12-20 10:08 AM PST"
 }

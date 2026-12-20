@@ -18,9 +18,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 21,
-      "home_score": 37,
+      "status_detail": "16:24 - 2nd",
+      "away_score": 26,
+      "home_score": 42,
       "pick_result": null
     },
     {
@@ -39,9 +39,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "0:41 - 1st",
-      "away_score": 24,
-      "home_score": 38,
+      "status_detail": "18:31 - 2nd",
+      "away_score": 26,
+      "home_score": 42,
       "pick_result": null
     },
     {
@@ -60,9 +60,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 41,
-      "home_score": 54,
+      "status_detail": "14:58 - 2nd",
+      "away_score": 51,
+      "home_score": 66,
       "pick_result": null
     },
     {
@@ -80,10 +80,10 @@
       "difference": 4.78,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:58 - 1st",
+      "away_score": 17,
+      "home_score": 7,
       "pick_result": null
     },
     {
@@ -101,10 +101,10 @@
       "difference": -2.63,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:20 - 1st",
+      "away_score": 8,
+      "home_score": 16,
       "pick_result": null
     },
     {
@@ -125,10 +125,10 @@
         "A. Robinson II (G, Out)",
         "S. Abaev (F, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:46 - 1st",
+      "away_score": 9,
+      "home_score": 9,
       "pick_result": null
     },
     {
@@ -146,10 +146,10 @@
       "difference": 2.43,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:14 - 1st",
+      "away_score": 7,
+      "home_score": 10,
       "pick_result": null
     },
     {
@@ -167,10 +167,10 @@
       "difference": -2.39,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:58 - 1st",
+      "away_score": 5,
+      "home_score": 7,
       "pick_result": null
     },
     {
@@ -701,5 +701,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-20 09:48 AM PST"
+  "scores_updated_at": "2026-12-20 10:08 AM PST"
 }
