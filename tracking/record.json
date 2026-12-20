@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-20 03:05 PM PST",
+  "updated_at": "2026-12-20 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 422,
-        "l": 389,
+        "w": 424,
+        "l": 390,
         "p": 0
       },
       "edge_1": {
-        "w": 266,
+        "w": 267,
         "l": 239,
         "p": 0
       },
       "edge_2": {
-        "w": 129,
+        "w": 130,
         "l": 116,
         "p": 0
       },
       "edge_3": {
-        "w": 58,
+        "w": 59,
         "l": 45,
         "p": 0
       }
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Bethune-Cookman|North Texas": {
-        "game_date": "2026-12-20",
-        "away_name": "Bethune-Cookman",
-        "home_name": "North Texas",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 7.36
-      },
-      "2026-12-20|Fairleigh Dickinson|Nebraska": {
-        "game_date": "2026-12-20",
-        "away_name": "Fairleigh Dickinson",
-        "home_name": "Nebraska",
-        "neutral": 0,
-        "spread": 33.5,
-        "prediction": 33.19
-      },
       "2026-12-20|Marist|Tennessee": {
         "game_date": "2026-12-20",
         "away_name": "Marist",
@@ -165,14 +149,6 @@
         "neutral": 0,
         "spread": 29.5,
         "prediction": 29.16
-      },
-      "2026-12-20|Northern Kentucky|Harvard": {
-        "game_date": "2026-12-20",
-        "away_name": "Northern Kentucky",
-        "home_name": "Harvard",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 6.18
       },
       "2026-12-20|Portland State|Oregon": {
         "game_date": "2026-12-20",
