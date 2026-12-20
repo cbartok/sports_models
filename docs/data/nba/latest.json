@@ -1,13 +1,13 @@
 {
   "slate_date": "2026-12-19",
-  "updated_at": "2026-12-19 06:35 PM PST",
+  "updated_at": "2026-12-19 07:05 PM PST",
   "model_mode": "FULL",
   "games": [
     {
       "espn_id": "401910145",
       "date": "2026-12-19",
       "tip_pt": "3:00 PM PT",
-      "start_time_utc": "2026-12-19T23:00:00Z",
+      "start_time_utc": "2026-12-19T23:00Z",
       "start_time_pt": "3:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -35,14 +35,13 @@
       ],
       "away_injuries": [
         "Damian Lillard (Out)"
-      ],
-      "pick_result": "L"
+      ]
     },
     {
       "espn_id": "401910146",
       "date": "2026-12-19",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-20T00:00:00Z",
+      "start_time_utc": "2026-12-20T00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -61,10 +60,10 @@
       "difference": -1.3,
       "home_off_delta": -0.15,
       "home_def_delta": -0.71,
-      "away_off_delta": -0.15,
-      "away_def_delta": 0.25,
+      "away_off_delta": -1.02,
+      "away_def_delta": -0.33,
       "home_inj_delta": -1.25,
-      "away_inj_delta": -2.21,
+      "away_inj_delta": -3.66,
       "home_injuries": [
         "Jalen Johnson (Out)",
         "CJ McCollum (Out)",
@@ -72,19 +71,19 @@
       ],
       "away_injuries": [
         "Franz Wagner (Out)",
-        "Paolo Banchero (Out)"
-      ],
-      "pick_result": "L"
+        "Paolo Banchero (Out)",
+        "Goga Bitadze (Out)"
+      ]
     },
     {
       "espn_id": "401910147",
       "date": "2026-12-19",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-20T01:00:00Z",
+      "start_time_utc": "2026-12-20T01:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "10.6 - 3rd",
+      "status_detail": "7:39 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -92,8 +91,8 @@
       "home_abbr": "DAL",
       "away_name": "Chicago Bulls",
       "home_name": "Dallas Mavericks",
-      "away_score": 76,
-      "home_score": 88,
+      "away_score": 87,
+      "home_score": 105,
       "spread": 5.5,
       "prediction": 5.31,
       "difference": -0.19,
@@ -110,18 +109,17 @@
       "away_injuries": [
         "Jalen Smith (Out)",
         "Caleb Wilson (Out)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910148",
       "date": "2026-12-19",
       "tip_pt": "6:00 PM PT",
-      "start_time_utc": "2026-12-20T02:00:00Z",
+      "start_time_utc": "2026-12-20T02:00Z",
       "start_time_pt": "6:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "8:41 - 2nd",
+      "status_detail": "1:09 - 2nd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -129,8 +127,8 @@
       "home_abbr": "DEN",
       "away_name": "Los Angeles Lakers",
       "home_name": "Denver Nuggets",
-      "away_score": 37,
-      "home_score": 40,
+      "away_score": 60,
+      "home_score": 53,
       "spread": 6.5,
       "prediction": 6.37,
       "difference": -0.13,
@@ -146,9 +144,7 @@
       "away_injuries": [
         "Luka Doncic (Out)",
         "Matisse Thybulle (Out)"
-      ],
-      "pick_result": null
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-19 06:48 PM PST"
+  ]
 }
