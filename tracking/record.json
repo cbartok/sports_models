@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 08:08 PM PST",
+  "updated_at": "2026-12-19 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 415,
-        "l": 374,
+        "l": 375,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Utah State|Tulsa": {
-        "game_date": "2026-12-19",
-        "away_name": "Utah State",
-        "home_name": "Tulsa",
-        "neutral": 1,
-        "spread": -12.5,
-        "prediction": -13.29
-      },
       "2026-12-19|BYU|San Diego State": {
         "game_date": "2026-12-19",
         "away_name": "BYU",
