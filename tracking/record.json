@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-20 11:05 AM PST",
+  "updated_at": "2026-12-20 11:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 416,
-        "l": 377,
+        "w": 417,
+        "l": 378,
         "p": 0
       },
       "edge_1": {
-        "w": 262,
-        "l": 228,
+        "w": 263,
+        "l": 229,
         "p": 0
       },
       "edge_2": {
-        "w": 126,
+        "w": 127,
         "l": 110,
         "p": 0
       },
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Army|Rutgers": {
-        "game_date": "2026-12-20",
-        "away_name": "Army",
-        "home_name": "Rutgers",
-        "neutral": 0,
-        "spread": 22.5,
-        "prediction": 25.31
-      },
-      "2026-12-20|New Haven|Boston College": {
-        "game_date": "2026-12-20",
-        "away_name": "New Haven",
-        "home_name": "Boston College",
-        "neutral": 0,
-        "spread": 24.5,
-        "prediction": 22.83
-      },
       "2026-12-20|Boston University|UMass-Lowell": {
         "game_date": "2026-12-20",
         "away_name": "Boston University",
