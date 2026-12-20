@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 06:35 PM PST",
+  "updated_at": "2026-12-19 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 410,
-        "l": 372,
+        "l": 373,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Washington State|Seattle": {
-        "game_date": "2026-12-19",
-        "away_name": "Washington State",
-        "home_name": "Seattle",
-        "neutral": 1,
-        "spread": 5.5,
-        "prediction": 5.23
-      },
       "2026-12-19|Central Arkansas|Oral Roberts": {
         "game_date": "2026-12-19",
         "away_name": "Central Arkansas",
