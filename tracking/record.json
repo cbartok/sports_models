@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 06:28 PM PST",
+  "updated_at": "2026-12-19 06:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,12 +103,12 @@
     "nba": {
       "all": {
         "w": 45,
-        "l": 45,
+        "l": 46,
         "p": 0
       },
       "edge_1": {
         "w": 29,
-        "l": 30,
+        "l": 31,
         "p": 0
       },
       "edge_2": {
@@ -630,14 +630,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-19|Orlando Magic|Atlanta Hawks": {
-        "game_date": "2026-12-19",
-        "away_name": "Orlando Magic",
-        "home_name": "Atlanta Hawks",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 2.2
-      },
       "2026-12-19|Chicago Bulls|Dallas Mavericks": {
         "game_date": "2026-12-19",
         "away_name": "Chicago Bulls",
