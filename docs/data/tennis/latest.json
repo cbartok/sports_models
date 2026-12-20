@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-20",
-  "updated_at": "2026-12-20 06:02 AM PST",
+  "updated_at": "2026-12-20 12:02 PM PST",
   "counts": {
     "total": 1,
     "atp": 0,
@@ -98,6 +98,5 @@
       "best_ev": 0.149,
       "best_kelly": 0.03
     }
-  ],
-  "scores_updated_at": "2026-12-20 09:28 AM PST"
+  ]
 }
