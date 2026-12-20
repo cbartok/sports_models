@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 01:35 PM PST",
+  "updated_at": "2026-12-20 01:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -48,7 +48,7 @@
     "nfl": {
       "all": {
         "w": 24,
-        "l": 15,
+        "l": 16,
         "p": 1
       },
       "edge_1": {
@@ -530,14 +530,6 @@
       }
     },
     "nfl": {
-      "2026-12-20|Baltimore|Pittsburgh": {
-        "game_date": "2026-12-20",
-        "away_name": "Baltimore",
-        "home_name": "Pittsburgh",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 2.53
-      },
       "2026-12-20|Dallas|LA Rams": {
         "game_date": "2026-12-20",
         "away_name": "Dallas",
