@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 06:02 PM PST",
+  "updated_at": "2026-12-19 06:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -667,8 +667,8 @@
         "away_name": "Los Angeles Lakers",
         "home_name": "Denver Nuggets",
         "neutral": 0,
-        "spread": 7.5,
-        "prediction": 5.81
+        "spread": 6.5,
+        "prediction": 6.37
       }
     },
     "tennis": {
