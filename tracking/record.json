@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 01:08 PM PST",
+  "updated_at": "2026-12-20 01:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 419,
+        "w": 420,
         "l": 388,
         "p": 0
       },
@@ -47,13 +47,13 @@
     },
     "nfl": {
       "all": {
-        "w": 22,
-        "l": 14,
+        "w": 24,
+        "l": 15,
         "p": 1
       },
       "edge_1": {
         "w": 14,
-        "l": 11,
+        "l": 12,
         "p": 0
       },
       "edge_2": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Niagara|Duquesne": {
-        "game_date": "2026-12-20",
-        "away_name": "Niagara",
-        "home_name": "Duquesne",
-        "neutral": 0,
-        "spread": 16.5,
-        "prediction": 15.92
-      },
       "2026-12-20|Jackson State|Saint Louis": {
         "game_date": "2026-12-20",
         "away_name": "Jackson State",
@@ -570,22 +562,6 @@
         "spread": 4.5,
         "prediction": 0.34
       },
-      "2026-12-20|Indianapolis|Tennessee": {
-        "game_date": "2026-12-20",
-        "away_name": "Indianapolis",
-        "home_name": "Tennessee",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -1.05
-      },
-      "2026-12-20|Jacksonville|Houston": {
-        "game_date": "2026-12-20",
-        "away_name": "Jacksonville",
-        "home_name": "Houston",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 2.54
-      },
       "2026-12-20|NY Jets|Arizona": {
         "game_date": "2026-12-20",
         "away_name": "NY Jets",
@@ -593,14 +569,6 @@
         "neutral": 0,
         "spread": -4.5,
         "prediction": -2.16
-      },
-      "2026-12-20|New Orleans|Tampa Bay": {
-        "game_date": "2026-12-20",
-        "away_name": "New Orleans",
-        "home_name": "Tampa Bay",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 8.08
       },
       "2026-12-21|New England|Kansas City": {
         "game_date": "2026-12-21",

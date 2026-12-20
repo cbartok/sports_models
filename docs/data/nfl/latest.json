@@ -54,7 +54,7 @@
         "S. Murphy-Bunting (CB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "End of OT",
+      "status_detail": "2:00 - OT",
       "away_score": 13,
       "home_score": 13,
       "pick_result": null
@@ -135,10 +135,10 @@
         "J. Wallace (CB, Out)",
         "O. Speights (LB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 4:25 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "13:42 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -160,10 +160,10 @@
         "J. Cooper (LB, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/20 - 4:25 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "13:37 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -215,11 +215,11 @@
       "home_injuries": [
         "T. Jones (DE, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "0:17 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 14,
       "home_score": 20,
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "date": "Dec 20",
@@ -244,11 +244,11 @@
         "E. Ingram (G, Out)",
         "M. Klein (TE, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "2:00 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 16,
       "home_score": 10,
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "date": "Dec 20",
@@ -300,7 +300,7 @@
         "C. Beck (QB, Questionable)"
       ],
       "game_state": "Live",
-      "status_detail": "14:18 - 1st",
+      "status_detail": "5:37 - 1st",
       "away_score": 0,
       "home_score": 0,
       "pick_result": null
@@ -330,11 +330,11 @@
         "J. Skule (OT, Out)",
         "A. Winfield Jr. (S, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "1:46 - 4th",
-      "away_score": 31,
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 32,
       "home_score": 20,
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "date": "Dec 21",
@@ -498,5 +498,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-20 01:08 PM PST"
+  "scores_updated_at": "2026-12-20 01:28 PM PST"
 }
