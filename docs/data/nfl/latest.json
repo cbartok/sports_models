@@ -26,9 +26,9 @@
         "K. Latu (TE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:48 - 4th",
-      "away_score": 14,
-      "home_score": 17,
+      "status_detail": "4:48 - 4th",
+      "away_score": 21,
+      "home_score": 30,
       "pick_result": null
     },
     {
@@ -459,5 +459,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-19 07:48 PM PST"
+  "scores_updated_at": "2026-12-19 08:08 PM PST"
 }

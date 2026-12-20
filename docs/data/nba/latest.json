@@ -122,7 +122,7 @@
       "start_time_pt": "6:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "3:13 - 3rd",
+      "status_detail": "8:31 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -130,8 +130,8 @@
       "home_abbr": "DEN",
       "away_name": "Los Angeles Lakers",
       "home_name": "Denver Nuggets",
-      "away_score": 80,
-      "home_score": 84,
+      "away_score": 90,
+      "home_score": 92,
       "spread": 6.5,
       "prediction": 6.37,
       "difference": -0.13,
@@ -151,5 +151,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-19 07:48 PM PST"
+  "scores_updated_at": "2026-12-19 08:08 PM PST"
 }

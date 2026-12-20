@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-19 07:48 PM PST",
+  "updated_at": "2026-12-19 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 414,
-        "l": 373,
+        "w": 415,
+        "l": 374,
         "p": 0
       },
       "edge_1": {
-        "w": 260,
+        "w": 261,
         "l": 227,
         "p": 0
       },
@@ -149,22 +149,6 @@
         "neutral": 1,
         "spread": -12.5,
         "prediction": -13.29
-      },
-      "2026-12-19|Cal State Bakersfield|Loyola Marymount": {
-        "game_date": "2026-12-19",
-        "away_name": "Cal State Bakersfield",
-        "home_name": "Loyola Marymount",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 7.58
-      },
-      "2026-12-19|Clemson|Cincinnati": {
-        "game_date": "2026-12-19",
-        "away_name": "Clemson",
-        "home_name": "Cincinnati",
-        "neutral": 1,
-        "spread": 7.5,
-        "prediction": 8.54
       },
       "2026-12-19|BYU|San Diego State": {
         "game_date": "2026-12-19",
