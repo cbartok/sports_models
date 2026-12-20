@@ -18,9 +18,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:24 - 2nd",
-      "away_score": 26,
-      "home_score": 42,
+      "status_detail": "8:11 - 2nd",
+      "away_score": 38,
+      "home_score": 66,
       "pick_result": null
     },
     {
@@ -39,9 +39,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "18:31 - 2nd",
-      "away_score": 26,
-      "home_score": 42,
+      "status_detail": "10:33 - 2nd",
+      "away_score": 35,
+      "home_score": 58,
       "pick_result": null
     },
     {
@@ -60,9 +60,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "14:58 - 2nd",
-      "away_score": 51,
-      "home_score": 66,
+      "status_detail": "7:46 - 2nd",
+      "away_score": 64,
+      "home_score": 80,
       "pick_result": null
     },
     {
@@ -81,9 +81,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:58 - 1st",
-      "away_score": 17,
-      "home_score": 7,
+      "status_detail": "7:28 - 1st",
+      "away_score": 33,
+      "home_score": 20,
       "pick_result": null
     },
     {
@@ -102,9 +102,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:20 - 1st",
-      "away_score": 8,
-      "home_score": 16,
+      "status_detail": "6:45 - 1st",
+      "away_score": 24,
+      "home_score": 28,
       "pick_result": null
     },
     {
@@ -126,9 +126,9 @@
         "S. Abaev (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "15:46 - 1st",
-      "away_score": 9,
-      "home_score": 9,
+      "status_detail": "8:33 - 1st",
+      "away_score": 32,
+      "home_score": 19,
       "pick_result": null
     },
     {
@@ -147,9 +147,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:14 - 1st",
-      "away_score": 7,
-      "home_score": 10,
+      "status_detail": "8:39 - 1st",
+      "away_score": 17,
+      "home_score": 18,
       "pick_result": null
     },
     {
@@ -168,9 +168,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:58 - 1st",
-      "away_score": 5,
-      "home_score": 7,
+      "status_detail": "9:11 - 1st",
+      "away_score": 19,
+      "home_score": 15,
       "pick_result": null
     },
     {
@@ -701,5 +701,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-20 10:08 AM PST"
+  "scores_updated_at": "2026-12-20 10:28 AM PST"
 }
