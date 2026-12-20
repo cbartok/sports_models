@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-20 11:35 AM PST",
+  "updated_at": "2026-12-20 11:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 417,
-        "l": 378,
+        "l": 379,
         "p": 0
       },
       "edge_1": {
         "w": 263,
-        "l": 229,
+        "l": 230,
         "p": 0
       },
       "edge_2": {
         "w": 127,
-        "l": 110,
+        "l": 111,
         "p": 0
       },
       "edge_3": {
         "w": 57,
-        "l": 42,
+        "l": 43,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Boston University|UMass-Lowell": {
-        "game_date": "2026-12-20",
-        "away_name": "Boston University",
-        "home_name": "UMass-Lowell",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 3.28
-      },
       "2026-12-20|Delaware|Bryant": {
         "game_date": "2026-12-20",
         "away_name": "Delaware",
