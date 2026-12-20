@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 09:35 AM PST",
+  "updated_at": "2026-12-20 10:29 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -852,7 +852,7 @@
         "home_name": "Miami Heat",
         "neutral": 0,
         "spread": 13.5,
-        "prediction": 14.34
+        "prediction": 15.1
       },
       "2026-12-20|Oklahoma City Thunder|Atlanta Hawks": {
         "game_date": "2026-12-20",
@@ -883,8 +883,8 @@
         "away_name": "Golden State Warriors",
         "home_name": "Milwaukee Bucks",
         "neutral": 0,
-        "spread": -4.5,
-        "prediction": -3.11
+        "spread": -3.5,
+        "prediction": -2.34
       },
       "2026-12-20|Indiana Pacers|LA Clippers": {
         "game_date": "2026-12-20",
