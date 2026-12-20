@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-20 10:35 AM PST",
+  "updated_at": "2026-12-20 10:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 415,
+        "w": 416,
         "l": 377,
         "p": 0
       },
       "edge_1": {
-        "w": 261,
+        "w": 262,
         "l": 228,
         "p": 0
       },
       "edge_2": {
-        "w": 125,
+        "w": 126,
         "l": 110,
         "p": 0
       },
       "edge_3": {
-        "w": 56,
+        "w": 57,
         "l": 42,
         "p": 0
       }
@@ -157,14 +157,6 @@
         "neutral": 0,
         "spread": 24.5,
         "prediction": 22.83
-      },
-      "2026-12-20|Siena|Colgate": {
-        "game_date": "2026-12-20",
-        "away_name": "Siena",
-        "home_name": "Colgate",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": 0.39
       },
       "2026-12-20|Boston University|UMass-Lowell": {
         "game_date": "2026-12-20",
