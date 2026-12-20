@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-19 04:08 PM PST",
+  "updated_at": "2026-12-19 04:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 400,
-        "l": 368,
+        "w": 403,
+        "l": 369,
         "p": 0
       },
       "edge_1": {
-        "w": 256,
-        "l": 225,
+        "w": 257,
+        "l": 226,
         "p": 0
       },
       "edge_2": {
         "w": 124,
-        "l": 109,
+        "l": 110,
         "p": 0
       },
       "edge_3": {
@@ -25,12 +25,12 @@
     },
     "cfb": {
       "all": {
-        "w": 11,
+        "w": 12,
         "l": 7,
         "p": 0
       },
       "edge_1": {
-        "w": 9,
+        "w": 10,
         "l": 5,
         "p": 0
       },
@@ -142,38 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Old Dominion|South Alabama": {
-        "game_date": "2026-12-19",
-        "away_name": "Old Dominion",
-        "home_name": "South Alabama",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -1.89
-      },
-      "2026-12-19|Gonzaga|Michigan State": {
-        "game_date": "2026-12-19",
-        "away_name": "Gonzaga",
-        "home_name": "Michigan State",
-        "neutral": 1,
-        "spread": -1.5,
-        "prediction": 0.42
-      },
-      "2026-12-19|Nicholls State|Incarnate Word": {
-        "game_date": "2026-12-19",
-        "away_name": "Nicholls State",
-        "home_name": "Incarnate Word",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 4.2
-      },
-      "2026-12-19|Southeast Missouri State|Lipscomb": {
-        "game_date": "2026-12-19",
-        "away_name": "Southeast Missouri State",
-        "home_name": "Lipscomb",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 6.71
-      },
       "2026-12-19|Colorado|Purdue": {
         "game_date": "2026-12-19",
         "away_name": "Colorado",
@@ -336,14 +304,6 @@
       }
     },
     "cfb": {
-      "2026-12-19|Boise State|Texas": {
-        "game_date": "2026-12-19",
-        "away_name": "Boise State",
-        "home_name": "Texas",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 19.38
-      },
       "2026-12-19|Texas Tech|Miami (FL)": {
         "game_date": "2026-12-19",
         "away_name": "Texas Tech",
