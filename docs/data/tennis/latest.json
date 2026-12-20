@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-20",
-  "updated_at": "2026-12-20 12:02 AM PST",
+  "updated_at": "2026-12-20 06:02 AM PST",
   "counts": {
     "total": 1,
     "atp": 0,
@@ -82,20 +82,20 @@
       "h2h": "0-0",
       "flags_a": [],
       "flags_b": [],
-      "ml_a": 161,
-      "ml_b": -190,
-      "ml_a_str": "+161",
-      "ml_b_str": "-190",
+      "ml_a": 154,
+      "ml_b": -178,
+      "ml_a_str": "+154",
+      "ml_b_str": "-178",
       "odds_provider": "Pinnacle",
-      "mkt_prob_a": 0.3614,
-      "mkt_prob_b": 0.6386,
-      "ev_a": -0.3102,
-      "ev_b": 0.1229,
+      "mkt_prob_a": 0.3747,
+      "mkt_prob_b": 0.6253,
+      "ev_a": -0.3287,
+      "ev_b": 0.149,
       "kelly_a": 0.0,
       "kelly_b": 0.03,
       "best_bet_side": "B",
       "best_bet_player": "Ekaterina Alexandrova",
-      "best_ev": 0.1229,
+      "best_ev": 0.149,
       "best_kelly": 0.03
     }
   ]

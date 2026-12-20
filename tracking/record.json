@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 05:04 AM PST",
+  "updated_at": "2026-12-20 06:03 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -823,8 +823,8 @@
         "player_b": "Ekaterina Alexandrova",
         "best_bet_side": "B",
         "best_bet_player": "Ekaterina Alexandrova",
-        "best_ml": -190,
-        "best_ev": 0.1229
+        "best_ml": -178,
+        "best_ev": 0.149
       }
     }
   }
