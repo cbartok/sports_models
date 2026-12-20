@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 01:28 PM PST",
+  "updated_at": "2026-12-20 01:31 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -211,7 +211,7 @@
         "away_name": "Utah Tech",
         "home_name": "Cal State Fullerton",
         "neutral": 0,
-        "spread": 9.5,
+        "spread": 8.5,
         "prediction": 7.06
       },
       "2026-12-20|Colorado State|Florida Atlantic": {
@@ -219,8 +219,8 @@
         "away_name": "Colorado State",
         "home_name": "Florida Atlantic",
         "neutral": 1,
-        "spread": -5.5,
-        "prediction": -5.33
+        "spread": -4.5,
+        "prediction": -5.34
       },
       "2026-12-20|North Dakota|Montana State": {
         "game_date": "2026-12-20",
@@ -235,8 +235,8 @@
         "away_name": "Omaha",
         "home_name": "Kent State",
         "neutral": 1,
-        "spread": 9.5,
-        "prediction": 9.1
+        "spread": 10.5,
+        "prediction": 9.11
       },
       "2026-12-20|San Diego|Arizona State": {
         "game_date": "2026-12-20",
@@ -251,7 +251,7 @@
         "away_name": "Illinois",
         "home_name": "Missouri",
         "neutral": 1,
-        "spread": -20.5,
+        "spread": -19.5,
         "prediction": -17.35
       },
       "2026-12-20|Nevada|Loyola (IL)": {
@@ -259,23 +259,23 @@
         "away_name": "Nevada",
         "home_name": "Loyola (IL)",
         "neutral": 1,
-        "spread": -8.5,
-        "prediction": -6.74
+        "spread": -6.5,
+        "prediction": -6.72
       },
       "2026-12-20|Howard|UTEP": {
         "game_date": "2026-12-20",
         "away_name": "Howard",
         "home_name": "UTEP",
         "neutral": 1,
-        "spread": 7.5,
-        "prediction": 2.78
+        "spread": 6.5,
+        "prediction": 2.77
       },
       "2026-12-20|UC-Irvine|Hawaii": {
         "game_date": "2026-12-20",
         "away_name": "UC-Irvine",
         "home_name": "Hawaii",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": 1.5,
         "prediction": -1.12
       }
     },
