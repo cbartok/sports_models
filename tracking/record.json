@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-19 04:06 PM PST",
+  "updated_at": "2026-12-19 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 399,
-        "l": 367,
+        "w": 400,
+        "l": 368,
         "p": 0
       },
       "edge_1": {
         "w": 256,
-        "l": 224,
+        "l": 225,
         "p": 0
       },
       "edge_2": {
         "w": 124,
-        "l": 108,
+        "l": 109,
         "p": 0
       },
       "edge_3": {
@@ -158,14 +158,6 @@
         "spread": -1.5,
         "prediction": 0.42
       },
-      "2026-12-19|Holy Cross|TCU": {
-        "game_date": "2026-12-19",
-        "away_name": "Holy Cross",
-        "home_name": "TCU",
-        "neutral": 0,
-        "spread": 36.5,
-        "prediction": 35.8
-      },
       "2026-12-19|Nicholls State|Incarnate Word": {
         "game_date": "2026-12-19",
         "away_name": "Nicholls State",
@@ -181,14 +173,6 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 6.71
-      },
-      "2026-12-19|Wofford|Samford": {
-        "game_date": "2026-12-19",
-        "away_name": "Wofford",
-        "home_name": "Samford",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 6.66
       },
       "2026-12-19|Colorado|Purdue": {
         "game_date": "2026-12-19",
