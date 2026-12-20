@@ -1,11 +1,11 @@
 {
   "slate_date": "2026-12-19",
-  "updated_at": "2026-12-19 12:02 PM PST",
+  "updated_at": "2026-12-19 06:02 PM PST",
   "counts": {
     "total": 3,
     "atp": 0,
     "wta": 3,
-    "with_odds": 2
+    "with_odds": 3
   },
   "model_meta": {
     "atp": {
@@ -86,21 +86,21 @@
       "flags_b": [
         "Rust (53d off)"
       ],
-      "ml_a": null,
-      "ml_b": null,
-      "ml_a_str": "N/A",
-      "ml_b_str": "N/A",
-      "odds_provider": null,
-      "mkt_prob_a": null,
-      "mkt_prob_b": null,
-      "ev_a": null,
-      "ev_b": null,
-      "kelly_a": null,
-      "kelly_b": null,
-      "best_bet_side": null,
-      "best_bet_player": null,
-      "best_ev": null,
-      "best_kelly": null
+      "ml_a": 171,
+      "ml_b": -203,
+      "ml_a_str": "+171",
+      "ml_b_str": "-203",
+      "odds_provider": "Pinnacle",
+      "mkt_prob_a": 0.3466,
+      "mkt_prob_b": 0.6534,
+      "ev_a": -0.3174,
+      "ev_b": 0.1166,
+      "kelly_a": 0.0,
+      "kelly_b": 0.03,
+      "best_bet_side": "B",
+      "best_bet_player": "Ekaterina Alexandrova",
+      "best_ev": 0.1166,
+      "best_kelly": 0.03
     },
     {
       "match_id": "wta_187617",

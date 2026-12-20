@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 05:48 PM PST",
+  "updated_at": "2026-12-19 06:02 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -671,6 +671,18 @@
         "prediction": 5.81
       }
     },
-    "tennis": {}
+    "tennis": {
+      "wta_187618": {
+        "match_date": "2026-12-20",
+        "tour": "WTA",
+        "tournament": "Open BLS de Limoges",
+        "player_a": "Joanna Garland",
+        "player_b": "Ekaterina Alexandrova",
+        "best_bet_side": "B",
+        "best_bet_player": "Ekaterina Alexandrova",
+        "best_ml": -203,
+        "best_ev": 0.1166
+      }
+    }
   }
 }
