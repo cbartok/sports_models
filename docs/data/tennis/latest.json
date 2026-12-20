@@ -49,10 +49,10 @@
       "match_date": "2026-12-20",
       "start_time": "2026-12-20T14:30Z",
       "status": "Live",
-      "status_detail": "2nd",
+      "status_detail": "3rd",
       "player_a": "Joanna Garland",
       "player_b": "Ekaterina Alexandrova",
-      "score": "6-7(5), 3-4",
+      "score": "6-7(5), 6-4, 1-1",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Ekaterina Alexandrova",
@@ -99,5 +99,5 @@
       "best_kelly": 0.03
     }
   ],
-  "scores_updated_at": "2026-12-20 08:28 AM PST"
+  "scores_updated_at": "2026-12-20 08:48 AM PST"
 }
