@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 02:35 PM PST",
+  "updated_at": "2026-12-20 03:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -635,8 +635,8 @@
         "away_name": "Oklahoma City Thunder",
         "home_name": "Atlanta Hawks",
         "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.71
+        "spread": 1.5,
+        "prediction": 0.82
       },
       "2026-12-20|San Antonio Spurs|New Orleans Pelicans": {
         "game_date": "2026-12-20",
