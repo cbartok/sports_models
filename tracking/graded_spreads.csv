@@ -769,7 +769,9 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-19,cbb,Albany (NY),Drexel,0,9.5,12.87,3.37,69,74,5,L
 2026-12-19,cbb,Appalachian State,Louisiana Tech,0,3.5,0.03,-3.47,51,47,-4,W
 2026-12-19,cbb,Arkansas,Arizona,1,7.5,7.02,-0.48,72,81,9,L
+2026-12-19,cbb,BYU,San Diego State,1,-4.5,-5.28,-0.78,69,70,1,L
 2026-12-19,cbb,Ball State,Miami (OH),0,12.5,12.07,-0.43,54,85,31,L
+2026-12-19,cbb,Baylor,Washington,0,-8.5,-6.6,1.9,79,70,-9,L
 2026-12-19,cbb,Bellarmine,Austin Peay,0,6.5,5.15,-1.35,72,65,-7,W
 2026-12-19,cbb,Bowling Green State,Akron,0,8.5,10.13,1.63,77,91,14,W
 2026-12-19,cbb,Buffalo,Ohio,0,5.5,6.07,0.57,73,79,6,W
@@ -847,6 +849,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-19,cbb,Xavier,Marquette,0,6.5,8.02,1.52,53,75,22,W
 2026-12-19,cfb,Boise State,Texas,0,17.5,19.38,1.88,18,44,26,W
 2026-12-19,cfb,Iowa,Tennessee,0,4.0,4.17,0.17,25,24,-1,L
+2026-12-19,cfb,Texas Tech,Miami (FL),0,7.5,12.83,5.33,33,35,2,L
 2026-12-19,nba,Chicago Bulls,Dallas Mavericks,0,5.5,5.31,-0.19,107,128,21,L
 2026-12-19,nba,Los Angeles Lakers,Denver Nuggets,0,6.5,6.37,-0.13,114,106,-8,W
 2026-12-19,nba,Orlando Magic,Atlanta Hawks,0,3.5,2.2,-1.3,91,99,8,L
