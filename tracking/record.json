@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-19 05:35 PM PST",
+  "updated_at": "2026-12-19 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 408,
-        "l": 370,
+        "w": 409,
+        "l": 371,
         "p": 0
       },
       "edge_1": {
-        "w": 257,
+        "w": 258,
         "l": 226,
         "p": 0
       },
@@ -103,12 +103,12 @@
     "nba": {
       "all": {
         "w": 45,
-        "l": 44,
+        "l": 45,
         "p": 0
       },
       "edge_1": {
         "w": 29,
-        "l": 29,
+        "l": 30,
         "p": 0
       },
       "edge_2": {
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Arkansas|Arizona": {
-        "game_date": "2026-12-19",
-        "away_name": "Arkansas",
-        "home_name": "Arizona",
-        "neutral": 1,
-        "spread": 7.5,
-        "prediction": 7.02
-      },
-      "2026-12-19|Xavier|Marquette": {
-        "game_date": "2026-12-19",
-        "away_name": "Xavier",
-        "home_name": "Marquette",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 8.02
-      },
       "2026-12-19|NC State|Ole Miss": {
         "game_date": "2026-12-19",
         "away_name": "NC State",
@@ -662,14 +646,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-19|Portland Trail Blazers|Charlotte Hornets": {
-        "game_date": "2026-12-19",
-        "away_name": "Portland Trail Blazers",
-        "home_name": "Charlotte Hornets",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -2.56
-      },
       "2026-12-19|Orlando Magic|Atlanta Hawks": {
         "game_date": "2026-12-19",
         "away_name": "Orlando Magic",
