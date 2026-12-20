@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-19 07:35 PM PST",
+  "updated_at": "2026-12-19 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 413,
+        "w": 414,
         "l": 373,
         "p": 0
       },
       "edge_1": {
-        "w": 259,
+        "w": 260,
         "l": 227,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|DePaul|St. John's (NY)": {
-        "game_date": "2026-12-19",
-        "away_name": "DePaul",
-        "home_name": "St. John's (NY)",
-        "neutral": 1,
-        "spread": 11.5,
-        "prediction": 9.52
-      },
       "2026-12-19|Utah State|Tulsa": {
         "game_date": "2026-12-19",
         "away_name": "Utah State",
