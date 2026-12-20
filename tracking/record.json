@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 10:48 AM PST",
+  "updated_at": "2026-12-20 11:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -867,8 +867,8 @@
         "away_name": "Detroit Pistons",
         "home_name": "Boston Celtics",
         "neutral": 0,
-        "spread": 8.5,
-        "prediction": 9.09
+        "spread": 9.5,
+        "prediction": 10.07
       },
       "2026-12-20|Golden State Warriors|Milwaukee Bucks": {
         "game_date": "2026-12-20",
@@ -876,7 +876,7 @@
         "home_name": "Milwaukee Bucks",
         "neutral": 0,
         "spread": -3.5,
-        "prediction": -2.34
+        "prediction": -1.7
       },
       "2026-12-20|Indiana Pacers|LA Clippers": {
         "game_date": "2026-12-20",
