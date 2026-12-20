@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-19 06:08 PM PST",
+  "updated_at": "2026-12-19 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 410,
-        "l": 371,
+        "l": 372,
         "p": 0
       },
       "edge_1": {
         "w": 258,
-        "l": 226,
+        "l": 227,
         "p": 0
       },
       "edge_2": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|NC State|Ole Miss": {
-        "game_date": "2026-12-19",
-        "away_name": "NC State",
-        "home_name": "Ole Miss",
-        "neutral": 1,
-        "spread": 6.5,
-        "prediction": 5.26
-      },
       "2026-12-19|Washington State|Seattle": {
         "game_date": "2026-12-19",
         "away_name": "Washington State",
