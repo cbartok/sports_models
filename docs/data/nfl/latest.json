@@ -136,8 +136,8 @@
         "O. Speights (LB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "3:25 - 1st",
-      "away_score": 0,
+      "status_detail": "10:36 - 2nd",
+      "away_score": 6,
       "home_score": 0,
       "pick_result": null
     },
@@ -161,9 +161,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "2:55 - 1st",
-      "away_score": 3,
-      "home_score": 3,
+      "status_detail": "12:12 - 2nd",
+      "away_score": 10,
+      "home_score": 10,
       "pick_result": null
     },
     {
@@ -300,8 +300,8 @@
         "C. Beck (QB, Questionable)"
       ],
       "game_state": "Live",
-      "status_detail": "13:22 - 2nd",
-      "away_score": 10,
+      "status_detail": "6:46 - 2nd",
+      "away_score": 17,
       "home_score": 0,
       "pick_result": null
     },
@@ -498,5 +498,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-20 01:48 PM PST"
+  "scores_updated_at": "2026-12-20 02:08 PM PST"
 }

@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-20 02:06 PM PST",
+  "updated_at": "2026-12-20 02:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 420,
+        "w": 421,
         "l": 388,
         "p": 0
       },
       "edge_1": {
-        "w": 264,
+        "w": 265,
         "l": 238,
         "p": 0
       },
       "edge_2": {
-        "w": 128,
+        "w": 129,
         "l": 115,
         "p": 0
       },
       "edge_3": {
-        "w": 57,
+        "w": 58,
         "l": 44,
         "p": 0
       }
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Jackson State|Saint Louis": {
-        "game_date": "2026-12-20",
-        "away_name": "Jackson State",
-        "home_name": "Saint Louis",
-        "neutral": 0,
-        "spread": 30.5,
-        "prediction": 26.34
-      },
       "2026-12-20|Southern|California": {
         "game_date": "2026-12-20",
         "away_name": "Southern",
