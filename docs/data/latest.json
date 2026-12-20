@@ -1649,11 +1649,11 @@
         "M. Hodge (F, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "0:39 - 2nd",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 77,
-      "home_score": 82,
-      "pick_result": null
+      "home_score": 86,
+      "pick_result": "W"
     },
     {
       "date": "Dec 19",
@@ -1694,9 +1694,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "12:16 - 2nd",
-      "away_score": 42,
-      "home_score": 52,
+      "status_detail": "5:07 - 2nd",
+      "away_score": 56,
+      "home_score": 64,
       "pick_result": null
     },
     {
@@ -1718,9 +1718,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "19:01 - 2nd",
-      "away_score": 44,
-      "home_score": 27,
+      "status_detail": "11:42 - 2nd",
+      "away_score": 57,
+      "home_score": 46,
       "pick_result": null
     },
     {
@@ -1739,9 +1739,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:12 - 2nd",
-      "away_score": 52,
-      "home_score": 31,
+      "status_detail": "8:32 - 2nd",
+      "away_score": 63,
+      "home_score": 42,
       "pick_result": null
     },
     {
@@ -1764,9 +1764,9 @@
       ],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 31,
-      "home_score": 31,
+      "status_detail": "13:44 - 2nd",
+      "away_score": 37,
+      "home_score": 45,
       "pick_result": null
     },
     {
@@ -1789,9 +1789,9 @@
         "N. Anderson (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "16:09 - 1st",
+      "status_detail": "15:54 - 1st",
       "away_score": 2,
-      "home_score": 10,
+      "home_score": 11,
       "pick_result": null
     },
     {
@@ -1813,11 +1813,11 @@
         "W. Yates III (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "16:11 - 1st",
-      "away_score": 0,
-      "home_score": 7,
+      "status_detail": "8:47 - 1st",
+      "away_score": 11,
+      "home_score": 13,
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-19 07:08 PM PST"
+  "scores_updated_at": "2026-12-19 07:28 PM PST"
 }

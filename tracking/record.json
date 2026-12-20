@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 07:08 PM PST",
+  "updated_at": "2026-12-19 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 412,
+        "w": 413,
         "l": 373,
         "p": 0
       },
@@ -103,7 +103,7 @@
     "nba": {
       "all": {
         "w": 45,
-        "l": 46,
+        "l": 47,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Villanova|Creighton": {
-        "game_date": "2026-12-19",
-        "away_name": "Villanova",
-        "home_name": "Creighton",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.04
-      },
       "2026-12-19|DePaul|St. John's (NY)": {
         "game_date": "2026-12-19",
         "away_name": "DePaul",
@@ -606,14 +598,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-19|Chicago Bulls|Dallas Mavericks": {
-        "game_date": "2026-12-19",
-        "away_name": "Chicago Bulls",
-        "home_name": "Dallas Mavericks",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 5.31
-      },
       "2026-12-19|Los Angeles Lakers|Denver Nuggets": {
         "game_date": "2026-12-19",
         "away_name": "Los Angeles Lakers",
