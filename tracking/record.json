@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-19 07:05 PM PST",
+  "updated_at": "2026-12-19 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 410,
+        "w": 412,
         "l": 373,
         "p": 0
       },
       "edge_1": {
-        "w": 258,
+        "w": 259,
         "l": 227,
         "p": 0
       },
       "edge_2": {
-        "w": 124,
+        "w": 125,
         "l": 110,
         "p": 0
       },
       "edge_3": {
-        "w": 55,
+        "w": 56,
         "l": 42,
         "p": 0
       }
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Central Arkansas|Oral Roberts": {
-        "game_date": "2026-12-19",
-        "away_name": "Central Arkansas",
-        "home_name": "Oral Roberts",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -2.11
-      },
       "2026-12-19|Villanova|Creighton": {
         "game_date": "2026-12-19",
         "away_name": "Villanova",
@@ -157,14 +149,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 6.04
-      },
-      "2026-12-19|Wyoming|Portland": {
-        "game_date": "2026-12-19",
-        "away_name": "Wyoming",
-        "home_name": "Portland",
-        "neutral": 0,
-        "spread": -10.5,
-        "prediction": -6.74
       },
       "2026-12-19|DePaul|St. John's (NY)": {
         "game_date": "2026-12-19",
