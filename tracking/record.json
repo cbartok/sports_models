@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-20 02:08 PM PST",
+  "updated_at": "2026-12-20 02:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 421,
-        "l": 388,
+        "w": 422,
+        "l": 389,
         "p": 0
       },
       "edge_1": {
-        "w": 265,
-        "l": 238,
+        "w": 266,
+        "l": 239,
         "p": 0
       },
       "edge_2": {
         "w": 129,
-        "l": 115,
+        "l": 116,
         "p": 0
       },
       "edge_3": {
         "w": 58,
-        "l": 44,
+        "l": 45,
         "p": 0
       }
     },
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Southern|California": {
-        "game_date": "2026-12-20",
-        "away_name": "Southern",
-        "home_name": "California",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 19.78
-      },
-      "2026-12-20|UConn|Virginia": {
-        "game_date": "2026-12-20",
-        "away_name": "UConn",
-        "home_name": "Virginia",
-        "neutral": 1,
-        "spread": -3.5,
-        "prediction": -1.61
-      },
       "2026-12-20|Bethune-Cookman|North Texas": {
         "game_date": "2026-12-20",
         "away_name": "Bethune-Cookman",
