@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 05:05 PM PST",
+  "updated_at": "2026-12-19 05:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 403,
-        "l": 369,
+        "w": 407,
+        "l": 370,
         "p": 0
       },
       "edge_1": {
@@ -47,12 +47,12 @@
     },
     "nfl": {
       "all": {
-        "w": 18,
+        "w": 19,
         "l": 12,
         "p": 1
       },
       "edge_1": {
-        "w": 12,
+        "w": 13,
         "l": 9,
         "p": 0
       },
@@ -142,38 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-19|Colorado|Purdue": {
-        "game_date": "2026-12-19",
-        "away_name": "Colorado",
-        "home_name": "Purdue",
-        "neutral": 1,
-        "spread": 7.5,
-        "prediction": 6.79
-      },
-      "2026-12-19|Stephen F. Austin|Texas-Rio Grande Valley": {
-        "game_date": "2026-12-19",
-        "away_name": "Stephen F. Austin",
-        "home_name": "Texas-Rio Grande Valley",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -2.44
-      },
-      "2026-12-19|Dayton|Liberty": {
-        "game_date": "2026-12-19",
-        "away_name": "Dayton",
-        "home_name": "Liberty",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -1.16
-      },
-      "2026-12-19|North Florida|UT Arlington": {
-        "game_date": "2026-12-19",
-        "away_name": "North Florida",
-        "home_name": "UT Arlington",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 8.11
-      },
       "2026-12-19|San Francisco|George Washington": {
         "game_date": "2026-12-19",
         "away_name": "San Francisco",
@@ -181,14 +149,6 @@
         "neutral": 1,
         "spread": 6.5,
         "prediction": 6.45
-      },
-      "2026-12-19|Southeastern Louisiana|Texas A&M-Commerce": {
-        "game_date": "2026-12-19",
-        "away_name": "Southeastern Louisiana",
-        "home_name": "Texas A&M-Commerce",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.26
       },
       "2026-12-19|Arkansas|Arizona": {
         "game_date": "2026-12-19",
@@ -569,14 +529,6 @@
         "neutral": 0,
         "spread": 3.0,
         "prediction": 4.75
-      },
-      "2026-12-19|Seattle|Philadelphia": {
-        "game_date": "2026-12-19",
-        "away_name": "Seattle",
-        "home_name": "Philadelphia",
-        "neutral": 0,
-        "spread": -11.5,
-        "prediction": -10.33
       },
       "2026-12-20|Atlanta|Washington": {
         "game_date": "2026-12-20",

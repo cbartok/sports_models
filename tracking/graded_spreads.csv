@@ -775,7 +775,9 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-19,cbb,Butler,Georgia Tech,1,-7.5,-8.39,-0.89,76,68,-8,W
 2026-12-19,cbb,Chicago State,South Dakota,0,8.5,7.11,-1.39,53,71,18,L
 2026-12-19,cbb,Coastal Carolina,Troy,0,1.5,4.23,2.73,86,71,-15,L
+2026-12-19,cbb,Colorado,Purdue,1,7.5,6.79,-0.71,70,77,7,W
 2026-12-19,cbb,Coppin State,St. Joseph's,0,23.5,19.78,-3.72,56,72,16,W
+2026-12-19,cbb,Dayton,Liberty,0,-1.5,-1.16,0.34,81,85,4,W
 2026-12-19,cbb,Eastern Illinois,Northern Illinois,0,13.5,15.59,2.09,54,73,19,W
 2026-12-19,cbb,Eastern Michigan,Louisville,0,24.5,22.7,-1.8,55,61,6,W
 2026-12-19,cbb,Georgia Southern,Arkansas State,0,13.5,12.09,-1.41,69,93,24,L
@@ -799,6 +801,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-19,cbb,Morgan State,Longwood,0,13.5,14.55,1.05,68,90,22,W
 2026-12-19,cbb,Murray State,Indiana State,0,-16.5,-12.74,3.76,99,72,-27,L
 2026-12-19,cbb,Nicholls State,Incarnate Word,0,4.5,4.2,-0.3,64,62,-2,W
+2026-12-19,cbb,North Florida,UT Arlington,0,8.5,8.11,-0.39,100,79,-21,W
 2026-12-19,cbb,Old Dominion,South Alabama,0,-1.5,-1.89,-0.39,84,56,-28,W
 2026-12-19,cbb,Presbyterian,Navy,0,-4.5,-3.19,1.31,71,60,-11,L
 2026-12-19,cbb,Queens (NC),North Alabama,0,-5.5,-5.28,0.22,84,68,-16,L
@@ -811,6 +814,8 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-19,cbb,Seton Hall,Georgetown,0,2.5,0.27,-2.23,69,66,-3,W
 2026-12-19,cbb,South Carolina,Maryland,1,5.5,4.86,-0.64,75,66,-9,W
 2026-12-19,cbb,Southeast Missouri State,Lipscomb,0,4.5,6.71,2.21,84,81,-3,L
+2026-12-19,cbb,Southeastern Louisiana,Texas A&M-Commerce,0,1.5,2.26,0.76,96,79,-17,L
+2026-12-19,cbb,Stephen F. Austin,Texas-Rio Grande Valley,0,-2.5,-2.44,0.06,70,74,4,W
 2026-12-19,cbb,Stonehill,UMass,0,13.5,12.55,-0.95,57,69,12,W
 2026-12-19,cbb,Syracuse,Providence,1,3.5,2.35,-1.15,80,60,-20,W
 2026-12-19,cbb,Tarleton State,Florida Gulf Coast,0,3.5,2.85,-0.65,68,99,31,L
@@ -829,3 +834,4 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-19,cbb,Wright State,Temple,0,1.5,-1.34,-2.84,78,85,7,L
 2026-12-19,cfb,Boise State,Texas,0,17.5,19.38,1.88,18,44,26,W
 2026-12-19,cfb,Iowa,Tennessee,0,4.0,4.17,0.17,25,24,-1,L
+2026-12-19,nfl,Seattle,Philadelphia,0,-11.5,-10.33,1.17,25,17,-8,W

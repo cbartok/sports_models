@@ -1389,11 +1389,11 @@
       "difference": -0.71,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "1:55 - 2nd",
-      "away_score": 67,
-      "home_score": 69,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 70,
+      "home_score": 77,
+      "pick_result": "W"
     },
     {
       "date": "Dec 19",
@@ -1410,11 +1410,11 @@
       "difference": 0.06,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "0:37 - 2nd",
-      "away_score": 68,
-      "home_score": 71,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 70,
+      "home_score": 74,
+      "pick_result": "W"
     },
     {
       "date": "Dec 19",
@@ -1435,11 +1435,11 @@
       "home_injuries": [
         "D. Claussen (F, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "0:41 - 2nd",
-      "away_score": 79,
-      "home_score": 81,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 81,
+      "home_score": 85,
+      "pick_result": "W"
     },
     {
       "date": "Dec 19",
@@ -1456,11 +1456,11 @@
       "difference": -0.39,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "4:20 - 2nd",
-      "away_score": 90,
-      "home_score": 67,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 100,
+      "home_score": 79,
+      "pick_result": "W"
     },
     {
       "date": "Dec 19",
@@ -1478,9 +1478,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "4:49 - 2nd",
-      "away_score": 54,
-      "home_score": 52,
+      "status_detail": "0:13 - 2nd",
+      "away_score": 66,
+      "home_score": 63,
       "pick_result": null
     },
     {
@@ -1498,11 +1498,11 @@
       "difference": 0.76,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "5:07 - 2nd",
-      "away_score": 83,
-      "home_score": 59,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 96,
+      "home_score": 79,
+      "pick_result": "L"
     },
     {
       "date": "Dec 19",
@@ -1522,9 +1522,9 @@
         "R. Godfrey (F, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "15:44 - 2nd",
-      "away_score": 45,
-      "home_score": 50,
+      "status_detail": "8:23 - 2nd",
+      "away_score": 62,
+      "home_score": 63,
       "pick_result": null
     },
     {
@@ -1543,9 +1543,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "17:21 - 2nd",
-      "away_score": 26,
-      "home_score": 45,
+      "status_detail": "10:28 - 2nd",
+      "away_score": 33,
+      "home_score": 57,
       "pick_result": null
     },
     {
@@ -1564,9 +1564,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "4:23 - 1st",
-      "away_score": 20,
-      "home_score": 31,
+      "status_detail": "Halftime",
+      "away_score": 32,
+      "home_score": 41,
       "pick_result": null
     },
     {
@@ -1585,9 +1585,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 38,
-      "home_score": 34,
+      "status_detail": "17:25 - 2nd",
+      "away_score": 44,
+      "home_score": 39,
       "pick_result": null
     },
     {
@@ -1606,9 +1606,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "13:10 - 1st",
-      "away_score": 7,
-      "home_score": 4,
+      "status_detail": "5:41 - 1st",
+      "away_score": 18,
+      "home_score": 19,
       "pick_result": null
     },
     {
@@ -1626,10 +1626,10 @@
       "difference": -0.61,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/19 - 8:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "17:59 - 1st",
+      "away_score": 6,
+      "home_score": 2,
       "pick_result": null
     },
     {
@@ -1649,10 +1649,10 @@
         "M. Hodge (F, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/19 - 8:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:11 - 1st",
+      "away_score": 9,
+      "home_score": 7,
       "pick_result": null
     },
     {
@@ -1670,10 +1670,10 @@
       "difference": 3.76,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/19 - 8:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:40 - 1st",
+      "away_score": 10,
+      "home_score": 6,
       "pick_result": null
     },
     {
@@ -1819,5 +1819,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-19 04:48 PM PST"
+  "scores_updated_at": "2026-12-19 05:08 PM PST"
 }
