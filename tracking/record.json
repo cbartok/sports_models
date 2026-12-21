@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 11:08 AM PST",
+  "updated_at": "2026-12-21 11:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -26,22 +26,22 @@
     "cfb": {
       "all": {
         "w": 12,
-        "l": 8,
+        "l": 9,
         "p": 0
       },
       "edge_1": {
         "w": 10,
-        "l": 6,
+        "l": 7,
         "p": 0
       },
       "edge_2": {
         "w": 6,
-        "l": 5,
+        "l": 6,
         "p": 0
       },
       "edge_3": {
         "w": 4,
-        "l": 5,
+        "l": 6,
         "p": 0
       }
     },
@@ -504,14 +504,6 @@
       }
     },
     "cfb": {
-      "2026-12-21|Appalachian State|Middle Tennessee State": {
-        "game_date": "2026-12-21",
-        "away_name": "Appalachian State",
-        "home_name": "Middle Tennessee State",
-        "neutral": 1,
-        "spread": -7.0,
-        "prediction": -1.48
-      },
       "2026-12-21|Western Michigan|Texas State": {
         "game_date": "2026-12-21",
         "away_name": "Western Michigan",
