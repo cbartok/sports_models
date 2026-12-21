@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-21 12:48 PM PST",
+  "updated_at": "2026-12-21 12:57 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 432,
-        "l": 396,
+        "l": 397,
         "p": 0
       },
       "edge_1": {
         "w": 272,
-        "l": 243,
+        "l": 244,
         "p": 0
       },
       "edge_2": {
@@ -150,14 +150,6 @@
         "spread": 27.5,
         "prediction": 26.66
       },
-      "2026-12-21|Merrimack|Maine": {
-        "game_date": "2026-12-21",
-        "away_name": "Merrimack",
-        "home_name": "Maine",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -5.31
-      },
       "2026-12-21|North Florida|Texas A&M": {
         "game_date": "2026-12-21",
         "away_name": "North Florida",
@@ -203,7 +195,7 @@
         "away_name": "Detroit",
         "home_name": "Michigan",
         "neutral": 0,
-        "spread": 36.5,
+        "spread": 35.5,
         "prediction": 35.76
       },
       "2026-12-21|Tulsa|San Francisco": {
@@ -235,7 +227,7 @@
         "away_name": "California Baptist",
         "home_name": "Purdue",
         "neutral": 0,
-        "spread": 23.5,
+        "spread": 22.5,
         "prediction": 24.91
       },
       "2026-12-21|Northern Arizona|Iowa State": {
@@ -243,7 +235,7 @@
         "away_name": "Northern Arizona",
         "home_name": "Iowa State",
         "neutral": 0,
-        "spread": 28.5,
+        "spread": 27.5,
         "prediction": 31.58
       },
       "2026-12-21|VMI|Virginia Tech": {
@@ -251,7 +243,7 @@
         "away_name": "VMI",
         "home_name": "Virginia Tech",
         "neutral": 0,
-        "spread": 26.5,
+        "spread": 27.5,
         "prediction": 29.16
       },
       "2026-12-21|Utah State|George Washington": {
@@ -307,7 +299,7 @@
         "away_name": "Cornell",
         "home_name": "Monmouth",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": 1.5,
         "prediction": 0.18
       },
       "2026-12-21|Florida A&M|Florida": {
@@ -315,7 +307,7 @@
         "away_name": "Florida A&M",
         "home_name": "Florida",
         "neutral": 0,
-        "spread": 48.5,
+        "spread": 47.5,
         "prediction": 46.4
       },
       "2026-12-21|Jacksonville State|Wichita State": {
@@ -323,7 +315,7 @@
         "away_name": "Jacksonville State",
         "home_name": "Wichita State",
         "neutral": 0,
-        "spread": 16.5,
+        "spread": 15.5,
         "prediction": 18.26
       },
       "2026-12-21|Lafayette|Richmond": {
@@ -339,7 +331,7 @@
         "away_name": "Loyola (MD)",
         "home_name": "High Point",
         "neutral": 0,
-        "spread": 31.5,
+        "spread": 30.5,
         "prediction": 32.41
       },
       "2026-12-21|Queens (NC)|West Georgia": {
@@ -363,7 +355,7 @@
         "away_name": "South Carolina State",
         "home_name": "West Virginia",
         "neutral": 0,
-        "spread": 36.5,
+        "spread": 34.5,
         "prediction": 37.08
       },
       "2026-12-21|Tarleton State|Stetson": {
@@ -387,7 +379,7 @@
         "away_name": "West Florida",
         "home_name": "North Alabama",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 3.5,
         "prediction": 4.51
       },
       "2026-12-21|Lamar|Texas-Rio Grande Valley": {
@@ -395,7 +387,7 @@
         "away_name": "Lamar",
         "home_name": "Texas-Rio Grande Valley",
         "neutral": 0,
-        "spread": 2.5,
+        "spread": 1.5,
         "prediction": 1.01
       },
       "2026-12-21|McNeese State|Texas A&M-Commerce": {
@@ -411,7 +403,7 @@
         "away_name": "Southeastern Louisiana",
         "home_name": "Northwestern State",
         "neutral": 0,
-        "spread": 2.5,
+        "spread": 3.5,
         "prediction": 4.58
       },
       "2026-12-21|Green Bay|South Dakota State": {
@@ -419,7 +411,7 @@
         "away_name": "Green Bay",
         "home_name": "South Dakota State",
         "neutral": 0,
-        "spread": 5.5,
+        "spread": 4.5,
         "prediction": 5.6
       },
       "2026-12-21|Lindenwood|Kansas State": {
@@ -427,7 +419,7 @@
         "away_name": "Lindenwood",
         "home_name": "Kansas State",
         "neutral": 0,
-        "spread": 17.5,
+        "spread": 18.5,
         "prediction": 13.24
       },
       "2026-12-21|Lipscomb|Austin Peay": {
@@ -459,7 +451,7 @@
         "away_name": "Stephen F. Austin",
         "home_name": "Texas A&M-Corpus Christi",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": 1.5,
         "prediction": -0.06
       },
       "2026-12-21|The Citadel|UNC": {
@@ -467,7 +459,7 @@
         "away_name": "The Citadel",
         "home_name": "UNC",
         "neutral": 0,
-        "spread": 27.5,
+        "spread": 26.5,
         "prediction": 28.43
       },
       "2026-12-21|Belmont|Illinois State": {
@@ -483,7 +475,7 @@
         "away_name": "Northern Illinois",
         "home_name": "Arizona",
         "neutral": 0,
-        "spread": 26.5,
+        "spread": 25.5,
         "prediction": 32.06
       }
     },
@@ -939,7 +931,7 @@
         "away_name": "Denver Nuggets",
         "home_name": "LA Clippers",
         "neutral": 0,
-        "spread": -10.5,
+        "spread": -11.5,
         "prediction": -10.96
       }
     },

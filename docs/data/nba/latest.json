@@ -359,9 +359,9 @@
       "home_name": "LA Clippers",
       "away_score": null,
       "home_score": null,
-      "spread": -10.5,
+      "spread": -11.5,
       "prediction": -10.96,
-      "difference": -0.46,
+      "difference": 0.54,
       "home_off_delta": -0.76,
       "home_def_delta": -0.97,
       "away_off_delta": 1.13,
@@ -375,5 +375,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-21 12:48 PM PST"
+  "scores_updated_at": "2026-12-21 12:57 PM PST"
 }
