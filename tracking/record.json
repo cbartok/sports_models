@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 12:02 PM PST",
+  "updated_at": "2026-12-21 12:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -940,7 +940,7 @@
         "home_name": "San Antonio Spurs",
         "neutral": 0,
         "spread": 10.5,
-        "prediction": 10.45
+        "prediction": 11.13
       },
       "2026-12-21|Indiana Pacers|Los Angeles Lakers": {
         "game_date": "2026-12-21",
@@ -955,7 +955,7 @@
         "away_name": "Denver Nuggets",
         "home_name": "LA Clippers",
         "neutral": 0,
-        "spread": -9.5,
+        "spread": -10.5,
         "prediction": -10.96
       }
     },
