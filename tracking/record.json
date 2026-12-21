@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21 01:08 PM PST",
+  "updated_at": "2026-12-21 01:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 432,
+        "w": 434,
         "l": 397,
         "p": 0
       },
       "edge_1": {
-        "w": 272,
+        "w": 273,
         "l": 244,
         "p": 0
       },
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-21|Le Moyne|Notre Dame": {
-        "game_date": "2026-12-21",
-        "away_name": "Le Moyne",
-        "home_name": "Notre Dame",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 26.66
-      },
-      "2026-12-21|North Florida|Texas A&M": {
-        "game_date": "2026-12-21",
-        "away_name": "North Florida",
-        "home_name": "Texas A&M",
-        "neutral": 0,
-        "spread": 32.5,
-        "prediction": 30.98
-      },
       "2026-12-21|Eastern Kentucky|Air Force": {
         "game_date": "2026-12-21",
         "away_name": "Eastern Kentucky",
