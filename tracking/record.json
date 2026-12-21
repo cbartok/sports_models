@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-20 09:08 PM PST",
+  "updated_at": "2026-12-20 09:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 430,
+        "w": 431,
         "l": 394,
         "p": 0
       },
       "edge_1": {
-        "w": 270,
+        "w": 271,
         "l": 242,
         "p": 0
       },
       "edge_2": {
-        "w": 132,
+        "w": 133,
         "l": 118,
         "p": 0
       },
@@ -141,16 +141,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-20|UC-Irvine|Hawaii": {
-        "game_date": "2026-12-20",
-        "away_name": "UC-Irvine",
-        "home_name": "Hawaii",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -1.12
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-21|Appalachian State|Middle Tennessee State": {
         "game_date": "2026-12-21",

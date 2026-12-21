@@ -355,12 +355,12 @@
       "difference": -2.62,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "0:49 - 2nd",
-      "away_score": 67,
-      "home_score": 67,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 72,
+      "home_score": 70,
+      "pick_result": "W"
     }
   ],
-  "scores_updated_at": "2026-12-20 09:08 PM PST"
+  "scores_updated_at": "2026-12-20 09:28 PM PST"
 }
