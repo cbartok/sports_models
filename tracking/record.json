@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 03:35 PM PST",
+  "updated_at": "2026-12-21 03:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -203,7 +203,7 @@
         "away_name": "Alabama",
         "home_name": "Iowa",
         "neutral": 1,
-        "spread": -1.5,
+        "spread": -2.5,
         "prediction": -2.59
       },
       "2026-12-21|Bradley|Northern Iowa": {
@@ -243,7 +243,7 @@
         "away_name": "Florida A&M",
         "home_name": "Florida",
         "neutral": 0,
-        "spread": 47.5,
+        "spread": 48.5,
         "prediction": 46.4
       },
       "2026-12-21|Jacksonville State|Wichita State": {
@@ -251,7 +251,7 @@
         "away_name": "Jacksonville State",
         "home_name": "Wichita State",
         "neutral": 0,
-        "spread": 15.5,
+        "spread": 14.5,
         "prediction": 18.26
       },
       "2026-12-21|Lafayette|Richmond": {
@@ -387,7 +387,7 @@
         "away_name": "Stephen F. Austin",
         "home_name": "Texas A&M-Corpus Christi",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": 1.5,
         "prediction": -0.06
       },
       "2026-12-21|The Citadel|UNC": {
