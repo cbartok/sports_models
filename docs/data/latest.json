@@ -38,11 +38,11 @@
       "difference": 0.89,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "3:41 - 2nd",
-      "away_score": 65,
-      "home_score": 90,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 69,
+      "home_score": 97,
+      "pick_result": "L"
     },
     {
       "date": "Dec 21",
@@ -60,9 +60,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 31,
-      "home_score": 29,
+      "status_detail": "14:51 - 2nd",
+      "away_score": 38,
+      "home_score": 37,
       "pick_result": null
     },
     {
@@ -81,8 +81,8 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "1:29 - 1st",
-      "away_score": 27,
+      "status_detail": "19:03 - 2nd",
+      "away_score": 29,
       "home_score": 37,
       "pick_result": null
     },
@@ -102,9 +102,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 31,
-      "home_score": 34,
+      "status_detail": "17:12 - 2nd",
+      "away_score": 40,
+      "home_score": 36,
       "pick_result": null
     },
     {
@@ -125,9 +125,9 @@
         "P. Haggerty (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "0:00 - 1st",
-      "away_score": 33,
-      "home_score": 33,
+      "status_detail": "16:42 - 2nd",
+      "away_score": 42,
+      "home_score": 38,
       "pick_result": null
     },
     {
@@ -145,10 +145,10 @@
       "difference": -2.23,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/21 - 3:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "18:22 - 1st",
+      "away_score": 5,
+      "home_score": 3,
       "pick_result": null
     },
     {
@@ -187,10 +187,10 @@
       "difference": 0.18,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/21 - 3:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:38 - 1st",
+      "away_score": 4,
+      "home_score": 5,
       "pick_result": null
     },
     {
@@ -210,10 +210,10 @@
       "home_injuries": [
         "J. Fernandez (G, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/21 - 3:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:32 - 1st",
+      "away_score": 6,
+      "home_score": 9,
       "pick_result": null
     },
     {
@@ -1019,5 +1019,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-21 11:48 AM PST"
+  "scores_updated_at": "2026-12-21 12:08 PM PST"
 }

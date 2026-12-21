@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21 12:05 PM PST",
+  "updated_at": "2026-12-21 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 432,
-        "l": 394,
+        "l": 395,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-21|USC Upstate|Miami (FL)": {
-        "game_date": "2026-12-21",
-        "away_name": "USC Upstate",
-        "home_name": "Miami (FL)",
-        "neutral": 0,
-        "spread": 41.5,
-        "prediction": 42.39
-      },
       "2026-12-21|Appalachian State|Grambling": {
         "game_date": "2026-12-21",
         "away_name": "Appalachian State",
