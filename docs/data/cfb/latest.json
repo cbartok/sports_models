@@ -50,11 +50,11 @@
       "spread_move": 0.5,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "6:21 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 17,
-      "home_score": 58,
-      "pick_result": null
+      "home_score": 65,
+      "pick_result": "L"
     },
     {
       "date": "Dec 22",
@@ -365,5 +365,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-21 02:48 PM PST"
+  "scores_updated_at": "2026-12-21 03:08 PM PST"
 }

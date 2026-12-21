@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21 03:06 PM PST",
+  "updated_at": "2026-12-21 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 436,
-        "l": 399,
+        "w": 437,
+        "l": 400,
         "p": 0
       },
       "edge_1": {
@@ -26,22 +26,22 @@
     "cfb": {
       "all": {
         "w": 12,
-        "l": 9,
+        "l": 10,
         "p": 0
       },
       "edge_1": {
         "w": 10,
-        "l": 7,
+        "l": 8,
         "p": 0
       },
       "edge_2": {
         "w": 6,
-        "l": 6,
+        "l": 7,
         "p": 0
       },
       "edge_3": {
         "w": 4,
-        "l": 6,
+        "l": 7,
         "p": 0
       }
     },
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-21|Detroit|Michigan": {
-        "game_date": "2026-12-21",
-        "away_name": "Detroit",
-        "home_name": "Michigan",
-        "neutral": 0,
-        "spread": 35.5,
-        "prediction": 35.76
-      },
-      "2026-12-21|Tulsa|San Francisco": {
-        "game_date": "2026-12-21",
-        "away_name": "Tulsa",
-        "home_name": "San Francisco",
-        "neutral": 1,
-        "spread": -3.5,
-        "prediction": -4.39
-      },
       "2026-12-21|Milwaukee|Vanderbilt": {
         "game_date": "2026-12-21",
         "away_name": "Milwaukee",
@@ -448,14 +432,6 @@
       }
     },
     "cfb": {
-      "2026-12-21|Western Michigan|Texas State": {
-        "game_date": "2026-12-21",
-        "away_name": "Western Michigan",
-        "home_name": "Texas State",
-        "neutral": 1,
-        "spread": 14.0,
-        "prediction": 10.52
-      },
       "2026-12-22|Arizona State|Washington": {
         "game_date": "2026-12-22",
         "away_name": "Arizona State",
