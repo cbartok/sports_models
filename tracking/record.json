@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-20 08:28 PM PST",
+  "updated_at": "2026-12-20 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 430,
-        "l": 393,
+        "l": 394,
         "p": 0
       },
       "edge_1": {
         "w": 270,
-        "l": 241,
+        "l": 242,
         "p": 0
       },
       "edge_2": {
         "w": 132,
-        "l": 117,
+        "l": 118,
         "p": 0
       },
       "edge_3": {
         "w": 59,
-        "l": 45,
+        "l": 46,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Howard|UTEP": {
-        "game_date": "2026-12-20",
-        "away_name": "Howard",
-        "home_name": "UTEP",
-        "neutral": 1,
-        "spread": 6.5,
-        "prediction": 2.77
-      },
       "2026-12-20|UC-Irvine|Hawaii": {
         "game_date": "2026-12-20",
         "away_name": "UC-Irvine",
