@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-20 04:35 PM PST",
+  "updated_at": "2026-12-20 04:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 426,
+        "w": 427,
         "l": 391,
         "p": 0
       },
       "edge_1": {
-        "w": 267,
+        "w": 268,
         "l": 240,
         "p": 0
       },
       "edge_2": {
-        "w": 130,
+        "w": 131,
         "l": 116,
         "p": 0
       },
@@ -149,14 +149,6 @@
         "neutral": 1,
         "spread": -4.5,
         "prediction": -5.34
-      },
-      "2026-12-20|North Dakota|Montana State": {
-        "game_date": "2026-12-20",
-        "away_name": "North Dakota",
-        "home_name": "Montana State",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 13.12
       },
       "2026-12-20|Omaha|Kent State": {
         "game_date": "2026-12-20",
