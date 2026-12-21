@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 02:35 PM PST",
+  "updated_at": "2026-12-21 02:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -227,7 +227,7 @@
         "away_name": "Bradley",
         "home_name": "Northern Iowa",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 3.5,
         "prediction": 7.33
       },
       "2026-12-21|Bucknell|Hofstra": {
@@ -259,7 +259,7 @@
         "away_name": "Florida A&M",
         "home_name": "Florida",
         "neutral": 0,
-        "spread": 48.5,
+        "spread": 47.5,
         "prediction": 46.4
       },
       "2026-12-21|Jacksonville State|Wichita State": {
@@ -267,7 +267,7 @@
         "away_name": "Jacksonville State",
         "home_name": "Wichita State",
         "neutral": 0,
-        "spread": 15.5,
+        "spread": 14.5,
         "prediction": 18.26
       },
       "2026-12-21|Lafayette|Richmond": {
@@ -395,7 +395,7 @@
         "away_name": "Prairie View",
         "home_name": "Texas",
         "neutral": 0,
-        "spread": 38.5,
+        "spread": 39.5,
         "prediction": 36.44
       },
       "2026-12-21|Stephen F. Austin|Texas A&M-Corpus Christi": {
@@ -437,6 +437,14 @@
         "neutral": 1,
         "spread": -3.5,
         "prediction": -4.76
+      },
+      "2026-12-21|Kent State|UTEP": {
+        "game_date": "2026-12-21",
+        "away_name": "Kent State",
+        "home_name": "UTEP",
+        "neutral": 1,
+        "spread": 3.5,
+        "prediction": -0.45
       }
     },
     "cfb": {
