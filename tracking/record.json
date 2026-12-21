@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-20 06:06 PM PST",
+  "updated_at": "2026-12-20 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 428,
-        "l": 391,
+        "w": 429,
+        "l": 392,
         "p": 0
       },
       "edge_1": {
-        "w": 268,
-        "l": 240,
+        "w": 269,
+        "l": 241,
         "p": 0
       },
       "edge_2": {
         "w": 131,
-        "l": 116,
+        "l": 117,
         "p": 0
       },
       "edge_3": {
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Omaha|Kent State": {
-        "game_date": "2026-12-20",
-        "away_name": "Omaha",
-        "home_name": "Kent State",
-        "neutral": 1,
-        "spread": 10.5,
-        "prediction": 9.11
-      },
-      "2026-12-20|San Diego|Arizona State": {
-        "game_date": "2026-12-20",
-        "away_name": "San Diego",
-        "home_name": "Arizona State",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 10.69
-      },
       "2026-12-20|Illinois|Missouri": {
         "game_date": "2026-12-20",
         "away_name": "Illinois",
