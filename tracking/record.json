@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 05:05 PM PST",
+  "updated_at": "2026-12-20 05:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 427,
+        "w": 428,
         "l": 391,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Colorado State|Florida Atlantic": {
-        "game_date": "2026-12-20",
-        "away_name": "Colorado State",
-        "home_name": "Florida Atlantic",
-        "neutral": 1,
-        "spread": -4.5,
-        "prediction": -5.34
-      },
       "2026-12-20|Omaha|Kent State": {
         "game_date": "2026-12-20",
         "away_name": "Omaha",
