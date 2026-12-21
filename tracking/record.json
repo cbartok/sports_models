@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 03:08 PM PST",
+  "updated_at": "2026-12-21 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -235,7 +235,7 @@
         "away_name": "Cornell",
         "home_name": "Monmouth",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": -1.5,
         "prediction": 0.18
       },
       "2026-12-21|Florida A&M|Florida": {
@@ -251,7 +251,7 @@
         "away_name": "Jacksonville State",
         "home_name": "Wichita State",
         "neutral": 0,
-        "spread": 14.5,
+        "spread": 15.5,
         "prediction": 18.26
       },
       "2026-12-21|Lafayette|Richmond": {
@@ -291,7 +291,7 @@
         "away_name": "South Carolina State",
         "home_name": "West Virginia",
         "neutral": 0,
-        "spread": 34.5,
+        "spread": 35.5,
         "prediction": 37.08
       },
       "2026-12-21|Tarleton State|Stetson": {
@@ -387,7 +387,7 @@
         "away_name": "Stephen F. Austin",
         "home_name": "Texas A&M-Corpus Christi",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": -1.5,
         "prediction": -0.06
       },
       "2026-12-21|The Citadel|UNC": {
@@ -811,7 +811,7 @@
         "away_name": "New York Knicks",
         "home_name": "Cleveland Cavaliers",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": 2.5,
         "prediction": -0.37
       },
       "2026-12-21|Sacramento Kings|Orlando Magic": {

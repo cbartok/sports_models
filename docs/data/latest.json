@@ -274,9 +274,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 32,
-      "home_score": 42,
+      "status_detail": "12:57 - 2nd",
+      "away_score": 46,
+      "home_score": 56,
       "pick_result": null
     },
     {
@@ -295,9 +295,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "5:15 - 1st",
-      "away_score": 28,
-      "home_score": 22,
+      "status_detail": "Halftime",
+      "away_score": 35,
+      "home_score": 38,
       "pick_result": null
     },
     {
@@ -315,10 +315,10 @@
       "difference": 2.41,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/21 - 6:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:27 - 1st",
+      "away_score": 8,
+      "home_score": 20,
       "pick_result": null
     },
     {
@@ -337,9 +337,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:55 - 1st",
-      "away_score": 3,
-      "home_score": 1,
+      "status_detail": "9:08 - 1st",
+      "away_score": 9,
+      "home_score": 18,
       "pick_result": null
     },
     {
@@ -358,9 +358,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:04 - 1st",
-      "away_score": 5,
-      "home_score": 8,
+      "status_detail": "8:44 - 1st",
+      "away_score": 19,
+      "home_score": 21,
       "pick_result": null
     },
     {
@@ -501,9 +501,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 1.5,
+      "spread": -1.5,
       "prediction": 0.18,
-      "difference": -1.32,
+      "difference": 1.68,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -564,9 +564,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 14.5,
+      "spread": 15.5,
       "prediction": 18.26,
-      "difference": 3.76,
+      "difference": 2.76,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -669,9 +669,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 34.5,
+      "spread": 35.5,
       "prediction": 37.08,
-      "difference": 2.58,
+      "difference": 1.58,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -923,9 +923,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 1.5,
+      "spread": -1.5,
       "prediction": -0.06,
-      "difference": -1.56,
+      "difference": 1.44,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -1019,5 +1019,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-21 03:08 PM PST"
+  "scores_updated_at": "2026-12-21 03:28 PM PST"
 }
