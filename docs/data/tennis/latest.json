@@ -1,11 +1,11 @@
 {
-  "slate_date": "2026-12-20",
-  "updated_at": "2026-12-20 06:02 PM PST",
+  "slate_date": "2026-12-21",
+  "updated_at": "2026-12-21 12:02 AM PST",
   "counts": {
-    "total": 1,
+    "total": 0,
     "atp": 0,
-    "wta": 1,
-    "with_odds": 1
+    "wta": 0,
+    "with_odds": 0
   },
   "model_meta": {
     "atp": {
@@ -37,66 +37,5 @@
       }
     }
   },
-  "matches": [
-    {
-      "match_id": "wta_187618",
-      "tour": "WTA",
-      "tournament": "Open BLS de Limoges",
-      "surface": "Hard",
-      "indoor": true,
-      "round": "Final",
-      "best_of": 3,
-      "match_date": "2026-12-20",
-      "start_time": "2026-12-20T14:30Z",
-      "status": "Final",
-      "status_detail": "Final",
-      "player_a": "Joanna Garland",
-      "player_b": "Ekaterina Alexandrova",
-      "score": "6-7(5), 6-4, 3-6",
-      "winner_side": "B",
-      "fav_side": "B",
-      "fav_player": "Ekaterina Alexandrova",
-      "fav_prob": 0.7357,
-      "fair_ml_a_str": "+278",
-      "fair_ml_b_str": "-278",
-      "locked": true,
-      "win_prob_a": 0.2643,
-      "win_prob_b": 0.7357,
-      "fair_ml_a": 278,
-      "fair_ml_b": -278,
-      "known_a": true,
-      "known_b": true,
-      "elo_a": 1411.9,
-      "elo_b": 1618.8,
-      "surf_elo_a": 1365.6,
-      "surf_elo_b": 1540.6,
-      "rd_a": 45.0,
-      "rd_b": 45.0,
-      "rank_a": 137,
-      "rank_b": 32,
-      "markov_prob_a": 0.1535,
-      "spw_proj_a": 57.1,
-      "spw_proj_b": 65.1,
-      "straight_sets_a": 0.0613,
-      "straight_sets_b": 0.5662,
-      "h2h": "0-0",
-      "flags_a": [],
-      "flags_b": [],
-      "ml_a": 154,
-      "ml_b": -178,
-      "ml_a_str": "+154",
-      "ml_b_str": "-178",
-      "odds_provider": "Pinnacle",
-      "mkt_prob_a": 0.3747,
-      "mkt_prob_b": 0.6253,
-      "ev_a": -0.3287,
-      "ev_b": 0.149,
-      "kelly_a": 0.0,
-      "kelly_b": 0.03,
-      "best_bet_side": "B",
-      "best_bet_player": "Ekaterina Alexandrova",
-      "best_ev": 0.149,
-      "best_kelly": 0.03
-    }
-  ]
+  "matches": []
 }
