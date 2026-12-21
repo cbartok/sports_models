@@ -146,9 +146,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "14:46 - 2nd",
-      "away_score": 64,
-      "home_score": 80,
+      "status_detail": "7:32 - 2nd",
+      "away_score": 74,
+      "home_score": 94,
       "pick_result": null
     },
     {
@@ -167,9 +167,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "12:20 - 2nd",
-      "away_score": 45,
-      "home_score": 40,
+      "status_detail": "4:54 - 2nd",
+      "away_score": 56,
+      "home_score": 51,
       "pick_result": null
     },
     {
@@ -188,9 +188,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:25 - 2nd",
-      "away_score": 52,
-      "home_score": 32,
+      "status_detail": "3:01 - 2nd",
+      "away_score": 69,
+      "home_score": 41,
       "pick_result": null
     },
     {
@@ -211,9 +211,9 @@
         "J. Fernandez (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "8:38 - 2nd",
-      "away_score": 40,
-      "home_score": 56,
+      "status_detail": "0:53 - 2nd",
+      "away_score": 52,
+      "home_score": 64,
       "pick_result": null
     },
     {
@@ -232,9 +232,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:59 - 1st",
-      "away_score": 17,
-      "home_score": 26,
+      "status_detail": "3:22 - 1st",
+      "away_score": 26,
+      "home_score": 42,
       "pick_result": null
     },
     {
@@ -253,9 +253,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:06 - 1st",
-      "away_score": 10,
-      "home_score": 15,
+      "status_detail": "2:28 - 1st",
+      "away_score": 25,
+      "home_score": 27,
       "pick_result": null
     },
     {
@@ -776,9 +776,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": -10.5,
+      "spread": -11.5,
       "prediction": -10.64,
-      "difference": -0.14,
+      "difference": 0.86,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -1019,5 +1019,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-21 01:28 PM PST"
+  "scores_updated_at": "2026-12-21 01:48 PM PST"
 }
