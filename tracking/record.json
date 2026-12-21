@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 05:08 PM PST",
+  "updated_at": "2026-12-20 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,7 +103,7 @@
     "nba": {
       "all": {
         "w": 48,
-        "l": 48,
+        "l": 49,
         "p": 0
       },
       "edge_1": {
@@ -517,14 +517,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 7.0
-      },
-      "2026-12-20|Sacramento Kings|Miami Heat": {
-        "game_date": "2026-12-20",
-        "away_name": "Sacramento Kings",
-        "home_name": "Miami Heat",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 15.17
       },
       "2026-12-20|Oklahoma City Thunder|Atlanta Hawks": {
         "game_date": "2026-12-20",
