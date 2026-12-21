@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21 11:05 AM PST",
+  "updated_at": "2026-12-21 11:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 431,
+        "w": 432,
         "l": 394,
         "p": 0
       },
       "edge_1": {
-        "w": 271,
+        "w": 272,
         "l": 242,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-21|LSU New Orleans|Incarnate Word": {
-        "game_date": "2026-12-21",
-        "away_name": "LSU New Orleans",
-        "home_name": "Incarnate Word",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 3.3
-      },
       "2026-12-21|USC Upstate|Miami (FL)": {
         "game_date": "2026-12-21",
         "away_name": "USC Upstate",
