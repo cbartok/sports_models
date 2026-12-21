@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 03:28 PM PST",
+  "updated_at": "2026-12-21 03:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -804,7 +804,7 @@
         "home_name": "Charlotte Hornets",
         "neutral": 0,
         "spread": -1.5,
-        "prediction": -0.7
+        "prediction": -0.95
       },
       "2026-12-21|New York Knicks|Cleveland Cavaliers": {
         "game_date": "2026-12-21",
@@ -812,7 +812,7 @@
         "home_name": "Cleveland Cavaliers",
         "neutral": 0,
         "spread": 2.5,
-        "prediction": -0.37
+        "prediction": -0.71
       },
       "2026-12-21|Sacramento Kings|Orlando Magic": {
         "game_date": "2026-12-21",
