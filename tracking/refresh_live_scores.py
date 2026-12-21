@@ -107,6 +107,17 @@ def _fetch_espn_scoreboard(sport: str, date_iso: str) -> list[dict]:
             except ValueError:
                 pass
 
+        espn_spread = None
+        if game_state == "Preview":
+            for o in comp.get("odds") or []:
+                raw_sp = o.get("spread")
+                if raw_sp is not None:
+                    try:
+                        espn_spread = float(raw_sp)
+                        break
+                    except (TypeError, ValueError):
+                        continue
+
         out.append(
             {
                 "away_keys": {_norm_key(x) for x in a_names if x},
@@ -117,6 +128,7 @@ def _fetch_espn_scoreboard(sport: str, date_iso: str) -> list[dict]:
                 "home_score": home_score,
                 "start_time_utc": start_time_utc,
                 "start_time_pt": start_time_pt,
+                "espn_spread": espn_spread,
             }
         )
     return out
@@ -139,7 +151,7 @@ def _compute_pick_result(g: dict, away_score: int | None, home_score: int | None
 
 
 def _refresh_sport_json(sport: str, now_pt: datetime) -> int:
-    """Patch live/final scores and start times in-place for a sport's latest.json. Returns number of games updated."""
+    """Patch live/final scores, start times, and Preview-only spreads in-place for a sport's latest.json."""
     latest_path = LATEST_PATHS[sport]
     if not os.path.exists(latest_path):
         return 0
@@ -155,7 +167,7 @@ def _refresh_sport_json(sport: str, now_pt: datetime) -> int:
     game_dates = []
     for g in games:
         gdate = _parse_short_date(g.get("date", ""), now_pt) if g.get("date") else payload.get("slate_date", today_iso)
-        if gdate <= today_iso or not g.get("start_time_utc"):
+        if gdate <= today_iso or not g.get("start_time_utc") or g.get("spread") is None:
             game_dates.append(gdate)
 
     dates_to_fetch = sorted(set(game_dates))
@@ -200,6 +212,17 @@ def _refresh_sport_json(sport: str, now_pt: datetime) -> int:
         if matched["start_time_utc"]:
             new_fields["start_time_utc"] = matched["start_time_utc"]
             new_fields["start_time_pt"] = matched["start_time_pt"]
+
+        # Refresh / backfill spreads ONLY while game is still Preview (never alter Live/Final closing lines).
+        # ESPN's `spread` is home-team betting line (-fav, +dog); our convention is + = home favored.
+        if matched["game_state"] == "Preview" and matched.get("espn_spread") is not None:
+            raw_sp = matched["espn_spread"]
+            new_spread = round(raw_sp if swapped else -raw_sp, 1)
+            if new_spread == 0:
+                new_spread = 0.0
+            new_fields["spread"] = new_spread
+            if g.get("prediction") is not None:
+                new_fields["difference"] = round(float(g["prediction"]) - new_spread, 2)
 
         if any(g.get(k) != v for k, v in new_fields.items()):
             g.update(new_fields)
@@ -454,8 +477,9 @@ def main() -> None:
     total_score_updates += n_golf
     print(f"[GOLF] Updated live leaderboard fields ({n_golf} updates).")
 
-    # Grade any newly-finished games into tracking/record.json & tracking/RECORD.md
+    # Grade any newly-finished games & sync updated Preview spreads into tracking/record.json
     record = _load_record()
+    record_before = json.dumps(record, sort_keys=True)
     total_graded = 0
     for sport in SPREAD_SPORTS:
         graded, _ = _grade_spread_sport(record, sport, now_pt)
@@ -468,13 +492,15 @@ def main() -> None:
     if graded_tn > 0:
         print(f"[TENNIS] Graded {graded_tn} newly-finished picks in ledger.")
 
-    if total_graded > 0:
+    record_changed = json.dumps(record, sort_keys=True) != record_before
+    if total_graded > 0 or record_changed:
         record["updated_at"] = now_pt.strftime("%Y-%m-%d %I:%M %p %Z")
         with open(RECORD_JSON, "w", encoding="utf-8") as f:
             json.dump(record, f, indent=2)
-        _write_markdown(record)
+        if total_graded > 0:
+            _write_markdown(record)
 
-    print(f"Done: {total_score_updates} score updates, {total_graded} picks graded.")
+    print(f"Done: {total_score_updates} score/odds updates, {total_graded} picks graded.")
 
 
 if __name__ == "__main__":
