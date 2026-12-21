@@ -39,9 +39,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:44 - 2nd",
-      "away_score": 48,
-      "home_score": 73,
+      "status_detail": "3:41 - 2nd",
+      "away_score": 65,
+      "home_score": 90,
       "pick_result": null
     },
     {
@@ -60,9 +60,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "5:38 - 1st",
-      "away_score": 25,
-      "home_score": 19,
+      "status_detail": "Halftime",
+      "away_score": 31,
+      "home_score": 29,
       "pick_result": null
     },
     {
@@ -81,9 +81,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:17 - 1st",
-      "away_score": 14,
-      "home_score": 23,
+      "status_detail": "1:29 - 1st",
+      "away_score": 27,
+      "home_score": 37,
       "pick_result": null
     },
     {
@@ -102,9 +102,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:24 - 1st",
-      "away_score": 21,
-      "home_score": 24,
+      "status_detail": "Halftime",
+      "away_score": 31,
+      "home_score": 34,
       "pick_result": null
     },
     {
@@ -125,9 +125,9 @@
         "P. Haggerty (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "8:00 - 1st",
-      "away_score": 22,
-      "home_score": 19,
+      "status_detail": "0:00 - 1st",
+      "away_score": 33,
+      "home_score": 33,
       "pick_result": null
     },
     {
@@ -1019,5 +1019,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-21 11:28 AM PST"
+  "scores_updated_at": "2026-12-21 11:48 AM PST"
 }
