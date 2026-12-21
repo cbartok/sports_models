@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-21 12:35 PM PST",
+  "updated_at": "2026-12-21 12:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 432,
-        "l": 395,
+        "l": 396,
         "p": 0
       },
       "edge_1": {
         "w": 272,
-        "l": 242,
+        "l": 243,
         "p": 0
       },
       "edge_2": {
         "w": 133,
-        "l": 118,
+        "l": 119,
         "p": 0
       },
       "edge_3": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-21|Appalachian State|Grambling": {
-        "game_date": "2026-12-21",
-        "away_name": "Appalachian State",
-        "home_name": "Grambling",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -7.07
-      },
       "2026-12-21|Le Moyne|Notre Dame": {
         "game_date": "2026-12-21",
         "away_name": "Le Moyne",
