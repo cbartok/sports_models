@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 08:08 PM PST",
+  "updated_at": "2026-12-20 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,22 +47,22 @@
     },
     "nfl": {
       "all": {
-        "w": 26,
+        "w": 27,
         "l": 17,
         "p": 1
       },
       "edge_1": {
-        "w": 14,
+        "w": 15,
         "l": 13,
         "p": 0
       },
       "edge_2": {
-        "w": 8,
+        "w": 9,
         "l": 8,
         "p": 0
       },
       "edge_3": {
-        "w": 4,
+        "w": 5,
         "l": 5,
         "p": 0
       }
@@ -410,14 +410,6 @@
       }
     },
     "nfl": {
-      "2026-12-20|Detroit|Minnesota": {
-        "game_date": "2026-12-20",
-        "away_name": "Detroit",
-        "home_name": "Minnesota",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 0.34
-      },
       "2026-12-21|New England|Kansas City": {
         "game_date": "2026-12-21",
         "away_name": "New England",

@@ -338,7 +338,7 @@
       "start_time_pt": "7:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "9:26 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -346,8 +346,8 @@
       "home_abbr": "LAC",
       "away_name": "Indiana Pacers",
       "home_name": "LA Clippers",
-      "away_score": 67,
-      "home_score": 67,
+      "away_score": 74,
+      "home_score": 69,
       "spread": -5.5,
       "prediction": -5.4,
       "difference": 0.1,
@@ -365,5 +365,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-20 08:08 PM PST"
+  "scores_updated_at": "2026-12-20 08:28 PM PST"
 }

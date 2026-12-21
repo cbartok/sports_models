@@ -902,6 +902,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-20,nfl,Cleveland,NY Giants,0,3.0,-0.1,-3.1,13,21,8,L
 2026-12-20,nfl,Dallas,LA Rams,0,3.5,3.77,0.27,23,30,7,W
 2026-12-20,nfl,Denver,Las Vegas,0,-6.5,-5.94,0.56,31,30,-1,W
+2026-12-20,nfl,Detroit,Minnesota,0,4.5,0.34,-4.16,27,24,-3,W
 2026-12-20,nfl,Indianapolis,Tennessee,0,-1.5,-1.05,0.45,14,20,6,W
 2026-12-20,nfl,Jacksonville,Houston,0,3.5,2.54,-0.96,16,10,-6,W
 2026-12-20,nfl,Miami,Green Bay,0,13.5,13.9,0.4,7,28,21,W
