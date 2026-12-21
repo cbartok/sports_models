@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20 07:48 PM PST",
+  "updated_at": "2026-12-20 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 430,
-        "l": 392,
+        "l": 393,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Nevada|Loyola (IL)": {
-        "game_date": "2026-12-20",
-        "away_name": "Nevada",
-        "home_name": "Loyola (IL)",
-        "neutral": 1,
-        "spread": -6.5,
-        "prediction": -6.72
-      },
       "2026-12-20|Howard|UTEP": {
         "game_date": "2026-12-20",
         "away_name": "Howard",
