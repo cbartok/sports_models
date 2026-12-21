@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-20 07:05 PM PST",
+  "updated_at": "2026-12-20 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 429,
+        "w": 430,
         "l": 392,
         "p": 0
       },
       "edge_1": {
-        "w": 269,
+        "w": 270,
         "l": 241,
         "p": 0
       },
       "edge_2": {
-        "w": 131,
+        "w": 132,
         "l": 117,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-20|Illinois|Missouri": {
-        "game_date": "2026-12-20",
-        "away_name": "Illinois",
-        "home_name": "Missouri",
-        "neutral": 1,
-        "spread": -19.5,
-        "prediction": -17.35
-      },
       "2026-12-20|Nevada|Loyola (IL)": {
         "game_date": "2026-12-20",
         "away_name": "Nevada",
