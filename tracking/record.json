@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 06:08 PM PST",
+  "updated_at": "2026-12-20 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,8 +102,8 @@
     },
     "nba": {
       "all": {
-        "w": 49,
-        "l": 49,
+        "w": 50,
+        "l": 50,
         "p": 0
       },
       "edge_1": {
@@ -494,22 +494,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-20|Oklahoma City Thunder|Atlanta Hawks": {
-        "game_date": "2026-12-20",
-        "away_name": "Oklahoma City Thunder",
-        "home_name": "Atlanta Hawks",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 0.82
-      },
-      "2026-12-20|San Antonio Spurs|New Orleans Pelicans": {
-        "game_date": "2026-12-20",
-        "away_name": "San Antonio Spurs",
-        "home_name": "New Orleans Pelicans",
-        "neutral": 0,
-        "spread": -10.5,
-        "prediction": -10.05
-      },
       "2026-12-20|Detroit Pistons|Boston Celtics": {
         "game_date": "2026-12-20",
         "away_name": "Detroit Pistons",

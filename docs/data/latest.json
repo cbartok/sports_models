@@ -293,9 +293,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:37 - 2nd",
-      "away_score": 66,
-      "home_score": 59,
+      "status_detail": "9:52 - 2nd",
+      "away_score": 78,
+      "home_score": 71,
       "pick_result": null
     },
     {
@@ -314,15 +314,15 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:11 - 1st",
-      "away_score": 30,
-      "home_score": 19,
+      "status_detail": "Halftime",
+      "away_score": 47,
+      "home_score": 32,
       "pick_result": null
     },
     {
       "date": "Dec 20",
-      "start_time_utc": "2026-12-21T02:20:00Z",
-      "start_time_pt": "6:20 PM PT",
+      "start_time_utc": "2026-12-21T02:30:00Z",
+      "start_time_pt": "6:30 PM PT",
       "away_name": "Howard",
       "home_name": "UTEP",
       "neutral": 1,
@@ -335,7 +335,7 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
-      "status_detail": "12/20 - 9:20 PM EST",
+      "status_detail": "12/20 - 9:30 PM EST",
       "away_score": null,
       "home_score": null,
       "pick_result": null
@@ -362,5 +362,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-20 06:08 PM PST"
+  "scores_updated_at": "2026-12-20 06:28 PM PST"
 }

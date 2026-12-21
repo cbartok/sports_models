@@ -886,8 +886,10 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-20,cbb,Utah Tech,Cal State Fullerton,0,8.5,7.06,-1.44,74,96,22,L
 2026-12-20,cbb,Vermont,Robert Morris,0,-1.5,2.25,3.75,74,43,-31,L
 2026-12-20,nba,Houston Rockets,Toronto Raptors,0,-8.5,-9.62,-1.12,106,108,2,L
+2026-12-20,nba,Oklahoma City Thunder,Atlanta Hawks,0,1.5,0.82,-0.68,120,110,-10,W
 2026-12-20,nba,Phoenix Suns,Memphis Grizzlies,0,5.5,4.98,-0.52,105,96,-9,W
 2026-12-20,nba,Sacramento Kings,Miami Heat,0,14.5,15.17,0.67,107,119,12,L
+2026-12-20,nba,San Antonio Spurs,New Orleans Pelicans,0,-10.5,-10.05,0.45,109,96,-13,L
 2026-12-20,nba,Utah Jazz,Cleveland Cavaliers,0,8.5,7.0,-1.5,115,119,4,W
 2026-12-20,nba,Washington Wizards,Brooklyn Nets,0,1.5,2.58,1.08,102,105,3,W
 2026-12-20,nfl,Atlanta,Washington,0,5.5,7.29,1.79,22,21,-1,L
