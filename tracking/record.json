@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 07:08 PM PST",
+  "updated_at": "2026-12-20 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,22 +103,22 @@
     "nba": {
       "all": {
         "w": 50,
-        "l": 50,
+        "l": 51,
         "p": 0
       },
       "edge_1": {
         "w": 31,
-        "l": 32,
+        "l": 33,
         "p": 0
       },
       "edge_2": {
         "w": 16,
-        "l": 20,
+        "l": 21,
         "p": 0
       },
       "edge_3": {
         "w": 5,
-        "l": 10,
+        "l": 11,
         "p": 0
       }
     },
@@ -493,14 +493,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 6.47
-      },
-      "2026-12-20|Golden State Warriors|Milwaukee Bucks": {
-        "game_date": "2026-12-20",
-        "away_name": "Golden State Warriors",
-        "home_name": "Milwaukee Bucks",
-        "neutral": 0,
-        "spread": -8.5,
-        "prediction": -4.21
       },
       "2026-12-20|Indiana Pacers|LA Clippers": {
         "game_date": "2026-12-20",

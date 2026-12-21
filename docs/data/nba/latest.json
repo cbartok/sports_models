@@ -263,7 +263,7 @@
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "6:44 - 4th",
+      "status_detail": "5.3 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -271,8 +271,8 @@
       "home_abbr": "BOS",
       "away_name": "Detroit Pistons",
       "home_name": "Boston Celtics",
-      "away_score": 99,
-      "home_score": 102,
+      "away_score": 114,
+      "home_score": 116,
       "spread": 8.5,
       "prediction": 6.47,
       "difference": -2.03,
@@ -298,8 +298,8 @@
       "start_time_utc": "2026-12-21T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "7:01 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -307,8 +307,8 @@
       "home_abbr": "MIL",
       "away_name": "Golden State Warriors",
       "home_name": "Milwaukee Bucks",
-      "away_score": 95,
-      "home_score": 87,
+      "away_score": 116,
+      "home_score": 101,
       "spread": -8.5,
       "prediction": -4.21,
       "difference": 4.29,
@@ -328,7 +328,7 @@
         "De'Anthony Melton (Out)",
         "Draymond Green (Out)"
       ],
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "espn_id": "401910158",
@@ -337,8 +337,8 @@
       "start_time_utc": "2026-12-21T03:00:00Z",
       "start_time_pt": "7:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/20 - 10:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "4:42 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -346,8 +346,8 @@
       "home_abbr": "LAC",
       "away_name": "Indiana Pacers",
       "home_name": "LA Clippers",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 23,
+      "home_score": 24,
       "spread": -5.5,
       "prediction": -5.4,
       "difference": 0.1,
@@ -365,5 +365,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-20 07:08 PM PST"
+  "scores_updated_at": "2026-12-20 07:28 PM PST"
 }
