@@ -4,7 +4,7 @@
   "games": [
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T17:00Z",
+      "start_time_utc": "2026-12-21T17:00:00Z",
       "start_time_pt": "9:00 AM PT",
       "away_name": "LSU New Orleans",
       "home_name": "Incarnate Word",
@@ -16,11 +16,16 @@
       "prediction": 3.3,
       "difference": 1.8,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 12:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T18:00Z",
+      "start_time_utc": "2026-12-21T18:00:00Z",
       "start_time_pt": "10:00 AM PT",
       "away_name": "USC Upstate",
       "home_name": "Miami (FL)",
@@ -32,11 +37,16 @@
       "prediction": 42.39,
       "difference": 0.89,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 1:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T19:00Z",
+      "start_time_utc": "2026-12-21T19:00:00Z",
       "start_time_pt": "11:00 AM PT",
       "away_name": "Appalachian State",
       "home_name": "Grambling",
@@ -48,11 +58,16 @@
       "prediction": -7.07,
       "difference": -2.57,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T19:00Z",
+      "start_time_utc": "2026-12-21T19:00:00Z",
       "start_time_pt": "11:00 AM PT",
       "away_name": "Le Moyne",
       "home_name": "Notre Dame",
@@ -64,11 +79,16 @@
       "prediction": 26.66,
       "difference": -0.84,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T19:00Z",
+      "start_time_utc": "2026-12-21T19:00:00Z",
       "start_time_pt": "11:00 AM PT",
       "away_name": "Merrimack",
       "home_name": "Maine",
@@ -80,11 +100,16 @@
       "prediction": -5.31,
       "difference": 1.19,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T19:00Z",
+      "start_time_utc": "2026-12-21T19:00:00Z",
       "start_time_pt": "11:00 AM PT",
       "away_name": "North Florida",
       "home_name": "Texas A&M",
@@ -98,11 +123,16 @@
       "away_injuries": [],
       "home_injuries": [
         "P. Haggerty (G, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T20:00Z",
+      "start_time_utc": "2026-12-21T20:00:00Z",
       "start_time_pt": "12:00 PM PT",
       "away_name": "Eastern Kentucky",
       "home_name": "Air Force",
@@ -114,11 +144,16 @@
       "prediction": 3.27,
       "difference": -2.23,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 3:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T20:00Z",
+      "start_time_utc": "2026-12-21T20:00:00Z",
       "start_time_pt": "12:00 PM PT",
       "away_name": "SIU-Edwardsville",
       "home_name": "Kansas City",
@@ -130,11 +165,16 @@
       "prediction": 3.71,
       "difference": 0.21,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 3:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T20:00Z",
+      "start_time_utc": "2026-12-21T20:00:00Z",
       "start_time_pt": "12:00 PM PT",
       "away_name": "UIC",
       "home_name": "Missouri State",
@@ -146,11 +186,16 @@
       "prediction": -8.32,
       "difference": 0.18,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 3:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T20:00Z",
+      "start_time_utc": "2026-12-21T20:00:00Z",
       "start_time_pt": "12:00 PM PT",
       "away_name": "UNC Asheville",
       "home_name": "UAB",
@@ -164,11 +209,16 @@
       "away_injuries": [],
       "home_injuries": [
         "J. Fernandez (G, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 3:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T21:00Z",
+      "start_time_utc": "2026-12-21T21:00:00Z",
       "start_time_pt": "1:00 PM PT",
       "away_name": "Detroit",
       "home_name": "Michigan",
@@ -180,11 +230,16 @@
       "prediction": 35.76,
       "difference": -0.74,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 4:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T21:00Z",
+      "start_time_utc": "2026-12-21T21:00:00Z",
       "start_time_pt": "1:00 PM PT",
       "away_name": "Tulsa",
       "home_name": "San Francisco",
@@ -196,11 +251,16 @@
       "prediction": -4.39,
       "difference": -0.89,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 4:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T22:00Z",
+      "start_time_utc": "2026-12-21T22:00:00Z",
       "start_time_pt": "2:00 PM PT",
       "away_name": "Milwaukee",
       "home_name": "Vanderbilt",
@@ -212,11 +272,16 @@
       "prediction": 34.97,
       "difference": 3.47,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 5:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T22:30Z",
+      "start_time_utc": "2026-12-21T22:30:00Z",
       "start_time_pt": "2:30 PM PT",
       "away_name": "Santa Clara",
       "home_name": "Boise State",
@@ -228,11 +293,16 @@
       "prediction": 3.7,
       "difference": 0.2,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 5:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T23:00Z",
+      "start_time_utc": "2026-12-21T23:00:00Z",
       "start_time_pt": "3:00 PM PT",
       "away_name": "California Baptist",
       "home_name": "Purdue",
@@ -244,11 +314,16 @@
       "prediction": 24.91,
       "difference": 1.41,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 6:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T23:00Z",
+      "start_time_utc": "2026-12-21T23:00:00Z",
       "start_time_pt": "3:00 PM PT",
       "away_name": "Northern Arizona",
       "home_name": "Iowa State",
@@ -260,11 +335,16 @@
       "prediction": 31.58,
       "difference": 3.08,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 6:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T23:00Z",
+      "start_time_utc": "2026-12-21T23:00:00Z",
       "start_time_pt": "3:00 PM PT",
       "away_name": "VMI",
       "home_name": "Virginia Tech",
@@ -276,11 +356,16 @@
       "prediction": 29.16,
       "difference": 2.66,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 6:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-21T23:30Z",
+      "start_time_utc": "2026-12-21T23:30:00Z",
       "start_time_pt": "3:30 PM PT",
       "away_name": "Utah State",
       "home_name": "George Washington",
@@ -292,11 +377,16 @@
       "prediction": -11.68,
       "difference": -2.18,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 6:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Abilene Christian",
       "home_name": "Florida Gulf Coast",
@@ -308,11 +398,16 @@
       "prediction": 6.42,
       "difference": 1.92,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Alabama",
       "home_name": "Iowa",
@@ -326,11 +421,16 @@
       "away_injuries": [
         "T. Bouie (F, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Bradley",
       "home_name": "Northern Iowa",
@@ -342,11 +442,16 @@
       "prediction": 7.33,
       "difference": 2.83,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Bucknell",
       "home_name": "Hofstra",
@@ -358,11 +463,16 @@
       "prediction": 10.39,
       "difference": 3.89,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Cleveland State",
       "home_name": "Pitt",
@@ -374,11 +484,16 @@
       "prediction": 27.4,
       "difference": 1.9,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Cornell",
       "home_name": "Monmouth",
@@ -390,11 +505,16 @@
       "prediction": 0.18,
       "difference": 1.68,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Florida A&M",
       "home_name": "Florida",
@@ -406,11 +526,16 @@
       "prediction": 46.4,
       "difference": -2.1,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Howard",
       "home_name": "Omaha",
@@ -422,11 +547,16 @@
       "prediction": -4.76,
       "difference": null,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Jacksonville State",
       "home_name": "Wichita State",
@@ -438,11 +568,16 @@
       "prediction": 18.26,
       "difference": 1.76,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Lafayette",
       "home_name": "Richmond",
@@ -454,11 +589,16 @@
       "prediction": 12.71,
       "difference": -0.79,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Loyola (MD)",
       "home_name": "High Point",
@@ -470,11 +610,16 @@
       "prediction": 32.41,
       "difference": 0.91,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Queens (NC)",
       "home_name": "West Georgia",
@@ -486,11 +631,16 @@
       "prediction": -7.22,
       "difference": -0.72,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Quinnipiac",
       "home_name": "Pepperdine",
@@ -502,11 +652,16 @@
       "prediction": 12.49,
       "difference": -2.01,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "South Carolina State",
       "home_name": "West Virginia",
@@ -518,11 +673,16 @@
       "prediction": 37.08,
       "difference": 0.58,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Tarleton State",
       "home_name": "Stetson",
@@ -534,11 +694,16 @@
       "prediction": 1.03,
       "difference": 2.53,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Texas Tech",
       "home_name": "Duke",
@@ -552,11 +717,16 @@
       "away_injuries": [],
       "home_injuries": [
         "M. Meyer (C, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:00Z",
+      "start_time_utc": "2026-12-22T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "West Florida",
       "home_name": "North Alabama",
@@ -568,11 +738,16 @@
       "prediction": 4.51,
       "difference": 0.01,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:30Z",
+      "start_time_utc": "2026-12-22T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "away_name": "Lamar",
       "home_name": "Texas-Rio Grande Valley",
@@ -584,11 +759,16 @@
       "prediction": 1.01,
       "difference": -1.49,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:30Z",
+      "start_time_utc": "2026-12-22T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "away_name": "McNeese State",
       "home_name": "Texas A&M-Commerce",
@@ -600,11 +780,16 @@
       "prediction": -10.64,
       "difference": -0.14,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T00:30Z",
+      "start_time_utc": "2026-12-22T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "away_name": "Southeastern Louisiana",
       "home_name": "Northwestern State",
@@ -616,11 +801,16 @@
       "prediction": 4.58,
       "difference": 2.08,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T01:00Z",
+      "start_time_utc": "2026-12-22T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_name": "Green Bay",
       "home_name": "South Dakota State",
@@ -632,11 +822,16 @@
       "prediction": 5.6,
       "difference": 0.1,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T01:00Z",
+      "start_time_utc": "2026-12-22T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_name": "Lindenwood",
       "home_name": "Kansas State",
@@ -648,11 +843,16 @@
       "prediction": 13.24,
       "difference": -4.26,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T01:00Z",
+      "start_time_utc": "2026-12-22T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_name": "Lipscomb",
       "home_name": "Austin Peay",
@@ -664,11 +864,16 @@
       "prediction": 3.5,
       "difference": -2.0,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T01:00Z",
+      "start_time_utc": "2026-12-22T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_name": "New Mexico",
       "home_name": "Oregon State",
@@ -680,11 +885,16 @@
       "prediction": -0.38,
       "difference": 1.12,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T01:00Z",
+      "start_time_utc": "2026-12-22T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_name": "Prairie View",
       "home_name": "Texas",
@@ -696,11 +906,16 @@
       "prediction": 36.44,
       "difference": -2.06,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T01:00Z",
+      "start_time_utc": "2026-12-22T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_name": "Stephen F. Austin",
       "home_name": "Texas A&M-Corpus Christi",
@@ -712,11 +927,16 @@
       "prediction": -0.06,
       "difference": 1.44,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T01:00Z",
+      "start_time_utc": "2026-12-22T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_name": "The Citadel",
       "home_name": "UNC",
@@ -728,11 +948,16 @@
       "prediction": 28.43,
       "difference": 0.93,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T02:00Z",
+      "start_time_utc": "2026-12-22T02:00:00Z",
       "start_time_pt": "6:00 PM PT",
       "away_name": "Belmont",
       "home_name": "Illinois State",
@@ -744,11 +969,16 @@
       "prediction": 6.89,
       "difference": -0.61,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T02:00Z",
+      "start_time_utc": "2026-12-22T02:00:00Z",
       "start_time_pt": "6:00 PM PT",
       "away_name": "Kent State",
       "home_name": "UTEP",
@@ -760,11 +990,16 @@
       "prediction": -0.45,
       "difference": null,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 21",
-      "start_time_utc": "2026-12-22T02:00Z",
+      "start_time_utc": "2026-12-22T02:00:00Z",
       "start_time_pt": "6:00 PM PT",
       "away_name": "Northern Illinois",
       "home_name": "Arizona",
@@ -776,7 +1011,13 @@
       "prediction": 32.06,
       "difference": 5.56,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-21 08:08 AM PST"
 }

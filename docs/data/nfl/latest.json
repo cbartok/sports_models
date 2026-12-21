@@ -8,7 +8,7 @@
       "home_name": "Kansas City",
       "neutral": 0,
       "spread": 10.5,
-      "start_time_utc": "2026-12-22T01:15Z",
+      "start_time_utc": "2026-12-22T01:15:00Z",
       "start_time_pt": "5:15 PM PT",
       "away_qb": "Tommy DeVito / Behren Morton (50/50)",
       "home_qb": "Patrick Mahomes",
@@ -22,7 +22,12 @@
         "T. DeVito (QB, Questionable)",
         "C. Lomu (OT, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/21 - 8:15 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 24",
@@ -410,5 +415,6 @@
         "J. Bech (WR, Out)"
       ]
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-21 08:08 AM PST"
 }
