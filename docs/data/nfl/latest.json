@@ -135,11 +135,11 @@
         "J. Wallace (CB, Out)",
         "O. Speights (LB, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "10:54 - 4th",
-      "away_score": 20,
-      "home_score": 23,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 23,
+      "home_score": 30,
+      "pick_result": "W"
     },
     {
       "date": "Dec 20",
@@ -160,11 +160,11 @@
         "J. Cooper (LB, Out)"
       ],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "13:51 - 4th",
-      "away_score": 24,
-      "home_score": 27,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 31,
+      "home_score": 30,
+      "pick_result": "W"
     },
     {
       "date": "Dec 20",
@@ -299,11 +299,11 @@
       "home_injuries": [
         "C. Beck (QB, Questionable)"
       ],
-      "game_state": "Live",
-      "status_detail": "8:22 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 35,
       "home_score": 14,
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "date": "Dec 20",
@@ -498,5 +498,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-20 03:48 PM PST"
+  "scores_updated_at": "2026-12-20 04:28 PM PST"
 }
