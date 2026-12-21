@@ -886,6 +886,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-20,nba,Houston Rockets,Toronto Raptors,0,-8.5,-9.62,-1.12,106,108,2,L
 2026-12-20,nba,Phoenix Suns,Memphis Grizzlies,0,5.5,4.98,-0.52,105,96,-9,W
 2026-12-20,nba,Sacramento Kings,Miami Heat,0,14.5,15.17,0.67,107,119,12,L
+2026-12-20,nba,Utah Jazz,Cleveland Cavaliers,0,8.5,7.0,-1.5,115,119,4,W
 2026-12-20,nba,Washington Wizards,Brooklyn Nets,0,1.5,2.58,1.08,102,105,3,W
 2026-12-20,nfl,Atlanta,Washington,0,5.5,7.29,1.79,22,21,-1,L
 2026-12-20,nfl,Baltimore,Pittsburgh,0,2.5,2.53,0.03,13,13,0,L
