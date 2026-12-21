@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 07:36 PM PST",
+  "updated_at": "2026-12-20 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,17 +102,17 @@
     },
     "nba": {
       "all": {
-        "w": 50,
+        "w": 51,
         "l": 51,
         "p": 0
       },
       "edge_1": {
-        "w": 31,
+        "w": 32,
         "l": 33,
         "p": 0
       },
       "edge_2": {
-        "w": 16,
+        "w": 17,
         "l": 21,
         "p": 0
       },
@@ -486,14 +486,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-20|Detroit Pistons|Boston Celtics": {
-        "game_date": "2026-12-20",
-        "away_name": "Detroit Pistons",
-        "home_name": "Boston Celtics",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 6.47
-      },
       "2026-12-20|Indiana Pacers|LA Clippers": {
         "game_date": "2026-12-20",
         "away_name": "Indiana Pacers",
