@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 09:28 PM PST",
+  "updated_at": "2026-12-20 09:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,7 +103,7 @@
     "nba": {
       "all": {
         "w": 51,
-        "l": 51,
+        "l": 52,
         "p": 0
       },
       "edge_1": {
@@ -452,16 +452,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-20|Indiana Pacers|LA Clippers": {
-        "game_date": "2026-12-20",
-        "away_name": "Indiana Pacers",
-        "home_name": "LA Clippers",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -5.4
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }
