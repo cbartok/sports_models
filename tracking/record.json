@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-21 05:36 PM PST",
+  "updated_at": "2026-12-21 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 439,
-        "l": 403,
+        "l": 404,
         "p": 0
       },
       "edge_1": {
         "w": 275,
-        "l": 248,
+        "l": 249,
         "p": 0
       },
       "edge_2": {
         "w": 135,
-        "l": 122,
+        "l": 123,
         "p": 0
       },
       "edge_3": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-21|Utah State|George Washington": {
-        "game_date": "2026-12-21",
-        "away_name": "Utah State",
-        "home_name": "George Washington",
-        "neutral": 1,
-        "spread": -9.5,
-        "prediction": -11.68
-      },
       "2026-12-21|Abilene Christian|Florida Gulf Coast": {
         "game_date": "2026-12-21",
         "away_name": "Abilene Christian",
