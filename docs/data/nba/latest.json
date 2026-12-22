@@ -340,7 +340,7 @@
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Live",
-      "status_detail": "8:54 - 4th",
+      "status_detail": "55.5 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -348,8 +348,8 @@
       "home_abbr": "LAC",
       "away_name": "Denver Nuggets",
       "home_name": "LA Clippers",
-      "away_score": 105,
-      "home_score": 64,
+      "away_score": 123,
+      "home_score": 85,
       "spread": -10.5,
       "prediction": -11.32,
       "difference": -0.82,
@@ -368,5 +368,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-21 09:28 PM PST"
+  "scores_updated_at": "2026-12-21 09:48 PM PST"
 }
