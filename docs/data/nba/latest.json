@@ -306,7 +306,7 @@
       "start_time_pt": "7:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "10:34 - 3rd",
+      "status_detail": "1:53 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -314,8 +314,8 @@
       "home_abbr": "LAL",
       "away_name": "Indiana Pacers",
       "home_name": "Los Angeles Lakers",
-      "away_score": 57,
-      "home_score": 57,
+      "away_score": 74,
+      "home_score": 82,
       "spread": 10.5,
       "prediction": 10.82,
       "difference": 0.32,
@@ -340,7 +340,7 @@
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Live",
-      "status_detail": "2:48 - 2nd",
+      "status_detail": "Halftime",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -348,8 +348,8 @@
       "home_abbr": "LAC",
       "away_name": "Denver Nuggets",
       "home_name": "LA Clippers",
-      "away_score": 50,
-      "home_score": 40,
+      "away_score": 61,
+      "home_score": 46,
       "spread": -10.5,
       "prediction": -11.32,
       "difference": -0.82,
@@ -368,5 +368,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-21 08:28 PM PST"
+  "scores_updated_at": "2026-12-21 08:48 PM PST"
 }
