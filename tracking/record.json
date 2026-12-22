@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 04:28 PM PST",
+  "updated_at": "2026-12-21 04:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -820,7 +820,7 @@
         "home_name": "Brooklyn Nets",
         "neutral": 0,
         "spread": -9.5,
-        "prediction": -10.15
+        "prediction": -10.07
       },
       "2026-12-21|Chicago Bulls|Miami Heat": {
         "game_date": "2026-12-21",
@@ -843,8 +843,8 @@
         "away_name": "Memphis Grizzlies",
         "home_name": "New Orleans Pelicans",
         "neutral": 0,
-        "spread": -3.5,
-        "prediction": -5.21
+        "spread": -4.5,
+        "prediction": -5.04
       },
       "2026-12-21|Milwaukee Bucks|San Antonio Spurs": {
         "game_date": "2026-12-21",
