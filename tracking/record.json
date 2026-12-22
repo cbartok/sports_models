@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-21 05:05 PM PST",
+  "updated_at": "2026-12-21 05:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 438,
-        "l": 401,
+        "w": 439,
+        "l": 403,
         "p": 0
       },
       "edge_1": {
-        "w": 274,
-        "l": 246,
+        "w": 275,
+        "l": 248,
         "p": 0
       },
       "edge_2": {
-        "w": 134,
-        "l": 121,
+        "w": 135,
+        "l": 122,
         "p": 0
       },
       "edge_3": {
         "w": 60,
-        "l": 47,
+        "l": 48,
         "p": 0
       }
     },
@@ -142,30 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-21|California Baptist|Purdue": {
-        "game_date": "2026-12-21",
-        "away_name": "California Baptist",
-        "home_name": "Purdue",
-        "neutral": 0,
-        "spread": 22.5,
-        "prediction": 24.91
-      },
-      "2026-12-21|Northern Arizona|Iowa State": {
-        "game_date": "2026-12-21",
-        "away_name": "Northern Arizona",
-        "home_name": "Iowa State",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 31.58
-      },
-      "2026-12-21|VMI|Virginia Tech": {
-        "game_date": "2026-12-21",
-        "away_name": "VMI",
-        "home_name": "Virginia Tech",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 29.16
-      },
       "2026-12-21|Utah State|George Washington": {
         "game_date": "2026-12-21",
         "away_name": "Utah State",
@@ -655,7 +631,7 @@
         "away_name": "New England",
         "home_name": "Kansas City",
         "neutral": 0,
-        "spread": 10.5,
+        "spread": 11.5,
         "prediction": 12.55
       },
       "2026-12-24|Houston|Philadelphia": {
@@ -859,7 +835,7 @@
         "away_name": "Denver Nuggets",
         "home_name": "LA Clippers",
         "neutral": 0,
-        "spread": -11.5,
+        "spread": -10.5,
         "prediction": -12.54
       }
     },
