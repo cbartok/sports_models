@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22 11:08 AM PST",
+  "updated_at": "2026-12-22 11:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 451,
-        "l": 423,
+        "w": 452,
+        "l": 424,
         "p": 0
       },
       "edge_1": {
-        "w": 284,
-        "l": 263,
+        "w": 285,
+        "l": 264,
         "p": 0
       },
       "edge_2": {
-        "w": 138,
+        "w": 139,
         "l": 132,
         "p": 0
       },
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Coastal Carolina|William & Mary": {
-        "game_date": "2026-12-22",
-        "away_name": "Coastal Carolina",
-        "home_name": "William & Mary",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 6.37
-      },
-      "2026-12-22|Western Kentucky|Tulane": {
-        "game_date": "2026-12-22",
-        "away_name": "Western Kentucky",
-        "home_name": "Tulane",
-        "neutral": 1,
-        "spread": -9.5,
-        "prediction": -7.06
-      },
       "2026-12-22|Alabama A&M|NC State": {
         "game_date": "2026-12-22",
         "away_name": "Alabama A&M",
@@ -219,7 +203,7 @@
         "away_name": "Coppin State",
         "home_name": "James Madison",
         "neutral": 0,
-        "spread": 19.5,
+        "spread": 20.5,
         "prediction": 20.08
       },
       "2026-12-22|Jackson State|Louisiana Tech": {
@@ -371,7 +355,7 @@
         "away_name": "Norfolk State",
         "home_name": "Drexel",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 7.5,
         "prediction": 10.76
       },
       "2026-12-22|North Carolina A&T|Charlotte": {
@@ -757,7 +741,7 @@
         "away_name": "Toledo",
         "home_name": "Georgia Southern",
         "neutral": 1,
-        "spread": 11.5,
+        "spread": 10.5,
         "prediction": 11.47
       },
       "2026-12-23|Liberty|New Mexico": {
@@ -1123,7 +1107,7 @@
         "away_name": "Dallas Mavericks",
         "home_name": "Golden State Warriors",
         "neutral": 0,
-        "spread": 2.5,
+        "spread": 3.5,
         "prediction": -0.72
       }
     },
