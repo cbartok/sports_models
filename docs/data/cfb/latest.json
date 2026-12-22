@@ -51,9 +51,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "14:19 - 4th",
-      "away_score": 3,
-      "home_score": 14,
+      "status_detail": "10:31 - 4th",
+      "away_score": 9,
+      "home_score": 21,
       "pick_result": null
     },
     {
@@ -61,14 +61,14 @@
       "away_name": "Toledo",
       "home_name": "Georgia Southern",
       "neutral": 1,
-      "spread": 10.5,
+      "spread": 12.5,
       "prediction": 11.47,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": 0.97,
+      "difference": -1.03,
       "is_bowl": 1,
       "is_cfp": 0,
       "start_time_utc": "2026-12-22T22:00:00Z",
@@ -370,5 +370,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-22 01:08 PM PST"
+  "scores_updated_at": "2026-12-22 01:28 PM PST"
 }
