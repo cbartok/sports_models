@@ -1,6 +1,6 @@
 # Live Out-of-Sample Performance Record
 
-*Last updated: 2026-12-22 01:08 PM PST*
+*Last updated: 2026-12-22 01:35 PM PST*
 
 ## Spread Models (ATS: Wins–Losses–Pushes)
 
