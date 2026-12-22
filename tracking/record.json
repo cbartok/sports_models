@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 08:08 AM PST",
+  "updated_at": "2026-12-22 08:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -283,7 +283,7 @@
         "away_name": "North Carolina Central",
         "home_name": "South Carolina",
         "neutral": 0,
-        "spread": 27.5,
+        "spread": 26.5,
         "prediction": 26.88
       },
       "2026-12-22|Presbyterian|Wake Forest": {
@@ -355,7 +355,7 @@
         "away_name": "Indiana State",
         "home_name": "Kansas",
         "neutral": 0,
-        "spread": 31.5,
+        "spread": 32.5,
         "prediction": 36.78
       },
       "2026-12-22|LIU|San Diego State": {
@@ -619,7 +619,7 @@
         "away_name": "St. Thomas",
         "home_name": "Stanford",
         "neutral": 0,
-        "spread": 10.5,
+        "spread": 9.5,
         "prediction": 9.84
       },
       "2026-12-22|UMBC|Grand Canyon": {
@@ -635,7 +635,7 @@
         "away_name": "Creighton",
         "home_name": "Xavier",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 4.5,
         "prediction": 1.22
       },
       "2026-12-22|Lehigh|Auburn": {
