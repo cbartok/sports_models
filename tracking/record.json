@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 09:05 AM PST",
+  "updated_at": "2026-12-22 09:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -699,7 +699,7 @@
         "away_name": "North Dakota State",
         "home_name": "Cal State Northridge",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 5.5,
         "prediction": 6.04
       },
       "2026-12-22|Pacific|Sacramento State": {
@@ -757,7 +757,7 @@
         "away_name": "Delaware",
         "home_name": "Miami (OH)",
         "neutral": 1,
-        "spread": -3.0,
+        "spread": -3.5,
         "prediction": 0.55
       },
       "2026-12-22|Toledo|Georgia Southern": {

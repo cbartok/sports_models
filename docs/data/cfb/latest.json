@@ -34,14 +34,14 @@
       "away_name": "Delaware",
       "home_name": "Miami (OH)",
       "neutral": 1,
-      "spread": -3.0,
+      "spread": -3.5,
       "prediction": 0.55,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": 3.55,
+      "difference": 4.05,
       "is_bowl": 1,
       "is_cfp": 0,
       "start_time_utc": "2026-12-22T18:30:00Z",
@@ -370,5 +370,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-22 08:08 AM PST"
+  "scores_updated_at": "2026-12-22 09:08 AM PST"
 }
