@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22 02:05 PM PST",
+  "updated_at": "2026-12-22 02:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 455,
-        "l": 428,
+        "w": 456,
+        "l": 430,
         "p": 0
       },
       "edge_1": {
         "w": 288,
-        "l": 267,
+        "l": 268,
         "p": 0
       },
       "edge_2": {
@@ -25,22 +25,22 @@
     },
     "cfb": {
       "all": {
-        "w": 12,
+        "w": 13,
         "l": 10,
         "p": 0
       },
       "edge_1": {
-        "w": 10,
+        "w": 11,
         "l": 8,
         "p": 0
       },
       "edge_2": {
-        "w": 6,
+        "w": 7,
         "l": 7,
         "p": 0
       },
       "edge_3": {
-        "w": 4,
+        "w": 5,
         "l": 7,
         "p": 0
       }
@@ -142,30 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Coppin State|James Madison": {
-        "game_date": "2026-12-22",
-        "away_name": "Coppin State",
-        "home_name": "James Madison",
-        "neutral": 0,
-        "spread": 20.5,
-        "prediction": 20.08
-      },
-      "2026-12-22|Jackson State|Louisiana Tech": {
-        "game_date": "2026-12-22",
-        "away_name": "Jackson State",
-        "home_name": "Louisiana Tech",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 10.53
-      },
-      "2026-12-22|North Dakota|Colorado": {
-        "game_date": "2026-12-22",
-        "away_name": "North Dakota",
-        "home_name": "Colorado",
-        "neutral": 0,
-        "spread": 20.5,
-        "prediction": 19.94
-      },
       "2026-12-22|Binghamton|Syracuse": {
         "game_date": "2026-12-22",
         "away_name": "Binghamton",
@@ -483,7 +459,7 @@
         "away_name": "Mercer",
         "home_name": "Tennessee Tech",
         "neutral": 0,
-        "spread": 12.5,
+        "spread": 13.5,
         "prediction": 10.8
       },
       "2026-12-22|UC-San Diego|San Jose State": {
@@ -671,14 +647,6 @@
         "neutral": 1,
         "spread": 9.5,
         "prediction": 7.52
-      },
-      "2026-12-22|Delaware|Miami (OH)": {
-        "game_date": "2026-12-22",
-        "away_name": "Delaware",
-        "home_name": "Miami (OH)",
-        "neutral": 1,
-        "spread": -4.0,
-        "prediction": 0.55
       },
       "2026-12-22|Toledo|Georgia Southern": {
         "game_date": "2026-12-22",
