@@ -98,9 +98,9 @@
       "home_name": "Golden State Warriors",
       "away_score": null,
       "home_score": null,
-      "spread": 2.5,
+      "spread": -1.5,
       "prediction": -0.72,
-      "difference": -3.22,
+      "difference": 0.78,
       "home_off_delta": 1.02,
       "home_def_delta": -0.78,
       "away_off_delta": 0.94,
@@ -120,5 +120,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-22 12:08 PM PST"
+  "scores_updated_at": "2026-12-22 12:28 PM PST"
 }
