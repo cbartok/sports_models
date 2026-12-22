@@ -1,13 +1,13 @@
 {
   "slate_date": "2026-12-22",
-  "updated_at": "2026-12-22 03:05 PM PST",
+  "updated_at": "2026-12-22 03:36 PM PST",
   "model_mode": "FULL",
   "games": [
     {
       "espn_id": "401910169",
       "date": "2026-12-22",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-23T00:00:00Z",
+      "start_time_utc": "2026-12-23T00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -19,16 +19,16 @@
       "home_abbr": "WAS",
       "away_name": "Toronto Raptors",
       "home_name": "Washington Wizards",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -1.5,
-      "prediction": -0.13,
-      "difference": 1.37,
-      "home_off_delta": 1.1,
-      "home_def_delta": 0.64,
+      "prediction": -0.7,
+      "difference": 0.8,
+      "home_off_delta": 0.83,
+      "home_def_delta": 0.58,
       "away_off_delta": -1.23,
       "away_def_delta": -1.44,
-      "home_inj_delta": -1.24,
+      "home_inj_delta": -1.57,
       "away_inj_delta": -6.91,
       "home_injuries": [
         "Justin Champagnie (Out)"
@@ -37,14 +37,13 @@
         "Jakob Poeltl (Out)",
         "Scottie Barnes (Out)",
         "Kawhi Leonard (Out)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910170",
       "date": "2026-12-22",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-23T01:00:00Z",
+      "start_time_utc": "2026-12-23T01:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -56,16 +55,16 @@
       "home_abbr": "OKC",
       "away_name": "Detroit Pistons",
       "home_name": "Oklahoma City Thunder",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": 1.5,
-      "prediction": 0.14,
-      "difference": -1.36,
-      "home_off_delta": -0.76,
-      "home_def_delta": -1.41,
+      "prediction": -0.05,
+      "difference": -1.55,
+      "home_off_delta": -0.81,
+      "home_def_delta": -1.6,
       "away_off_delta": 0.09,
       "away_def_delta": -0.23,
-      "home_inj_delta": -6.91,
+      "home_inj_delta": -7.15,
       "away_inj_delta": -3.51,
       "home_injuries": [
         "Alex Caruso (Out)",
@@ -77,14 +76,13 @@
         "Jalen Duren (Out)",
         "Cade Cunningham (Out)",
         "John Collins (Q)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910171",
       "date": "2026-12-22",
       "tip_pt": "7:30 PM PT",
-      "start_time_utc": "2026-12-23T03:30:00Z",
+      "start_time_utc": "2026-12-23T03:30Z",
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -96,8 +94,8 @@
       "home_abbr": "GSW",
       "away_name": "Dallas Mavericks",
       "home_name": "Golden State Warriors",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -3.5,
       "prediction": -3.9,
       "difference": -0.4,
@@ -117,9 +115,7 @@
         "Naji Marshall (Q)",
         "Kyrie Irving (Out)",
         "P.J. Washington (Out)"
-      ],
-      "pick_result": null
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-22 03:28 PM PST"
+  ]
 }
