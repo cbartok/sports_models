@@ -922,6 +922,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,cbb,Detroit,Michigan,0,35.5,35.76,0.26,74,106,32,L
 2026-12-21,cbb,Eastern Kentucky,Air Force,0,5.5,3.27,-2.23,95,111,16,L
 2026-12-21,cbb,Florida A&M,Florida,0,48.5,46.4,-2.1,48,109,61,L
+2026-12-21,cbb,Green Bay,South Dakota State,0,5.5,5.6,0.1,76,77,1,L
 2026-12-21,cbb,Howard,Omaha,1,-3.5,-4.76,-1.26,68,63,-5,W
 2026-12-21,cbb,Jacksonville State,Wichita State,0,14.5,18.26,3.76,80,79,-1,L
 2026-12-21,cbb,LSU New Orleans,Incarnate Word,0,1.5,3.3,1.8,62,68,6,W
@@ -929,10 +930,12 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,cbb,Lamar,Texas-Rio Grande Valley,0,2.5,1.01,-1.49,72,70,-2,W
 2026-12-21,cbb,Le Moyne,Notre Dame,0,27.5,26.66,-0.84,66,81,15,W
 2026-12-21,cbb,Lindenwood,Kansas State,0,18.5,13.24,-5.26,62,89,27,L
+2026-12-21,cbb,Lipscomb,Austin Peay,0,4.5,3.5,-1.0,78,86,8,L
 2026-12-21,cbb,Loyola (MD),High Point,0,29.5,32.41,2.91,66,88,22,L
 2026-12-21,cbb,McNeese State,Texas A&M-Commerce,0,-11.5,-10.64,0.86,78,69,-9,W
 2026-12-21,cbb,Merrimack,Maine,0,-6.5,-5.31,1.19,72,56,-16,L
 2026-12-21,cbb,Milwaukee,Vanderbilt,0,31.5,34.97,3.47,62,93,31,L
+2026-12-21,cbb,New Mexico,Oregon State,1,-2.5,-0.38,2.12,83,79,-4,L
 2026-12-21,cbb,North Florida,Texas A&M,0,32.5,30.98,-1.52,73,95,22,W
 2026-12-21,cbb,Northern Arizona,Iowa State,0,27.5,31.58,4.08,52,75,23,L
 2026-12-21,cbb,Prairie View,Texas,0,39.5,36.44,-3.06,55,117,62,L
@@ -942,6 +945,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,cbb,Santa Clara,Boise State,1,4.5,3.7,-0.8,83,75,-8,W
 2026-12-21,cbb,South Carolina State,West Virginia,0,35.5,37.08,1.58,64,89,25,L
 2026-12-21,cbb,Southeastern Louisiana,Northwestern State,0,3.5,4.58,1.08,55,81,26,W
+2026-12-21,cbb,Stephen F. Austin,Texas A&M-Corpus Christi,0,1.5,-0.06,-1.56,78,81,3,L
 2026-12-21,cbb,Tarleton State,Stetson,0,1.5,1.03,-0.47,83,76,-7,W
 2026-12-21,cbb,Texas Tech,Duke,1,3.5,3.79,0.29,48,68,20,W
 2026-12-21,cbb,The Citadel,UNC,0,25.5,28.43,2.93,54,85,31,W
@@ -954,6 +958,9 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,cbb,West Florida,North Alabama,0,3.5,4.51,1.01,77,87,10,W
 2026-12-21,cfb,Appalachian State,Middle Tennessee State,1,-7.0,-1.48,5.52,45,10,-35,L
 2026-12-21,cfb,Western Michigan,Texas State,1,14.0,10.52,-3.48,17,65,48,L
+2026-12-21,nba,Chicago Bulls,Miami Heat,0,7.5,8.98,1.48,122,128,6,L
+2026-12-21,nba,Memphis Grizzlies,New Orleans Pelicans,0,-3.5,-5.04,-1.54,102,90,-12,W
+2026-12-21,nba,Milwaukee Bucks,San Antonio Spurs,0,12.5,11.13,-1.37,103,118,15,L
 2026-12-21,nba,New York Knicks,Cleveland Cavaliers,0,2.5,-0.71,-3.21,100,107,7,L
 2026-12-21,nba,Philadelphia 76ers,Charlotte Hornets,0,-1.5,-0.95,0.55,96,107,11,W
 2026-12-21,nba,Portland Trail Blazers,Brooklyn Nets,0,-9.5,-10.07,-0.57,95,112,17,L

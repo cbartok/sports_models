@@ -158,8 +158,8 @@
       "start_time_utc": "2026-12-22T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "18.1 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -168,7 +168,7 @@
       "away_name": "Chicago Bulls",
       "home_name": "Miami Heat",
       "away_score": 122,
-      "home_score": 125,
+      "home_score": 128,
       "spread": 7.5,
       "prediction": 8.98,
       "difference": 1.48,
@@ -183,7 +183,7 @@
         "Jalen Smith (Out)",
         "Caleb Wilson (Out)"
       ],
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "espn_id": "401910164",
@@ -193,7 +193,7 @@
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "8:22 - 4th",
+      "status_detail": "56.4 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -201,8 +201,8 @@
       "home_abbr": "MIN",
       "away_name": "Phoenix Suns",
       "home_name": "Minnesota Timberwolves",
-      "away_score": 95,
-      "home_score": 96,
+      "away_score": 115,
+      "home_score": 112,
       "spread": 8.5,
       "prediction": 6.76,
       "difference": -1.74,
@@ -230,8 +230,8 @@
       "start_time_utc": "2026-12-22T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "6:05 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -239,8 +239,8 @@
       "home_abbr": "NOP",
       "away_name": "Memphis Grizzlies",
       "home_name": "New Orleans Pelicans",
-      "away_score": 85,
-      "home_score": 71,
+      "away_score": 102,
+      "home_score": 90,
       "spread": -3.5,
       "prediction": -5.04,
       "difference": -1.54,
@@ -255,7 +255,7 @@
         "Jaylen Wells (Q)",
         "Ty Jerome (Out)"
       ],
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "espn_id": "401910166",
@@ -264,8 +264,8 @@
       "start_time_utc": "2026-12-22T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "4:48 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -273,8 +273,8 @@
       "home_abbr": "SAS",
       "away_name": "Milwaukee Bucks",
       "home_name": "San Antonio Spurs",
-      "away_score": 93,
-      "home_score": 102,
+      "away_score": 103,
+      "home_score": 118,
       "spread": 12.5,
       "prediction": 11.13,
       "difference": -1.37,
@@ -296,7 +296,7 @@
         "Jaime Jaquez Jr. (Out)",
         "Tyler Herro (Out)"
       ],
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "espn_id": "401910167",
@@ -305,8 +305,8 @@
       "start_time_utc": "2026-12-22T03:00:00Z",
       "start_time_pt": "7:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/21 - 10:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "3:45 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -314,8 +314,8 @@
       "home_abbr": "LAL",
       "away_name": "Indiana Pacers",
       "home_name": "Los Angeles Lakers",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 10,
+      "home_score": 22,
       "spread": 10.5,
       "prediction": 10.82,
       "difference": 0.32,
@@ -368,5 +368,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-21 07:08 PM PST"
+  "scores_updated_at": "2026-12-21 07:28 PM PST"
 }
