@@ -926,6 +926,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,cbb,Green Bay,South Dakota State,0,5.5,5.6,0.1,76,77,1,L
 2026-12-21,cbb,Howard,Omaha,1,-3.5,-4.76,-1.26,68,63,-5,W
 2026-12-21,cbb,Jacksonville State,Wichita State,0,14.5,18.26,3.76,80,79,-1,L
+2026-12-21,cbb,Kent State,UTEP,1,3.5,-0.45,-3.95,65,61,-4,W
 2026-12-21,cbb,LSU New Orleans,Incarnate Word,0,1.5,3.3,1.8,62,68,6,W
 2026-12-21,cbb,Lafayette,Richmond,0,13.5,12.71,-0.79,76,100,24,L
 2026-12-21,cbb,Lamar,Texas-Rio Grande Valley,0,2.5,1.01,-1.49,72,70,-2,W
@@ -961,6 +962,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,cfb,Appalachian State,Middle Tennessee State,1,-7.0,-1.48,5.52,45,10,-35,L
 2026-12-21,cfb,Western Michigan,Texas State,1,14.0,10.52,-3.48,17,65,48,L
 2026-12-21,nba,Chicago Bulls,Miami Heat,0,7.5,8.98,1.48,122,128,6,L
+2026-12-21,nba,Indiana Pacers,Los Angeles Lakers,0,10.5,10.82,0.32,108,109,1,L
 2026-12-21,nba,Memphis Grizzlies,New Orleans Pelicans,0,-3.5,-5.04,-1.54,102,90,-12,W
 2026-12-21,nba,Milwaukee Bucks,San Antonio Spurs,0,12.5,11.13,-1.37,103,118,15,L
 2026-12-21,nba,New York Knicks,Cleveland Cavaliers,0,2.5,-0.71,-3.21,100,107,7,L

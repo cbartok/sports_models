@@ -305,8 +305,8 @@
       "start_time_utc": "2026-12-22T03:00:00Z",
       "start_time_pt": "7:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "6:32 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -314,8 +314,8 @@
       "home_abbr": "LAL",
       "away_name": "Indiana Pacers",
       "home_name": "Los Angeles Lakers",
-      "away_score": 96,
-      "home_score": 97,
+      "away_score": 108,
+      "home_score": 109,
       "spread": 10.5,
       "prediction": 10.82,
       "difference": 0.32,
@@ -330,7 +330,7 @@
         "Tyrese Haliburton (Out)",
         "Quenton Jackson (Out)"
       ],
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "espn_id": "401910168",
@@ -340,7 +340,7 @@
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Live",
-      "status_detail": "2:42 - 3rd",
+      "status_detail": "8:54 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -348,8 +348,8 @@
       "home_abbr": "LAC",
       "away_name": "Denver Nuggets",
       "home_name": "LA Clippers",
-      "away_score": 86,
-      "home_score": 54,
+      "away_score": 105,
+      "home_score": 64,
       "spread": -10.5,
       "prediction": -11.32,
       "difference": -0.82,
@@ -368,5 +368,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-21 09:08 PM PST"
+  "scores_updated_at": "2026-12-21 09:28 PM PST"
 }
