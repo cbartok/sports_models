@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22 02:35 PM PST",
+  "updated_at": "2026-12-22 02:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 456,
-        "l": 430,
+        "w": 457,
+        "l": 431,
         "p": 0
       },
       "edge_1": {
         "w": 288,
-        "l": 268,
+        "l": 269,
         "p": 0
       },
       "edge_2": {
         "w": 140,
-        "l": 134,
+        "l": 135,
         "p": 0
       },
       "edge_3": {
         "w": 62,
-        "l": 54,
+        "l": 55,
         "p": 0
       }
     },
@@ -158,22 +158,6 @@
         "spread": 9.5,
         "prediction": 8.58
       },
-      "2026-12-22|Maryland-Eastern Shore|Liberty": {
-        "game_date": "2026-12-22",
-        "away_name": "Maryland-Eastern Shore",
-        "home_name": "Liberty",
-        "neutral": 0,
-        "spread": 25.5,
-        "prediction": 26.06
-      },
-      "2026-12-22|Mississippi Valley State|Ohio State": {
-        "game_date": "2026-12-22",
-        "away_name": "Mississippi Valley State",
-        "home_name": "Ohio State",
-        "neutral": 0,
-        "spread": 32.5,
-        "prediction": 35.53
-      },
       "2026-12-22|North Carolina Central|South Carolina": {
         "game_date": "2026-12-22",
         "away_name": "North Carolina Central",
@@ -283,7 +267,7 @@
         "away_name": "North Carolina A&T",
         "home_name": "Charlotte",
         "neutral": 0,
-        "spread": 14.5,
+        "spread": 15.5,
         "prediction": 16.11
       },
       "2026-12-22|Northeastern|California": {
@@ -299,7 +283,7 @@
         "away_name": "Oakland",
         "home_name": "Michigan State",
         "neutral": 0,
-        "spread": 27.5,
+        "spread": 28.5,
         "prediction": 32.41
       },
       "2026-12-22|Western Carolina|Wofford": {
@@ -387,7 +371,7 @@
         "away_name": "Morgan State",
         "home_name": "VCU",
         "neutral": 0,
-        "spread": 34.5,
+        "spread": 35.5,
         "prediction": 34.8
       },
       "2026-12-22|Samford|Chattanooga": {
