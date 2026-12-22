@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22 11:05 AM PST",
+  "updated_at": "2026-12-22 11:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 451,
-        "l": 422,
+        "l": 423,
         "p": 0
       },
       "edge_1": {
         "w": 284,
-        "l": 262,
+        "l": 263,
         "p": 0
       },
       "edge_2": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Charleston Southern|IUPUI": {
-        "game_date": "2026-12-22",
-        "away_name": "Charleston Southern",
-        "home_name": "IUPUI",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 3.98
-      },
       "2026-12-22|Coastal Carolina|William & Mary": {
         "game_date": "2026-12-22",
         "away_name": "Coastal Carolina",
@@ -443,7 +435,7 @@
         "away_name": "Central Michigan",
         "home_name": "Arkansas",
         "neutral": 0,
-        "spread": 28.5,
+        "spread": 29.5,
         "prediction": 28.71
       },
       "2026-12-22|Elon|Radford": {
@@ -765,7 +757,7 @@
         "away_name": "Toledo",
         "home_name": "Georgia Southern",
         "neutral": 1,
-        "spread": 10.5,
+        "spread": 11.5,
         "prediction": 11.47
       },
       "2026-12-23|Liberty|New Mexico": {
