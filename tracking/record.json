@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-21 04:05 PM PST",
+  "updated_at": "2026-12-21 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 437,
-        "l": 400,
+        "l": 401,
         "p": 0
       },
       "edge_1": {
         "w": 274,
-        "l": 245,
+        "l": 246,
         "p": 0
       },
       "edge_2": {
         "w": 134,
-        "l": 120,
+        "l": 121,
         "p": 0
       },
       "edge_3": {
         "w": 60,
-        "l": 46,
+        "l": 47,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-21|Milwaukee|Vanderbilt": {
-        "game_date": "2026-12-21",
-        "away_name": "Milwaukee",
-        "home_name": "Vanderbilt",
-        "neutral": 0,
-        "spread": 31.5,
-        "prediction": 34.97
-      },
       "2026-12-21|Santa Clara|Boise State": {
         "game_date": "2026-12-21",
         "away_name": "Santa Clara",
@@ -347,7 +339,7 @@
         "away_name": "Green Bay",
         "home_name": "South Dakota State",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 5.5,
         "prediction": 5.6
       },
       "2026-12-21|Lindenwood|Kansas State": {
