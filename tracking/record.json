@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-21 06:05 PM PST",
+  "updated_at": "2026-12-21 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 439,
-        "l": 404,
+        "w": 443,
+        "l": 409,
         "p": 0
       },
       "edge_1": {
-        "w": 275,
-        "l": 249,
+        "w": 278,
+        "l": 252,
         "p": 0
       },
       "edge_2": {
         "w": 135,
-        "l": 123,
+        "l": 126,
         "p": 0
       },
       "edge_3": {
         "w": 60,
-        "l": 48,
+        "l": 49,
         "p": 0
       }
     },
@@ -166,38 +166,6 @@
         "spread": 3.5,
         "prediction": 7.33
       },
-      "2026-12-21|Bucknell|Hofstra": {
-        "game_date": "2026-12-21",
-        "away_name": "Bucknell",
-        "home_name": "Hofstra",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 10.39
-      },
-      "2026-12-21|Cleveland State|Pitt": {
-        "game_date": "2026-12-21",
-        "away_name": "Cleveland State",
-        "home_name": "Pitt",
-        "neutral": 0,
-        "spread": 25.5,
-        "prediction": 27.4
-      },
-      "2026-12-21|Cornell|Monmouth": {
-        "game_date": "2026-12-21",
-        "away_name": "Cornell",
-        "home_name": "Monmouth",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.18
-      },
-      "2026-12-21|Florida A&M|Florida": {
-        "game_date": "2026-12-21",
-        "away_name": "Florida A&M",
-        "home_name": "Florida",
-        "neutral": 0,
-        "spread": 48.5,
-        "prediction": 46.4
-      },
       "2026-12-21|Jacksonville State|Wichita State": {
         "game_date": "2026-12-21",
         "away_name": "Jacksonville State",
@@ -205,30 +173,6 @@
         "neutral": 0,
         "spread": 14.5,
         "prediction": 18.26
-      },
-      "2026-12-21|Lafayette|Richmond": {
-        "game_date": "2026-12-21",
-        "away_name": "Lafayette",
-        "home_name": "Richmond",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 12.71
-      },
-      "2026-12-21|Loyola (MD)|High Point": {
-        "game_date": "2026-12-21",
-        "away_name": "Loyola (MD)",
-        "home_name": "High Point",
-        "neutral": 0,
-        "spread": 29.5,
-        "prediction": 32.41
-      },
-      "2026-12-21|Queens (NC)|West Georgia": {
-        "game_date": "2026-12-21",
-        "away_name": "Queens (NC)",
-        "home_name": "West Georgia",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -7.22
       },
       "2026-12-21|Quinnipiac|Pepperdine": {
         "game_date": "2026-12-21",
@@ -245,14 +189,6 @@
         "neutral": 0,
         "spread": 35.5,
         "prediction": 37.08
-      },
-      "2026-12-21|Tarleton State|Stetson": {
-        "game_date": "2026-12-21",
-        "away_name": "Tarleton State",
-        "home_name": "Stetson",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.03
       },
       "2026-12-21|Texas Tech|Duke": {
         "game_date": "2026-12-21",
@@ -365,14 +301,6 @@
         "neutral": 0,
         "spread": 25.5,
         "prediction": 32.06
-      },
-      "2026-12-21|Howard|Omaha": {
-        "game_date": "2026-12-21",
-        "away_name": "Howard",
-        "home_name": "Omaha",
-        "neutral": 1,
-        "spread": -3.5,
-        "prediction": -4.76
       },
       "2026-12-21|Kent State|UTEP": {
         "game_date": "2026-12-21",
