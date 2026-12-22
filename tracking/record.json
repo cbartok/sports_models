@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 03:08 PM PST",
+  "updated_at": "2026-12-22 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 459,
+        "w": 462,
         "l": 433,
         "p": 0
       },
@@ -142,30 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Cal State Bakersfield|San Diego": {
-        "game_date": "2026-12-22",
-        "away_name": "Cal State Bakersfield",
-        "home_name": "San Diego",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 8.58
-      },
-      "2026-12-22|Presbyterian|Wake Forest": {
-        "game_date": "2026-12-22",
-        "away_name": "Presbyterian",
-        "home_name": "Wake Forest",
-        "neutral": 0,
-        "spread": 18.5,
-        "prediction": 18.04
-      },
-      "2026-12-22|Stony Brook|Brown": {
-        "game_date": "2026-12-22",
-        "away_name": "Stony Brook",
-        "home_name": "Brown",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -4.62
-      },
       "2026-12-22|Portland|Long Beach State": {
         "game_date": "2026-12-22",
         "away_name": "Portland",
@@ -955,7 +931,7 @@
         "away_name": "Toronto Raptors",
         "home_name": "Washington Wizards",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": -1.5,
         "prediction": -0.13
       },
       "2026-12-22|Detroit Pistons|Oklahoma City Thunder": {
