@@ -973,6 +973,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,nba,Sacramento Kings,Orlando Magic,0,11.5,9.55,-1.95,103,136,33,L
 2026-12-21,nfl,New England,Kansas City,0,11.5,12.55,1.05,23,20,-3,L
 2026-12-22,cbb,Alabama A&M,NC State,0,28.5,27.28,-1.22,42,88,46,L
+2026-12-22,cbb,Binghamton,Syracuse,0,28.5,30.48,1.98,44,92,48,W
 2026-12-22,cbb,Charleston Southern,IUPUI,0,5.5,3.98,-1.52,78,98,20,L
 2026-12-22,cbb,Coastal Carolina,William & Mary,0,7.5,6.37,-1.13,80,88,8,L
 2026-12-22,cbb,Colgate,Clemson,0,14.5,12.51,-1.99,61,72,11,W
@@ -981,10 +982,13 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cbb,Jackson State,Louisiana Tech,0,12.5,10.53,-1.97,52,65,13,L
 2026-12-22,cbb,Maryland-Eastern Shore,Liberty,0,25.5,26.06,0.56,50,97,47,W
 2026-12-22,cbb,Mississippi Valley State,Ohio State,0,32.5,35.53,3.03,55,74,19,L
+2026-12-22,cbb,North Carolina Central,South Carolina,0,27.5,26.88,-0.62,62,98,36,L
 2026-12-22,cbb,North Dakota,Colorado,0,20.5,19.94,-0.56,58,106,48,L
 2026-12-22,cbb,Sacred Heart,Kentucky,0,30.5,33.6,3.1,66,91,25,L
+2026-12-22,cbb,Southern Miss,Ole Miss,1,27.5,24.24,-3.26,56,85,29,L
 2026-12-22,cbb,Texas Southern,Rice,0,13.5,14.27,0.77,83,79,-4,L
 2026-12-22,cbb,Towson,UCF,0,10.5,11.84,1.34,48,83,35,W
+2026-12-22,cbb,UC-Riverside,UCLA,0,28.5,32.79,4.29,50,82,32,W
 2026-12-22,cbb,UT-Martin,Davidson,0,8.5,10.77,2.27,79,98,19,W
 2026-12-22,cbb,Western Kentucky,Tulane,1,-9.5,-7.06,2.44,93,88,-5,W
 2026-12-22,cfb,Delaware,Miami (OH),1,-4.0,0.55,4.55,9,28,19,W

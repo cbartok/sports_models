@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22 03:05 PM PST",
+  "updated_at": "2026-12-22 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 457,
-        "l": 431,
+        "w": 459,
+        "l": 433,
         "p": 0
       },
       "edge_1": {
-        "w": 288,
-        "l": 269,
+        "w": 290,
+        "l": 270,
         "p": 0
       },
       "edge_2": {
-        "w": 140,
-        "l": 135,
+        "w": 141,
+        "l": 136,
         "p": 0
       },
       "edge_3": {
-        "w": 62,
-        "l": 55,
+        "w": 63,
+        "l": 56,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Binghamton|Syracuse": {
-        "game_date": "2026-12-22",
-        "away_name": "Binghamton",
-        "home_name": "Syracuse",
-        "neutral": 0,
-        "spread": 28.5,
-        "prediction": 30.48
-      },
       "2026-12-22|Cal State Bakersfield|San Diego": {
         "game_date": "2026-12-22",
         "away_name": "Cal State Bakersfield",
@@ -157,14 +149,6 @@
         "neutral": 0,
         "spread": 9.5,
         "prediction": 8.58
-      },
-      "2026-12-22|North Carolina Central|South Carolina": {
-        "game_date": "2026-12-22",
-        "away_name": "North Carolina Central",
-        "home_name": "South Carolina",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 26.88
       },
       "2026-12-22|Presbyterian|Wake Forest": {
         "game_date": "2026-12-22",
@@ -174,14 +158,6 @@
         "spread": 18.5,
         "prediction": 18.04
       },
-      "2026-12-22|Southern Miss|Ole Miss": {
-        "game_date": "2026-12-22",
-        "away_name": "Southern Miss",
-        "home_name": "Ole Miss",
-        "neutral": 1,
-        "spread": 27.5,
-        "prediction": 24.24
-      },
       "2026-12-22|Stony Brook|Brown": {
         "game_date": "2026-12-22",
         "away_name": "Stony Brook",
@@ -189,14 +165,6 @@
         "neutral": 0,
         "spread": -5.5,
         "prediction": -4.62
-      },
-      "2026-12-22|UC-Riverside|UCLA": {
-        "game_date": "2026-12-22",
-        "away_name": "UC-Riverside",
-        "home_name": "UCLA",
-        "neutral": 0,
-        "spread": 28.5,
-        "prediction": 32.79
       },
       "2026-12-22|Portland|Long Beach State": {
         "game_date": "2026-12-22",
@@ -523,7 +491,7 @@
         "away_name": "Lehigh",
         "home_name": "Auburn",
         "neutral": 0,
-        "spread": 31.5,
+        "spread": 29.5,
         "prediction": 30.55
       },
       "2026-12-22|Oklahoma|SMU": {
