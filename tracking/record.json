@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-21 07:35 PM PST",
+  "updated_at": "2026-12-21 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 449,
-        "l": 421,
+        "w": 450,
+        "l": 422,
         "p": 0
       },
       "edge_1": {
-        "w": 282,
+        "w": 283,
         "l": 262,
         "p": 0
       },
       "edge_2": {
-        "w": 136,
+        "w": 137,
         "l": 132,
         "p": 0
       },
       "edge_3": {
-        "w": 60,
+        "w": 61,
         "l": 53,
         "p": 0
       }
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-21|Belmont|Illinois State": {
-        "game_date": "2026-12-21",
-        "away_name": "Belmont",
-        "home_name": "Illinois State",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 6.89
-      },
-      "2026-12-21|Northern Illinois|Arizona": {
-        "game_date": "2026-12-21",
-        "away_name": "Northern Illinois",
-        "home_name": "Arizona",
-        "neutral": 0,
-        "spread": 25.5,
-        "prediction": 32.06
-      },
       "2026-12-21|Kent State|UTEP": {
         "game_date": "2026-12-21",
         "away_name": "Kent State",

@@ -914,6 +914,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,cbb,Abilene Christian,Florida Gulf Coast,0,4.5,6.42,1.92,74,66,-8,L
 2026-12-21,cbb,Alabama,Iowa,1,-2.5,-2.59,-0.09,69,76,7,L
 2026-12-21,cbb,Appalachian State,Grambling,0,-4.5,-7.07,-2.57,62,68,6,L
+2026-12-21,cbb,Belmont,Illinois State,0,7.5,6.89,-0.61,67,75,8,L
 2026-12-21,cbb,Bradley,Northern Iowa,0,3.5,7.33,3.83,66,69,3,L
 2026-12-21,cbb,Bucknell,Hofstra,0,6.5,10.39,3.89,72,68,-4,L
 2026-12-21,cbb,California Baptist,Purdue,0,22.5,24.91,2.41,70,108,38,W
@@ -938,6 +939,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,cbb,New Mexico,Oregon State,1,-2.5,-0.38,2.12,83,79,-4,L
 2026-12-21,cbb,North Florida,Texas A&M,0,32.5,30.98,-1.52,73,95,22,W
 2026-12-21,cbb,Northern Arizona,Iowa State,0,27.5,31.58,4.08,52,75,23,L
+2026-12-21,cbb,Northern Illinois,Arizona,0,25.5,32.06,6.56,60,91,31,W
 2026-12-21,cbb,Prairie View,Texas,0,39.5,36.44,-3.06,55,117,62,L
 2026-12-21,cbb,Queens (NC),West Georgia,0,-6.5,-7.22,-0.72,92,98,6,L
 2026-12-21,cbb,Quinnipiac,Pepperdine,0,14.5,12.49,-2.01,63,88,25,L
