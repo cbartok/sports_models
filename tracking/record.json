@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 06:02 PM PST",
+  "updated_at": "2026-12-21 06:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -820,7 +820,7 @@
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
         "spread": 9.5,
-        "prediction": 9.98
+        "prediction": 10.36
       },
       "2026-12-21|Denver Nuggets|LA Clippers": {
         "game_date": "2026-12-21",
@@ -828,7 +828,7 @@
         "home_name": "LA Clippers",
         "neutral": 0,
         "spread": -10.5,
-        "prediction": -12.54
+        "prediction": -11.32
       }
     },
     "tennis": {}
