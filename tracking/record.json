@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 08:08 PM PST",
+  "updated_at": "2026-12-21 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -48,12 +48,12 @@
     "nfl": {
       "all": {
         "w": 27,
-        "l": 17,
+        "l": 18,
         "p": 1
       },
       "edge_1": {
         "w": 15,
-        "l": 13,
+        "l": 14,
         "p": 0
       },
       "edge_2": {
@@ -386,14 +386,6 @@
       }
     },
     "nfl": {
-      "2026-12-21|New England|Kansas City": {
-        "game_date": "2026-12-21",
-        "away_name": "New England",
-        "home_name": "Kansas City",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 12.55
-      },
       "2026-12-24|Houston|Philadelphia": {
         "game_date": "2026-12-24",
         "away_name": "Houston",
