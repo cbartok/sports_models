@@ -1,13 +1,13 @@
 {
   "slate_date": "2026-12-21",
-  "updated_at": "2026-12-21 07:05 PM PST",
+  "updated_at": "2026-12-21 07:35 PM PST",
   "model_mode": "FULL",
   "games": [
     {
       "espn_id": "401910159",
       "date": "2026-12-21",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-22T00:00:00Z",
+      "start_time_utc": "2026-12-22T00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -35,14 +35,13 @@
       ],
       "away_injuries": [
         "Joel Embiid (Out)"
-      ],
-      "pick_result": "W"
+      ]
     },
     {
       "espn_id": "401910160",
       "date": "2026-12-21",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-22T00:00:00Z",
+      "start_time_utc": "2026-12-22T00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -72,14 +71,13 @@
         "Jalen Brunson (Out)",
         "Miles McBride (Out)",
         "Landry Shamet (Out)"
-      ],
-      "pick_result": "L"
+      ]
     },
     {
       "espn_id": "401910161",
       "date": "2026-12-21",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-22T00:00:00Z",
+      "start_time_utc": "2026-12-22T00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -109,14 +107,13 @@
       ],
       "away_injuries": [
         "Keegan Murray (Out)"
-      ],
-      "pick_result": "L"
+      ]
     },
     {
       "espn_id": "401910162",
       "date": "2026-12-21",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2026-12-22T00:30:00Z",
+      "start_time_utc": "2026-12-22T00:30Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -148,16 +145,15 @@
       "away_injuries": [
         "Damian Lillard (Out)",
         "Ja Morant (Out)"
-      ],
-      "pick_result": "L"
+      ]
     },
     {
       "espn_id": "401910163",
       "date": "2026-12-21",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2026-12-22T00:30:00Z",
+      "start_time_utc": "2026-12-22T00:30Z",
       "start_time_pt": "4:30 PM PT",
-      "status": "Live",
+      "status": "Final",
       "game_state": "Final",
       "status_detail": "Final",
       "lineup_status": "OFF",
@@ -172,28 +168,27 @@
       "spread": 7.5,
       "prediction": 8.98,
       "difference": 1.48,
-      "home_off_delta": 1.05,
-      "home_def_delta": 0.63,
-      "away_off_delta": 0.32,
-      "away_def_delta": 0.05,
+      "home_off_delta": 1.01,
+      "home_def_delta": 0.57,
+      "away_off_delta": 0.5,
+      "away_def_delta": 0.13,
       "home_inj_delta": 0.0,
-      "away_inj_delta": 0.42,
+      "away_inj_delta": 0.4,
       "home_injuries": [],
       "away_injuries": [
         "Jalen Smith (Out)",
         "Caleb Wilson (Out)"
-      ],
-      "pick_result": "L"
+      ]
     },
     {
       "espn_id": "401910164",
       "date": "2026-12-21",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-22T01:00:00Z",
+      "start_time_utc": "2026-12-22T01:00Z",
       "start_time_pt": "5:00 PM PT",
-      "status": "Live",
-      "game_state": "Live",
-      "status_detail": "56.4 - 4th",
+      "status": "Final",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -201,17 +196,17 @@
       "home_abbr": "MIN",
       "away_name": "Phoenix Suns",
       "home_name": "Minnesota Timberwolves",
-      "away_score": 115,
-      "home_score": 112,
+      "away_score": 119,
+      "home_score": 113,
       "spread": 8.5,
       "prediction": 6.76,
       "difference": -1.74,
-      "home_off_delta": -0.1,
-      "home_def_delta": -0.31,
-      "away_off_delta": 0.29,
+      "home_off_delta": -0.09,
+      "home_def_delta": -0.39,
+      "away_off_delta": 0.44,
       "away_def_delta": 0.73,
-      "home_inj_delta": -2.4,
-      "away_inj_delta": -0.62,
+      "home_inj_delta": -2.44,
+      "away_inj_delta": -0.57,
       "home_injuries": [
         "Anthony Edwards (Out)",
         "Bones Hyland (Out)",
@@ -220,16 +215,15 @@
       "away_injuries": [
         "Collin Gillespie (Out)",
         "Dillon Brooks (Out)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910165",
       "date": "2026-12-21",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-22T01:00:00Z",
+      "start_time_utc": "2026-12-22T01:00Z",
       "start_time_pt": "5:00 PM PT",
-      "status": "Live",
+      "status": "Final",
       "game_state": "Final",
       "status_detail": "Final",
       "lineup_status": "OFF",
@@ -244,26 +238,25 @@
       "spread": -3.5,
       "prediction": -5.04,
       "difference": -1.54,
-      "home_off_delta": -0.86,
-      "home_def_delta": 0.77,
-      "away_off_delta": 0.65,
-      "away_def_delta": 1.46,
-      "home_inj_delta": -0.13,
-      "away_inj_delta": -1.64,
+      "home_off_delta": -1.17,
+      "home_def_delta": 0.9,
+      "away_off_delta": 0.42,
+      "away_def_delta": 1.59,
+      "home_inj_delta": -0.14,
+      "away_inj_delta": -1.7,
       "home_injuries": [],
       "away_injuries": [
         "Jaylen Wells (Q)",
         "Ty Jerome (Out)"
-      ],
-      "pick_result": "W"
+      ]
     },
     {
       "espn_id": "401910166",
       "date": "2026-12-21",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-22T01:00:00Z",
+      "start_time_utc": "2026-12-22T01:00Z",
       "start_time_pt": "5:00 PM PT",
-      "status": "Live",
+      "status": "Final",
       "game_state": "Final",
       "status_detail": "Final",
       "lineup_status": "OFF",
@@ -278,12 +271,12 @@
       "spread": 12.5,
       "prediction": 11.13,
       "difference": -1.37,
-      "home_off_delta": -4.13,
-      "home_def_delta": -3.41,
-      "away_off_delta": -0.39,
-      "away_def_delta": -0.57,
-      "home_inj_delta": -9.36,
-      "away_inj_delta": -2.39,
+      "home_off_delta": -4.03,
+      "home_def_delta": -3.1,
+      "away_off_delta": -0.4,
+      "away_def_delta": -0.62,
+      "home_inj_delta": -9.6,
+      "away_inj_delta": -2.49,
       "home_injuries": [
         "Keldon Johnson (Out)",
         "Victor Wembanyama (Out)",
@@ -295,18 +288,17 @@
         "Myles Turner (Out)",
         "Jaime Jaquez Jr. (Out)",
         "Tyler Herro (Out)"
-      ],
-      "pick_result": "L"
+      ]
     },
     {
       "espn_id": "401910167",
       "date": "2026-12-21",
       "tip_pt": "7:00 PM PT",
-      "start_time_utc": "2026-12-22T03:00:00Z",
+      "start_time_utc": "2026-12-22T03:00Z",
       "start_time_pt": "7:00 PM PT",
-      "status": "Preview",
+      "status": "Live",
       "game_state": "Live",
-      "status_detail": "3:45 - 1st",
+      "status_detail": "0.1 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -314,8 +306,8 @@
       "home_abbr": "LAL",
       "away_name": "Indiana Pacers",
       "home_name": "Los Angeles Lakers",
-      "away_score": 10,
-      "home_score": 22,
+      "away_score": 20,
+      "home_score": 32,
       "spread": 10.5,
       "prediction": 10.82,
       "difference": 0.32,
@@ -329,30 +321,29 @@
       "away_injuries": [
         "Tyrese Haliburton (Out)",
         "Quenton Jackson (Out)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910168",
       "date": "2026-12-21",
       "tip_pt": "7:30 PM PT",
-      "start_time_utc": "2026-12-22T03:30:00Z",
+      "start_time_utc": "2026-12-22T03:30Z",
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
       "status_detail": "12/21 - 10:30 PM EST",
-      "lineup_status": "PROJ",
+      "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
       "away_abbr": "DEN",
       "home_abbr": "LAC",
       "away_name": "Denver Nuggets",
       "home_name": "LA Clippers",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -10.5,
-      "prediction": -11.33,
-      "difference": -0.83,
+      "prediction": -11.32,
+      "difference": -0.82,
       "home_off_delta": -1.86,
       "home_def_delta": -0.48,
       "away_off_delta": 1.13,
@@ -364,9 +355,7 @@
       ],
       "away_injuries": [
         "Trevon Brazile (Out)"
-      ],
-      "pick_result": null
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-21 07:28 PM PST"
+  ]
 }
