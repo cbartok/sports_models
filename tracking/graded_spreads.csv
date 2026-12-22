@@ -952,4 +952,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,cfb,Western Michigan,Texas State,1,14.0,10.52,-3.48,17,65,48,L
 2026-12-21,nba,New York Knicks,Cleveland Cavaliers,0,2.5,-0.71,-3.21,100,107,7,L
 2026-12-21,nba,Philadelphia 76ers,Charlotte Hornets,0,-1.5,-0.95,0.55,96,107,11,W
+2026-12-21,nba,Portland Trail Blazers,Brooklyn Nets,0,-9.5,-10.07,-0.57,95,112,17,L
 2026-12-21,nba,Sacramento Kings,Orlando Magic,0,11.5,9.55,-1.95,103,136,33,L
