@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22 01:35 PM PST",
+  "updated_at": "2026-12-22 01:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 455,
-        "l": 427,
+        "l": 428,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Texas Southern|Rice": {
-        "game_date": "2026-12-22",
-        "away_name": "Texas Southern",
-        "home_name": "Rice",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 14.27
-      },
       "2026-12-22|Coppin State|James Madison": {
         "game_date": "2026-12-22",
         "away_name": "Coppin State",
@@ -371,7 +363,7 @@
         "away_name": "Central Michigan",
         "home_name": "Arkansas",
         "neutral": 0,
-        "spread": 28.5,
+        "spread": 29.5,
         "prediction": 28.71
       },
       "2026-12-22|Elon|Radford": {
@@ -491,7 +483,7 @@
         "away_name": "Mercer",
         "home_name": "Tennessee Tech",
         "neutral": 0,
-        "spread": 13.5,
+        "spread": 12.5,
         "prediction": 10.8
       },
       "2026-12-22|UC-San Diego|San Jose State": {
@@ -693,7 +685,7 @@
         "away_name": "Toledo",
         "home_name": "Georgia Southern",
         "neutral": 1,
-        "spread": 12.5,
+        "spread": 13.5,
         "prediction": 11.47
       },
       "2026-12-23|Liberty|New Mexico": {
