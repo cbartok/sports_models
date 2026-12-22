@@ -339,8 +339,8 @@
       "start_time_utc": "2026-12-22T03:30:00Z",
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
-      "game_state": "Live",
-      "status_detail": "55.5 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -348,8 +348,8 @@
       "home_abbr": "LAC",
       "away_name": "Denver Nuggets",
       "home_name": "LA Clippers",
-      "away_score": 123,
-      "home_score": 85,
+      "away_score": 126,
+      "home_score": 88,
       "spread": -10.5,
       "prediction": -11.32,
       "difference": -0.82,
@@ -365,8 +365,8 @@
       "away_injuries": [
         "Trevon Brazile (Out)"
       ],
-      "pick_result": null
+      "pick_result": "W"
     }
   ],
-  "scores_updated_at": "2026-12-21 09:48 PM PST"
+  "scores_updated_at": "2026-12-21 10:08 PM PST"
 }

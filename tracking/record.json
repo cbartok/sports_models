@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 09:28 PM PST",
+  "updated_at": "2026-12-21 10:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,7 +102,7 @@
     },
     "nba": {
       "all": {
-        "w": 54,
+        "w": 55,
         "l": 58,
         "p": 0
       },
@@ -500,16 +500,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-21|Denver Nuggets|LA Clippers": {
-        "game_date": "2026-12-21",
-        "away_name": "Denver Nuggets",
-        "home_name": "LA Clippers",
-        "neutral": 0,
-        "spread": -10.5,
-        "prediction": -11.32
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }

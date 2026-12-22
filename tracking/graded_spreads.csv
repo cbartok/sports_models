@@ -962,6 +962,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,cfb,Appalachian State,Middle Tennessee State,1,-7.0,-1.48,5.52,45,10,-35,L
 2026-12-21,cfb,Western Michigan,Texas State,1,14.0,10.52,-3.48,17,65,48,L
 2026-12-21,nba,Chicago Bulls,Miami Heat,0,7.5,8.98,1.48,122,128,6,L
+2026-12-21,nba,Denver Nuggets,LA Clippers,0,-10.5,-11.32,-0.82,126,88,-38,W
 2026-12-21,nba,Indiana Pacers,Los Angeles Lakers,0,10.5,10.82,0.32,108,109,1,L
 2026-12-21,nba,Memphis Grizzlies,New Orleans Pelicans,0,-3.5,-5.04,-1.54,102,90,-12,W
 2026-12-21,nba,Milwaukee Bucks,San Antonio Spurs,0,12.5,11.13,-1.37,103,118,15,L
