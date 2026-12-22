@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 06:03 AM PST",
+  "updated_at": "2026-12-22 08:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -147,7 +147,7 @@
         "away_name": "Charleston Southern",
         "home_name": "IUPUI",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 4.5,
         "prediction": 3.98
       },
       "2026-12-22|Coastal Carolina|William & Mary": {
@@ -179,7 +179,7 @@
         "away_name": "Fairfield",
         "home_name": "New Hampshire",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -3.5,
         "prediction": -1.08
       },
       "2026-12-22|Sacred Heart|Kentucky": {
@@ -187,7 +187,7 @@
         "away_name": "Sacred Heart",
         "home_name": "Kentucky",
         "neutral": 0,
-        "spread": 28.5,
+        "spread": 29.5,
         "prediction": 33.6
       },
       "2026-12-22|Towson|UCF": {
@@ -211,7 +211,7 @@
         "away_name": "Texas Southern",
         "home_name": "Rice",
         "neutral": 0,
-        "spread": 15.5,
+        "spread": 12.5,
         "prediction": 14.27
       },
       "2026-12-22|UT-Martin|Davidson": {
@@ -235,7 +235,7 @@
         "away_name": "Jackson State",
         "home_name": "Louisiana Tech",
         "neutral": 0,
-        "spread": 13.5,
+        "spread": 12.5,
         "prediction": 10.53
       },
       "2026-12-22|North Dakota|Colorado": {
@@ -259,7 +259,7 @@
         "away_name": "Cal State Bakersfield",
         "home_name": "San Diego",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 9.5,
         "prediction": 8.58
       },
       "2026-12-22|Maryland-Eastern Shore|Liberty": {
@@ -267,7 +267,7 @@
         "away_name": "Maryland-Eastern Shore",
         "home_name": "Liberty",
         "neutral": 0,
-        "spread": 26.5,
+        "spread": 25.5,
         "prediction": 26.06
       },
       "2026-12-22|Mississippi Valley State|Ohio State": {
@@ -275,7 +275,7 @@
         "away_name": "Mississippi Valley State",
         "home_name": "Ohio State",
         "neutral": 0,
-        "spread": 35.5,
+        "spread": 34.5,
         "prediction": 35.53
       },
       "2026-12-22|North Carolina Central|South Carolina": {
@@ -315,7 +315,7 @@
         "away_name": "UC-Riverside",
         "home_name": "UCLA",
         "neutral": 0,
-        "spread": 29.5,
+        "spread": 28.5,
         "prediction": 32.79
       },
       "2026-12-22|Portland|Long Beach State": {
@@ -355,7 +355,7 @@
         "away_name": "Indiana State",
         "home_name": "Kansas",
         "neutral": 0,
-        "spread": 32.5,
+        "spread": 31.5,
         "prediction": 36.78
       },
       "2026-12-22|LIU|San Diego State": {
@@ -363,7 +363,7 @@
         "away_name": "LIU",
         "home_name": "San Diego State",
         "neutral": 0,
-        "spread": 28.5,
+        "spread": 27.5,
         "prediction": 26.4
       },
       "2026-12-22|Louisiana|LSU": {
@@ -379,7 +379,7 @@
         "away_name": "Norfolk State",
         "home_name": "Drexel",
         "neutral": 0,
-        "spread": 7.5,
+        "spread": 6.5,
         "prediction": 10.76
       },
       "2026-12-22|North Carolina A&T|Charlotte": {
@@ -403,7 +403,7 @@
         "away_name": "Oakland",
         "home_name": "Michigan State",
         "neutral": 0,
-        "spread": 26.5,
+        "spread": 25.5,
         "prediction": 32.41
       },
       "2026-12-22|Western Carolina|Wofford": {
@@ -411,7 +411,7 @@
         "away_name": "Western Carolina",
         "home_name": "Wofford",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": -1.5,
         "prediction": -0.84
       },
       "2026-12-22|Wyoming|Loyola Marymount": {
@@ -419,7 +419,7 @@
         "away_name": "Wyoming",
         "home_name": "Loyola Marymount",
         "neutral": 0,
-        "spread": -6.5,
+        "spread": -7.5,
         "prediction": -4.71
       },
       "2026-12-22|Providence|Villanova": {
@@ -443,7 +443,7 @@
         "away_name": "Central Michigan",
         "home_name": "Arkansas",
         "neutral": 0,
-        "spread": 29.5,
+        "spread": 28.5,
         "prediction": 28.71
       },
       "2026-12-22|Elon|Radford": {
@@ -459,7 +459,7 @@
         "away_name": "Fairleigh Dickinson",
         "home_name": "Indiana",
         "neutral": 0,
-        "spread": 36.5,
+        "spread": 35.5,
         "prediction": 35.41
       },
       "2026-12-22|Furman|ETSU": {
@@ -515,7 +515,7 @@
         "away_name": "Southern Illinois",
         "home_name": "Drake",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 4.5,
         "prediction": 2.94
       },
       "2026-12-22|St. Joseph's|Penn State": {
@@ -539,7 +539,7 @@
         "away_name": "Temple",
         "home_name": "Princeton",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": -1.5,
         "prediction": 1.98
       },
       "2026-12-22|UCSB|Fresno State": {
@@ -547,7 +547,7 @@
         "away_name": "UCSB",
         "home_name": "Fresno State",
         "neutral": 0,
-        "spread": -6.5,
+        "spread": -5.5,
         "prediction": -8.36
       },
       "2026-12-22|Wright State|Miami (OH)": {
@@ -555,7 +555,7 @@
         "away_name": "Wright State",
         "home_name": "Miami (OH)",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 4.5,
         "prediction": 3.15
       },
       "2026-12-22|Mercer|Tennessee Tech": {
@@ -563,7 +563,7 @@
         "away_name": "Mercer",
         "home_name": "Tennessee Tech",
         "neutral": 0,
-        "spread": 12.5,
+        "spread": 13.5,
         "prediction": 10.8
       },
       "2026-12-22|UC-San Diego|San Jose State": {
@@ -579,7 +579,7 @@
         "away_name": "Canisius",
         "home_name": "DePaul",
         "neutral": 0,
-        "spread": 36.5,
+        "spread": 35.5,
         "prediction": 34.72
       },
       "2026-12-22|Chicago State|Missouri": {
@@ -587,7 +587,7 @@
         "away_name": "Chicago State",
         "home_name": "Missouri",
         "neutral": 0,
-        "spread": 30.5,
+        "spread": 29.5,
         "prediction": 30.71
       },
       "2026-12-22|Houston Christian|TCU": {
@@ -595,7 +595,7 @@
         "away_name": "Houston Christian",
         "home_name": "TCU",
         "neutral": 0,
-        "spread": 24.5,
+        "spread": 23.5,
         "prediction": 22.42
       },
       "2026-12-22|Little Rock|Memphis": {
@@ -627,7 +627,7 @@
         "away_name": "UMBC",
         "home_name": "Grand Canyon",
         "neutral": 0,
-        "spread": 29.5,
+        "spread": 28.5,
         "prediction": 29.76
       },
       "2026-12-22|Creighton|Xavier": {
@@ -635,7 +635,7 @@
         "away_name": "Creighton",
         "home_name": "Xavier",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 3.5,
         "prediction": 1.22
       },
       "2026-12-22|Lehigh|Auburn": {
@@ -723,7 +723,7 @@
         "away_name": "Washington State",
         "home_name": "Eastern Washington",
         "neutral": 1,
-        "spread": -4.5,
+        "spread": -5.5,
         "prediction": -3.62
       },
       "2026-12-22|Western Michigan|USC": {
@@ -739,7 +739,7 @@
         "away_name": "Alabama State",
         "home_name": "Hawaii",
         "neutral": 0,
-        "spread": 23.5,
+        "spread": 22.5,
         "prediction": 17.9
       }
     },
@@ -757,7 +757,7 @@
         "away_name": "Delaware",
         "home_name": "Miami (OH)",
         "neutral": 1,
-        "spread": -2.5,
+        "spread": -3.0,
         "prediction": 0.55
       },
       "2026-12-22|Toledo|Georgia Southern": {

@@ -17,34 +17,44 @@
       "difference": -1.98,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-23T01:30Z",
+      "start_time_utc": "2026-12-23T01:30:00Z",
       "start_time_pt": "5:30 PM PT",
       "open_spread": 6.0,
       "spread_move": 3.5,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/22 - 8:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 22",
       "away_name": "Delaware",
       "home_name": "Miami (OH)",
       "neutral": 1,
-      "spread": -2.5,
+      "spread": -3.0,
       "prediction": 0.55,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": 3.05,
+      "difference": 3.55,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-22T18:30Z",
+      "start_time_utc": "2026-12-22T18:30:00Z",
       "start_time_pt": "10:30 AM PT",
       "open_spread": -3.0,
       "spread_move": 0.5,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/22 - 1:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 22",
@@ -61,12 +71,17 @@
       "difference": 0.97,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-22T22:00Z",
+      "start_time_utc": "2026-12-22T22:00:00Z",
       "start_time_pt": "2:00 PM PT",
       "open_spread": 7.5,
       "spread_move": 3.0,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/22 - 5:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 23",
@@ -354,5 +369,6 @@
       "away_injuries": [],
       "home_injuries": []
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-22 08:08 AM PST"
 }
