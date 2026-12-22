@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21 06:35 PM PST",
+  "updated_at": "2026-12-21 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 445,
+        "w": 447,
         "l": 415,
         "p": 0
       },
       "edge_1": {
-        "w": 279,
+        "w": 280,
         "l": 257,
         "p": 0
       },
@@ -149,22 +149,6 @@
         "neutral": 0,
         "spread": 2.5,
         "prediction": 1.01
-      },
-      "2026-12-21|McNeese State|Texas A&M-Commerce": {
-        "game_date": "2026-12-21",
-        "away_name": "McNeese State",
-        "home_name": "Texas A&M-Commerce",
-        "neutral": 0,
-        "spread": -11.5,
-        "prediction": -10.64
-      },
-      "2026-12-21|Southeastern Louisiana|Northwestern State": {
-        "game_date": "2026-12-21",
-        "away_name": "Southeastern Louisiana",
-        "home_name": "Northwestern State",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 4.58
       },
       "2026-12-21|Green Bay|South Dakota State": {
         "game_date": "2026-12-21",
