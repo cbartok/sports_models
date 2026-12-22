@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 04:08 PM PST",
+  "updated_at": "2026-12-21 04:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -315,7 +315,7 @@
         "away_name": "Lamar",
         "home_name": "Texas-Rio Grande Valley",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": 2.5,
         "prediction": 1.01
       },
       "2026-12-21|McNeese State|Texas A&M-Commerce": {
@@ -363,7 +363,7 @@
         "away_name": "New Mexico",
         "home_name": "Oregon State",
         "neutral": 1,
-        "spread": -1.5,
+        "spread": -2.5,
         "prediction": -0.38
       },
       "2026-12-21|Prairie View|Texas": {
@@ -387,7 +387,7 @@
         "away_name": "The Citadel",
         "home_name": "UNC",
         "neutral": 0,
-        "spread": 26.5,
+        "spread": 25.5,
         "prediction": 28.43
       },
       "2026-12-21|Belmont|Illinois State": {
@@ -843,7 +843,7 @@
         "away_name": "Memphis Grizzlies",
         "home_name": "New Orleans Pelicans",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -3.5,
         "prediction": -5.21
       },
       "2026-12-21|Milwaukee Bucks|San Antonio Spurs": {
