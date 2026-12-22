@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22 12:05 PM PST",
+  "updated_at": "2026-12-22 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 452,
-        "l": 425,
+        "w": 453,
+        "l": 427,
         "p": 0
       },
       "edge_1": {
-        "w": 285,
-        "l": 265,
+        "w": 286,
+        "l": 267,
         "p": 0
       },
       "edge_2": {
         "w": 139,
-        "l": 133,
+        "l": 134,
         "p": 0
       },
       "edge_3": {
         "w": 62,
-        "l": 53,
+        "l": 54,
         "p": 0
       }
     },
@@ -142,30 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Alabama A&M|NC State": {
-        "game_date": "2026-12-22",
-        "away_name": "Alabama A&M",
-        "home_name": "NC State",
-        "neutral": 0,
-        "spread": 28.5,
-        "prediction": 27.28
-      },
-      "2026-12-22|Sacred Heart|Kentucky": {
-        "game_date": "2026-12-22",
-        "away_name": "Sacred Heart",
-        "home_name": "Kentucky",
-        "neutral": 0,
-        "spread": 30.5,
-        "prediction": 33.6
-      },
-      "2026-12-22|Towson|UCF": {
-        "game_date": "2026-12-22",
-        "away_name": "Towson",
-        "home_name": "UCF",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 11.84
-      },
       "2026-12-22|Colgate|Clemson": {
         "game_date": "2026-12-22",
         "away_name": "Colgate",
@@ -411,7 +387,7 @@
         "away_name": "Central Michigan",
         "home_name": "Arkansas",
         "neutral": 0,
-        "spread": 29.5,
+        "spread": 28.5,
         "prediction": 28.71
       },
       "2026-12-22|Elon|Radford": {
