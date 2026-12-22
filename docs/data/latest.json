@@ -81,9 +81,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "12:23 - 2nd",
-      "away_score": 28,
-      "home_score": 59,
+      "status_detail": "6:41 - 2nd",
+      "away_score": 32,
+      "home_score": 68,
       "pick_result": null
     },
     {
@@ -101,11 +101,11 @@
       "difference": 2.42,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "7:38 - 2nd",
-      "away_score": 58,
-      "home_score": 48,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 70,
+      "home_score": 66,
+      "pick_result": "L"
     },
     {
       "date": "Dec 22",
@@ -123,9 +123,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "13:27 - 2nd",
-      "away_score": 50,
-      "home_score": 53,
+      "status_detail": "5:02 - 2nd",
+      "away_score": 59,
+      "home_score": 78,
       "pick_result": null
     },
     {
@@ -144,9 +144,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:07 - 2nd",
-      "away_score": 37,
-      "home_score": 60,
+      "status_detail": "3:20 - 2nd",
+      "away_score": 43,
+      "home_score": 78,
       "pick_result": null
     },
     {
@@ -165,9 +165,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:29 - 1st",
-      "away_score": 18,
-      "home_score": 11,
+      "status_detail": "Halftime",
+      "away_score": 31,
+      "home_score": 31,
       "pick_result": null
     },
     {
@@ -186,9 +186,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:27 - 1st",
-      "away_score": 16,
-      "home_score": 11,
+      "status_detail": "4:23 - 1st",
+      "away_score": 26,
+      "home_score": 26,
       "pick_result": null
     },
     {
@@ -207,9 +207,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:52 - 1st",
-      "away_score": 22,
-      "home_score": 24,
+      "status_detail": "1:27 - 1st",
+      "away_score": 45,
+      "home_score": 38,
       "pick_result": null
     },
     {
@@ -264,9 +264,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 19.5,
+      "spread": 20.5,
       "prediction": 19.94,
-      "difference": 0.44,
+      "difference": -0.56,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -687,9 +687,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 26.5,
+      "spread": 27.5,
       "prediction": 32.41,
-      "difference": 5.91,
+      "difference": 4.91,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -813,9 +813,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": -1.5,
+      "spread": 1.5,
       "prediction": 2.25,
-      "difference": 3.75,
+      "difference": 0.75,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -834,9 +834,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 35.5,
+      "spread": 34.5,
       "prediction": 35.41,
-      "difference": -0.09,
+      "difference": 0.91,
       "away_injuries": [],
       "home_injuries": [
         "V. Karvala (F, Out)"
@@ -1172,9 +1172,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 29.5,
+      "spread": 28.5,
       "prediction": 30.71,
-      "difference": 1.21,
+      "difference": 2.21,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -1585,5 +1585,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-22 11:28 AM PST"
+  "scores_updated_at": "2026-12-22 11:48 AM PST"
 }

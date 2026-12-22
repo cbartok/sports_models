@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-22 11:35 AM PST",
+  "updated_at": "2026-12-22 11:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 452,
-        "l": 424,
+        "l": 425,
         "p": 0
       },
       "edge_1": {
         "w": 285,
-        "l": 264,
+        "l": 265,
         "p": 0
       },
       "edge_2": {
         "w": 139,
-        "l": 132,
+        "l": 133,
         "p": 0
       },
       "edge_3": {
@@ -150,14 +150,6 @@
         "spread": 28.5,
         "prediction": 27.28
       },
-      "2026-12-22|Fairfield|New Hampshire": {
-        "game_date": "2026-12-22",
-        "away_name": "Fairfield",
-        "home_name": "New Hampshire",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -1.08
-      },
       "2026-12-22|Sacred Heart|Kentucky": {
         "game_date": "2026-12-22",
         "away_name": "Sacred Heart",
@@ -219,7 +211,7 @@
         "away_name": "North Dakota",
         "home_name": "Colorado",
         "neutral": 0,
-        "spread": 19.5,
+        "spread": 20.5,
         "prediction": 19.94
       },
       "2026-12-22|Binghamton|Syracuse": {
@@ -379,7 +371,7 @@
         "away_name": "Oakland",
         "home_name": "Michigan State",
         "neutral": 0,
-        "spread": 26.5,
+        "spread": 27.5,
         "prediction": 32.41
       },
       "2026-12-22|Western Carolina|Wofford": {
@@ -427,7 +419,7 @@
         "away_name": "Elon",
         "home_name": "Radford",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": 1.5,
         "prediction": 2.25
       },
       "2026-12-22|Fairleigh Dickinson|Indiana": {
@@ -435,7 +427,7 @@
         "away_name": "Fairleigh Dickinson",
         "home_name": "Indiana",
         "neutral": 0,
-        "spread": 35.5,
+        "spread": 34.5,
         "prediction": 35.41
       },
       "2026-12-22|Furman|ETSU": {
@@ -563,7 +555,7 @@
         "away_name": "Chicago State",
         "home_name": "Missouri",
         "neutral": 0,
-        "spread": 29.5,
+        "spread": 28.5,
         "prediction": 30.71
       },
       "2026-12-22|Houston Christian|TCU": {

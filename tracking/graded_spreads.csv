@@ -974,4 +974,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,nfl,New England,Kansas City,0,11.5,12.55,1.05,23,20,-3,L
 2026-12-22,cbb,Charleston Southern,IUPUI,0,5.5,3.98,-1.52,78,98,20,L
 2026-12-22,cbb,Coastal Carolina,William & Mary,0,7.5,6.37,-1.13,80,88,8,L
+2026-12-22,cbb,Fairfield,New Hampshire,0,-3.5,-1.08,2.42,70,66,-4,L
 2026-12-22,cbb,Western Kentucky,Tulane,1,-9.5,-7.06,2.44,93,88,-5,W
