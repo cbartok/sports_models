@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 10:05 AM PST",
+  "updated_at": "2026-12-22 10:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -211,7 +211,7 @@
         "away_name": "Texas Southern",
         "home_name": "Rice",
         "neutral": 0,
-        "spread": 12.5,
+        "spread": 13.5,
         "prediction": 14.27
       },
       "2026-12-22|UT-Martin|Davidson": {
@@ -251,7 +251,7 @@
         "away_name": "Binghamton",
         "home_name": "Syracuse",
         "neutral": 0,
-        "spread": 29.5,
+        "spread": 27.5,
         "prediction": 30.48
       },
       "2026-12-22|Cal State Bakersfield|San Diego": {
@@ -275,7 +275,7 @@
         "away_name": "Mississippi Valley State",
         "home_name": "Ohio State",
         "neutral": 0,
-        "spread": 34.5,
+        "spread": 33.5,
         "prediction": 35.53
       },
       "2026-12-22|North Carolina Central|South Carolina": {
@@ -419,7 +419,7 @@
         "away_name": "Wyoming",
         "home_name": "Loyola Marymount",
         "neutral": 0,
-        "spread": -6.5,
+        "spread": -5.5,
         "prediction": -4.71
       },
       "2026-12-22|Providence|Villanova": {
