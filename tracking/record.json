@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21 04:35 PM PST",
+  "updated_at": "2026-12-21 04:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 437,
+        "w": 438,
         "l": 401,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-21|Santa Clara|Boise State": {
-        "game_date": "2026-12-21",
-        "away_name": "Santa Clara",
-        "home_name": "Boise State",
-        "neutral": 1,
-        "spread": 4.5,
-        "prediction": 3.7
-      },
       "2026-12-21|California Baptist|Purdue": {
         "game_date": "2026-12-21",
         "away_name": "California Baptist",
@@ -843,7 +835,7 @@
         "away_name": "Memphis Grizzlies",
         "home_name": "New Orleans Pelicans",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -3.5,
         "prediction": -5.04
       },
       "2026-12-21|Milwaukee Bucks|San Antonio Spurs": {
@@ -851,7 +843,7 @@
         "away_name": "Milwaukee Bucks",
         "home_name": "San Antonio Spurs",
         "neutral": 0,
-        "spread": 11.5,
+        "spread": 12.5,
         "prediction": 11.13
       },
       "2026-12-21|Indiana Pacers|Los Angeles Lakers": {
