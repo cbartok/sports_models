@@ -926,13 +926,16 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,cbb,Jacksonville State,Wichita State,0,14.5,18.26,3.76,80,79,-1,L
 2026-12-21,cbb,LSU New Orleans,Incarnate Word,0,1.5,3.3,1.8,62,68,6,W
 2026-12-21,cbb,Lafayette,Richmond,0,13.5,12.71,-0.79,76,100,24,L
+2026-12-21,cbb,Lamar,Texas-Rio Grande Valley,0,2.5,1.01,-1.49,72,70,-2,W
 2026-12-21,cbb,Le Moyne,Notre Dame,0,27.5,26.66,-0.84,66,81,15,W
+2026-12-21,cbb,Lindenwood,Kansas State,0,18.5,13.24,-5.26,62,89,27,L
 2026-12-21,cbb,Loyola (MD),High Point,0,29.5,32.41,2.91,66,88,22,L
 2026-12-21,cbb,McNeese State,Texas A&M-Commerce,0,-11.5,-10.64,0.86,78,69,-9,W
 2026-12-21,cbb,Merrimack,Maine,0,-6.5,-5.31,1.19,72,56,-16,L
 2026-12-21,cbb,Milwaukee,Vanderbilt,0,31.5,34.97,3.47,62,93,31,L
 2026-12-21,cbb,North Florida,Texas A&M,0,32.5,30.98,-1.52,73,95,22,W
 2026-12-21,cbb,Northern Arizona,Iowa State,0,27.5,31.58,4.08,52,75,23,L
+2026-12-21,cbb,Prairie View,Texas,0,39.5,36.44,-3.06,55,117,62,L
 2026-12-21,cbb,Queens (NC),West Georgia,0,-6.5,-7.22,-0.72,92,98,6,L
 2026-12-21,cbb,Quinnipiac,Pepperdine,0,14.5,12.49,-2.01,63,88,25,L
 2026-12-21,cbb,SIU-Edwardsville,Kansas City,0,3.5,3.71,0.21,60,64,4,W
@@ -941,6 +944,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,cbb,Southeastern Louisiana,Northwestern State,0,3.5,4.58,1.08,55,81,26,W
 2026-12-21,cbb,Tarleton State,Stetson,0,1.5,1.03,-0.47,83,76,-7,W
 2026-12-21,cbb,Texas Tech,Duke,1,3.5,3.79,0.29,48,68,20,W
+2026-12-21,cbb,The Citadel,UNC,0,25.5,28.43,2.93,54,85,31,W
 2026-12-21,cbb,Tulsa,San Francisco,1,-3.5,-4.39,-0.89,77,48,-29,W
 2026-12-21,cbb,UIC,Missouri State,0,-8.5,-8.32,0.18,71,49,-22,L
 2026-12-21,cbb,UNC Asheville,UAB,0,12.5,9.01,-3.49,55,65,10,W

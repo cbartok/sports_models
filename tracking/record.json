@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-21 07:05 PM PST",
+  "updated_at": "2026-12-21 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 447,
-        "l": 415,
+        "w": 449,
+        "l": 417,
         "p": 0
       },
       "edge_1": {
-        "w": 280,
-        "l": 257,
+        "w": 282,
+        "l": 259,
         "p": 0
       },
       "edge_2": {
-        "w": 135,
-        "l": 129,
+        "w": 136,
+        "l": 131,
         "p": 0
       },
       "edge_3": {
         "w": 60,
-        "l": 51,
+        "l": 53,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-21|Lamar|Texas-Rio Grande Valley": {
-        "game_date": "2026-12-21",
-        "away_name": "Lamar",
-        "home_name": "Texas-Rio Grande Valley",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 1.01
-      },
       "2026-12-21|Green Bay|South Dakota State": {
         "game_date": "2026-12-21",
         "away_name": "Green Bay",
@@ -157,14 +149,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 5.6
-      },
-      "2026-12-21|Lindenwood|Kansas State": {
-        "game_date": "2026-12-21",
-        "away_name": "Lindenwood",
-        "home_name": "Kansas State",
-        "neutral": 0,
-        "spread": 18.5,
-        "prediction": 13.24
       },
       "2026-12-21|Lipscomb|Austin Peay": {
         "game_date": "2026-12-21",
@@ -182,14 +166,6 @@
         "spread": -2.5,
         "prediction": -0.38
       },
-      "2026-12-21|Prairie View|Texas": {
-        "game_date": "2026-12-21",
-        "away_name": "Prairie View",
-        "home_name": "Texas",
-        "neutral": 0,
-        "spread": 39.5,
-        "prediction": 36.44
-      },
       "2026-12-21|Stephen F. Austin|Texas A&M-Corpus Christi": {
         "game_date": "2026-12-21",
         "away_name": "Stephen F. Austin",
@@ -197,14 +173,6 @@
         "neutral": 0,
         "spread": 1.5,
         "prediction": -0.06
-      },
-      "2026-12-21|The Citadel|UNC": {
-        "game_date": "2026-12-21",
-        "away_name": "The Citadel",
-        "home_name": "UNC",
-        "neutral": 0,
-        "spread": 25.5,
-        "prediction": 28.43
       },
       "2026-12-21|Belmont|Illinois State": {
         "game_date": "2026-12-21",
