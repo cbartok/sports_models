@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 08:28 AM PST",
+  "updated_at": "2026-12-22 08:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -147,7 +147,7 @@
         "away_name": "Charleston Southern",
         "home_name": "IUPUI",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 5.5,
         "prediction": 3.98
       },
       "2026-12-22|Coastal Carolina|William & Mary": {
@@ -227,7 +227,7 @@
         "away_name": "Coppin State",
         "home_name": "James Madison",
         "neutral": 0,
-        "spread": 18.5,
+        "spread": 19.5,
         "prediction": 20.08
       },
       "2026-12-22|Jackson State|Louisiana Tech": {
@@ -283,7 +283,7 @@
         "away_name": "North Carolina Central",
         "home_name": "South Carolina",
         "neutral": 0,
-        "spread": 26.5,
+        "spread": 27.5,
         "prediction": 26.88
       },
       "2026-12-22|Presbyterian|Wake Forest": {
@@ -331,7 +331,7 @@
         "away_name": "American",
         "home_name": "Penn",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 5.5,
         "prediction": 5.73
       },
       "2026-12-22|Bethune-Cookman|Florida State": {
