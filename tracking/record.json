@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 09:35 AM PST",
+  "updated_at": "2026-12-22 09:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -187,7 +187,7 @@
         "away_name": "Sacred Heart",
         "home_name": "Kentucky",
         "neutral": 0,
-        "spread": 29.5,
+        "spread": 30.5,
         "prediction": 33.6
       },
       "2026-12-22|Towson|UCF": {
@@ -403,7 +403,7 @@
         "away_name": "Oakland",
         "home_name": "Michigan State",
         "neutral": 0,
-        "spread": 25.5,
+        "spread": 26.5,
         "prediction": 32.41
       },
       "2026-12-22|Western Carolina|Wofford": {
@@ -419,7 +419,7 @@
         "away_name": "Wyoming",
         "home_name": "Loyola Marymount",
         "neutral": 0,
-        "spread": -7.5,
+        "spread": -6.5,
         "prediction": -4.71
       },
       "2026-12-22|Providence|Villanova": {
@@ -571,7 +571,7 @@
         "away_name": "UC-San Diego",
         "home_name": "San Jose State",
         "neutral": 0,
-        "spread": 7.5,
+        "spread": 8.5,
         "prediction": 6.1
       },
       "2026-12-22|Canisius|DePaul": {
