@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 04:48 PM PST",
+  "updated_at": "2026-12-22 05:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -931,8 +931,8 @@
         "away_name": "Detroit Pistons",
         "home_name": "Oklahoma City Thunder",
         "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.05
+        "spread": -1.5,
+        "prediction": -0.59
       },
       "2026-12-22|Dallas Mavericks|Golden State Warriors": {
         "game_date": "2026-12-22",
