@@ -978,6 +978,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cbb,Binghamton,Syracuse,0,28.5,30.48,1.98,44,92,48,W
 2026-12-22,cbb,Bryant,George Mason,0,18.5,18.05,-0.45,63,77,14,W
 2026-12-22,cbb,Buffalo,Rhode Island,0,6.5,8.61,2.11,59,67,8,W
+2026-12-22,cbb,Cal Poly,UNLV,0,11.5,11.83,0.33,89,92,3,L
 2026-12-22,cbb,Cal State Bakersfield,San Diego,0,9.5,8.58,-0.92,72,76,4,W
 2026-12-22,cbb,Canisius,DePaul,0,35.5,34.72,-0.78,44,81,37,L
 2026-12-22,cbb,Central Michigan,Arkansas,0,29.5,28.71,-0.79,57,88,31,L
@@ -1039,10 +1040,12 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cbb,UCSB,Fresno State,0,-4.5,-8.36,-3.86,56,68,12,L
 2026-12-22,cbb,UMBC,Grand Canyon,0,28.5,29.76,1.26,54,94,40,W
 2026-12-22,cbb,UT-Martin,Davidson,0,8.5,10.77,2.27,79,98,19,W
+2026-12-22,cbb,Washington State,Eastern Washington,1,-4.5,-3.62,0.88,65,59,-6,L
 2026-12-22,cbb,Western Carolina,Wofford,0,-1.5,-0.84,0.66,84,72,-12,L
 2026-12-22,cbb,Western Kentucky,Tulane,1,-9.5,-7.06,2.44,93,88,-5,W
 2026-12-22,cbb,Wright State,Miami (OH),0,4.5,3.15,-1.35,61,70,9,L
 2026-12-22,cbb,Wyoming,Loyola Marymount,0,-5.5,-4.71,0.79,67,71,4,W
+2026-12-22,cfb,Arizona State,Washington,1,9.5,7.52,-1.98,23,41,18,L
 2026-12-22,cfb,Delaware,Miami (OH),1,-4.0,0.55,4.55,9,28,19,W
 2026-12-22,cfb,Toledo,Georgia Southern,1,13.5,11.47,-2.03,13,21,8,W
 2026-12-22,nba,Detroit Pistons,Oklahoma City Thunder,0,-1.5,-0.59,0.91,127,117,-10,L

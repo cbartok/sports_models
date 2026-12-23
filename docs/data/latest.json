@@ -1452,11 +1452,11 @@
       "difference": 0.33,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "0:00 - 2nd",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 89,
       "home_score": 92,
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "date": "Dec 22",
@@ -1536,11 +1536,11 @@
       "difference": 0.88,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "0:29 - 2nd",
-      "away_score": 60,
-      "home_score": 56,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 65,
+      "home_score": 59,
+      "pick_result": "L"
     },
     {
       "date": "Dec 22",
@@ -1558,9 +1558,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "4:44 - 2nd",
-      "away_score": 57,
-      "home_score": 68,
+      "status_detail": "0:03 - 2nd",
+      "away_score": 62,
+      "home_score": 80,
       "pick_result": null
     },
     {
@@ -1579,11 +1579,11 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "18:33 - 1st",
-      "away_score": 5,
-      "home_score": 2,
+      "status_detail": "10:12 - 1st",
+      "away_score": 15,
+      "home_score": 12,
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-22 09:08 PM PST"
+  "scores_updated_at": "2026-12-22 09:28 PM PST"
 }

@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22 09:08 PM PST",
+  "updated_at": "2026-12-22 09:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 491,
-        "l": 453,
+        "l": 455,
         "p": 0
       },
       "edge_1": {
@@ -26,12 +26,12 @@
     "cfb": {
       "all": {
         "w": 14,
-        "l": 10,
+        "l": 11,
         "p": 0
       },
       "edge_1": {
         "w": 12,
-        "l": 8,
+        "l": 9,
         "p": 0
       },
       "edge_2": {
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Cal Poly|UNLV": {
-        "game_date": "2026-12-22",
-        "away_name": "Cal Poly",
-        "home_name": "UNLV",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 11.83
-      },
-      "2026-12-22|Washington State|Eastern Washington": {
-        "game_date": "2026-12-22",
-        "away_name": "Washington State",
-        "home_name": "Eastern Washington",
-        "neutral": 1,
-        "spread": -4.5,
-        "prediction": -3.62
-      },
       "2026-12-22|Western Michigan|USC": {
         "game_date": "2026-12-22",
         "away_name": "Western Michigan",
@@ -176,14 +160,6 @@
       }
     },
     "cfb": {
-      "2026-12-22|Arizona State|Washington": {
-        "game_date": "2026-12-22",
-        "away_name": "Arizona State",
-        "home_name": "Washington",
-        "neutral": 1,
-        "spread": 9.5,
-        "prediction": 7.52
-      },
       "2026-12-23|Liberty|New Mexico": {
         "game_date": "2026-12-23",
         "away_name": "Liberty",
