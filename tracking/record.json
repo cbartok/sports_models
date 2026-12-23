@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23 02:05 PM PST",
+  "updated_at": "2026-12-23 02:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 493,
+        "w": 494,
         "l": 457,
         "p": 0
       },
       "edge_1": {
-        "w": 308,
+        "w": 309,
         "l": 285,
         "p": 0
       },
@@ -25,22 +25,22 @@
     },
     "cfb": {
       "all": {
-        "w": 14,
+        "w": 15,
         "l": 11,
         "p": 0
       },
       "edge_1": {
-        "w": 12,
+        "w": 13,
         "l": 9,
         "p": 0
       },
       "edge_2": {
-        "w": 8,
+        "w": 9,
         "l": 7,
         "p": 0
       },
       "edge_3": {
-        "w": 5,
+        "w": 6,
         "l": 7,
         "p": 0
       }
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-23|Georgetown|UConn": {
-        "game_date": "2026-12-23",
-        "away_name": "Georgetown",
-        "home_name": "UConn",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 15.45
-      },
       "2026-12-23|New Mexico|Boise State": {
         "game_date": "2026-12-23",
         "away_name": "New Mexico",
@@ -207,14 +199,6 @@
         "neutral": 1,
         "spread": -3.0,
         "prediction": -0.32
-      },
-      "2026-12-23|Louisiana|Jacksonville State": {
-        "game_date": "2026-12-23",
-        "away_name": "Louisiana",
-        "home_name": "Jacksonville State",
-        "neutral": 1,
-        "spread": -6.5,
-        "prediction": -1.67
       },
       "2026-12-23|Stanford|Oregon State": {
         "game_date": "2026-12-23",
