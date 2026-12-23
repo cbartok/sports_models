@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 09:48 AM PST",
+  "updated_at": "2026-12-23 10:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -580,7 +580,7 @@
         "home_name": "Washington Wizards",
         "neutral": 0,
         "spread": -8.5,
-        "prediction": -5.02
+        "prediction": -7.82
       },
       "2026-12-23|Portland Trail Blazers|Boston Celtics": {
         "game_date": "2026-12-23",
@@ -644,7 +644,7 @@
         "home_name": "New Orleans Pelicans",
         "neutral": 0,
         "spread": -2.5,
-        "prediction": -1.86
+        "prediction": -5.07
       },
       "2026-12-23|Indiana Pacers|Phoenix Suns": {
         "game_date": "2026-12-23",
