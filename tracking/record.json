@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-22 10:08 PM PST",
+  "updated_at": "2026-12-22 11:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 492,
+        "w": 493,
         "l": 455,
         "p": 0
       },
       "edge_1": {
-        "w": 307,
+        "w": 308,
         "l": 284,
         "p": 0
       },
       "edge_2": {
-        "w": 152,
+        "w": 153,
         "l": 145,
         "p": 0
       },
       "edge_3": {
-        "w": 66,
+        "w": 67,
         "l": 61,
         "p": 0
       }
@@ -141,16 +141,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-22|Alabama State|Hawaii": {
-        "game_date": "2026-12-22",
-        "away_name": "Alabama State",
-        "home_name": "Hawaii",
-        "neutral": 0,
-        "spread": 22.5,
-        "prediction": 17.9
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-23|Liberty|New Mexico": {
         "game_date": "2026-12-23",
