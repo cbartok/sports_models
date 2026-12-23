@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 08:48 AM PST",
+  "updated_at": "2026-12-23 09:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -557,7 +557,128 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {},
+    "nba": {
+      "2026-12-23|Detroit Pistons|Atlanta Hawks": {
+        "game_date": "2026-12-23",
+        "away_name": "Detroit Pistons",
+        "home_name": "Atlanta Hawks",
+        "neutral": 0,
+        "spread": 2.5,
+        "prediction": -0.31
+      },
+      "2026-12-23|Charlotte Hornets|Orlando Magic": {
+        "game_date": "2026-12-23",
+        "away_name": "Charlotte Hornets",
+        "home_name": "Orlando Magic",
+        "neutral": 0,
+        "spread": 3.5,
+        "prediction": 4.86
+      },
+      "2026-12-23|Cleveland Cavaliers|Washington Wizards": {
+        "game_date": "2026-12-23",
+        "away_name": "Cleveland Cavaliers",
+        "home_name": "Washington Wizards",
+        "neutral": 0,
+        "spread": -7.5,
+        "prediction": -5.08
+      },
+      "2026-12-23|Portland Trail Blazers|Boston Celtics": {
+        "game_date": "2026-12-23",
+        "away_name": "Portland Trail Blazers",
+        "home_name": "Boston Celtics",
+        "neutral": 0,
+        "spread": 10.5,
+        "prediction": 10.76
+      },
+      "2026-12-23|San Antonio Spurs|Brooklyn Nets": {
+        "game_date": "2026-12-23",
+        "away_name": "San Antonio Spurs",
+        "home_name": "Brooklyn Nets",
+        "neutral": 0,
+        "spread": -11.5,
+        "prediction": -10.4
+      },
+      "2026-12-23|Chicago Bulls|Miami Heat": {
+        "game_date": "2026-12-23",
+        "away_name": "Chicago Bulls",
+        "home_name": "Miami Heat",
+        "neutral": 0,
+        "spread": 8.5,
+        "prediction": 9.63
+      },
+      "2026-12-23|Utah Jazz|New York Knicks": {
+        "game_date": "2026-12-23",
+        "away_name": "Utah Jazz",
+        "home_name": "New York Knicks",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 8.48
+      },
+      "2026-12-23|Houston Rockets|Philadelphia 76ers": {
+        "game_date": "2026-12-23",
+        "away_name": "Houston Rockets",
+        "home_name": "Philadelphia 76ers",
+        "neutral": 0,
+        "spread": -5.5,
+        "prediction": -11.72
+      },
+      "2026-12-23|Toronto Raptors|Memphis Grizzlies": {
+        "game_date": "2026-12-23",
+        "away_name": "Toronto Raptors",
+        "home_name": "Memphis Grizzlies",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 7.07
+      },
+      "2026-12-23|Minnesota Timberwolves|Milwaukee Bucks": {
+        "game_date": "2026-12-23",
+        "away_name": "Minnesota Timberwolves",
+        "home_name": "Milwaukee Bucks",
+        "neutral": 0,
+        "spread": -10.5,
+        "prediction": -9.39
+      },
+      "2026-12-23|Oklahoma City Thunder|New Orleans Pelicans": {
+        "game_date": "2026-12-23",
+        "away_name": "Oklahoma City Thunder",
+        "home_name": "New Orleans Pelicans",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": -1.86
+      },
+      "2026-12-23|Indiana Pacers|Phoenix Suns": {
+        "game_date": "2026-12-23",
+        "away_name": "Indiana Pacers",
+        "home_name": "Phoenix Suns",
+        "neutral": 0,
+        "spread": 2.5,
+        "prediction": 2.86
+      },
+      "2026-12-23|Denver Nuggets|Los Angeles Lakers": {
+        "game_date": "2026-12-23",
+        "away_name": "Denver Nuggets",
+        "home_name": "Los Angeles Lakers",
+        "neutral": 0,
+        "spread": 3.5,
+        "prediction": 3.31
+      },
+      "2026-12-23|Dallas Mavericks|Sacramento Kings": {
+        "game_date": "2026-12-23",
+        "away_name": "Dallas Mavericks",
+        "home_name": "Sacramento Kings",
+        "neutral": 0,
+        "spread": -7.5,
+        "prediction": -7.01
+      },
+      "2026-12-23|Golden State Warriors|LA Clippers": {
+        "game_date": "2026-12-23",
+        "away_name": "Golden State Warriors",
+        "home_name": "LA Clippers",
+        "neutral": 0,
+        "spread": -4.5,
+        "prediction": -2.57
+      }
+    },
     "tennis": {}
   }
 }
