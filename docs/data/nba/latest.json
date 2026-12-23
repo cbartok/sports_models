@@ -134,9 +134,9 @@
       "home_name": "Boston Celtics",
       "away_score": null,
       "home_score": null,
-      "spread": 9.5,
+      "spread": 10.5,
       "prediction": 10.76,
-      "difference": 1.26,
+      "difference": 0.26,
       "home_off_delta": 0.93,
       "home_def_delta": 0.7,
       "away_off_delta": -1.22,
@@ -206,9 +206,9 @@
       "home_name": "Miami Heat",
       "away_score": null,
       "home_score": null,
-      "spread": 8.5,
+      "spread": 9.5,
       "prediction": 9.63,
-      "difference": 1.13,
+      "difference": 0.13,
       "home_off_delta": 1.01,
       "home_def_delta": 0.57,
       "away_off_delta": 0.85,
@@ -397,9 +397,9 @@
       "home_name": "New Orleans Pelicans",
       "away_score": null,
       "home_score": null,
-      "spread": -2.5,
+      "spread": -1.5,
       "prediction": -5.07,
-      "difference": -2.57,
+      "difference": -3.57,
       "home_off_delta": -3.64,
       "home_def_delta": 0.34,
       "away_off_delta": -0.46,
@@ -564,5 +564,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-23 10:08 AM PST"
+  "scores_updated_at": "2026-12-23 10:28 AM PST"
 }

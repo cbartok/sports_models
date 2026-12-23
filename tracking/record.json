@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:08 AM PST",
+  "updated_at": "2026-12-23 10:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -229,7 +229,7 @@
         "away_name": "Louisiana",
         "home_name": "Jacksonville State",
         "neutral": 1,
-        "spread": -6.0,
+        "spread": -6.5,
         "prediction": -1.67
       },
       "2026-12-23|Stanford|Oregon State": {
@@ -587,7 +587,7 @@
         "away_name": "Portland Trail Blazers",
         "home_name": "Boston Celtics",
         "neutral": 0,
-        "spread": 9.5,
+        "spread": 10.5,
         "prediction": 10.76
       },
       "2026-12-23|San Antonio Spurs|Brooklyn Nets": {
@@ -603,7 +603,7 @@
         "away_name": "Chicago Bulls",
         "home_name": "Miami Heat",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 9.5,
         "prediction": 9.63
       },
       "2026-12-23|Utah Jazz|New York Knicks": {
@@ -643,7 +643,7 @@
         "away_name": "Oklahoma City Thunder",
         "home_name": "New Orleans Pelicans",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -1.5,
         "prediction": -5.07
       },
       "2026-12-23|Indiana Pacers|Phoenix Suns": {
