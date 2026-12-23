@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 01:35 PM PST",
+  "updated_at": "2026-12-23 01:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -163,7 +163,7 @@
         "away_name": "Marquette",
         "home_name": "Butler",
         "neutral": 0,
-        "spread": -8.5,
+        "spread": -7.5,
         "prediction": -8.48
       },
       "2026-12-23|Santa Clara|Oregon State": {
@@ -651,7 +651,7 @@
         "away_name": "Dallas Mavericks",
         "home_name": "Sacramento Kings",
         "neutral": 0,
-        "spread": -7.5,
+        "spread": -6.5,
         "prediction": -6.09
       },
       "2026-12-23|Golden State Warriors|LA Clippers": {
