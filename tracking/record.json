@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22 07:08 PM PST",
+  "updated_at": "2026-12-22 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 484,
+        "w": 485,
         "l": 450,
         "p": 0
       },
       "edge_1": {
-        "w": 302,
+        "w": 303,
         "l": 282,
         "p": 0
       },
       "edge_2": {
-        "w": 148,
+        "w": 149,
         "l": 144,
         "p": 0
       },
@@ -149,14 +149,6 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 1.22
-      },
-      "2026-12-22|Lehigh|Auburn": {
-        "game_date": "2026-12-22",
-        "away_name": "Lehigh",
-        "home_name": "Auburn",
-        "neutral": 0,
-        "spread": 28.5,
-        "prediction": 30.55
       },
       "2026-12-22|Oklahoma|SMU": {
         "game_date": "2026-12-22",

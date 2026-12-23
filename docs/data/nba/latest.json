@@ -48,7 +48,7 @@
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "11:27 - 4th",
+      "status_detail": "3:05 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -56,8 +56,8 @@
       "home_abbr": "OKC",
       "away_name": "Detroit Pistons",
       "home_name": "Oklahoma City Thunder",
-      "away_score": 104,
-      "home_score": 95,
+      "away_score": 122,
+      "home_score": 114,
       "spread": -1.5,
       "prediction": -0.59,
       "difference": 0.91,
@@ -118,5 +118,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-22 07:08 PM PST"
+  "scores_updated_at": "2026-12-22 07:28 PM PST"
 }
