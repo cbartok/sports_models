@@ -1009,6 +1009,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cbb,North Dakota,Colorado,0,20.5,19.94,-0.56,58,106,48,L
 2026-12-22,cbb,Northeastern,California,0,16.5,15.53,-0.97,57,73,16,W
 2026-12-22,cbb,Oakland,Michigan State,0,28.5,32.41,3.91,57,100,43,W
+2026-12-22,cbb,Oklahoma,SMU,0,3.5,2.42,-1.08,51,73,22,L
 2026-12-22,cbb,Portland,Long Beach State,0,1.5,1.07,-0.43,83,75,-8,W
 2026-12-22,cbb,Presbyterian,Wake Forest,0,18.5,18.04,-0.46,76,94,18,W
 2026-12-22,cbb,Providence,Villanova,0,1.5,3.15,1.65,64,73,9,W
@@ -1036,4 +1037,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cbb,Wyoming,Loyola Marymount,0,-5.5,-4.71,0.79,67,71,4,W
 2026-12-22,cfb,Delaware,Miami (OH),1,-4.0,0.55,4.55,9,28,19,W
 2026-12-22,cfb,Toledo,Georgia Southern,1,13.5,11.47,-2.03,13,21,8,W
+2026-12-22,nba,Detroit Pistons,Oklahoma City Thunder,0,-1.5,-0.59,0.91,127,117,-10,L
 2026-12-22,nba,Toronto Raptors,Washington Wizards,0,-1.5,-0.7,0.8,102,109,7,W

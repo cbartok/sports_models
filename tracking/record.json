@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22 07:35 PM PST",
+  "updated_at": "2026-12-22 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 485,
-        "l": 450,
+        "l": 451,
         "p": 0
       },
       "edge_1": {
         "w": 303,
-        "l": 282,
+        "l": 283,
         "p": 0
       },
       "edge_2": {
@@ -103,7 +103,7 @@
     "nba": {
       "all": {
         "w": 56,
-        "l": 58,
+        "l": 59,
         "p": 0
       },
       "edge_1": {
@@ -149,14 +149,6 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 1.22
-      },
-      "2026-12-22|Oklahoma|SMU": {
-        "game_date": "2026-12-22",
-        "away_name": "Oklahoma",
-        "home_name": "SMU",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 2.42
       },
       "2026-12-22|Evansville|Valparaiso": {
         "game_date": "2026-12-22",
@@ -598,14 +590,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-22|Detroit Pistons|Oklahoma City Thunder": {
-        "game_date": "2026-12-22",
-        "away_name": "Detroit Pistons",
-        "home_name": "Oklahoma City Thunder",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.59
-      },
       "2026-12-22|Dallas Mavericks|Golden State Warriors": {
         "game_date": "2026-12-22",
         "away_name": "Dallas Mavericks",

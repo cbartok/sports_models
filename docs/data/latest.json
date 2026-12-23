@@ -1304,9 +1304,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:50 - 2nd",
-      "away_score": 40,
-      "home_score": 47,
+      "status_detail": "1:09 - 2nd",
+      "away_score": 59,
+      "home_score": 64,
       "pick_result": null
     },
     {
@@ -1345,11 +1345,11 @@
       "difference": -1.08,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "1:33 - 2nd",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 51,
-      "home_score": 69,
-      "pick_result": null
+      "home_score": 73,
+      "pick_result": "L"
     },
     {
       "date": "Dec 22",
@@ -1367,9 +1367,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:04 - 2nd",
-      "away_score": 50,
-      "home_score": 50,
+      "status_detail": "7:50 - 2nd",
+      "away_score": 61,
+      "home_score": 67,
       "pick_result": null
     },
     {
@@ -1388,9 +1388,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:25 - 2nd",
-      "away_score": 53,
-      "home_score": 66,
+      "status_detail": "4:25 - 2nd",
+      "away_score": 62,
+      "home_score": 79,
       "pick_result": null
     },
     {
@@ -1411,9 +1411,9 @@
         "C. Chandler (G, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "12:45 - 2nd",
-      "away_score": 27,
-      "home_score": 59,
+      "status_detail": "5:20 - 2nd",
+      "away_score": 40,
+      "home_score": 71,
       "pick_result": null
     },
     {
@@ -1432,9 +1432,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:47 - 2nd",
-      "away_score": 42,
-      "home_score": 41,
+      "status_detail": "3:42 - 2nd",
+      "away_score": 54,
+      "home_score": 59,
       "pick_result": null
     },
     {
@@ -1453,9 +1453,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:16 - 1st",
-      "away_score": 28,
-      "home_score": 33,
+      "status_detail": "0:00 - 1st",
+      "away_score": 47,
+      "home_score": 41,
       "pick_result": null
     },
     {
@@ -1474,9 +1474,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:16 - 1st",
-      "away_score": 26,
-      "home_score": 34,
+      "status_detail": "Halftime",
+      "away_score": 35,
+      "home_score": 55,
       "pick_result": null
     },
     {
@@ -1495,9 +1495,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "5:53 - 1st",
-      "away_score": 29,
-      "home_score": 20,
+      "status_detail": "Halftime",
+      "away_score": 36,
+      "home_score": 26,
       "pick_result": null
     },
     {
@@ -1516,9 +1516,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:53 - 1st",
-      "away_score": 23,
-      "home_score": 22,
+      "status_detail": "Halftime",
+      "away_score": 42,
+      "home_score": 37,
       "pick_result": null
     },
     {
@@ -1537,9 +1537,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:33 - 1st",
-      "away_score": 15,
-      "home_score": 15,
+      "status_detail": "1:25 - 1st",
+      "away_score": 27,
+      "home_score": 24,
       "pick_result": null
     },
     {
@@ -1558,9 +1558,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "12:28 - 1st",
-      "away_score": 8,
-      "home_score": 19,
+      "status_detail": "6:33 - 1st",
+      "away_score": 15,
+      "home_score": 26,
       "pick_result": null
     },
     {
@@ -1585,5 +1585,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-22 07:28 PM PST"
+  "scores_updated_at": "2026-12-22 07:48 PM PST"
 }
