@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 08:28 AM PST",
+  "updated_at": "2026-12-23 08:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -147,7 +147,7 @@
         "away_name": "NJIT",
         "home_name": "Wagner",
         "neutral": 0,
-        "spread": 5.5,
+        "spread": 4.5,
         "prediction": 6.12
       },
       "2026-12-23|Ohio|Robert Morris": {
@@ -229,7 +229,7 @@
         "away_name": "Louisiana",
         "home_name": "Jacksonville State",
         "neutral": 1,
-        "spread": -4.0,
+        "spread": -5.5,
         "prediction": -1.67
       },
       "2026-12-23|Stanford|Oregon State": {

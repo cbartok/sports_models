@@ -12,9 +12,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 5.5,
+      "spread": 4.5,
       "prediction": 6.12,
-      "difference": 0.62,
+      "difference": 1.62,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -192,5 +192,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-23 08:28 AM PST"
+  "scores_updated_at": "2026-12-23 08:48 AM PST"
 }

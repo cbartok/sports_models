@@ -34,14 +34,14 @@
       "away_name": "Louisiana",
       "home_name": "Jacksonville State",
       "neutral": 1,
-      "spread": -4.0,
+      "spread": -5.5,
       "prediction": -1.67,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
       "semi_home_team": "Louisiana",
       "semi_home_dist_mi": 112.0,
       "semi_home_adj": -0.37,
-      "difference": 2.33,
+      "difference": 3.83,
       "is_bowl": 1,
       "is_cfp": 0,
       "start_time_utc": "2026-12-23T19:00:00Z",
@@ -375,5 +375,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-23 08:08 AM PST"
+  "scores_updated_at": "2026-12-23 08:48 AM PST"
 }
