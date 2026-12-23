@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23 02:35 PM PST",
+  "updated_at": "2026-12-23 02:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 494,
-        "l": 457,
+        "l": 458,
         "p": 0
       },
       "edge_1": {
         "w": 309,
-        "l": 285,
+        "l": 286,
         "p": 0
       },
       "edge_2": {
         "w": 153,
-        "l": 146,
+        "l": 147,
         "p": 0
       },
       "edge_3": {
         "w": 67,
-        "l": 61,
+        "l": 62,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-23|New Mexico|Boise State": {
-        "game_date": "2026-12-23",
-        "away_name": "New Mexico",
-        "home_name": "Boise State",
-        "neutral": 1,
-        "spread": -3.5,
-        "prediction": 0.03
-      },
       "2026-12-23|Marquette|Butler": {
         "game_date": "2026-12-23",
         "away_name": "Marquette",
@@ -163,7 +155,7 @@
         "away_name": "Santa Clara",
         "home_name": "Oregon State",
         "neutral": 1,
-        "spread": 2.5,
+        "spread": 3.5,
         "prediction": 1.51
       },
       "2026-12-23|Southeastern Louisiana|Dayton": {
@@ -579,7 +571,7 @@
         "away_name": "Utah Jazz",
         "home_name": "New York Knicks",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 8.5,
         "prediction": 8.48
       },
       "2026-12-23|Houston Rockets|Philadelphia 76ers": {
