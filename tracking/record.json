@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 04:36 PM PST",
+  "updated_at": "2026-12-22 04:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -403,7 +403,7 @@
         "away_name": "Chicago State",
         "home_name": "Missouri",
         "neutral": 0,
-        "spread": 28.5,
+        "spread": 29.5,
         "prediction": 30.71
       },
       "2026-12-22|Houston Christian|TCU": {
@@ -523,7 +523,7 @@
         "away_name": "Pacific",
         "home_name": "Sacramento State",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -1.5,
         "prediction": -1.82
       },
       "2026-12-22|UC-Davis|Seattle": {
@@ -547,7 +547,7 @@
         "away_name": "Western Michigan",
         "home_name": "USC",
         "neutral": 0,
-        "spread": 21.5,
+        "spread": 22.5,
         "prediction": 21.66
       },
       "2026-12-22|Alabama State|Hawaii": {
