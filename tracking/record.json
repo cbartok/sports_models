@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 01:08 PM PST",
+  "updated_at": "2026-12-23 01:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -563,7 +563,7 @@
         "away_name": "Cleveland Cavaliers",
         "home_name": "Washington Wizards",
         "neutral": 0,
-        "spread": -8.5,
+        "spread": -9.5,
         "prediction": -7.82
       },
       "2026-12-23|Portland Trail Blazers|Boston Celtics": {
@@ -635,7 +635,7 @@
         "away_name": "Indiana Pacers",
         "home_name": "Phoenix Suns",
         "neutral": 0,
-        "spread": 2.5,
+        "spread": 1.5,
         "prediction": 2.44
       },
       "2026-12-23|Denver Nuggets|Los Angeles Lakers": {
