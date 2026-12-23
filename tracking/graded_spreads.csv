@@ -974,7 +974,9 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-21,nfl,New England,Kansas City,0,11.5,12.55,1.05,23,20,-3,L
 2026-12-22,cbb,Alabama A&M,NC State,0,28.5,27.28,-1.22,42,88,46,L
 2026-12-22,cbb,American,Penn,0,5.5,5.73,0.23,57,73,16,W
+2026-12-22,cbb,Bethune-Cookman,Florida State,0,21.5,16.0,-5.5,73,76,3,W
 2026-12-22,cbb,Binghamton,Syracuse,0,28.5,30.48,1.98,44,92,48,W
+2026-12-22,cbb,Buffalo,Rhode Island,0,6.5,8.61,2.11,59,67,8,W
 2026-12-22,cbb,Cal State Bakersfield,San Diego,0,9.5,8.58,-0.92,72,76,4,W
 2026-12-22,cbb,Charleston Southern,IUPUI,0,5.5,3.98,-1.52,78,98,20,L
 2026-12-22,cbb,Coastal Carolina,William & Mary,0,7.5,6.37,-1.13,80,88,8,L
@@ -987,6 +989,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cbb,Louisiana,LSU,0,27.5,29.96,2.46,66,83,17,L
 2026-12-22,cbb,Maryland-Eastern Shore,Liberty,0,25.5,26.06,0.56,50,97,47,W
 2026-12-22,cbb,Mississippi Valley State,Ohio State,0,32.5,35.53,3.03,55,74,19,L
+2026-12-22,cbb,Norfolk State,Drexel,0,7.5,10.76,3.26,73,77,4,L
 2026-12-22,cbb,North Carolina A&T,Charlotte,0,15.5,16.11,0.61,70,89,19,W
 2026-12-22,cbb,North Carolina Central,South Carolina,0,27.5,26.88,-0.62,62,98,36,L
 2026-12-22,cbb,North Dakota,Colorado,0,20.5,19.94,-0.56,58,106,48,L
