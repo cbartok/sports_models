@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 11:05 AM PST",
+  "updated_at": "2026-12-23 11:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -195,7 +195,7 @@
         "away_name": "Southeastern Louisiana",
         "home_name": "Dayton",
         "neutral": 0,
-        "spread": 17.5,
+        "spread": 16.5,
         "prediction": 15.92
       },
       "2026-12-23|Idaho|Arizona State": {
@@ -627,7 +627,7 @@
         "away_name": "Toronto Raptors",
         "home_name": "Memphis Grizzlies",
         "neutral": 0,
-        "spread": 7.5,
+        "spread": 6.5,
         "prediction": 7.07
       },
       "2026-12-23|Minnesota Timberwolves|Milwaukee Bucks": {
@@ -635,7 +635,7 @@
         "away_name": "Minnesota Timberwolves",
         "home_name": "Milwaukee Bucks",
         "neutral": 0,
-        "spread": -10.5,
+        "spread": -11.5,
         "prediction": -9.5
       },
       "2026-12-23|Oklahoma City Thunder|New Orleans Pelicans": {
