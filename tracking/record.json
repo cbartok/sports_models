@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22 08:08 PM PST",
+  "updated_at": "2026-12-22 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 487,
+        "w": 488,
         "l": 453,
         "p": 0
       },
       "edge_1": {
-        "w": 305,
+        "w": 306,
         "l": 284,
         "p": 0
       },
       "edge_2": {
-        "w": 150,
+        "w": 151,
         "l": 145,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Evansville|Valparaiso": {
-        "game_date": "2026-12-22",
-        "away_name": "Evansville",
-        "home_name": "Valparaiso",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 8.44
-      },
       "2026-12-22|Cal Poly|UNLV": {
         "game_date": "2026-12-22",
         "away_name": "Cal Poly",
