@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-23 01:05 PM PST",
+  "updated_at": "2026-12-23 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 493,
-        "l": 456,
+        "l": 457,
         "p": 0
       },
       "edge_1": {
         "w": 308,
-        "l": 284,
+        "l": 285,
         "p": 0
       },
       "edge_2": {
         "w": 153,
-        "l": 145,
+        "l": 146,
         "p": 0
       },
       "edge_3": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-23|Ohio|Robert Morris": {
-        "game_date": "2026-12-23",
-        "away_name": "Ohio",
-        "home_name": "Robert Morris",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -3.92
-      },
       "2026-12-23|Georgetown|UConn": {
         "game_date": "2026-12-23",
         "away_name": "Georgetown",
