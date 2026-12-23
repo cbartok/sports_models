@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22 06:08 PM PST",
+  "updated_at": "2026-12-22 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 474,
-        "l": 444,
+        "w": 478,
+        "l": 448,
         "p": 0
       },
       "edge_1": {
-        "w": 296,
-        "l": 278,
+        "w": 297,
+        "l": 281,
         "p": 0
       },
       "edge_2": {
-        "w": 145,
-        "l": 141,
+        "w": 146,
+        "l": 143,
         "p": 0
       },
       "edge_3": {
         "w": 66,
-        "l": 59,
+        "l": 60,
         "p": 0
       }
     },
@@ -142,62 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Bryant|George Mason": {
-        "game_date": "2026-12-22",
-        "away_name": "Bryant",
-        "home_name": "George Mason",
-        "neutral": 0,
-        "spread": 18.5,
-        "prediction": 18.05
-      },
-      "2026-12-22|Central Michigan|Arkansas": {
-        "game_date": "2026-12-22",
-        "away_name": "Central Michigan",
-        "home_name": "Arkansas",
-        "neutral": 0,
-        "spread": 29.5,
-        "prediction": 28.71
-      },
-      "2026-12-22|Elon|Radford": {
-        "game_date": "2026-12-22",
-        "away_name": "Elon",
-        "home_name": "Radford",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.25
-      },
-      "2026-12-22|Longwood|Georgia Tech": {
-        "game_date": "2026-12-22",
-        "away_name": "Longwood",
-        "home_name": "Georgia Tech",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 8.29
-      },
-      "2026-12-22|Marist|Cincinnati": {
-        "game_date": "2026-12-22",
-        "away_name": "Marist",
-        "home_name": "Cincinnati",
-        "neutral": 0,
-        "spread": 29.5,
-        "prediction": 32.05
-      },
-      "2026-12-22|Morgan State|VCU": {
-        "game_date": "2026-12-22",
-        "away_name": "Morgan State",
-        "home_name": "VCU",
-        "neutral": 0,
-        "spread": 35.5,
-        "prediction": 34.8
-      },
-      "2026-12-22|St. Joseph's|Penn State": {
-        "game_date": "2026-12-22",
-        "away_name": "St. Joseph's",
-        "home_name": "Penn State",
-        "neutral": 1,
-        "spread": -1.5,
-        "prediction": 2.08
-      },
       "2026-12-22|Mercer|Tennessee Tech": {
         "game_date": "2026-12-22",
         "away_name": "Mercer",
@@ -205,14 +149,6 @@
         "neutral": 0,
         "spread": 13.5,
         "prediction": 10.8
-      },
-      "2026-12-22|UC-San Diego|San Jose State": {
-        "game_date": "2026-12-22",
-        "away_name": "UC-San Diego",
-        "home_name": "San Jose State",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 6.1
       },
       "2026-12-22|Canisius|DePaul": {
         "game_date": "2026-12-22",

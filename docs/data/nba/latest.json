@@ -11,7 +11,7 @@
       "start_time_pt": "4:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "11:16 - 4th",
+      "status_detail": "2:46 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "WAS",
       "away_name": "Toronto Raptors",
       "home_name": "Washington Wizards",
-      "away_score": 85,
-      "home_score": 78,
+      "away_score": 93,
+      "home_score": 96,
       "spread": -1.5,
       "prediction": -0.7,
       "difference": 0.8,
@@ -48,7 +48,7 @@
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "3:01 - 2nd",
+      "status_detail": "Halftime",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -56,8 +56,8 @@
       "home_abbr": "OKC",
       "away_name": "Detroit Pistons",
       "home_name": "Oklahoma City Thunder",
-      "away_score": 57,
-      "home_score": 54,
+      "away_score": 69,
+      "home_score": 60,
       "spread": -1.5,
       "prediction": -0.59,
       "difference": 0.91,
@@ -118,5 +118,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-22 06:08 PM PST"
+  "scores_updated_at": "2026-12-22 06:28 PM PST"
 }

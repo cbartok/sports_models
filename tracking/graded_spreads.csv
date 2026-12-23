@@ -976,21 +976,27 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cbb,American,Penn,0,5.5,5.73,0.23,57,73,16,W
 2026-12-22,cbb,Bethune-Cookman,Florida State,0,21.5,16.0,-5.5,73,76,3,W
 2026-12-22,cbb,Binghamton,Syracuse,0,28.5,30.48,1.98,44,92,48,W
+2026-12-22,cbb,Bryant,George Mason,0,18.5,18.05,-0.45,63,77,14,W
 2026-12-22,cbb,Buffalo,Rhode Island,0,6.5,8.61,2.11,59,67,8,W
 2026-12-22,cbb,Cal State Bakersfield,San Diego,0,9.5,8.58,-0.92,72,76,4,W
+2026-12-22,cbb,Central Michigan,Arkansas,0,29.5,28.71,-0.79,57,88,31,L
 2026-12-22,cbb,Charleston Southern,IUPUI,0,5.5,3.98,-1.52,78,98,20,L
 2026-12-22,cbb,Coastal Carolina,William & Mary,0,7.5,6.37,-1.13,80,88,8,L
 2026-12-22,cbb,Colgate,Clemson,0,14.5,12.51,-1.99,61,72,11,W
 2026-12-22,cbb,Coppin State,James Madison,0,20.5,20.08,-0.42,57,70,13,W
+2026-12-22,cbb,Elon,Radford,0,1.5,2.25,0.75,73,77,4,W
 2026-12-22,cbb,Fairfield,New Hampshire,0,-3.5,-1.08,2.42,70,66,-4,L
 2026-12-22,cbb,Fairleigh Dickinson,Indiana,0,34.5,35.41,0.91,61,92,31,L
 2026-12-22,cbb,Furman,ETSU,0,1.5,-0.58,-2.08,84,86,2,L
 2026-12-22,cbb,Indiana State,Kansas,0,32.5,36.78,4.28,61,91,30,L
 2026-12-22,cbb,Jackson State,Louisiana Tech,0,12.5,10.53,-1.97,52,65,13,L
 2026-12-22,cbb,LIU,San Diego State,0,27.5,26.4,-1.1,49,86,37,L
+2026-12-22,cbb,Longwood,Georgia Tech,0,10.5,8.29,-2.21,74,84,10,W
 2026-12-22,cbb,Louisiana,LSU,0,27.5,29.96,2.46,66,83,17,L
+2026-12-22,cbb,Marist,Cincinnati,0,29.5,32.05,2.55,55,73,18,L
 2026-12-22,cbb,Maryland-Eastern Shore,Liberty,0,25.5,26.06,0.56,50,97,47,W
 2026-12-22,cbb,Mississippi Valley State,Ohio State,0,32.5,35.53,3.03,55,74,19,L
+2026-12-22,cbb,Morgan State,VCU,0,35.5,34.8,-0.7,71,100,29,W
 2026-12-22,cbb,Norfolk State,Drexel,0,7.5,10.76,3.26,73,77,4,L
 2026-12-22,cbb,North Carolina A&T,Charlotte,0,15.5,16.11,0.61,70,89,19,W
 2026-12-22,cbb,North Carolina Central,South Carolina,0,27.5,26.88,-0.62,62,98,36,L
@@ -1005,12 +1011,14 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cbb,South Florida,College of Charleston,0,-2.5,-3.13,-0.63,86,81,-5,W
 2026-12-22,cbb,Southern Illinois,Drake,0,4.5,2.94,-1.56,70,79,9,L
 2026-12-22,cbb,Southern Miss,Ole Miss,1,27.5,24.24,-3.26,56,85,29,L
+2026-12-22,cbb,St. Joseph's,Penn State,1,-1.5,2.08,3.58,66,55,-11,L
 2026-12-22,cbb,Stonehill,Boston College,0,23.5,20.3,-3.2,55,57,2,W
 2026-12-22,cbb,Stony Brook,Brown,0,-5.5,-4.62,0.88,71,78,7,W
 2026-12-22,cbb,Temple,Princeton,0,1.5,1.98,0.48,78,67,-11,L
 2026-12-22,cbb,Texas Southern,Rice,0,13.5,14.27,0.77,83,79,-4,L
 2026-12-22,cbb,Towson,UCF,0,10.5,11.84,1.34,48,83,35,W
 2026-12-22,cbb,UC-Riverside,UCLA,0,28.5,32.79,4.29,50,82,32,W
+2026-12-22,cbb,UC-San Diego,San Jose State,0,7.5,6.1,-1.4,67,83,16,L
 2026-12-22,cbb,UCSB,Fresno State,0,-4.5,-8.36,-3.86,56,68,12,L
 2026-12-22,cbb,UT-Martin,Davidson,0,8.5,10.77,2.27,79,98,19,W
 2026-12-22,cbb,Western Carolina,Wofford,0,-1.5,-0.84,0.66,84,72,-12,L
