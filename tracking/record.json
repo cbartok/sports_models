@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 09:08 AM PST",
+  "updated_at": "2026-12-23 09:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -147,7 +147,7 @@
         "away_name": "NJIT",
         "home_name": "Wagner",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 5.5,
         "prediction": 6.12
       },
       "2026-12-23|Ohio|Robert Morris": {
@@ -179,7 +179,7 @@
         "away_name": "Marquette",
         "home_name": "Butler",
         "neutral": 0,
-        "spread": -7.5,
+        "spread": -8.5,
         "prediction": -8.48
       },
       "2026-12-23|Santa Clara|Oregon State": {
@@ -221,7 +221,7 @@
         "away_name": "Liberty",
         "home_name": "New Mexico",
         "neutral": 1,
-        "spread": -4.0,
+        "spread": -3.0,
         "prediction": -0.32
       },
       "2026-12-23|Louisiana|Jacksonville State": {
@@ -245,7 +245,7 @@
         "away_name": "UTSA",
         "home_name": "Air Force",
         "neutral": 1,
-        "spread": 10.0,
+        "spread": 9.5,
         "prediction": -0.56
       },
       "2026-12-24|San Diego State|UNLV": {
