@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22 06:05 PM PST",
+  "updated_at": "2026-12-22 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 470,
-        "l": 438,
+        "w": 474,
+        "l": 444,
         "p": 0
       },
       "edge_1": {
-        "w": 293,
-        "l": 274,
+        "w": 296,
+        "l": 278,
         "p": 0
       },
       "edge_2": {
-        "w": 144,
-        "l": 139,
+        "w": 145,
+        "l": 141,
         "p": 0
       },
       "edge_3": {
-        "w": 65,
-        "l": 58,
+        "w": 66,
+        "l": 59,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Providence|Villanova": {
-        "game_date": "2026-12-22",
-        "away_name": "Providence",
-        "home_name": "Villanova",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 3.15
-      },
       "2026-12-22|Bryant|George Mason": {
         "game_date": "2026-12-22",
         "away_name": "Bryant",
@@ -173,22 +165,6 @@
         "neutral": 0,
         "spread": 1.5,
         "prediction": 2.25
-      },
-      "2026-12-22|Fairleigh Dickinson|Indiana": {
-        "game_date": "2026-12-22",
-        "away_name": "Fairleigh Dickinson",
-        "home_name": "Indiana",
-        "neutral": 0,
-        "spread": 34.5,
-        "prediction": 35.41
-      },
-      "2026-12-22|Furman|ETSU": {
-        "game_date": "2026-12-22",
-        "away_name": "Furman",
-        "home_name": "ETSU",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.58
       },
       "2026-12-22|Longwood|Georgia Tech": {
         "game_date": "2026-12-22",
@@ -214,30 +190,6 @@
         "spread": 35.5,
         "prediction": 34.8
       },
-      "2026-12-22|Samford|Chattanooga": {
-        "game_date": "2026-12-22",
-        "away_name": "Samford",
-        "home_name": "Chattanooga",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 2.08
-      },
-      "2026-12-22|South Florida|College of Charleston": {
-        "game_date": "2026-12-22",
-        "away_name": "South Florida",
-        "home_name": "College of Charleston",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -3.13
-      },
-      "2026-12-22|Southern Illinois|Drake": {
-        "game_date": "2026-12-22",
-        "away_name": "Southern Illinois",
-        "home_name": "Drake",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 2.94
-      },
       "2026-12-22|St. Joseph's|Penn State": {
         "game_date": "2026-12-22",
         "away_name": "St. Joseph's",
@@ -245,38 +197,6 @@
         "neutral": 1,
         "spread": -1.5,
         "prediction": 2.08
-      },
-      "2026-12-22|Stonehill|Boston College": {
-        "game_date": "2026-12-22",
-        "away_name": "Stonehill",
-        "home_name": "Boston College",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 20.3
-      },
-      "2026-12-22|Temple|Princeton": {
-        "game_date": "2026-12-22",
-        "away_name": "Temple",
-        "home_name": "Princeton",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.98
-      },
-      "2026-12-22|UCSB|Fresno State": {
-        "game_date": "2026-12-22",
-        "away_name": "UCSB",
-        "home_name": "Fresno State",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -8.36
-      },
-      "2026-12-22|Wright State|Miami (OH)": {
-        "game_date": "2026-12-22",
-        "away_name": "Wright State",
-        "home_name": "Miami (OH)",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 3.15
       },
       "2026-12-22|Mercer|Tennessee Tech": {
         "game_date": "2026-12-22",
