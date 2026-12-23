@@ -1049,5 +1049,6 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cfb,Arizona State,Washington,1,9.5,7.52,-1.98,23,41,18,L
 2026-12-22,cfb,Delaware,Miami (OH),1,-4.0,0.55,4.55,9,28,19,W
 2026-12-22,cfb,Toledo,Georgia Southern,1,13.5,11.47,-2.03,13,21,8,W
+2026-12-22,nba,Dallas Mavericks,Golden State Warriors,0,-3.5,-2.56,0.94,128,118,-10,L
 2026-12-22,nba,Detroit Pistons,Oklahoma City Thunder,0,-1.5,-0.59,0.91,127,117,-10,L
 2026-12-22,nba,Toronto Raptors,Washington Wizards,0,-1.5,-0.7,0.8,102,109,7,W

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 09:48 PM PST",
+  "updated_at": "2026-12-22 10:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,7 +103,7 @@
     "nba": {
       "all": {
         "w": 56,
-        "l": 59,
+        "l": 60,
         "p": 0
       },
       "edge_1": {
@@ -493,16 +493,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-22|Dallas Mavericks|Golden State Warriors": {
-        "game_date": "2026-12-22",
-        "away_name": "Dallas Mavericks",
-        "home_name": "Golden State Warriors",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -2.56
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }
