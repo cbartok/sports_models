@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 12:02 PM PST",
+  "updated_at": "2026-12-23 12:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -603,7 +603,7 @@
         "away_name": "Chicago Bulls",
         "home_name": "Miami Heat",
         "neutral": 0,
-        "spread": 9.5,
+        "spread": 8.5,
         "prediction": 9.63
       },
       "2026-12-23|Utah Jazz|New York Knicks": {
@@ -644,7 +644,7 @@
         "home_name": "New Orleans Pelicans",
         "neutral": 0,
         "spread": -2.5,
-        "prediction": -5.07
+        "prediction": -4.88
       },
       "2026-12-23|Indiana Pacers|Phoenix Suns": {
         "game_date": "2026-12-23",
