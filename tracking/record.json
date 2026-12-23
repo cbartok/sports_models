@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 09:28 AM PST",
+  "updated_at": "2026-12-23 09:35 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -572,15 +572,15 @@
         "home_name": "Orlando Magic",
         "neutral": 0,
         "spread": 3.5,
-        "prediction": 4.86
+        "prediction": 5.08
       },
       "2026-12-23|Cleveland Cavaliers|Washington Wizards": {
         "game_date": "2026-12-23",
         "away_name": "Cleveland Cavaliers",
         "home_name": "Washington Wizards",
         "neutral": 0,
-        "spread": -7.5,
-        "prediction": -5.08
+        "spread": -8.5,
+        "prediction": -5.02
       },
       "2026-12-23|Portland Trail Blazers|Boston Celtics": {
         "game_date": "2026-12-23",
@@ -636,7 +636,7 @@
         "home_name": "Milwaukee Bucks",
         "neutral": 0,
         "spread": -10.5,
-        "prediction": -9.39
+        "prediction": -9.5
       },
       "2026-12-23|Oklahoma City Thunder|New Orleans Pelicans": {
         "game_date": "2026-12-23",
@@ -652,7 +652,7 @@
         "home_name": "Phoenix Suns",
         "neutral": 0,
         "spread": 2.5,
-        "prediction": 2.86
+        "prediction": 2.41
       },
       "2026-12-23|Denver Nuggets|Los Angeles Lakers": {
         "game_date": "2026-12-23",
