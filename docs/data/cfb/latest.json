@@ -17,34 +17,44 @@
       "difference": 3.18,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-24T02:00Z",
+      "start_time_utc": "2026-12-24T02:00:00Z",
       "start_time_pt": "6:00 PM PT",
       "open_spread": -3.0,
       "spread_move": -0.5,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 23",
       "away_name": "Louisiana",
       "home_name": "Jacksonville State",
       "neutral": 1,
-      "spread": -3.5,
+      "spread": -4.0,
       "prediction": -1.67,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
       "semi_home_team": "Louisiana",
       "semi_home_dist_mi": 112.0,
       "semi_home_adj": -0.37,
-      "difference": 1.83,
+      "difference": 2.33,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-23T19:00Z",
+      "start_time_utc": "2026-12-23T19:00:00Z",
       "start_time_pt": "11:00 AM PT",
       "open_spread": -3.0,
       "spread_move": -0.5,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 23",
@@ -61,12 +71,17 @@
       "difference": 9.02,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-24T00:30Z",
+      "start_time_utc": "2026-12-24T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "open_spread": 2.5,
       "spread_move": -1.0,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 23",
@@ -83,12 +98,17 @@
       "difference": -10.56,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-23T22:30Z",
+      "start_time_utc": "2026-12-23T22:30:00Z",
       "start_time_pt": "2:30 PM PT",
       "open_spread": 8.5,
       "spread_move": 1.5,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 5:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 24",
@@ -354,5 +374,6 @@
       "away_injuries": [],
       "home_injuries": []
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-23 08:08 AM PST"
 }

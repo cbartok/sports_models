@@ -4,7 +4,7 @@
   "games": [
     {
       "date": "Dec 23",
-      "start_time_utc": "2026-12-23T18:00Z",
+      "start_time_utc": "2026-12-23T18:00:00Z",
       "start_time_pt": "10:00 AM PT",
       "away_name": "NJIT",
       "home_name": "Wagner",
@@ -12,15 +12,20 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 2.5,
+      "spread": 4.5,
       "prediction": 6.12,
-      "difference": 3.62,
+      "difference": 1.62,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 1:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 23",
-      "start_time_utc": "2026-12-23T19:00Z",
+      "start_time_utc": "2026-12-23T19:00:00Z",
       "start_time_pt": "11:00 AM PT",
       "away_name": "Ohio",
       "home_name": "Robert Morris",
@@ -32,11 +37,16 @@
       "prediction": -3.92,
       "difference": 2.58,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 23",
-      "start_time_utc": "2026-12-23T20:00Z",
+      "start_time_utc": "2026-12-23T20:00:00Z",
       "start_time_pt": "12:00 PM PT",
       "away_name": "Georgetown",
       "home_name": "UConn",
@@ -44,15 +54,20 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 15.5,
+      "spread": 13.5,
       "prediction": 15.45,
-      "difference": -0.05,
+      "difference": 1.95,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 3:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 23",
-      "start_time_utc": "2026-12-23T20:30Z",
+      "start_time_utc": "2026-12-23T20:30:00Z",
       "start_time_pt": "12:30 PM PT",
       "away_name": "New Mexico",
       "home_name": "Boise State",
@@ -60,15 +75,20 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": -2.5,
+      "spread": -3.5,
       "prediction": 0.03,
-      "difference": 2.53,
+      "difference": 3.53,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 3:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 23",
-      "start_time_utc": "2026-12-23T23:00Z",
+      "start_time_utc": "2026-12-23T23:00:00Z",
       "start_time_pt": "3:00 PM PT",
       "away_name": "Marquette",
       "home_name": "Butler",
@@ -76,15 +96,20 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": -8.5,
+      "spread": -7.5,
       "prediction": -8.48,
-      "difference": 0.02,
+      "difference": -0.98,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 6:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 23",
-      "start_time_utc": "2026-12-23T23:00Z",
+      "start_time_utc": "2026-12-23T23:00:00Z",
       "start_time_pt": "3:00 PM PT",
       "away_name": "Santa Clara",
       "home_name": "Oregon State",
@@ -96,11 +121,16 @@
       "prediction": 1.51,
       "difference": -0.99,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 6:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 23",
-      "start_time_utc": "2026-12-24T00:00Z",
+      "start_time_utc": "2026-12-24T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Southeastern Louisiana",
       "home_name": "Dayton",
@@ -108,15 +138,20 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 17.5,
+      "spread": 16.5,
       "prediction": 15.92,
-      "difference": -1.58,
+      "difference": -0.58,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 23",
-      "start_time_utc": "2026-12-24T01:00Z",
+      "start_time_utc": "2026-12-24T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_name": "Idaho",
       "home_name": "Arizona State",
@@ -128,11 +163,16 @@
       "prediction": 17.18,
       "difference": -4.32,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 23",
-      "start_time_utc": "2026-12-24T01:00Z",
+      "start_time_utc": "2026-12-24T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_name": "St. John's (NY)",
       "home_name": "Seton Hall",
@@ -140,11 +180,17 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": -8.5,
+      "spread": -7.5,
       "prediction": -5.52,
-      "difference": 2.98,
+      "difference": 1.98,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/23 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-23 08:08 AM PST"
 }
