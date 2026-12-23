@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-22 07:05 PM PST",
+  "updated_at": "2026-12-22 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 479,
-        "l": 448,
+        "w": 484,
+        "l": 450,
         "p": 0
       },
       "edge_1": {
-        "w": 298,
-        "l": 281,
+        "w": 302,
+        "l": 282,
         "p": 0
       },
       "edge_2": {
-        "w": 147,
-        "l": 143,
+        "w": 148,
+        "l": 144,
         "p": 0
       },
       "edge_3": {
@@ -142,62 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Canisius|DePaul": {
-        "game_date": "2026-12-22",
-        "away_name": "Canisius",
-        "home_name": "DePaul",
-        "neutral": 0,
-        "spread": 35.5,
-        "prediction": 34.72
-      },
-      "2026-12-22|Chicago State|Missouri": {
-        "game_date": "2026-12-22",
-        "away_name": "Chicago State",
-        "home_name": "Missouri",
-        "neutral": 0,
-        "spread": 28.5,
-        "prediction": 30.71
-      },
-      "2026-12-22|Houston Christian|TCU": {
-        "game_date": "2026-12-22",
-        "away_name": "Houston Christian",
-        "home_name": "TCU",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 22.42
-      },
-      "2026-12-22|Little Rock|Memphis": {
-        "game_date": "2026-12-22",
-        "away_name": "Little Rock",
-        "home_name": "Memphis",
-        "neutral": 0,
-        "spread": 16.5,
-        "prediction": 19.17
-      },
-      "2026-12-22|Purdue-Fort Wayne|Wisconsin": {
-        "game_date": "2026-12-22",
-        "away_name": "Purdue-Fort Wayne",
-        "home_name": "Wisconsin",
-        "neutral": 0,
-        "spread": 25.5,
-        "prediction": 26.72
-      },
-      "2026-12-22|St. Thomas|Stanford": {
-        "game_date": "2026-12-22",
-        "away_name": "St. Thomas",
-        "home_name": "Stanford",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 9.84
-      },
-      "2026-12-22|UMBC|Grand Canyon": {
-        "game_date": "2026-12-22",
-        "away_name": "UMBC",
-        "home_name": "Grand Canyon",
-        "neutral": 0,
-        "spread": 28.5,
-        "prediction": 29.76
-      },
       "2026-12-22|Creighton|Xavier": {
         "game_date": "2026-12-22",
         "away_name": "Creighton",
