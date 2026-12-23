@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 03:05 PM PST",
+  "updated_at": "2026-12-23 03:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -540,7 +540,7 @@
         "home_name": "Washington Wizards",
         "neutral": 0,
         "spread": -10.5,
-        "prediction": -7.82
+        "prediction": -9.18
       },
       "2026-12-23|Portland Trail Blazers|Boston Celtics": {
         "game_date": "2026-12-23",
@@ -548,7 +548,7 @@
         "home_name": "Boston Celtics",
         "neutral": 0,
         "spread": 10.5,
-        "prediction": 11.77
+        "prediction": 11.17
       },
       "2026-12-23|San Antonio Spurs|Brooklyn Nets": {
         "game_date": "2026-12-23",
@@ -564,7 +564,7 @@
         "home_name": "Miami Heat",
         "neutral": 0,
         "spread": 8.5,
-        "prediction": 9.63
+        "prediction": 9.57
       },
       "2026-12-23|Utah Jazz|New York Knicks": {
         "game_date": "2026-12-23",
@@ -580,7 +580,7 @@
         "home_name": "Philadelphia 76ers",
         "neutral": 0,
         "spread": -5.5,
-        "prediction": -11.85
+        "prediction": -11.62
       },
       "2026-12-23|Toronto Raptors|Memphis Grizzlies": {
         "game_date": "2026-12-23",
@@ -627,7 +627,7 @@
         "away_name": "Dallas Mavericks",
         "home_name": "Sacramento Kings",
         "neutral": 0,
-        "spread": -7.5,
+        "spread": -6.5,
         "prediction": -6.09
       },
       "2026-12-23|Golden State Warriors|LA Clippers": {
