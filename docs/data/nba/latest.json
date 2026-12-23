@@ -10,8 +10,8 @@
       "start_time_utc": "2026-12-23T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/22 - 7:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "5:42 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "WAS",
       "away_name": "Toronto Raptors",
       "home_name": "Washington Wizards",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 6,
+      "home_score": 18,
       "spread": -1.5,
       "prediction": -0.7,
       "difference": 0.8,
@@ -121,5 +121,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-22 04:08 PM PST"
+  "scores_updated_at": "2026-12-22 04:28 PM PST"
 }
