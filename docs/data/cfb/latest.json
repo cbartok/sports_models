@@ -17,16 +17,16 @@
       "difference": -1.98,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-23T01:30:00Z",
-      "start_time_pt": "5:30 PM PT",
+      "start_time_utc": "2026-12-23T01:40:00Z",
+      "start_time_pt": "5:40 PM PT",
       "open_spread": 6.0,
       "spread_move": 3.5,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/22 - 8:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "13:22 - 1st",
+      "away_score": 6,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -77,11 +77,11 @@
       "spread_move": 3.0,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "1:56 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 13,
       "home_score": 21,
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "date": "Dec 23",
@@ -370,5 +370,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-22 05:28 PM PST"
+  "scores_updated_at": "2026-12-22 05:48 PM PST"
 }
