@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22 08:28 PM PST",
+  "updated_at": "2026-12-22 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 488,
+        "w": 491,
         "l": 453,
         "p": 0
       },
       "edge_1": {
-        "w": 306,
+        "w": 307,
         "l": 284,
         "p": 0
       },
       "edge_2": {
-        "w": 151,
+        "w": 152,
         "l": 145,
         "p": 0
       },
@@ -149,30 +149,6 @@
         "neutral": 0,
         "spread": 11.5,
         "prediction": 11.83
-      },
-      "2026-12-22|North Dakota State|Cal State Northridge": {
-        "game_date": "2026-12-22",
-        "away_name": "North Dakota State",
-        "home_name": "Cal State Northridge",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.04
-      },
-      "2026-12-22|Pacific|Sacramento State": {
-        "game_date": "2026-12-22",
-        "away_name": "Pacific",
-        "home_name": "Sacramento State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -1.82
-      },
-      "2026-12-22|UC-Davis|Seattle": {
-        "game_date": "2026-12-22",
-        "away_name": "UC-Davis",
-        "home_name": "Seattle",
-        "neutral": 0,
-        "spread": 16.5,
-        "prediction": 13.89
       },
       "2026-12-22|Washington State|Eastern Washington": {
         "game_date": "2026-12-22",

@@ -1011,9 +1011,11 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cbb,North Carolina A&T,Charlotte,0,15.5,16.11,0.61,70,89,19,W
 2026-12-22,cbb,North Carolina Central,South Carolina,0,27.5,26.88,-0.62,62,98,36,L
 2026-12-22,cbb,North Dakota,Colorado,0,20.5,19.94,-0.56,58,106,48,L
+2026-12-22,cbb,North Dakota State,Cal State Northridge,0,5.5,6.04,0.54,74,90,16,W
 2026-12-22,cbb,Northeastern,California,0,16.5,15.53,-0.97,57,73,16,W
 2026-12-22,cbb,Oakland,Michigan State,0,28.5,32.41,3.91,57,100,43,W
 2026-12-22,cbb,Oklahoma,SMU,0,3.5,2.42,-1.08,51,73,22,L
+2026-12-22,cbb,Pacific,Sacramento State,0,-1.5,-1.82,-0.32,83,75,-8,W
 2026-12-22,cbb,Portland,Long Beach State,0,1.5,1.07,-0.43,83,75,-8,W
 2026-12-22,cbb,Presbyterian,Wake Forest,0,18.5,18.04,-0.46,76,94,18,W
 2026-12-22,cbb,Providence,Villanova,0,1.5,3.15,1.65,64,73,9,W
@@ -1031,6 +1033,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cbb,Temple,Princeton,0,1.5,1.98,0.48,78,67,-11,L
 2026-12-22,cbb,Texas Southern,Rice,0,13.5,14.27,0.77,83,79,-4,L
 2026-12-22,cbb,Towson,UCF,0,10.5,11.84,1.34,48,83,35,W
+2026-12-22,cbb,UC-Davis,Seattle,0,16.5,13.89,-2.61,71,85,14,W
 2026-12-22,cbb,UC-Riverside,UCLA,0,28.5,32.79,4.29,50,82,32,W
 2026-12-22,cbb,UC-San Diego,San Jose State,0,7.5,6.1,-1.4,67,83,16,L
 2026-12-22,cbb,UCSB,Fresno State,0,-4.5,-8.36,-3.86,56,68,12,L

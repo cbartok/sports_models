@@ -87,7 +87,7 @@
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "7:48 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -95,8 +95,8 @@
       "home_abbr": "GSW",
       "away_name": "Dallas Mavericks",
       "home_name": "Golden State Warriors",
-      "away_score": 66,
-      "home_score": 58,
+      "away_score": 82,
+      "home_score": 67,
       "spread": -3.5,
       "prediction": -2.56,
       "difference": 0.94,
@@ -118,5 +118,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-22 08:48 PM PST"
+  "scores_updated_at": "2026-12-22 09:08 PM PST"
 }
