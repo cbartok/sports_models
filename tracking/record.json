@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22 07:48 PM PST",
+  "updated_at": "2026-12-22 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 485,
-        "l": 451,
+        "w": 487,
+        "l": 453,
         "p": 0
       },
       "edge_1": {
-        "w": 303,
-        "l": 283,
+        "w": 305,
+        "l": 284,
         "p": 0
       },
       "edge_2": {
-        "w": 149,
-        "l": 144,
+        "w": 150,
+        "l": 145,
         "p": 0
       },
       "edge_3": {
         "w": 66,
-        "l": 60,
+        "l": 61,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Creighton|Xavier": {
-        "game_date": "2026-12-22",
-        "away_name": "Creighton",
-        "home_name": "Xavier",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 1.22
-      },
       "2026-12-22|Evansville|Valparaiso": {
         "game_date": "2026-12-22",
         "away_name": "Evansville",
@@ -157,30 +149,6 @@
         "neutral": 0,
         "spread": 10.5,
         "prediction": 8.44
-      },
-      "2026-12-22|Harvard|Saint Mary's": {
-        "game_date": "2026-12-22",
-        "away_name": "Harvard",
-        "home_name": "Saint Mary's",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 17.65
-      },
-      "2026-12-22|La Salle|BYU": {
-        "game_date": "2026-12-22",
-        "away_name": "La Salle",
-        "home_name": "BYU",
-        "neutral": 0,
-        "spread": 28.5,
-        "prediction": 29.79
-      },
-      "2026-12-22|Southern Utah|Utah": {
-        "game_date": "2026-12-22",
-        "away_name": "Southern Utah",
-        "home_name": "Utah",
-        "neutral": 0,
-        "spread": 15.5,
-        "prediction": 13.4
       },
       "2026-12-22|Cal Poly|UNLV": {
         "game_date": "2026-12-22",

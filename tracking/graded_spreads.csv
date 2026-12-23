@@ -986,14 +986,17 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cbb,Coastal Carolina,William & Mary,0,7.5,6.37,-1.13,80,88,8,L
 2026-12-22,cbb,Colgate,Clemson,0,14.5,12.51,-1.99,61,72,11,W
 2026-12-22,cbb,Coppin State,James Madison,0,20.5,20.08,-0.42,57,70,13,W
+2026-12-22,cbb,Creighton,Xavier,0,4.5,1.22,-3.28,65,71,6,L
 2026-12-22,cbb,Elon,Radford,0,1.5,2.25,0.75,73,77,4,W
 2026-12-22,cbb,Fairfield,New Hampshire,0,-3.5,-1.08,2.42,70,66,-4,L
 2026-12-22,cbb,Fairleigh Dickinson,Indiana,0,34.5,35.41,0.91,61,92,31,L
 2026-12-22,cbb,Furman,ETSU,0,1.5,-0.58,-2.08,84,86,2,L
+2026-12-22,cbb,Harvard,Saint Mary's,0,17.5,17.65,0.15,72,87,15,L
 2026-12-22,cbb,Houston Christian,TCU,0,23.5,22.42,-1.08,79,99,20,W
 2026-12-22,cbb,Indiana State,Kansas,0,32.5,36.78,4.28,61,91,30,L
 2026-12-22,cbb,Jackson State,Louisiana Tech,0,12.5,10.53,-1.97,52,65,13,L
 2026-12-22,cbb,LIU,San Diego State,0,27.5,26.4,-1.1,49,86,37,L
+2026-12-22,cbb,La Salle,BYU,0,28.5,29.79,1.29,49,78,29,W
 2026-12-22,cbb,Lehigh,Auburn,0,28.5,30.55,2.05,59,90,31,W
 2026-12-22,cbb,Little Rock,Memphis,0,16.5,19.17,2.67,67,102,35,W
 2026-12-22,cbb,Longwood,Georgia Tech,0,10.5,8.29,-2.21,74,84,10,W
@@ -1019,6 +1022,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,cbb,South Florida,College of Charleston,0,-2.5,-3.13,-0.63,86,81,-5,W
 2026-12-22,cbb,Southern Illinois,Drake,0,4.5,2.94,-1.56,70,79,9,L
 2026-12-22,cbb,Southern Miss,Ole Miss,1,27.5,24.24,-3.26,56,85,29,L
+2026-12-22,cbb,Southern Utah,Utah,0,15.5,13.4,-2.1,58,68,10,W
 2026-12-22,cbb,St. Joseph's,Penn State,1,-1.5,2.08,3.58,66,55,-11,L
 2026-12-22,cbb,St. Thomas,Stanford,0,9.5,9.84,0.34,59,72,13,W
 2026-12-22,cbb,Stonehill,Boston College,0,23.5,20.3,-3.2,55,57,2,W
