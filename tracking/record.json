@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 09:05 AM PST",
+  "updated_at": "2026-12-23 09:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -195,7 +195,7 @@
         "away_name": "Southeastern Louisiana",
         "home_name": "Dayton",
         "neutral": 0,
-        "spread": 16.5,
+        "spread": 17.5,
         "prediction": 15.92
       },
       "2026-12-23|Idaho|Arizona State": {
@@ -221,7 +221,7 @@
         "away_name": "Liberty",
         "home_name": "New Mexico",
         "neutral": 1,
-        "spread": -3.5,
+        "spread": -4.0,
         "prediction": -0.32
       },
       "2026-12-23|Louisiana|Jacksonville State": {
@@ -229,7 +229,7 @@
         "away_name": "Louisiana",
         "home_name": "Jacksonville State",
         "neutral": 1,
-        "spread": -5.5,
+        "spread": -6.0,
         "prediction": -1.67
       },
       "2026-12-23|Stanford|Oregon State": {
