@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 04:05 PM PST",
+  "updated_at": "2026-12-22 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 462,
+        "w": 463,
         "l": 433,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|Portland|Long Beach State": {
-        "game_date": "2026-12-22",
-        "away_name": "Portland",
-        "home_name": "Long Beach State",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.07
-      },
       "2026-12-22|American|Penn": {
         "game_date": "2026-12-22",
         "away_name": "American",
@@ -371,7 +363,7 @@
         "away_name": "UCSB",
         "home_name": "Fresno State",
         "neutral": 0,
-        "spread": -5.5,
+        "spread": -4.5,
         "prediction": -8.36
       },
       "2026-12-22|Wright State|Miami (OH)": {
