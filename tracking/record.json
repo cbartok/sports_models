@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 05:01 AM PST",
+  "updated_at": "2026-12-23 05:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -222,15 +222,15 @@
         "home_name": "New Mexico",
         "neutral": 1,
         "spread": -3.5,
-        "prediction": -0.37
+        "prediction": -0.32
       },
       "2026-12-23|Louisiana|Jacksonville State": {
         "game_date": "2026-12-23",
         "away_name": "Louisiana",
         "home_name": "Jacksonville State",
         "neutral": 1,
-        "spread": -3.0,
-        "prediction": -1.63
+        "spread": -3.5,
+        "prediction": -1.67
       },
       "2026-12-23|Stanford|Oregon State": {
         "game_date": "2026-12-23",
@@ -238,7 +238,7 @@
         "home_name": "Oregon State",
         "neutral": 1,
         "spread": 1.5,
-        "prediction": 10.53
+        "prediction": 10.52
       },
       "2026-12-23|UTSA|Air Force": {
         "game_date": "2026-12-23",
@@ -246,7 +246,7 @@
         "home_name": "Air Force",
         "neutral": 1,
         "spread": 10.0,
-        "prediction": -0.58
+        "prediction": -0.56
       },
       "2026-12-24|San Diego State|UNLV": {
         "game_date": "2026-12-24",
@@ -254,7 +254,7 @@
         "home_name": "UNLV",
         "neutral": 1,
         "spread": 2.5,
-        "prediction": 0.83
+        "prediction": 0.82
       },
       "2026-12-24|Wyoming|Tulane": {
         "game_date": "2026-12-24",
@@ -270,7 +270,7 @@
         "home_name": "North Carolina",
         "neutral": 1,
         "spread": 6.5,
-        "prediction": 1.7
+        "prediction": 1.69
       },
       "2026-12-26|James Madison|Pitt": {
         "game_date": "2026-12-26",
@@ -278,7 +278,7 @@
         "home_name": "Pitt",
         "neutral": 1,
         "spread": -4.5,
-        "prediction": -2.5
+        "prediction": -2.47
       },
       "2026-12-26|Marshall|Central Michigan": {
         "game_date": "2026-12-26",
@@ -286,7 +286,7 @@
         "home_name": "Central Michigan",
         "neutral": 1,
         "spread": -3.5,
-        "prediction": -0.11
+        "prediction": 0.01
       },
       "2026-12-26|Minnesota|UCF": {
         "game_date": "2026-12-26",
@@ -294,7 +294,7 @@
         "home_name": "UCF",
         "neutral": 1,
         "spread": 3.0,
-        "prediction": 0.63
+        "prediction": 0.56
       },
       "2026-12-26|Virginia|Northwestern": {
         "game_date": "2026-12-26",
@@ -302,15 +302,15 @@
         "home_name": "Northwestern",
         "neutral": 1,
         "spread": 2.5,
-        "prediction": 6.9
+        "prediction": 6.94
       },
       "2026-12-28|Army|Virginia Tech": {
         "game_date": "2026-12-28",
         "away_name": "Army",
         "home_name": "Virginia Tech",
         "neutral": 1,
-        "spread": 2.5,
-        "prediction": 2.35
+        "spread": 1.5,
+        "prediction": 2.38
       },
       "2026-12-28|Duke|Arizona": {
         "game_date": "2026-12-28",
@@ -325,16 +325,16 @@
         "away_name": "East Carolina",
         "home_name": "South Carolina",
         "neutral": 1,
-        "spread": 12.5,
-        "prediction": 21.3
+        "spread": 14.5,
+        "prediction": 21.68
       },
       "2026-12-29|Houston|Oregon": {
         "game_date": "2026-12-29",
         "away_name": "Houston",
         "home_name": "Oregon",
         "neutral": 1,
-        "spread": 4.0,
-        "prediction": 6.95
+        "spread": 3.5,
+        "prediction": 6.65
       },
       "2026-12-29|Oklahoma State|Clemson": {
         "game_date": "2026-12-29",
@@ -342,7 +342,7 @@
         "home_name": "Clemson",
         "neutral": 1,
         "spread": 2.5,
-        "prediction": -7.61
+        "prediction": -7.85
       },
       "2026-12-30|Louisville|Auburn": {
         "game_date": "2026-12-30",
