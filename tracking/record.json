@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22 05:05 PM PST",
+  "updated_at": "2026-12-22 05:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 463,
-        "l": 433,
+        "w": 468,
+        "l": 437,
         "p": 0
       },
       "edge_1": {
-        "w": 290,
-        "l": 270,
+        "w": 291,
+        "l": 273,
         "p": 0
       },
       "edge_2": {
-        "w": 141,
-        "l": 136,
+        "w": 142,
+        "l": 138,
         "p": 0
       },
       "edge_3": {
-        "w": 63,
-        "l": 56,
+        "w": 64,
+        "l": 57,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-22|American|Penn": {
-        "game_date": "2026-12-22",
-        "away_name": "American",
-        "home_name": "Penn",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 5.73
-      },
       "2026-12-22|Bethune-Cookman|Florida State": {
         "game_date": "2026-12-22",
         "away_name": "Bethune-Cookman",
@@ -166,30 +158,6 @@
         "spread": 6.5,
         "prediction": 8.61
       },
-      "2026-12-22|Indiana State|Kansas": {
-        "game_date": "2026-12-22",
-        "away_name": "Indiana State",
-        "home_name": "Kansas",
-        "neutral": 0,
-        "spread": 32.5,
-        "prediction": 36.78
-      },
-      "2026-12-22|LIU|San Diego State": {
-        "game_date": "2026-12-22",
-        "away_name": "LIU",
-        "home_name": "San Diego State",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 26.4
-      },
-      "2026-12-22|Louisiana|LSU": {
-        "game_date": "2026-12-22",
-        "away_name": "Louisiana",
-        "home_name": "LSU",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 29.96
-      },
       "2026-12-22|Norfolk State|Drexel": {
         "game_date": "2026-12-22",
         "away_name": "Norfolk State",
@@ -197,46 +165,6 @@
         "neutral": 0,
         "spread": 7.5,
         "prediction": 10.76
-      },
-      "2026-12-22|North Carolina A&T|Charlotte": {
-        "game_date": "2026-12-22",
-        "away_name": "North Carolina A&T",
-        "home_name": "Charlotte",
-        "neutral": 0,
-        "spread": 15.5,
-        "prediction": 16.11
-      },
-      "2026-12-22|Northeastern|California": {
-        "game_date": "2026-12-22",
-        "away_name": "Northeastern",
-        "home_name": "California",
-        "neutral": 0,
-        "spread": 16.5,
-        "prediction": 15.53
-      },
-      "2026-12-22|Oakland|Michigan State": {
-        "game_date": "2026-12-22",
-        "away_name": "Oakland",
-        "home_name": "Michigan State",
-        "neutral": 0,
-        "spread": 28.5,
-        "prediction": 32.41
-      },
-      "2026-12-22|Western Carolina|Wofford": {
-        "game_date": "2026-12-22",
-        "away_name": "Western Carolina",
-        "home_name": "Wofford",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.84
-      },
-      "2026-12-22|Wyoming|Loyola Marymount": {
-        "game_date": "2026-12-22",
-        "away_name": "Wyoming",
-        "home_name": "Loyola Marymount",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -4.71
       },
       "2026-12-22|Providence|Villanova": {
         "game_date": "2026-12-22",
@@ -403,7 +331,7 @@
         "away_name": "Chicago State",
         "home_name": "Missouri",
         "neutral": 0,
-        "spread": 29.5,
+        "spread": 28.5,
         "prediction": 30.71
       },
       "2026-12-22|Houston Christian|TCU": {
