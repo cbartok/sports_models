@@ -1053,3 +1053,4 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,nba,Dallas Mavericks,Golden State Warriors,0,-3.5,-2.56,0.94,128,118,-10,L
 2026-12-22,nba,Detroit Pistons,Oklahoma City Thunder,0,-1.5,-0.59,0.91,127,117,-10,L
 2026-12-22,nba,Toronto Raptors,Washington Wizards,0,-1.5,-0.7,0.8,102,109,7,W
+2026-12-23,cbb,NJIT,Wagner,0,5.5,6.12,0.62,69,71,2,L

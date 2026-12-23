@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23 12:05 PM PST",
+  "updated_at": "2026-12-23 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 493,
-        "l": 455,
+        "l": 456,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-23|NJIT|Wagner": {
-        "game_date": "2026-12-23",
-        "away_name": "NJIT",
-        "home_name": "Wagner",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.12
-      },
       "2026-12-23|Ohio|Robert Morris": {
         "game_date": "2026-12-23",
         "away_name": "Ohio",
