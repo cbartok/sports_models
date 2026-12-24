@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 07:08 PM PST",
+  "updated_at": "2026-12-23 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,22 +102,22 @@
     },
     "nba": {
       "all": {
-        "w": 57,
-        "l": 65,
+        "w": 59,
+        "l": 66,
         "p": 0
       },
       "edge_1": {
-        "w": 35,
-        "l": 41,
+        "w": 37,
+        "l": 42,
         "p": 0
       },
       "edge_2": {
-        "w": 17,
+        "w": 19,
         "l": 23,
         "p": 0
       },
       "edge_3": {
-        "w": 5,
+        "w": 6,
         "l": 12,
         "p": 0
       }
@@ -478,22 +478,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-23|Portland Trail Blazers|Boston Celtics": {
-        "game_date": "2026-12-23",
-        "away_name": "Portland Trail Blazers",
-        "home_name": "Boston Celtics",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 11.79
-      },
-      "2026-12-23|Houston Rockets|Philadelphia 76ers": {
-        "game_date": "2026-12-23",
-        "away_name": "Houston Rockets",
-        "home_name": "Philadelphia 76ers",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -11.62
-      },
       "2026-12-23|Toronto Raptors|Memphis Grizzlies": {
         "game_date": "2026-12-23",
         "away_name": "Toronto Raptors",
@@ -509,14 +493,6 @@
         "neutral": 0,
         "spread": -11.5,
         "prediction": -9.18
-      },
-      "2026-12-23|Oklahoma City Thunder|New Orleans Pelicans": {
-        "game_date": "2026-12-23",
-        "away_name": "Oklahoma City Thunder",
-        "home_name": "New Orleans Pelicans",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -4.88
       },
       "2026-12-23|Indiana Pacers|Phoenix Suns": {
         "game_date": "2026-12-23",
@@ -547,7 +523,7 @@
         "away_name": "Golden State Warriors",
         "home_name": "LA Clippers",
         "neutral": 0,
-        "spread": -6.5,
+        "spread": -5.5,
         "prediction": -3.34
       }
     },
