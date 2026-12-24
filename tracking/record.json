@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 04:08 PM PST",
+  "updated_at": "2026-12-23 04:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -179,7 +179,7 @@
         "away_name": "St. John's (NY)",
         "home_name": "Seton Hall",
         "neutral": 0,
-        "spread": -7.5,
+        "spread": -8.5,
         "prediction": -5.52
       }
     },
@@ -579,7 +579,7 @@
         "away_name": "Houston Rockets",
         "home_name": "Philadelphia 76ers",
         "neutral": 0,
-        "spread": -5.5,
+        "spread": -6.5,
         "prediction": -11.62
       },
       "2026-12-23|Toronto Raptors|Memphis Grizzlies": {
@@ -587,7 +587,7 @@
         "away_name": "Toronto Raptors",
         "home_name": "Memphis Grizzlies",
         "neutral": 0,
-        "spread": 7.5,
+        "spread": 6.5,
         "prediction": 8.28
       },
       "2026-12-23|Minnesota Timberwolves|Milwaukee Bucks": {
