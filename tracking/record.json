@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 08:08 AM PST",
+  "updated_at": "2026-12-24 08:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -148,7 +148,7 @@
         "away_name": "San Diego State",
         "home_name": "UNLV",
         "neutral": 1,
-        "spread": 3.0,
+        "spread": 3.5,
         "prediction": 0.98
       },
       "2026-12-24|Wyoming|Tulane": {
