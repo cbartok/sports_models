@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 04:28 PM PST",
+  "updated_at": "2026-12-23 04:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -588,7 +588,7 @@
         "home_name": "Memphis Grizzlies",
         "neutral": 0,
         "spread": 6.5,
-        "prediction": 8.28
+        "prediction": 8.8
       },
       "2026-12-23|Minnesota Timberwolves|Milwaukee Bucks": {
         "game_date": "2026-12-23",
@@ -596,7 +596,7 @@
         "home_name": "Milwaukee Bucks",
         "neutral": 0,
         "spread": -11.5,
-        "prediction": -9.5
+        "prediction": -9.18
       },
       "2026-12-23|Oklahoma City Thunder|New Orleans Pelicans": {
         "game_date": "2026-12-23",
