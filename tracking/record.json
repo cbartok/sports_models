@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 03:05 PM PST",
+  "updated_at": "2026-12-24 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -26,7 +26,7 @@
     "cfb": {
       "all": {
         "w": 16,
-        "l": 13,
+        "l": 14,
         "p": 0
       },
       "edge_1": {
@@ -150,14 +150,6 @@
         "neutral": 1,
         "spread": 6.5,
         "prediction": 0.98
-      },
-      "2026-12-24|Wyoming|Tulane": {
-        "game_date": "2026-12-24",
-        "away_name": "Wyoming",
-        "home_name": "Tulane",
-        "neutral": 1,
-        "spread": -1.5,
-        "prediction": -0.87
       },
       "2026-12-26|Illinois|North Carolina": {
         "game_date": "2026-12-26",
