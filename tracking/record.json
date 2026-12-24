@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 06:28 PM PST",
+  "updated_at": "2026-12-23 06:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,12 +103,12 @@
     "nba": {
       "all": {
         "w": 56,
-        "l": 62,
+        "l": 63,
         "p": 0
       },
       "edge_1": {
         "w": 34,
-        "l": 39,
+        "l": 40,
         "p": 0
       },
       "edge_2": {
@@ -486,14 +486,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-23|Charlotte Hornets|Orlando Magic": {
-        "game_date": "2026-12-23",
-        "away_name": "Charlotte Hornets",
-        "home_name": "Orlando Magic",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 5.08
-      },
       "2026-12-23|Portland Trail Blazers|Boston Celtics": {
         "game_date": "2026-12-23",
         "away_name": "Portland Trail Blazers",
@@ -572,7 +564,7 @@
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
         "spread": 3.5,
-        "prediction": 3.31
+        "prediction": 3.34
       },
       "2026-12-23|Dallas Mavericks|Sacramento Kings": {
         "game_date": "2026-12-23",
