@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 06:35 PM PST",
+  "updated_at": "2026-12-23 07:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,12 +103,12 @@
     "nba": {
       "all": {
         "w": 56,
-        "l": 63,
+        "l": 65,
         "p": 0
       },
       "edge_1": {
         "w": 34,
-        "l": 40,
+        "l": 41,
         "p": 0
       },
       "edge_2": {
@@ -502,22 +502,6 @@
         "spread": -11.5,
         "prediction": -10.4
       },
-      "2026-12-23|Chicago Bulls|Miami Heat": {
-        "game_date": "2026-12-23",
-        "away_name": "Chicago Bulls",
-        "home_name": "Miami Heat",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 9.57
-      },
-      "2026-12-23|Utah Jazz|New York Knicks": {
-        "game_date": "2026-12-23",
-        "away_name": "Utah Jazz",
-        "home_name": "New York Knicks",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 9.36
-      },
       "2026-12-23|Houston Rockets|Philadelphia 76ers": {
         "game_date": "2026-12-23",
         "away_name": "Houston Rockets",
@@ -563,8 +547,8 @@
         "away_name": "Denver Nuggets",
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
-        "spread": 3.5,
-        "prediction": 3.34
+        "spread": 2.5,
+        "prediction": 3.37
       },
       "2026-12-23|Dallas Mavericks|Sacramento Kings": {
         "game_date": "2026-12-23",
@@ -572,15 +556,15 @@
         "home_name": "Sacramento Kings",
         "neutral": 0,
         "spread": -7.5,
-        "prediction": -6.09
+        "prediction": -5.84
       },
       "2026-12-23|Golden State Warriors|LA Clippers": {
         "game_date": "2026-12-23",
         "away_name": "Golden State Warriors",
         "home_name": "LA Clippers",
         "neutral": 0,
-        "spread": -4.5,
-        "prediction": -2.5
+        "spread": -6.5,
+        "prediction": -3.34
       }
     },
     "tennis": {}
