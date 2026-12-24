@@ -7,14 +7,14 @@
       "away_name": "San Diego State",
       "home_name": "UNLV",
       "neutral": 1,
-      "spread": 6.5,
+      "spread": 7.0,
       "prediction": 0.98,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": -5.52,
+      "difference": -6.02,
       "is_bowl": 1,
       "is_cfp": 0,
       "start_time_utc": "2026-12-25T00:00:00Z",
@@ -343,5 +343,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-24 03:08 PM PST"
+  "scores_updated_at": "2026-12-24 03:48 PM PST"
 }
