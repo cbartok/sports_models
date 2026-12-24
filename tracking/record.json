@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 08:28 PM PST",
+  "updated_at": "2026-12-23 09:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -25,12 +25,12 @@
     },
     "cfb": {
       "all": {
-        "w": 15,
+        "w": 16,
         "l": 13,
         "p": 0
       },
       "edge_1": {
-        "w": 13,
+        "w": 14,
         "l": 11,
         "p": 0
       },
@@ -102,12 +102,12 @@
     },
     "nba": {
       "all": {
-        "w": 62,
-        "l": 66,
+        "w": 63,
+        "l": 67,
         "p": 0
       },
       "edge_1": {
-        "w": 39,
+        "w": 40,
         "l": 42,
         "p": 0
       },
@@ -143,14 +143,6 @@
   "pending": {
     "cbb": {},
     "cfb": {
-      "2026-12-23|Liberty|New Mexico": {
-        "game_date": "2026-12-23",
-        "away_name": "Liberty",
-        "home_name": "New Mexico",
-        "neutral": 1,
-        "spread": -1.5,
-        "prediction": -0.32
-      },
       "2026-12-24|San Diego State|UNLV": {
         "game_date": "2026-12-24",
         "away_name": "San Diego State",
@@ -461,22 +453,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-23|Denver Nuggets|Los Angeles Lakers": {
-        "game_date": "2026-12-23",
-        "away_name": "Denver Nuggets",
-        "home_name": "Los Angeles Lakers",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 3.37
-      },
-      "2026-12-23|Dallas Mavericks|Sacramento Kings": {
-        "game_date": "2026-12-23",
-        "away_name": "Dallas Mavericks",
-        "home_name": "Sacramento Kings",
-        "neutral": 0,
-        "spread": -7.5,
-        "prediction": -5.84
-      },
       "2026-12-23|Golden State Warriors|LA Clippers": {
         "game_date": "2026-12-23",
         "away_name": "Golden State Warriors",
