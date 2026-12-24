@@ -1062,3 +1062,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-23,cbb,Southeastern Louisiana,Dayton,0,16.5,15.92,-0.58,54,71,17,L
 2026-12-23,cfb,Louisiana,Jacksonville State,1,-6.5,-1.67,4.83,31,25,-6,W
 2026-12-23,cfb,UTSA,Air Force,1,9.5,-0.56,-10.06,7,31,24,L
+2026-12-23,nba,Cleveland Cavaliers,Washington Wizards,0,-10.5,-9.18,1.32,125,112,-13,L
+2026-12-23,nba,Detroit Pistons,Atlanta Hawks,0,2.5,-0.31,-2.81,102,129,27,L
