@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 09:48 PM PST",
+  "updated_at": "2026-12-23 10:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,12 +102,12 @@
     },
     "nba": {
       "all": {
-        "w": 63,
+        "w": 64,
         "l": 67,
         "p": 0
       },
       "edge_1": {
-        "w": 40,
+        "w": 41,
         "l": 42,
         "p": 0
       },
@@ -452,16 +452,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-23|Golden State Warriors|LA Clippers": {
-        "game_date": "2026-12-23",
-        "away_name": "Golden State Warriors",
-        "home_name": "LA Clippers",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -3.54
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }

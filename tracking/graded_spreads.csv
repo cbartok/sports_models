@@ -1072,6 +1072,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-23,nba,Dallas Mavericks,Sacramento Kings,0,-7.5,-5.84,1.66,117,111,-6,W
 2026-12-23,nba,Denver Nuggets,Los Angeles Lakers,0,2.5,3.37,0.87,132,110,-22,L
 2026-12-23,nba,Detroit Pistons,Atlanta Hawks,0,2.5,-0.31,-2.81,102,129,27,L
+2026-12-23,nba,Golden State Warriors,LA Clippers,0,-5.5,-3.54,1.96,109,114,5,W
 2026-12-23,nba,Houston Rockets,Philadelphia 76ers,0,-6.5,-11.62,-5.12,124,97,-27,W
 2026-12-23,nba,Indiana Pacers,Phoenix Suns,0,2.5,2.28,-0.22,111,82,-29,W
 2026-12-23,nba,Minnesota Timberwolves,Milwaukee Bucks,0,-11.5,-9.18,2.32,104,96,-8,W
