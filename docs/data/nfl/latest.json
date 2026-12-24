@@ -7,8 +7,8 @@
       "away_name": "Houston",
       "home_name": "Philadelphia",
       "neutral": 0,
-      "spread": -7.0,
-      "start_time_utc": "2026-12-25T01:15Z",
+      "spread": -6.5,
+      "start_time_utc": "2026-12-25T01:15:00Z",
       "start_time_pt": "5:15 PM PT",
       "away_qb": "C.J. Stroud",
       "home_qb": "Joe Milton III",
@@ -16,7 +16,7 @@
       "starter_qb_questionable": false,
       "non_qb_inj_adj": -0.25,
       "prediction": -5.8,
-      "difference": 1.2,
+      "difference": 0.7,
       "away_injuries": [
         "E. Ingram (G, Out)",
         "T. Togiai (DT, Out)",
@@ -26,7 +26,12 @@
         "R. Woolen (CB, Out)",
         "D. Cooper (WR, Out)",
         "W. Shipley (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/24 - 8:15 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 25",
@@ -348,5 +353,6 @@
         "G. Manu (OT, Out)"
       ]
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-24 08:08 AM PST"
 }
