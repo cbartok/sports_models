@@ -1054,6 +1054,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-22,nba,Detroit Pistons,Oklahoma City Thunder,0,-1.5,-0.59,0.91,127,117,-10,L
 2026-12-22,nba,Toronto Raptors,Washington Wizards,0,-1.5,-0.7,0.8,102,109,7,W
 2026-12-23,cbb,Georgetown,UConn,0,13.5,15.45,1.95,63,87,24,W
+2026-12-23,cbb,Idaho,Arizona State,0,21.5,17.18,-4.32,60,72,12,W
 2026-12-23,cbb,Marquette,Butler,0,-7.5,-8.48,-0.98,80,77,-3,L
 2026-12-23,cbb,NJIT,Wagner,0,5.5,6.12,0.62,69,71,2,L
 2026-12-23,cbb,New Mexico,Boise State,1,-3.5,0.03,3.53,73,61,-12,L
@@ -1066,4 +1067,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-23,nba,Chicago Bulls,Miami Heat,0,8.5,9.57,1.07,143,110,-33,L
 2026-12-23,nba,Cleveland Cavaliers,Washington Wizards,0,-10.5,-9.18,1.32,125,112,-13,L
 2026-12-23,nba,Detroit Pistons,Atlanta Hawks,0,2.5,-0.31,-2.81,102,129,27,L
+2026-12-23,nba,San Antonio Spurs,Brooklyn Nets,0,-11.5,-10.4,1.1,94,90,-4,W
 2026-12-23,nba,Utah Jazz,New York Knicks,0,8.5,9.36,0.86,127,114,-13,L

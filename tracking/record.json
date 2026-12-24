@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-23 07:05 PM PST",
+  "updated_at": "2026-12-23 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 495,
+        "w": 496,
         "l": 460,
         "p": 0
       },
       "edge_1": {
-        "w": 310,
+        "w": 311,
         "l": 286,
         "p": 0
       },
       "edge_2": {
-        "w": 153,
+        "w": 154,
         "l": 147,
         "p": 0
       },
       "edge_3": {
-        "w": 67,
+        "w": 68,
         "l": 62,
         "p": 0
       }
@@ -102,12 +102,12 @@
     },
     "nba": {
       "all": {
-        "w": 56,
+        "w": 57,
         "l": 65,
         "p": 0
       },
       "edge_1": {
-        "w": 34,
+        "w": 35,
         "l": 41,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-23|Idaho|Arizona State": {
-        "game_date": "2026-12-23",
-        "away_name": "Idaho",
-        "home_name": "Arizona State",
-        "neutral": 0,
-        "spread": 21.5,
-        "prediction": 17.18
-      },
       "2026-12-23|St. John's (NY)|Seton Hall": {
         "game_date": "2026-12-23",
         "away_name": "St. John's (NY)",
@@ -493,14 +485,6 @@
         "neutral": 0,
         "spread": 10.5,
         "prediction": 11.79
-      },
-      "2026-12-23|San Antonio Spurs|Brooklyn Nets": {
-        "game_date": "2026-12-23",
-        "away_name": "San Antonio Spurs",
-        "home_name": "Brooklyn Nets",
-        "neutral": 0,
-        "spread": -11.5,
-        "prediction": -10.4
       },
       "2026-12-23|Houston Rockets|Philadelphia 76ers": {
         "game_date": "2026-12-23",
