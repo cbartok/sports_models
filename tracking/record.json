@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-23 07:35 PM PST",
+  "updated_at": "2026-12-23 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 496,
+        "w": 497,
         "l": 460,
         "p": 0
       },
       "edge_1": {
-        "w": 311,
+        "w": 312,
         "l": 286,
         "p": 0
       },
       "edge_2": {
-        "w": 154,
+        "w": 155,
         "l": 147,
         "p": 0
       },
@@ -141,16 +141,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-23|St. John's (NY)|Seton Hall": {
-        "game_date": "2026-12-23",
-        "away_name": "St. John's (NY)",
-        "home_name": "Seton Hall",
-        "neutral": 0,
-        "spread": -8.5,
-        "prediction": -5.52
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-23|Liberty|New Mexico": {
         "game_date": "2026-12-23",
