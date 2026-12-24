@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 07:28 PM PST",
+  "updated_at": "2026-12-23 07:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,22 +102,22 @@
     },
     "nba": {
       "all": {
-        "w": 59,
+        "w": 61,
         "l": 66,
         "p": 0
       },
       "edge_1": {
-        "w": 37,
+        "w": 39,
         "l": 42,
         "p": 0
       },
       "edge_2": {
-        "w": 19,
+        "w": 21,
         "l": 23,
         "p": 0
       },
       "edge_3": {
-        "w": 6,
+        "w": 7,
         "l": 12,
         "p": 0
       }
@@ -478,22 +478,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-23|Toronto Raptors|Memphis Grizzlies": {
-        "game_date": "2026-12-23",
-        "away_name": "Toronto Raptors",
-        "home_name": "Memphis Grizzlies",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 8.8
-      },
-      "2026-12-23|Minnesota Timberwolves|Milwaukee Bucks": {
-        "game_date": "2026-12-23",
-        "away_name": "Minnesota Timberwolves",
-        "home_name": "Milwaukee Bucks",
-        "neutral": 0,
-        "spread": -11.5,
-        "prediction": -9.18
-      },
       "2026-12-23|Indiana Pacers|Phoenix Suns": {
         "game_date": "2026-12-23",
         "away_name": "Indiana Pacers",
@@ -524,7 +508,7 @@
         "home_name": "LA Clippers",
         "neutral": 0,
         "spread": -5.5,
-        "prediction": -3.34
+        "prediction": -3.54
       }
     },
     "tennis": {}
