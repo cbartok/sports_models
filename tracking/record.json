@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 05:02 AM PST",
+  "updated_at": "2026-12-25 05:04 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -319,7 +319,7 @@
         "home_name": "Denver",
         "neutral": 0,
         "spread": -3.0,
-        "prediction": -3.49
+        "prediction": -4.2
       },
       "2026-12-25|Green Bay|Chicago": {
         "game_date": "2026-12-25",
@@ -327,7 +327,7 @@
         "home_name": "Chicago",
         "neutral": 0,
         "spread": 3.5,
-        "prediction": 1.2
+        "prediction": 1.31
       },
       "2026-12-25|LA Rams|Seattle": {
         "game_date": "2026-12-25",
@@ -335,7 +335,7 @@
         "home_name": "Seattle",
         "neutral": 0,
         "spread": 3.5,
-        "prediction": 2.48
+        "prediction": 1.5
       },
       "2026-12-26|Cincinnati|Indianapolis": {
         "game_date": "2026-12-26",
@@ -343,7 +343,7 @@
         "home_name": "Indianapolis",
         "neutral": 0,
         "spread": -7.5,
-        "prediction": -0.78
+        "prediction": -3.97
       },
       "2026-12-26|Washington|Minnesota": {
         "game_date": "2026-12-26",
@@ -351,7 +351,7 @@
         "home_name": "Minnesota",
         "neutral": 0,
         "spread": 7.0,
-        "prediction": 3.64
+        "prediction": 3.93
       },
       "2026-12-27|Arizona|New Orleans": {
         "game_date": "2026-12-27",
@@ -383,7 +383,7 @@
         "home_name": "Dallas",
         "neutral": 0,
         "spread": -3.5,
-        "prediction": -0.32
+        "prediction": -3.61
       },
       "2026-12-27|LA Chargers|Miami": {
         "game_date": "2026-12-27",
@@ -432,6 +432,14 @@
         "neutral": 0,
         "spread": 6.0,
         "prediction": 6.08
+      },
+      "2026-12-31|Baltimore|Cincinnati": {
+        "game_date": "2026-12-31",
+        "away_name": "Baltimore",
+        "home_name": "Cincinnati",
+        "neutral": 0,
+        "spread": 7.0,
+        "prediction": 6.05
       }
     },
     "mlb": {},

@@ -1,38 +1,7 @@
 {
-  "slate_date": "2026-12-24",
-  "updated_at": "2026-12-24 05:04 AM PST",
+  "slate_date": "2026-12-25",
+  "updated_at": "2026-12-25 05:04 AM PST",
   "games": [
-    {
-      "date": "Dec 24",
-      "away_name": "Houston",
-      "home_name": "Philadelphia",
-      "neutral": 0,
-      "spread": -6.0,
-      "start_time_utc": "2026-12-25T01:15:00Z",
-      "start_time_pt": "5:15 PM PT",
-      "away_qb": "C.J. Stroud",
-      "home_qb": "Joe Milton III",
-      "starter_qb_out": false,
-      "starter_qb_questionable": false,
-      "non_qb_inj_adj": -0.25,
-      "prediction": -5.8,
-      "difference": 0.2,
-      "away_injuries": [
-        "E. Ingram (G, Out)",
-        "T. Togiai (DT, Out)",
-        "H. To'oTo'o (LB, Out)"
-      ],
-      "home_injuries": [
-        "R. Woolen (CB, Out)",
-        "D. Cooper (WR, Out)",
-        "W. Shipley (RB, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 17,
-      "home_score": 13,
-      "pick_result": "W"
-    },
     {
       "date": "Dec 25",
       "away_name": "Buffalo",
@@ -45,11 +14,17 @@
       "home_qb": "Bo Nix",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.0,
-      "prediction": -3.49,
-      "difference": -0.49,
-      "away_injuries": [],
-      "home_injuries": []
+      "non_qb_inj_adj": -0.71,
+      "prediction": -4.2,
+      "difference": -1.2,
+      "away_injuries": [
+        "L. Jackson (DE, Out)",
+        "K. Latu (TE, Out)"
+      ],
+      "home_injuries": [
+        "J. Cooper (LB, Out)",
+        "A. Singleton (LB, Out)"
+      ]
     },
     {
       "date": "Dec 25",
@@ -63,15 +38,17 @@
       "home_qb": "Caleb Williams",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.11,
-      "prediction": 1.2,
-      "difference": -2.3,
+      "non_qb_inj_adj": 0.22,
+      "prediction": 1.31,
+      "difference": -2.19,
       "away_injuries": [
-        "B. Cisse (CB, Doubtful)"
+        "K. Hadden (CB, Out)",
+        "B. Cisse (CB, Out)"
       ],
       "home_injuries": [
-        "K. Gordon (CB, Doubtful)",
-        "E. Hicks (S, Doubtful)"
+        "B. Johnson (LB, Out)",
+        "C. Phillips III (CB, Out)",
+        "K. Gordon (CB, Out)"
       ]
     },
     {
@@ -86,13 +63,16 @@
       "home_qb": "Sam Darnold",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.0,
-      "prediction": 2.48,
-      "difference": -1.02,
+      "non_qb_inj_adj": -0.98,
+      "prediction": 1.5,
+      "difference": -2.0,
       "away_injuries": [
-        "O. Speights (LB, Doubtful)"
+        "O. Speights (LB, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [
+        "J. Jobe (CB, Out)",
+        "Z. Charbonnet (RB, Out)"
+      ]
     },
     {
       "date": "Dec 26",
@@ -102,19 +82,21 @@
       "spread": -7.5,
       "start_time_utc": "2026-12-26T21:30Z",
       "start_time_pt": "1:30 PM PT",
-      "away_qb": "Joe Burrow / Joe Flacco (50/50)",
+      "away_qb": "Joe Burrow",
       "home_qb": "Anthony Richardson",
       "starter_qb_out": false,
-      "starter_qb_questionable": true,
-      "non_qb_inj_adj": 0.0,
-      "prediction": -0.78,
-      "difference": 6.72,
+      "starter_qb_questionable": false,
+      "non_qb_inj_adj": -0.59,
+      "prediction": -3.97,
+      "difference": 3.53,
       "away_injuries": [
-        "J. Burrow (QB, Questionable)",
+        "K. Dugger (S, Out)",
         "C. Johnson (DE, Out)",
         "S. Bozeman (LB, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [
+        "J. Walley (CB, Out)"
+      ]
     },
     {
       "date": "Dec 26",
@@ -128,15 +110,16 @@
       "home_qb": "Kirk Cousins",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.29,
-      "prediction": 3.64,
-      "difference": -3.36,
+      "non_qb_inj_adj": 0.58,
+      "prediction": 3.93,
+      "difference": -3.07,
       "away_injuries": [
-        "T. Burks (WR, Doubtful)",
-        "Q. Martin (S, Doubtful)"
+        "Q. Martin (S, Out)",
+        "C. Omenihu (DE, Out)",
+        "T. Burks (WR, Out)"
       ],
       "home_injuries": [
-        "K. Van Noy (LB, Doubtful)"
+        "K. Van Noy (LB, Out)"
       ]
     },
     {
@@ -214,16 +197,15 @@
       "spread": -3.5,
       "start_time_utc": "2026-12-28T01:20Z",
       "start_time_pt": "5:20 PM PT",
-      "away_qb": "Trevor Lawrence / Quinn Ewers (50/50)",
+      "away_qb": "Trevor Lawrence",
       "home_qb": "Dak Prescott",
       "starter_qb_out": false,
-      "starter_qb_questionable": true,
+      "starter_qb_questionable": false,
       "non_qb_inj_adj": 0.0,
-      "prediction": -0.32,
-      "difference": 3.18,
+      "prediction": -3.61,
+      "difference": -0.11,
       "away_injuries": [
-        "Q. Ewers (QB, Questionable)",
-        "T. Lawrence (QB, Questionable)"
+        "Q. Ewers (QB, Questionable)"
       ],
       "home_injuries": []
     },
@@ -245,7 +227,9 @@
       "away_injuries": [
         "I. World (OT, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [
+        "J. Reagor (WR, Doubtful)"
+      ]
     },
     {
       "date": "Dec 27",
@@ -352,7 +336,30 @@
         "D. Cochran (OT, Out)",
         "G. Manu (OT, Out)"
       ]
+    },
+    {
+      "date": "Dec 31",
+      "away_name": "Baltimore",
+      "home_name": "Cincinnati",
+      "neutral": 0,
+      "spread": 7.0,
+      "start_time_utc": "2027-01-01T01:15Z",
+      "start_time_pt": "5:15 PM PT",
+      "away_qb": "Jacoby Brissett",
+      "home_qb": "Joe Burrow",
+      "starter_qb_out": false,
+      "starter_qb_questionable": false,
+      "non_qb_inj_adj": 0.57,
+      "prediction": 6.05,
+      "difference": -0.95,
+      "away_injuries": [
+        "R. Bateman (WR, Out)"
+      ],
+      "home_injuries": [
+        "K. Dugger (S, Out)",
+        "C. Johnson (DE, Out)",
+        "S. Bozeman (LB, Out)"
+      ]
     }
-  ],
-  "scores_updated_at": "2026-12-24 08:28 PM PST"
+  ]
 }
