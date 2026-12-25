@@ -8,7 +8,7 @@
       "home_name": "Denver",
       "neutral": 0,
       "spread": -3.0,
-      "start_time_utc": "2026-12-25T21:30Z",
+      "start_time_utc": "2026-12-25T21:30:00Z",
       "start_time_pt": "1:30 PM PT",
       "away_qb": "Josh Allen",
       "home_qb": "Bo Nix",
@@ -24,7 +24,12 @@
       "home_injuries": [
         "J. Cooper (LB, Out)",
         "A. Singleton (LB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/25 - 4:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 25",
@@ -32,7 +37,7 @@
       "home_name": "Chicago",
       "neutral": 0,
       "spread": 3.5,
-      "start_time_utc": "2026-12-25T18:00Z",
+      "start_time_utc": "2026-12-25T18:00:00Z",
       "start_time_pt": "10:00 AM PT",
       "away_qb": "Jordan Love",
       "home_qb": "Caleb Williams",
@@ -49,7 +54,12 @@
         "B. Johnson (LB, Out)",
         "C. Phillips III (CB, Out)",
         "K. Gordon (CB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/25 - 1:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 25",
@@ -57,7 +67,7 @@
       "home_name": "Seattle",
       "neutral": 0,
       "spread": 3.5,
-      "start_time_utc": "2026-12-26T01:15Z",
+      "start_time_utc": "2026-12-26T01:15:00Z",
       "start_time_pt": "5:15 PM PT",
       "away_qb": "Matthew Stafford",
       "home_qb": "Sam Darnold",
@@ -72,7 +82,12 @@
       "home_injuries": [
         "J. Jobe (CB, Out)",
         "Z. Charbonnet (RB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/25 - 8:15 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 26",
@@ -361,5 +376,6 @@
         "S. Bozeman (LB, Out)"
       ]
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-25 08:08 AM PST"
 }
