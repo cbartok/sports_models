@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 01:28 PM PST",
+  "updated_at": "2026-12-25 01:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -451,7 +451,7 @@
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
         "spread": 1.5,
-        "prediction": 5.14
+        "prediction": 6.99
       },
       "2026-12-25|Oklahoma City Thunder|Minnesota Timberwolves": {
         "game_date": "2026-12-25",
@@ -459,7 +459,7 @@
         "home_name": "Minnesota Timberwolves",
         "neutral": 0,
         "spread": 4.5,
-        "prediction": 1.26
+        "prediction": 0.18
       },
       "2026-12-25|Denver Nuggets|Golden State Warriors": {
         "game_date": "2026-12-25",
@@ -467,7 +467,7 @@
         "home_name": "Golden State Warriors",
         "neutral": 0,
         "spread": -4.5,
-        "prediction": -5.8
+        "prediction": -4.23
       }
     },
     "tennis": {}
