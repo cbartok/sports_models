@@ -56,8 +56,8 @@
         "K. Gordon (CB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "5:38 - 2nd",
-      "away_score": 0,
+      "status_detail": "Halftime",
+      "away_score": 10,
       "home_score": 7,
       "pick_result": null
     },
@@ -377,5 +377,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-25 11:08 AM PST"
+  "scores_updated_at": "2026-12-25 11:28 AM PST"
 }
