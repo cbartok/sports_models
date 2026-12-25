@@ -27,11 +27,11 @@
         "D. Cooper (WR, Out)",
         "W. Shipley (RB, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "0:46 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 17,
       "home_score": 13,
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "date": "Dec 25",
@@ -354,5 +354,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-24 08:08 PM PST"
+  "scores_updated_at": "2026-12-24 08:28 PM PST"
 }

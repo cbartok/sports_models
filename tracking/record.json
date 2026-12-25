@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 07:35 PM PST",
+  "updated_at": "2026-12-24 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,7 +47,7 @@
     },
     "nfl": {
       "all": {
-        "w": 27,
+        "w": 28,
         "l": 18,
         "p": 1
       },
@@ -313,14 +313,6 @@
       }
     },
     "nfl": {
-      "2026-12-24|Houston|Philadelphia": {
-        "game_date": "2026-12-24",
-        "away_name": "Houston",
-        "home_name": "Philadelphia",
-        "neutral": 0,
-        "spread": -6.0,
-        "prediction": -5.8
-      },
       "2026-12-25|Buffalo|Denver": {
         "game_date": "2026-12-25",
         "away_name": "Buffalo",
