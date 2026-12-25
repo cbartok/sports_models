@@ -7,7 +7,7 @@
       "espn_id": "401909097",
       "date": "2026-12-25",
       "tip_pt": "9:00 AM PT",
-      "start_time_utc": "2026-12-25T17:00Z",
+      "start_time_utc": "2026-12-25T17:00:00Z",
       "start_time_pt": "9:00 AM PT",
       "status": "Final",
       "game_state": "Final",
@@ -37,17 +37,18 @@
       "away_injuries": [
         "Keldon Johnson (Out)",
         "De'Aaron Fox (Out)"
-      ]
+      ],
+      "pick_result": "L"
     },
     {
       "espn_id": "401909098",
       "date": "2026-12-25",
       "tip_pt": "11:30 AM PT",
-      "start_time_utc": "2026-12-25T19:30Z",
+      "start_time_utc": "2026-12-25T19:30:00Z",
       "start_time_pt": "11:30 AM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "4:13 - 2nd",
+      "status_detail": "13.8 - 2nd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -55,8 +56,8 @@
       "home_abbr": "BOS",
       "away_name": "Miami Heat",
       "home_name": "Boston Celtics",
-      "away_score": 38,
-      "home_score": 51,
+      "away_score": 41,
+      "home_score": 58,
       "spread": 6.5,
       "prediction": 7.14,
       "difference": 0.64,
@@ -67,13 +68,14 @@
       "home_inj_delta": 0.0,
       "away_inj_delta": 0.0,
       "home_injuries": [],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null
     },
     {
       "espn_id": "401909099",
       "date": "2026-12-25",
       "tip_pt": "2:00 PM PT",
-      "start_time_utc": "2026-12-25T22:00Z",
+      "start_time_utc": "2026-12-25T22:00:00Z",
       "start_time_pt": "2:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -85,8 +87,8 @@
       "home_abbr": "LAL",
       "away_name": "Philadelphia 76ers",
       "home_name": "Los Angeles Lakers",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 1.5,
       "prediction": 5.14,
       "difference": 3.64,
@@ -102,13 +104,14 @@
       "away_injuries": [
         "Joel Embiid (Out)",
         "LeBron James (Q)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401909100",
       "date": "2026-12-25",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-26T01:00Z",
+      "start_time_utc": "2026-12-26T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -120,8 +123,8 @@
       "home_abbr": "MIN",
       "away_name": "Oklahoma City Thunder",
       "home_name": "Minnesota Timberwolves",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 4.5,
       "prediction": 1.26,
       "difference": -3.24,
@@ -142,13 +145,14 @@
         "Chet Holmgren (Out)",
         "Jalen Williams (Out)",
         "Cason Wallace (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401909101",
       "date": "2026-12-25",
       "tip_pt": "7:30 PM PT",
-      "start_time_utc": "2026-12-26T03:30Z",
+      "start_time_utc": "2026-12-26T03:30:00Z",
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -160,8 +164,8 @@
       "home_abbr": "GSW",
       "away_name": "Denver Nuggets",
       "home_name": "Golden State Warriors",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -4.5,
       "prediction": -5.8,
       "difference": -1.3,
@@ -179,7 +183,9 @@
       "away_injuries": [
         "Trevon Brazile (Out)",
         "Rui Hachimura (Out)"
-      ]
+      ],
+      "pick_result": null
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-25 12:48 PM PST"
 }
