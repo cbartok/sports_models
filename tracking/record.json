@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 01:08 PM PST",
+  "updated_at": "2026-12-25 01:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,17 +47,17 @@
     },
     "nfl": {
       "all": {
-        "w": 28,
+        "w": 29,
         "l": 18,
         "p": 1
       },
       "edge_1": {
-        "w": 15,
+        "w": 16,
         "l": 14,
         "p": 0
       },
       "edge_2": {
-        "w": 9,
+        "w": 10,
         "l": 8,
         "p": 0
       },
@@ -320,14 +320,6 @@
         "neutral": 0,
         "spread": -3.0,
         "prediction": -4.2
-      },
-      "2026-12-25|Green Bay|Chicago": {
-        "game_date": "2026-12-25",
-        "away_name": "Green Bay",
-        "home_name": "Chicago",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 1.31
       },
       "2026-12-25|LA Rams|Seattle": {
         "game_date": "2026-12-25",

@@ -48,7 +48,7 @@
       "start_time_pt": "11:30 AM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "10:35 - 3rd",
+      "status_detail": "3:25 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -56,8 +56,8 @@
       "home_abbr": "BOS",
       "away_name": "Miami Heat",
       "home_name": "Boston Celtics",
-      "away_score": 41,
-      "home_score": 62,
+      "away_score": 46,
+      "home_score": 89,
       "spread": 6.5,
       "prediction": 7.14,
       "difference": 0.64,
@@ -187,5 +187,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-25 01:08 PM PST"
+  "scores_updated_at": "2026-12-25 01:28 PM PST"
 }
