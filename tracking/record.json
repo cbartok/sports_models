@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:02 PM PST",
+  "updated_at": "2026-12-25 12:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,7 +103,7 @@
     "nba": {
       "all": {
         "w": 64,
-        "l": 67,
+        "l": 68,
         "p": 0
       },
       "edge_1": {
@@ -445,14 +445,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-25|San Antonio Spurs|New York Knicks": {
-        "game_date": "2026-12-25",
-        "away_name": "San Antonio Spurs",
-        "home_name": "New York Knicks",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -4.61
-      },
       "2026-12-25|Miami Heat|Boston Celtics": {
         "game_date": "2026-12-25",
         "away_name": "Miami Heat",
@@ -467,7 +459,7 @@
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
         "spread": 1.5,
-        "prediction": 5.21
+        "prediction": 5.16
       },
       "2026-12-25|Oklahoma City Thunder|Minnesota Timberwolves": {
         "game_date": "2026-12-25",
@@ -475,7 +467,7 @@
         "home_name": "Minnesota Timberwolves",
         "neutral": 0,
         "spread": 4.5,
-        "prediction": 1.25
+        "prediction": 1.26
       },
       "2026-12-25|Denver Nuggets|Golden State Warriors": {
         "game_date": "2026-12-25",
