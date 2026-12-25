@@ -28,9 +28,9 @@
         "W. Shipley (RB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "7:50 - 3rd",
+      "status_detail": "1:25 - 3rd",
       "away_score": 10,
-      "home_score": 7,
+      "home_score": 10,
       "pick_result": null
     },
     {
@@ -354,5 +354,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-24 07:08 PM PST"
+  "scores_updated_at": "2026-12-24 07:28 PM PST"
 }

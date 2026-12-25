@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 07:05 PM PST",
+  "updated_at": "2026-12-24 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -26,22 +26,22 @@
     "cfb": {
       "all": {
         "w": 16,
-        "l": 14,
+        "l": 15,
         "p": 0
       },
       "edge_1": {
         "w": 14,
-        "l": 11,
+        "l": 12,
         "p": 0
       },
       "edge_2": {
         "w": 9,
-        "l": 9,
+        "l": 10,
         "p": 0
       },
       "edge_3": {
         "w": 6,
-        "l": 9,
+        "l": 10,
         "p": 0
       }
     },
@@ -143,14 +143,6 @@
   "pending": {
     "cbb": {},
     "cfb": {
-      "2026-12-24|San Diego State|UNLV": {
-        "game_date": "2026-12-24",
-        "away_name": "San Diego State",
-        "home_name": "UNLV",
-        "neutral": 1,
-        "spread": 7.0,
-        "prediction": 0.98
-      },
       "2026-12-26|Illinois|North Carolina": {
         "game_date": "2026-12-26",
         "away_name": "Illinois",
