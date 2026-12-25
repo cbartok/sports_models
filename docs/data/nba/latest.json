@@ -7,7 +7,7 @@
       "espn_id": "401909097",
       "date": "2026-12-25",
       "tip_pt": "9:00 AM PT",
-      "start_time_utc": "2026-12-25T17:00Z",
+      "start_time_utc": "2026-12-25T17:00:00Z",
       "start_time_pt": "9:00 AM PT",
       "status": "Final",
       "game_state": "Final",
@@ -31,17 +31,18 @@
       "home_inj_delta": 0.0,
       "away_inj_delta": 0.0,
       "home_injuries": [],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": "L"
     },
     {
       "espn_id": "401909098",
       "date": "2026-12-25",
       "tip_pt": "11:30 AM PT",
-      "start_time_utc": "2026-12-25T19:30Z",
+      "start_time_utc": "2026-12-25T19:30:00Z",
       "start_time_pt": "11:30 AM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "End of 3rd",
+      "status_detail": "6:37 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -49,8 +50,8 @@
       "home_abbr": "BOS",
       "away_name": "Miami Heat",
       "home_name": "Boston Celtics",
-      "away_score": 59,
-      "home_score": 93,
+      "away_score": 74,
+      "home_score": 113,
       "spread": 6.5,
       "prediction": 7.14,
       "difference": 0.64,
@@ -61,13 +62,14 @@
       "home_inj_delta": 0.0,
       "away_inj_delta": 0.0,
       "home_injuries": [],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null
     },
     {
       "espn_id": "401909099",
       "date": "2026-12-25",
       "tip_pt": "2:00 PM PT",
-      "start_time_utc": "2026-12-25T22:00Z",
+      "start_time_utc": "2026-12-25T22:00:00Z",
       "start_time_pt": "2:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -79,8 +81,8 @@
       "home_abbr": "LAL",
       "away_name": "Philadelphia 76ers",
       "home_name": "Los Angeles Lakers",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 1.5,
       "prediction": 6.99,
       "difference": 5.49,
@@ -91,13 +93,14 @@
       "home_inj_delta": 0.0,
       "away_inj_delta": 0.0,
       "home_injuries": [],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null
     },
     {
       "espn_id": "401909100",
       "date": "2026-12-25",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-26T01:00Z",
+      "start_time_utc": "2026-12-26T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -109,8 +112,8 @@
       "home_abbr": "MIN",
       "away_name": "Oklahoma City Thunder",
       "home_name": "Minnesota Timberwolves",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 4.5,
       "prediction": 0.18,
       "difference": -4.32,
@@ -121,13 +124,14 @@
       "home_inj_delta": 0.0,
       "away_inj_delta": 0.0,
       "home_injuries": [],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null
     },
     {
       "espn_id": "401909101",
       "date": "2026-12-25",
       "tip_pt": "7:30 PM PT",
-      "start_time_utc": "2026-12-26T03:30Z",
+      "start_time_utc": "2026-12-26T03:30:00Z",
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -139,8 +143,8 @@
       "home_abbr": "GSW",
       "away_name": "Denver Nuggets",
       "home_name": "Golden State Warriors",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -4.5,
       "prediction": -4.23,
       "difference": 0.27,
@@ -151,7 +155,9 @@
       "home_inj_delta": 0.0,
       "away_inj_delta": 0.0,
       "home_injuries": [],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-25 01:48 PM PST"
 }
