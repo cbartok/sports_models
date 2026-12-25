@@ -79,7 +79,7 @@
       "start_time_pt": "2:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "5:36 - 2nd",
+      "status_detail": "Halftime",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -87,8 +87,8 @@
       "home_abbr": "LAL",
       "away_name": "Philadelphia 76ers",
       "home_name": "Los Angeles Lakers",
-      "away_score": 45,
-      "home_score": 49,
+      "away_score": 63,
+      "home_score": 61,
       "spread": 2.5,
       "prediction": 3.61,
       "difference": 1.11,
@@ -186,5 +186,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-25 03:08 PM PST"
+  "scores_updated_at": "2026-12-25 03:28 PM PST"
 }
