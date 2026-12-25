@@ -26,9 +26,9 @@
         "A. Singleton (LB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "11:20 - 3rd",
+      "status_detail": "0:47 - 3rd",
       "away_score": 10,
-      "home_score": 6,
+      "home_score": 9,
       "pick_result": null
     },
     {
@@ -377,5 +377,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-25 03:28 PM PST"
+  "scores_updated_at": "2026-12-25 03:48 PM PST"
 }
