@@ -10,8 +10,8 @@
       "start_time_utc": "2026-12-25T17:00:00Z",
       "start_time_pt": "9:00 AM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/25 - 12:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "5:15 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "NYK",
       "away_name": "San Antonio Spurs",
       "home_name": "New York Knicks",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 15,
+      "home_score": 12,
       "spread": -4.5,
       "prediction": -4.61,
       "difference": -0.11,
@@ -186,5 +186,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-25 09:08 AM PST"
+  "scores_updated_at": "2026-12-25 09:28 AM PST"
 }
