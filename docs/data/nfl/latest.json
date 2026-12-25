@@ -56,8 +56,8 @@
         "K. Gordon (CB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "3:45 - 4th",
-      "away_score": 13,
+      "status_detail": "1:16 - 4th",
+      "away_score": 19,
       "home_score": 21,
       "pick_result": null
     },
@@ -66,7 +66,7 @@
       "away_name": "LA Rams",
       "home_name": "Seattle",
       "neutral": 0,
-      "spread": 3.5,
+      "spread": 4.5,
       "start_time_utc": "2026-12-26T01:15:00Z",
       "start_time_pt": "5:15 PM PT",
       "away_qb": "Matthew Stafford",
@@ -75,7 +75,7 @@
       "starter_qb_questionable": false,
       "non_qb_inj_adj": -0.98,
       "prediction": 1.5,
-      "difference": -2.0,
+      "difference": -3.0,
       "away_injuries": [
         "O. Speights (LB, Out)"
       ],
@@ -377,5 +377,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-25 12:48 PM PST"
+  "scores_updated_at": "2026-12-25 01:08 PM PST"
 }

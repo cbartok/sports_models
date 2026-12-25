@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 01:06 PM PST",
+  "updated_at": "2026-12-25 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -334,7 +334,7 @@
         "away_name": "LA Rams",
         "home_name": "Seattle",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 4.5,
         "prediction": 1.5
       },
       "2026-12-26|Cincinnati|Indianapolis": {
