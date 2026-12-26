@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 05:01 AM PST",
+  "updated_at": "2026-12-26 05:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -148,7 +148,7 @@
         "away_name": "Illinois",
         "home_name": "North Carolina",
         "neutral": 1,
-        "spread": 7.0,
+        "spread": 7.5,
         "prediction": 1.71
       },
       "2026-12-26|James Madison|Pitt": {
@@ -156,7 +156,7 @@
         "away_name": "James Madison",
         "home_name": "Pitt",
         "neutral": 1,
-        "spread": -5.5,
+        "spread": -7.0,
         "prediction": -2.39
       },
       "2026-12-26|Marshall|Central Michigan": {
@@ -164,7 +164,7 @@
         "away_name": "Marshall",
         "home_name": "Central Michigan",
         "neutral": 1,
-        "spread": -3.5,
+        "spread": -4.0,
         "prediction": 0.25
       },
       "2026-12-26|Minnesota|UCF": {
@@ -180,7 +180,7 @@
         "away_name": "Virginia",
         "home_name": "Northwestern",
         "neutral": 1,
-        "spread": 2.5,
+        "spread": 3.0,
         "prediction": 6.9
       },
       "2026-12-28|Army|Virginia Tech": {
@@ -310,6 +310,30 @@
         "neutral": 1,
         "spread": -1.5,
         "prediction": -2.45
+      },
+      "2027-01-01|Brigham Young|Georgia": {
+        "game_date": "2027-01-01",
+        "away_name": "Brigham Young",
+        "home_name": "Georgia",
+        "neutral": 1,
+        "spread": 17.5,
+        "prediction": 18.54
+      },
+      "2027-01-01|Iowa|Notre Dame": {
+        "game_date": "2027-01-01",
+        "away_name": "Iowa",
+        "home_name": "Notre Dame",
+        "neutral": 1,
+        "spread": 10.0,
+        "prediction": 10.13
+      },
+      "2027-01-01|Texas|Wake Forest": {
+        "game_date": "2027-01-01",
+        "away_name": "Texas",
+        "home_name": "Wake Forest",
+        "neutral": 1,
+        "spread": -3.0,
+        "prediction": 0.84
       }
     },
     "nfl": {
