@@ -25,9 +25,9 @@
         "J. Walley (CB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "12:24 - 2nd",
-      "away_score": 7,
-      "home_score": 6,
+      "status_detail": "4:19 - 2nd",
+      "away_score": 10,
+      "home_score": 13,
       "pick_result": null
     },
     {
@@ -329,5 +329,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-26 02:08 PM PST"
+  "scores_updated_at": "2026-12-26 02:28 PM PST"
 }

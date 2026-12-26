@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 02:05 PM PST",
+  "updated_at": "2026-12-26 02:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -458,7 +458,7 @@
         "away_name": "New Orleans Pelicans",
         "home_name": "Brooklyn Nets",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": 2.5,
         "prediction": 4.05
       },
       "2026-12-26|Toronto Raptors|Orlando Magic": {
