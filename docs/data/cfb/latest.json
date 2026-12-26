@@ -34,14 +34,14 @@
       "away_name": "James Madison",
       "home_name": "Pitt",
       "neutral": 1,
-      "spread": -10.0,
+      "spread": -10.5,
       "prediction": -2.39,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": 7.61,
+      "difference": 8.11,
       "is_bowl": 1,
       "is_cfp": 0,
       "start_time_utc": "2026-12-26T19:00:00Z",
@@ -132,8 +132,8 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "5:15 - 2nd",
-      "away_score": 0,
+      "status_detail": "0:16 - 2nd",
+      "away_score": 7,
       "home_score": 7,
       "pick_result": null
     },
@@ -468,5 +468,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-26 10:08 AM PST"
+  "scores_updated_at": "2026-12-26 10:28 AM PST"
 }
