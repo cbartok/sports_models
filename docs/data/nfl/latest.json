@@ -84,7 +84,7 @@
         "Z. Charbonnet (RB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "8:57 - 3rd",
       "away_score": 10,
       "home_score": 10,
       "pick_result": null
@@ -377,5 +377,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-25 06:48 PM PST"
+  "scores_updated_at": "2026-12-25 07:08 PM PST"
 }
