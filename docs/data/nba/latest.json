@@ -154,8 +154,8 @@
       "start_time_utc": "2026-12-26T03:30:00Z",
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
-      "game_state": "Live",
-      "status_detail": "6:50 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -163,8 +163,8 @@
       "home_abbr": "GSW",
       "away_name": "Denver Nuggets",
       "home_name": "Golden State Warriors",
-      "away_score": 103,
-      "home_score": 92,
+      "away_score": 116,
+      "home_score": 108,
       "spread": -3.5,
       "prediction": -4.42,
       "difference": -0.92,
@@ -181,8 +181,8 @@
         "Trevon Brazile (Out)",
         "Rui Hachimura (Out)"
       ],
-      "pick_result": null
+      "pick_result": "W"
     }
   ],
-  "scores_updated_at": "2026-12-25 09:48 PM PST"
+  "scores_updated_at": "2026-12-25 10:08 PM PST"
 }
