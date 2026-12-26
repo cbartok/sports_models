@@ -24,10 +24,10 @@
       "home_injuries": [
         "J. Walley (CB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/26 - 4:30 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "6:53 - 1st",
+      "away_score": 7,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -329,5 +329,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-26 08:08 AM PST"
+  "scores_updated_at": "2026-12-26 01:48 PM PST"
 }
