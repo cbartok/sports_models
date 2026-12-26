@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 08:08 AM PST",
+  "updated_at": "2026-12-26 08:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -156,7 +156,7 @@
         "away_name": "James Madison",
         "home_name": "Pitt",
         "neutral": 1,
-        "spread": -8.5,
+        "spread": -9.5,
         "prediction": -2.39
       },
       "2026-12-26|Marshall|Central Michigan": {
@@ -180,7 +180,7 @@
         "away_name": "Virginia",
         "home_name": "Northwestern",
         "neutral": 1,
-        "spread": 1.5,
+        "spread": -1.5,
         "prediction": 6.9
       },
       "2026-12-28|Army|Virginia Tech": {
