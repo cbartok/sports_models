@@ -1085,6 +1085,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-24,cfb,Wyoming,Tulane,1,-1.5,-0.87,0.63,34,26,-8,L
 2026-12-24,nfl,Houston,Philadelphia,0,-6.0,-5.8,0.2,17,13,-4,W
 2026-12-25,nba,Miami Heat,Boston Celtics,0,6.5,7.14,0.64,85,131,46,W
+2026-12-25,nba,Oklahoma City Thunder,Minnesota Timberwolves,0,3.5,1.26,-2.24,114,107,-7,W
 2026-12-25,nba,Philadelphia 76ers,Los Angeles Lakers,0,2.5,3.61,1.11,126,104,-22,L
 2026-12-25,nba,San Antonio Spurs,New York Knicks,0,-4.5,-4.61,-0.11,93,91,-2,L
 2026-12-25,nfl,Buffalo,Denver,0,-3.0,-4.2,-1.2,24,20,-4,W

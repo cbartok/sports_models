@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 07:35 PM PST",
+  "updated_at": "2026-12-25 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,17 +102,17 @@
     },
     "nba": {
       "all": {
-        "w": 65,
+        "w": 66,
         "l": 69,
         "p": 0
       },
       "edge_1": {
-        "w": 41,
+        "w": 42,
         "l": 43,
         "p": 0
       },
       "edge_2": {
-        "w": 21,
+        "w": 22,
         "l": 23,
         "p": 0
       },
@@ -429,14 +429,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-25|Oklahoma City Thunder|Minnesota Timberwolves": {
-        "game_date": "2026-12-25",
-        "away_name": "Oklahoma City Thunder",
-        "home_name": "Minnesota Timberwolves",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 1.26
-      },
       "2026-12-25|Denver Nuggets|Golden State Warriors": {
         "game_date": "2026-12-25",
         "away_name": "Denver Nuggets",
