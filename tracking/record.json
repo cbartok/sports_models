@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 12:28 PM PST",
+  "updated_at": "2026-12-26 12:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,7 +103,7 @@
     "nba": {
       "all": {
         "w": 67,
-        "l": 69,
+        "l": 70,
         "p": 0
       },
       "edge_1": {
@@ -437,21 +437,13 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-26|Portland Trail Blazers|Washington Wizards": {
-        "game_date": "2026-12-26",
-        "away_name": "Portland Trail Blazers",
-        "home_name": "Washington Wizards",
-        "neutral": 0,
-        "spread": -7.5,
-        "prediction": -8.41
-      },
       "2026-12-26|Charlotte Hornets|Atlanta Hawks": {
         "game_date": "2026-12-26",
         "away_name": "Charlotte Hornets",
         "home_name": "Atlanta Hawks",
         "neutral": 0,
         "spread": 5.5,
-        "prediction": 8.23
+        "prediction": 8.25
       },
       "2026-12-26|Indiana Pacers|Utah Jazz": {
         "game_date": "2026-12-26",
@@ -466,7 +458,7 @@
         "away_name": "New Orleans Pelicans",
         "home_name": "Brooklyn Nets",
         "neutral": 0,
-        "spread": 2.5,
+        "spread": 1.5,
         "prediction": 4.05
       },
       "2026-12-26|Toronto Raptors|Orlando Magic": {
@@ -475,7 +467,7 @@
         "home_name": "Orlando Magic",
         "neutral": 0,
         "spread": 3.5,
-        "prediction": 5.74
+        "prediction": 5.73
       },
       "2026-12-26|Detroit Pistons|Chicago Bulls": {
         "game_date": "2026-12-26",
@@ -491,7 +483,7 @@
         "home_name": "Dallas Mavericks",
         "neutral": 0,
         "spread": 2.5,
-        "prediction": 3.44
+        "prediction": 3.43
       },
       "2026-12-26|Memphis Grizzlies|LA Clippers": {
         "game_date": "2026-12-26",
