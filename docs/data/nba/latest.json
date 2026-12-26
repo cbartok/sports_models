@@ -155,7 +155,7 @@
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Live",
-      "status_detail": "9:26 - 3rd",
+      "status_detail": "2:20 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -163,8 +163,8 @@
       "home_abbr": "GSW",
       "away_name": "Denver Nuggets",
       "home_name": "Golden State Warriors",
-      "away_score": 64,
-      "home_score": 63,
+      "away_score": 85,
+      "home_score": 75,
       "spread": -3.5,
       "prediction": -4.42,
       "difference": -0.92,
@@ -184,5 +184,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-25 09:08 PM PST"
+  "scores_updated_at": "2026-12-25 09:28 PM PST"
 }
