@@ -21,9 +21,9 @@
       "home_name": "Washington Wizards",
       "away_score": null,
       "home_score": null,
-      "spread": -5.5,
+      "spread": -7.5,
       "prediction": -5.4,
-      "difference": 0.1,
+      "difference": 2.1,
       "home_off_delta": 0.35,
       "home_def_delta": -0.32,
       "away_off_delta": -1.06,
@@ -304,5 +304,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-26 09:08 AM PST"
+  "scores_updated_at": "2026-12-26 09:28 AM PST"
 }
