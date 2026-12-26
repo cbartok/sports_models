@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 02:35 PM PST",
+  "updated_at": "2026-12-26 02:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -26,22 +26,22 @@
     "cfb": {
       "all": {
         "w": 17,
-        "l": 15,
+        "l": 16,
         "p": 0
       },
       "edge_1": {
         "w": 15,
-        "l": 12,
+        "l": 13,
         "p": 0
       },
       "edge_2": {
         "w": 10,
-        "l": 10,
+        "l": 11,
         "p": 0
       },
       "edge_3": {
         "w": 7,
-        "l": 10,
+        "l": 11,
         "p": 0
       }
     },
@@ -150,14 +150,6 @@
         "neutral": 1,
         "spread": 8.5,
         "prediction": 1.71
-      },
-      "2026-12-26|James Madison|Pitt": {
-        "game_date": "2026-12-26",
-        "away_name": "James Madison",
-        "home_name": "Pitt",
-        "neutral": 1,
-        "spread": -10.5,
-        "prediction": -2.39
       },
       "2026-12-26|Marshall|Central Michigan": {
         "game_date": "2026-12-26",
