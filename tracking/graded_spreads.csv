@@ -1090,3 +1090,4 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-25,nba,San Antonio Spurs,New York Knicks,0,-4.5,-4.61,-0.11,93,91,-2,L
 2026-12-25,nfl,Buffalo,Denver,0,-3.0,-4.2,-1.2,24,20,-4,W
 2026-12-25,nfl,Green Bay,Chicago,0,3.5,1.31,-2.19,19,21,2,W
+2026-12-25,nfl,LA Rams,Seattle,0,3.5,1.5,-2.0,13,20,7,L

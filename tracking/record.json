@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 07:48 PM PST",
+  "updated_at": "2026-12-25 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -48,17 +48,17 @@
     "nfl": {
       "all": {
         "w": 30,
-        "l": 18,
+        "l": 19,
         "p": 1
       },
       "edge_1": {
         "w": 17,
-        "l": 14,
+        "l": 15,
         "p": 0
       },
       "edge_2": {
         "w": 10,
-        "l": 8,
+        "l": 9,
         "p": 0
       },
       "edge_3": {
@@ -313,14 +313,6 @@
       }
     },
     "nfl": {
-      "2026-12-25|LA Rams|Seattle": {
-        "game_date": "2026-12-25",
-        "away_name": "LA Rams",
-        "home_name": "Seattle",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 1.5
-      },
       "2026-12-26|Cincinnati|Indianapolis": {
         "game_date": "2026-12-26",
         "away_name": "Cincinnati",
