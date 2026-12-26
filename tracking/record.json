@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 04:35 PM PST",
+  "updated_at": "2026-12-25 04:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,12 +103,12 @@
     "nba": {
       "all": {
         "w": 65,
-        "l": 68,
+        "l": 69,
         "p": 0
       },
       "edge_1": {
         "w": 41,
-        "l": 42,
+        "l": 43,
         "p": 0
       },
       "edge_2": {
@@ -437,14 +437,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-25|Philadelphia 76ers|Los Angeles Lakers": {
-        "game_date": "2026-12-25",
-        "away_name": "Philadelphia 76ers",
-        "home_name": "Los Angeles Lakers",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 3.61
-      },
       "2026-12-25|Oklahoma City Thunder|Minnesota Timberwolves": {
         "game_date": "2026-12-25",
         "away_name": "Oklahoma City Thunder",
