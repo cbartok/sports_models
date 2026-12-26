@@ -8,7 +8,7 @@
       "home_name": "Indianapolis",
       "neutral": 0,
       "spread": -9.5,
-      "start_time_utc": "2026-12-26T21:30Z",
+      "start_time_utc": "2026-12-26T21:30:00Z",
       "start_time_pt": "1:30 PM PT",
       "away_qb": "Joe Burrow",
       "home_qb": "Anthony Richardson",
@@ -23,7 +23,12 @@
       ],
       "home_injuries": [
         "J. Walley (CB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/26 - 4:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 26",
@@ -31,7 +36,7 @@
       "home_name": "Minnesota",
       "neutral": 0,
       "spread": 7.0,
-      "start_time_utc": "2026-12-27T01:00Z",
+      "start_time_utc": "2026-12-27T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_qb": "Jayden Daniels",
       "home_qb": "Kirk Cousins",
@@ -47,7 +52,12 @@
       ],
       "home_injuries": [
         "K. Van Noy (LB, Out)"
-      ]
+      ],
+      "game_state": "Preview",
+      "status_detail": "12/26 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 27",
@@ -318,5 +328,6 @@
         "S. Bozeman (LB, Out)"
       ]
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-26 08:08 AM PST"
 }
