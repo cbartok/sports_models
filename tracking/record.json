@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 12:05 PM PST",
+  "updated_at": "2026-12-26 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -172,7 +172,7 @@
         "away_name": "Minnesota",
         "home_name": "UCF",
         "neutral": 1,
-        "spread": 3.5,
+        "spread": 3.0,
         "prediction": 0.56
       },
       "2026-12-26|Virginia|Northwestern": {
