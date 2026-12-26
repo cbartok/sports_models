@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 06:05 PM PST",
+  "updated_at": "2026-12-25 06:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -443,7 +443,7 @@
         "home_name": "Golden State Warriors",
         "neutral": 0,
         "spread": -3.5,
-        "prediction": -5.8
+        "prediction": -4.42
       }
     },
     "tennis": {}
