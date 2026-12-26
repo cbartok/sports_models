@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 08:28 AM PST",
+  "updated_at": "2026-12-26 09:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -444,7 +444,72 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {},
+    "nba": {
+      "2026-12-26|Portland Trail Blazers|Washington Wizards": {
+        "game_date": "2026-12-26",
+        "away_name": "Portland Trail Blazers",
+        "home_name": "Washington Wizards",
+        "neutral": 0,
+        "spread": -5.5,
+        "prediction": -5.4
+      },
+      "2026-12-26|Charlotte Hornets|Atlanta Hawks": {
+        "game_date": "2026-12-26",
+        "away_name": "Charlotte Hornets",
+        "home_name": "Atlanta Hawks",
+        "neutral": 0,
+        "spread": 5.5,
+        "prediction": 6.69
+      },
+      "2026-12-26|Indiana Pacers|Utah Jazz": {
+        "game_date": "2026-12-26",
+        "away_name": "Indiana Pacers",
+        "home_name": "Utah Jazz",
+        "neutral": 0,
+        "spread": -2.5,
+        "prediction": -2.27
+      },
+      "2026-12-26|New Orleans Pelicans|Brooklyn Nets": {
+        "game_date": "2026-12-26",
+        "away_name": "New Orleans Pelicans",
+        "home_name": "Brooklyn Nets",
+        "neutral": 0,
+        "spread": 2.5,
+        "prediction": 4.12
+      },
+      "2026-12-26|Toronto Raptors|Orlando Magic": {
+        "game_date": "2026-12-26",
+        "away_name": "Toronto Raptors",
+        "home_name": "Orlando Magic",
+        "neutral": 0,
+        "spread": 3.5,
+        "prediction": 5.74
+      },
+      "2026-12-26|Detroit Pistons|Chicago Bulls": {
+        "game_date": "2026-12-26",
+        "away_name": "Detroit Pistons",
+        "home_name": "Chicago Bulls",
+        "neutral": 0,
+        "spread": -4.5,
+        "prediction": -1.22
+      },
+      "2026-12-26|Phoenix Suns|Dallas Mavericks": {
+        "game_date": "2026-12-26",
+        "away_name": "Phoenix Suns",
+        "home_name": "Dallas Mavericks",
+        "neutral": 0,
+        "spread": 2.5,
+        "prediction": 3.44
+      },
+      "2026-12-26|Memphis Grizzlies|LA Clippers": {
+        "game_date": "2026-12-26",
+        "away_name": "Memphis Grizzlies",
+        "home_name": "LA Clippers",
+        "neutral": 0,
+        "spread": -9.5,
+        "prediction": -11.4
+      }
+    },
     "tennis": {}
   }
 }
