@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 05:02 AM PST",
+  "updated_at": "2026-12-26 05:04 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -342,7 +342,7 @@
         "away_name": "Cincinnati",
         "home_name": "Indianapolis",
         "neutral": 0,
-        "spread": -7.5,
+        "spread": -9.5,
         "prediction": -3.97
       },
       "2026-12-26|Washington|Minnesota": {
@@ -359,7 +359,7 @@
         "home_name": "New Orleans",
         "neutral": 0,
         "spread": 6.5,
-        "prediction": 7.5
+        "prediction": 7.73
       },
       "2026-12-27|Carolina|Pittsburgh": {
         "game_date": "2026-12-27",
@@ -367,7 +367,7 @@
         "home_name": "Pittsburgh",
         "neutral": 0,
         "spread": -3.0,
-        "prediction": -2.93
+        "prediction": -3.14
       },
       "2026-12-27|Cleveland|Baltimore": {
         "game_date": "2026-12-27",
@@ -375,7 +375,7 @@
         "home_name": "Baltimore",
         "neutral": 0,
         "spread": 3.0,
-        "prediction": 2.13
+        "prediction": 2.23
       },
       "2026-12-27|Jacksonville|Dallas": {
         "game_date": "2026-12-27",
@@ -391,7 +391,7 @@
         "home_name": "Miami",
         "neutral": 0,
         "spread": -4.5,
-        "prediction": -3.41
+        "prediction": -3.84
       },
       "2026-12-27|New England|NY Jets": {
         "game_date": "2026-12-27",
@@ -406,8 +406,8 @@
         "away_name": "San Francisco",
         "home_name": "Kansas City",
         "neutral": 0,
-        "spread": -3.0,
-        "prediction": -1.7
+        "spread": -2.5,
+        "prediction": -0.26
       },
       "2026-12-27|Tampa Bay|Atlanta": {
         "game_date": "2026-12-27",
@@ -415,7 +415,7 @@
         "home_name": "Atlanta",
         "neutral": 0,
         "spread": -3.0,
-        "prediction": -2.54
+        "prediction": -3.37
       },
       "2026-12-27|Tennessee|Las Vegas": {
         "game_date": "2026-12-27",
@@ -423,7 +423,7 @@
         "home_name": "Las Vegas",
         "neutral": 0,
         "spread": 3.0,
-        "prediction": 0.5
+        "prediction": 0.68
       },
       "2026-12-28|NY Giants|Detroit": {
         "game_date": "2026-12-28",
@@ -431,7 +431,7 @@
         "home_name": "Detroit",
         "neutral": 0,
         "spread": 6.0,
-        "prediction": 6.08
+        "prediction": 6.81
       },
       "2026-12-31|Baltimore|Cincinnati": {
         "game_date": "2026-12-31",
@@ -439,7 +439,7 @@
         "home_name": "Cincinnati",
         "neutral": 0,
         "spread": 7.0,
-        "prediction": 6.05
+        "prediction": 6.68
       }
     },
     "mlb": {},
