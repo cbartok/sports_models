@@ -11,7 +11,7 @@
       "start_time_pt": "10:00 AM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "2:31 - 2nd",
+      "status_detail": "Halftime",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "WAS",
       "away_name": "Portland Trail Blazers",
       "home_name": "Washington Wizards",
-      "away_score": 49,
-      "home_score": 55,
+      "away_score": 56,
+      "home_score": 64,
       "spread": -7.5,
       "prediction": -8.41,
       "difference": -0.91,
@@ -304,5 +304,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-26 11:08 AM PST"
+  "scores_updated_at": "2026-12-26 11:28 AM PST"
 }
