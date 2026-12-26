@@ -114,7 +114,7 @@
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "7:16 - 4th",
+      "status_detail": "1:13 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -122,8 +122,8 @@
       "home_abbr": "MIN",
       "away_name": "Oklahoma City Thunder",
       "home_name": "Minnesota Timberwolves",
-      "away_score": 99,
-      "home_score": 87,
+      "away_score": 109,
+      "home_score": 104,
       "spread": 3.5,
       "prediction": 1.26,
       "difference": -2.24,
@@ -184,5 +184,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-25 07:08 PM PST"
+  "scores_updated_at": "2026-12-25 07:28 PM PST"
 }
