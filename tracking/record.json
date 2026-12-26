@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 03:05 PM PST",
+  "updated_at": "2026-12-26 03:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -451,7 +451,7 @@
         "home_name": "Orlando Magic",
         "neutral": 0,
         "spread": 4.5,
-        "prediction": 5.74
+        "prediction": 4.63
       },
       "2026-12-26|Detroit Pistons|Chicago Bulls": {
         "game_date": "2026-12-26",
@@ -467,7 +467,7 @@
         "home_name": "Dallas Mavericks",
         "neutral": 0,
         "spread": 2.5,
-        "prediction": 3.44
+        "prediction": 3.71
       },
       "2026-12-26|Memphis Grizzlies|LA Clippers": {
         "game_date": "2026-12-26",
