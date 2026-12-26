@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 03:35 PM PST",
+  "updated_at": "2026-12-26 03:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -25,22 +25,22 @@
     },
     "cfb": {
       "all": {
-        "w": 17,
+        "w": 18,
         "l": 16,
         "p": 0
       },
       "edge_1": {
-        "w": 15,
+        "w": 16,
         "l": 13,
         "p": 0
       },
       "edge_2": {
-        "w": 10,
+        "w": 11,
         "l": 11,
         "p": 0
       },
       "edge_3": {
-        "w": 7,
+        "w": 8,
         "l": 11,
         "p": 0
       }
@@ -143,14 +143,6 @@
   "pending": {
     "cbb": {},
     "cfb": {
-      "2026-12-26|Illinois|North Carolina": {
-        "game_date": "2026-12-26",
-        "away_name": "Illinois",
-        "home_name": "North Carolina",
-        "neutral": 1,
-        "spread": 8.5,
-        "prediction": 1.71
-      },
       "2026-12-26|Marshall|Central Michigan": {
         "game_date": "2026-12-26",
         "away_name": "Marshall",
