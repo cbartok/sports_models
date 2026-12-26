@@ -50,10 +50,10 @@
       "spread_move": -1.5,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/26 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "13:42 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -61,14 +61,14 @@
       "away_name": "Marshall",
       "home_name": "Central Michigan",
       "neutral": 1,
-      "spread": -4.5,
+      "spread": -6.5,
       "prediction": 0.25,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": 4.75,
+      "difference": 6.75,
       "is_bowl": 1,
       "is_cfp": 0,
       "start_time_utc": "2026-12-26T22:30:00Z",
@@ -132,9 +132,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "7:43 - 3rd",
       "away_score": 7,
-      "home_score": 7,
+      "home_score": 10,
       "pick_result": null
     },
     {
@@ -468,5 +468,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-26 10:48 AM PST"
+  "scores_updated_at": "2026-12-26 11:08 AM PST"
 }
