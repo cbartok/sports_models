@@ -83,10 +83,10 @@
         "J. Jobe (CB, Out)",
         "Z. Charbonnet (RB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/25 - 8:15 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "8:02 - 1st",
+      "away_score": 7,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -377,5 +377,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-25 05:08 PM PST"
+  "scores_updated_at": "2026-12-25 05:28 PM PST"
 }
