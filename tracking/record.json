@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 05:05 PM PST",
+  "updated_at": "2026-12-25 05:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,12 +47,12 @@
     },
     "nfl": {
       "all": {
-        "w": 29,
+        "w": 30,
         "l": 18,
         "p": 1
       },
       "edge_1": {
-        "w": 16,
+        "w": 17,
         "l": 14,
         "p": 0
       },
@@ -313,14 +313,6 @@
       }
     },
     "nfl": {
-      "2026-12-25|Buffalo|Denver": {
-        "game_date": "2026-12-25",
-        "away_name": "Buffalo",
-        "home_name": "Denver",
-        "neutral": 0,
-        "spread": -3.0,
-        "prediction": -4.2
-      },
       "2026-12-25|LA Rams|Seattle": {
         "game_date": "2026-12-25",
         "away_name": "LA Rams",
@@ -442,7 +434,7 @@
         "away_name": "Oklahoma City Thunder",
         "home_name": "Minnesota Timberwolves",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 3.5,
         "prediction": 1.26
       },
       "2026-12-25|Denver Nuggets|Golden State Warriors": {
