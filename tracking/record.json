@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 12:05 PM PST",
+  "updated_at": "2026-12-27 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -366,7 +366,7 @@
         "away_name": "Tennessee",
         "home_name": "Las Vegas",
         "neutral": 0,
-        "spread": 3.0,
+        "spread": 2.5,
         "prediction": 0.68
       },
       "2026-12-28|NY Giants|Detroit": {
