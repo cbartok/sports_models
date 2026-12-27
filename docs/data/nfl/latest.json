@@ -54,9 +54,9 @@
         "K. Van Noy (LB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "13:01 - 2nd",
+      "status_detail": "3:31 - 2nd",
       "away_score": 0,
-      "home_score": 7,
+      "home_score": 10,
       "pick_result": null
     },
     {
@@ -329,5 +329,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-26 05:48 PM PST"
+  "scores_updated_at": "2026-12-26 06:08 PM PST"
 }

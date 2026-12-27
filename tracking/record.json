@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 06:05 PM PST",
+  "updated_at": "2026-12-26 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -26,22 +26,22 @@
     "cfb": {
       "all": {
         "w": 18,
-        "l": 16,
+        "l": 17,
         "p": 0
       },
       "edge_1": {
         "w": 16,
-        "l": 13,
+        "l": 14,
         "p": 0
       },
       "edge_2": {
         "w": 11,
-        "l": 11,
+        "l": 12,
         "p": 0
       },
       "edge_3": {
         "w": 8,
-        "l": 11,
+        "l": 12,
         "p": 0
       }
     },
@@ -143,14 +143,6 @@
   "pending": {
     "cbb": {},
     "cfb": {
-      "2026-12-26|Marshall|Central Michigan": {
-        "game_date": "2026-12-26",
-        "away_name": "Marshall",
-        "home_name": "Central Michigan",
-        "neutral": 1,
-        "spread": -7.0,
-        "prediction": 0.25
-      },
       "2026-12-26|Minnesota|UCF": {
         "game_date": "2026-12-26",
         "away_name": "Minnesota",
