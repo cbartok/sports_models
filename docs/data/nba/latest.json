@@ -272,7 +272,7 @@
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "6:37 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -280,8 +280,8 @@
       "home_abbr": "LAC",
       "away_name": "Memphis Grizzlies",
       "home_name": "LA Clippers",
-      "away_score": 68,
-      "home_score": 47,
+      "away_score": 75,
+      "home_score": 59,
       "spread": -9.5,
       "prediction": -11.4,
       "difference": -1.9,
@@ -300,5 +300,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-26 08:48 PM PST"
+  "scores_updated_at": "2026-12-26 09:08 PM PST"
 }
