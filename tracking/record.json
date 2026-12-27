@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 04:35 PM PST",
+  "updated_at": "2026-12-26 04:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -48,22 +48,22 @@
     "nfl": {
       "all": {
         "w": 30,
-        "l": 19,
+        "l": 20,
         "p": 1
       },
       "edge_1": {
         "w": 17,
-        "l": 15,
+        "l": 16,
         "p": 0
       },
       "edge_2": {
         "w": 10,
-        "l": 9,
+        "l": 10,
         "p": 0
       },
       "edge_3": {
         "w": 5,
-        "l": 5,
+        "l": 6,
         "p": 0
       }
     },
@@ -313,14 +313,6 @@
       }
     },
     "nfl": {
-      "2026-12-26|Cincinnati|Indianapolis": {
-        "game_date": "2026-12-26",
-        "away_name": "Cincinnati",
-        "home_name": "Indianapolis",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -3.97
-      },
       "2026-12-26|Washington|Minnesota": {
         "game_date": "2026-12-26",
         "away_name": "Washington",
