@@ -1,6 +1,6 @@
 {
   "slate_date": "2026-12-27",
-  "updated_at": "2026-12-27 12:02 AM PST",
+  "updated_at": "2026-12-27 06:02 AM PST",
   "counts": {
     "total": 0,
     "atp": 0,
@@ -11,29 +11,29 @@
     "atp": {
       "val_season": 2025,
       "val_n": 2796,
-      "val_acc": 67.49,
-      "val_logloss": 0.598,
-      "val_brier": 0.2069,
-      "val_auc": 0.7381,
-      "val_ece": 0.0221,
+      "val_acc": 65.77,
+      "val_logloss": 0.6102,
+      "val_brier": 0.2121,
+      "val_auc": 0.723,
+      "val_ece": 0.0269,
       "weights": {
-        "LogReg": 0.902,
-        "HistGBDT": 0.098,
+        "LogReg": 0.671,
+        "HistGBDT": 0.329,
         "MLP": 0.0
       }
     },
     "wta": {
       "val_season": 2025,
-      "val_n": 2705,
-      "val_acc": 67.39,
-      "val_logloss": 0.6003,
-      "val_brier": 0.2072,
-      "val_auc": 0.7377,
-      "val_ece": 0.0146,
+      "val_n": 2706,
+      "val_acc": 65.3,
+      "val_logloss": 0.6236,
+      "val_brier": 0.2171,
+      "val_auc": 0.7114,
+      "val_ece": 0.0366,
       "weights": {
-        "LogReg": 0.684,
-        "HistGBDT": 0.247,
-        "MLP": 0.068
+        "LogReg": 0.281,
+        "HistGBDT": 0.339,
+        "MLP": 0.38
       }
     }
   },
