@@ -1100,6 +1100,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-26,nba,Charlotte Hornets,Atlanta Hawks,0,5.5,8.25,2.75,111,107,-4,L
 2026-12-26,nba,Detroit Pistons,Chicago Bulls,0,-4.5,-1.79,2.71,115,106,-9,L
 2026-12-26,nba,Indiana Pacers,Utah Jazz,0,-2.5,-2.28,0.22,118,114,-4,L
+2026-12-26,nba,Memphis Grizzlies,LA Clippers,0,-9.5,-11.4,-1.9,122,100,-22,W
 2026-12-26,nba,New Orleans Pelicans,Brooklyn Nets,0,2.5,4.05,1.55,110,113,3,W
 2026-12-26,nba,Phoenix Suns,Dallas Mavericks,0,2.5,2.15,-0.35,109,117,8,L
 2026-12-26,nba,Portland Trail Blazers,Washington Wizards,0,-7.5,-8.41,-0.91,113,123,10,L

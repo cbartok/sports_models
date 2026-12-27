@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 08:08 PM PST",
+  "updated_at": "2026-12-26 10:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,12 +102,12 @@
     },
     "nba": {
       "all": {
-        "w": 69,
+        "w": 70,
         "l": 74,
         "p": 0
       },
       "edge_1": {
-        "w": 43,
+        "w": 44,
         "l": 45,
         "p": 0
       },
@@ -388,16 +388,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-26|Memphis Grizzlies|LA Clippers": {
-        "game_date": "2026-12-26",
-        "away_name": "Memphis Grizzlies",
-        "home_name": "LA Clippers",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -11.4
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }

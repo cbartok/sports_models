@@ -271,8 +271,8 @@
       "start_time_utc": "2026-12-27T03:30:00Z",
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
-      "game_state": "Live",
-      "status_detail": "3:07 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -280,8 +280,8 @@
       "home_abbr": "LAC",
       "away_name": "Memphis Grizzlies",
       "home_name": "LA Clippers",
-      "away_score": 115,
-      "home_score": 94,
+      "away_score": 122,
+      "home_score": 100,
       "spread": -9.5,
       "prediction": -11.4,
       "difference": -1.9,
@@ -297,8 +297,8 @@
       "away_injuries": [
         "Ty Jerome (Out)"
       ],
-      "pick_result": null
+      "pick_result": "W"
     }
   ],
-  "scores_updated_at": "2026-12-26 09:48 PM PST"
+  "scores_updated_at": "2026-12-26 10:08 PM PST"
 }
