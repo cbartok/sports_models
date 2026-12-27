@@ -1109,6 +1109,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-26,nfl,Washington,Minnesota,0,7.0,3.93,-3.07,17,10,-7,W
 2026-12-27,nfl,Arizona,New Orleans,0,7.5,7.73,0.23,16,41,25,W
 2026-12-27,nfl,Carolina,Pittsburgh,0,-3.0,-3.46,-0.46,16,6,-10,W
+2026-12-27,nfl,Cleveland,Baltimore,0,3.0,1.75,-1.25,20,23,3,P
 2026-12-27,nfl,LA Chargers,Miami,0,-4.5,-3.84,0.66,22,20,-2,W
 2026-12-27,nfl,New England,NY Jets,0,2.5,3.18,0.68,0,34,34,W
 2026-12-27,nfl,Tampa Bay,Atlanta,0,-3.0,-3.37,-0.37,26,9,-17,W

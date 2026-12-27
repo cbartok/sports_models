@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 01:35 PM PST",
+  "updated_at": "2026-12-27 01:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -49,12 +49,12 @@
       "all": {
         "w": 36,
         "l": 20,
-        "p": 1
+        "p": 2
       },
       "edge_1": {
         "w": 18,
         "l": 16,
-        "p": 0
+        "p": 1
       },
       "edge_2": {
         "w": 11,
@@ -297,14 +297,6 @@
       }
     },
     "nfl": {
-      "2026-12-27|Cleveland|Baltimore": {
-        "game_date": "2026-12-27",
-        "away_name": "Cleveland",
-        "home_name": "Baltimore",
-        "neutral": 0,
-        "spread": 3.0,
-        "prediction": 1.75
-      },
       "2026-12-27|Jacksonville|Dallas": {
         "game_date": "2026-12-27",
         "away_name": "Jacksonville",
@@ -434,7 +426,7 @@
         "away_name": "Indiana Pacers",
         "home_name": "Denver Nuggets",
         "neutral": 0,
-        "spread": 11.5,
+        "spread": 12.5,
         "prediction": 9.69
       },
       "2026-12-27|Minnesota Timberwolves|Golden State Warriors": {

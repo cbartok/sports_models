@@ -86,11 +86,11 @@
         "J. Hawkins (S, Out)",
         "R. Bateman (WR, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "1:14 - OT",
+      "game_state": "Final",
+      "status_detail": "Final/OT",
       "away_score": 20,
-      "home_score": 20,
-      "pick_result": null
+      "home_score": 23,
+      "pick_result": "P"
     },
     {
       "date": "Dec 27",
@@ -202,8 +202,8 @@
         "F. Anudike-Uzomah (DE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "13:46 - 1st",
-      "away_score": 0,
+      "status_detail": "4:40 - 1st",
+      "away_score": 3,
       "home_score": 0,
       "pick_result": null
     },
@@ -262,9 +262,9 @@
         "M. Mayer (TE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "4:47 - 1st",
+      "status_detail": "12:11 - 2nd",
       "away_score": 0,
-      "home_score": 0,
+      "home_score": 3,
       "pick_result": null
     },
     {
@@ -368,5 +368,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-27 01:28 PM PST"
+  "scores_updated_at": "2026-12-27 01:48 PM PST"
 }
