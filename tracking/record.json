@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 12:35 PM PST",
+  "updated_at": "2026-12-27 12:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -350,7 +350,7 @@
         "away_name": "San Francisco",
         "home_name": "Kansas City",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -1.5,
         "prediction": -0.26
       },
       "2026-12-27|Tampa Bay|Atlanta": {

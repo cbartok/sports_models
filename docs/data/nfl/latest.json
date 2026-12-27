@@ -27,9 +27,9 @@
         "B. Brown (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "15:00 - 4th",
+      "status_detail": "9:18 - 4th",
       "away_score": 16,
-      "home_score": 31,
+      "home_score": 38,
       "pick_result": null
     },
     {
@@ -57,8 +57,8 @@
         "D. Kent (CB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "15:00 - 4th",
-      "away_score": 10,
+      "status_detail": "6:30 - 4th",
+      "away_score": 16,
       "home_score": 0,
       "pick_result": null
     },
@@ -87,7 +87,7 @@
         "R. Bateman (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "10:36 - 4th",
+      "status_detail": "2:15 - 4th",
       "away_score": 6,
       "home_score": 20,
       "pick_result": null
@@ -143,9 +143,9 @@
         "J. Reagor (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "12:32 - 4th",
+      "status_detail": "4:03 - 4th",
       "away_score": 19,
-      "home_score": 10,
+      "home_score": 20,
       "pick_result": null
     },
     {
@@ -172,7 +172,7 @@
         "D. Parham (G, Doubtful)"
       ],
       "game_state": "Live",
-      "status_detail": "14:16 - 4th",
+      "status_detail": "4:39 - 4th",
       "away_score": 0,
       "home_score": 31,
       "pick_result": null
@@ -182,7 +182,7 @@
       "away_name": "San Francisco",
       "home_name": "Kansas City",
       "neutral": 0,
-      "spread": -2.5,
+      "spread": -1.5,
       "start_time_utc": "2026-12-27T21:25:00Z",
       "start_time_pt": "1:25 PM PT",
       "away_qb": "Brock Purdy",
@@ -191,7 +191,7 @@
       "starter_qb_questionable": false,
       "non_qb_inj_adj": 1.24,
       "prediction": -0.26,
-      "difference": 2.24,
+      "difference": 1.24,
       "away_injuries": [
         "I. Guerendo (RB, Out)",
         "D. Puni (G, Out)",
@@ -232,7 +232,7 @@
         "D. London (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "12:51 - 4th",
+      "status_detail": "3:56 - 4th",
       "away_score": 23,
       "home_score": 9,
       "pick_result": null
@@ -368,5 +368,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-27 12:28 PM PST"
+  "scores_updated_at": "2026-12-27 12:48 PM PST"
 }
