@@ -78,7 +78,7 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "15:00 - 3rd",
       "away_score": 21,
       "home_score": 17,
       "pick_result": null
@@ -88,14 +88,14 @@
       "away_name": "Minnesota",
       "home_name": "UCF",
       "neutral": 1,
-      "spread": 3.0,
+      "spread": 3.5,
       "prediction": 0.56,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": -2.44,
+      "difference": -2.94,
       "is_bowl": 1,
       "is_cfp": 0,
       "start_time_utc": "2026-12-27T00:30:00Z",
@@ -468,5 +468,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-26 04:08 PM PST"
+  "scores_updated_at": "2026-12-26 04:28 PM PST"
 }
