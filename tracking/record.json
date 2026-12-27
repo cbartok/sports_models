@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 06:03 AM PST",
+  "updated_at": "2026-12-27 08:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -302,7 +302,7 @@
         "away_name": "Arizona",
         "home_name": "New Orleans",
         "neutral": 0,
-        "spread": 7.0,
+        "spread": 7.5,
         "prediction": 7.73
       },
       "2026-12-27|Carolina|Pittsburgh": {
@@ -310,7 +310,7 @@
         "away_name": "Carolina",
         "home_name": "Pittsburgh",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -3.0,
         "prediction": -3.46
       },
       "2026-12-27|Cleveland|Baltimore": {
@@ -350,7 +350,7 @@
         "away_name": "San Francisco",
         "home_name": "Kansas City",
         "neutral": 0,
-        "spread": -3.0,
+        "spread": -2.5,
         "prediction": -0.26
       },
       "2026-12-27|Tampa Bay|Atlanta": {
@@ -358,7 +358,7 @@
         "away_name": "Tampa Bay",
         "home_name": "Atlanta",
         "neutral": 0,
-        "spread": -3.5,
+        "spread": -3.0,
         "prediction": -3.37
       },
       "2026-12-27|Tennessee|Las Vegas": {
