@@ -198,7 +198,7 @@
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "8:17 - 4th",
+      "status_detail": "1:00 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -206,8 +206,8 @@
       "home_abbr": "CHI",
       "away_name": "Detroit Pistons",
       "home_name": "Chicago Bulls",
-      "away_score": 95,
-      "home_score": 91,
+      "away_score": 108,
+      "home_score": 103,
       "spread": -4.5,
       "prediction": -1.79,
       "difference": 2.71,
@@ -236,7 +236,7 @@
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "7:48 - 4th",
+      "status_detail": "2:31 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -244,8 +244,8 @@
       "home_abbr": "DAL",
       "away_name": "Phoenix Suns",
       "home_name": "Dallas Mavericks",
-      "away_score": 96,
-      "home_score": 94,
+      "away_score": 109,
+      "home_score": 106,
       "spread": 2.5,
       "prediction": 2.15,
       "difference": -0.35,
@@ -300,5 +300,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-26 07:08 PM PST"
+  "scores_updated_at": "2026-12-26 07:28 PM PST"
 }
