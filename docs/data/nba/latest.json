@@ -96,9 +96,9 @@
       "home_name": "Miami Heat",
       "away_score": null,
       "home_score": null,
-      "spread": 9.5,
+      "spread": 10.5,
       "prediction": 7.75,
-      "difference": -1.75,
+      "difference": -2.75,
       "home_off_delta": -0.04,
       "home_def_delta": 0.15,
       "away_off_delta": -0.06,
@@ -168,9 +168,9 @@
       "home_name": "Orlando Magic",
       "away_score": null,
       "home_score": null,
-      "spread": 9.5,
+      "spread": 8.5,
       "prediction": 6.96,
-      "difference": -2.54,
+      "difference": -1.54,
       "home_off_delta": -0.77,
       "home_def_delta": -0.35,
       "away_off_delta": 1.07,
@@ -245,9 +245,9 @@
       "home_name": "Detroit Pistons",
       "away_score": null,
       "home_score": null,
-      "spread": 2.5,
+      "spread": 1.5,
       "prediction": 3.67,
-      "difference": 1.17,
+      "difference": 2.17,
       "home_off_delta": 0.33,
       "home_def_delta": -0.71,
       "away_off_delta": -1.06,
@@ -450,5 +450,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-27 10:08 AM PST"
+  "scores_updated_at": "2026-12-27 10:28 AM PST"
 }
