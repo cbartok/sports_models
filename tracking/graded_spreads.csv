@@ -1107,3 +1107,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-26,nba,Toronto Raptors,Orlando Magic,0,4.5,4.63,0.13,84,94,10,W
 2026-12-26,nfl,Cincinnati,Indianapolis,0,-9.5,-3.97,5.53,41,23,-18,L
 2026-12-26,nfl,Washington,Minnesota,0,7.0,3.93,-3.07,17,10,-7,W
+2026-12-27,nfl,New England,NY Jets,0,2.5,3.18,0.68,0,34,34,W
+2026-12-27,nfl,Tampa Bay,Atlanta,0,-3.0,-3.37,-0.37,26,9,-17,W

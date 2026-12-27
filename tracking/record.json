@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 01:05 PM PST",
+  "updated_at": "2026-12-27 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,7 +47,7 @@
     },
     "nfl": {
       "all": {
-        "w": 31,
+        "w": 33,
         "l": 20,
         "p": 1
       },
@@ -337,14 +337,6 @@
         "spread": -4.5,
         "prediction": -3.84
       },
-      "2026-12-27|New England|NY Jets": {
-        "game_date": "2026-12-27",
-        "away_name": "New England",
-        "home_name": "NY Jets",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 3.18
-      },
       "2026-12-27|San Francisco|Kansas City": {
         "game_date": "2026-12-27",
         "away_name": "San Francisco",
@@ -352,14 +344,6 @@
         "neutral": 0,
         "spread": -1.5,
         "prediction": -0.26
-      },
-      "2026-12-27|Tampa Bay|Atlanta": {
-        "game_date": "2026-12-27",
-        "away_name": "Tampa Bay",
-        "home_name": "Atlanta",
-        "neutral": 0,
-        "spread": -3.0,
-        "prediction": -3.37
       },
       "2026-12-27|Tennessee|Las Vegas": {
         "game_date": "2026-12-27",
