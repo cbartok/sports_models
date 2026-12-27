@@ -26,10 +26,10 @@
         "A. Jennings (LB, Out)",
         "B. Brown (WR, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/27 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "13:01 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -56,10 +56,10 @@
         "P. Freiermuth (TE, Out)",
         "D. Kent (CB, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/27 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "12:34 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -86,10 +86,10 @@
         "J. Hawkins (S, Out)",
         "R. Bateman (WR, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/27 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "12:48 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -142,10 +142,10 @@
         "Z. Anderson (S, Out)",
         "J. Reagor (WR, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/27 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:24 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -171,10 +171,10 @@
         "T. Baron (DE, Out)",
         "D. Parham (G, Doubtful)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/27 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:38 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -231,10 +231,10 @@
         "B. Robinson (RB, Out)",
         "D. London (WR, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/27 - 1:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "11:28 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -368,5 +368,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-27 08:08 AM PST"
+  "scores_updated_at": "2026-12-27 10:08 AM PST"
 }
