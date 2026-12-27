@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 09:35 AM PST",
+  "updated_at": "2026-12-27 09:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -418,7 +418,7 @@
         "away_name": "Washington Wizards",
         "home_name": "Cleveland Cavaliers",
         "neutral": 0,
-        "spread": 11.5,
+        "spread": 10.5,
         "prediction": 12.59
       },
       "2026-12-27|Charlotte Hornets|Miami Heat": {
