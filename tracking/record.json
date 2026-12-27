@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 06:08 PM PST",
+  "updated_at": "2026-12-26 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,7 +102,7 @@
     },
     "nba": {
       "all": {
-        "w": 68,
+        "w": 69,
         "l": 72,
         "p": 0
       },
@@ -405,14 +405,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-26|Toronto Raptors|Orlando Magic": {
-        "game_date": "2026-12-26",
-        "away_name": "Toronto Raptors",
-        "home_name": "Orlando Magic",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 4.63
-      },
       "2026-12-26|Detroit Pistons|Chicago Bulls": {
         "game_date": "2026-12-26",
         "away_name": "Detroit Pistons",
