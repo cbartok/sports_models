@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 02:06 PM PST",
+  "updated_at": "2026-12-27 02:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -371,7 +371,7 @@
         "home_name": "Cleveland Cavaliers",
         "neutral": 0,
         "spread": 10.5,
-        "prediction": 10.17
+        "prediction": 10.13
       },
       "2026-12-27|Charlotte Hornets|Miami Heat": {
         "game_date": "2026-12-27",
@@ -411,7 +411,7 @@
         "home_name": "Detroit Pistons",
         "neutral": 0,
         "spread": 1.5,
-        "prediction": 3.72
+        "prediction": 3.8
       },
       "2026-12-27|Atlanta Hawks|San Antonio Spurs": {
         "game_date": "2026-12-27",
