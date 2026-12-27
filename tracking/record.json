@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 10:28 AM PST",
+  "updated_at": "2026-12-27 10:36 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -427,7 +427,7 @@
         "home_name": "Miami Heat",
         "neutral": 0,
         "spread": 10.5,
-        "prediction": 7.75
+        "prediction": 9.43
       },
       "2026-12-27|Brooklyn Nets|New York Knicks": {
         "game_date": "2026-12-27",
@@ -451,7 +451,7 @@
         "home_name": "Sacramento Kings",
         "neutral": 0,
         "spread": -2.5,
-        "prediction": -1.39
+        "prediction": -1.26
       },
       "2026-12-27|Portland Trail Blazers|Detroit Pistons": {
         "game_date": "2026-12-27",
@@ -459,7 +459,7 @@
         "home_name": "Detroit Pistons",
         "neutral": 0,
         "spread": 1.5,
-        "prediction": 3.67
+        "prediction": 3.65
       },
       "2026-12-27|Atlanta Hawks|San Antonio Spurs": {
         "game_date": "2026-12-27",
@@ -467,7 +467,7 @@
         "home_name": "San Antonio Spurs",
         "neutral": 0,
         "spread": 4.5,
-        "prediction": 8.21
+        "prediction": 3.75
       },
       "2026-12-27|Indiana Pacers|Denver Nuggets": {
         "game_date": "2026-12-27",
