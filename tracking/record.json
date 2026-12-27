@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 03:05 PM PST",
+  "updated_at": "2026-12-27 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -410,7 +410,7 @@
         "away_name": "Atlanta Hawks",
         "home_name": "San Antonio Spurs",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 5.5,
         "prediction": 1.79
       },
       "2026-12-27|Indiana Pacers|Denver Nuggets": {
