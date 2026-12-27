@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 12:48 PM PST",
+  "updated_at": "2026-12-27 01:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -466,8 +466,8 @@
         "away_name": "Atlanta Hawks",
         "home_name": "San Antonio Spurs",
         "neutral": 0,
-        "spread": 4.5,
-        "prediction": 3.32
+        "spread": 3.5,
+        "prediction": 1.79
       },
       "2026-12-27|Indiana Pacers|Denver Nuggets": {
         "game_date": "2026-12-27",
@@ -491,7 +491,7 @@
         "home_name": "LA Clippers",
         "neutral": 0,
         "spread": -9.5,
-        "prediction": -7.6
+        "prediction": -4.59
       },
       "2026-12-27|Memphis Grizzlies|Los Angeles Lakers": {
         "game_date": "2026-12-27",
