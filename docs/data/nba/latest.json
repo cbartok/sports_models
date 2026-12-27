@@ -11,7 +11,7 @@
       "start_time_pt": "12:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "6:43 - 3rd",
+      "status_detail": "12.0 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "HOU",
       "away_name": "Oklahoma City Thunder",
       "home_name": "Houston Rockets",
-      "away_score": 68,
-      "home_score": 71,
+      "away_score": 88,
+      "home_score": 79,
       "spread": 17.5,
       "prediction": 16.01,
       "difference": -1.49,
@@ -455,5 +455,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-27 02:08 PM PST"
+  "scores_updated_at": "2026-12-27 02:28 PM PST"
 }
