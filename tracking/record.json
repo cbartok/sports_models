@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 03:35 PM PST",
+  "updated_at": "2026-12-27 03:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -426,7 +426,7 @@
         "away_name": "Minnesota Timberwolves",
         "home_name": "Golden State Warriors",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": 1.5,
         "prediction": -2.22
       },
       "2026-12-27|Philadelphia 76ers|LA Clippers": {
