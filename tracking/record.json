@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 01:28 PM PST",
+  "updated_at": "2026-12-27 01:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -395,7 +395,7 @@
         "home_name": "New York Knicks",
         "neutral": 0,
         "spread": 10.5,
-        "prediction": 9.28
+        "prediction": 9.79
       },
       "2026-12-27|Milwaukee Bucks|Orlando Magic": {
         "game_date": "2026-12-27",
@@ -451,7 +451,7 @@
         "home_name": "LA Clippers",
         "neutral": 0,
         "spread": -9.5,
-        "prediction": -4.59
+        "prediction": -6.0
       },
       "2026-12-27|Memphis Grizzlies|Los Angeles Lakers": {
         "game_date": "2026-12-27",
@@ -459,7 +459,7 @@
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
         "spread": 2.5,
-        "prediction": 1.35
+        "prediction": 1.57
       }
     },
     "tennis": {}
