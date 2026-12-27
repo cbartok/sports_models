@@ -202,7 +202,7 @@
         "F. Anudike-Uzomah (DE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "2:55 - 2nd",
+      "status_detail": "Halftime",
       "away_score": 6,
       "home_score": 6,
       "pick_result": null
@@ -262,7 +262,7 @@
         "M. Mayer (TE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "10:49 - 3rd",
       "away_score": 0,
       "home_score": 13,
       "pick_result": null
@@ -368,5 +368,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-27 02:28 PM PST"
+  "scores_updated_at": "2026-12-27 02:48 PM PST"
 }
