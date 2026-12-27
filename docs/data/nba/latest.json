@@ -11,7 +11,7 @@
       "start_time_pt": "12:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "End of 1st",
+      "status_detail": "5:16 - 2nd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "HOU",
       "away_name": "Oklahoma City Thunder",
       "home_name": "Houston Rockets",
-      "away_score": 31,
-      "home_score": 27,
+      "away_score": 43,
+      "home_score": 43,
       "spread": 17.5,
       "prediction": 16.01,
       "difference": -1.49,
@@ -206,9 +206,9 @@
       "home_name": "Sacramento Kings",
       "away_score": null,
       "home_score": null,
-      "spread": -2.5,
+      "spread": -3.5,
       "prediction": -1.26,
-      "difference": 1.24,
+      "difference": 2.24,
       "home_off_delta": 1.03,
       "home_def_delta": -0.13,
       "away_off_delta": 1.71,
@@ -453,5 +453,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-27 01:08 PM PST"
+  "scores_updated_at": "2026-12-27 01:28 PM PST"
 }

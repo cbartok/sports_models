@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 01:08 PM PST",
+  "updated_at": "2026-12-27 01:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,7 +47,7 @@
     },
     "nfl": {
       "all": {
-        "w": 33,
+        "w": 36,
         "l": 20,
         "p": 1
       },
@@ -297,22 +297,6 @@
       }
     },
     "nfl": {
-      "2026-12-27|Arizona|New Orleans": {
-        "game_date": "2026-12-27",
-        "away_name": "Arizona",
-        "home_name": "New Orleans",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 7.73
-      },
-      "2026-12-27|Carolina|Pittsburgh": {
-        "game_date": "2026-12-27",
-        "away_name": "Carolina",
-        "home_name": "Pittsburgh",
-        "neutral": 0,
-        "spread": -3.0,
-        "prediction": -3.46
-      },
       "2026-12-27|Cleveland|Baltimore": {
         "game_date": "2026-12-27",
         "away_name": "Cleveland",
@@ -328,14 +312,6 @@
         "neutral": 0,
         "spread": -3.0,
         "prediction": -3.61
-      },
-      "2026-12-27|LA Chargers|Miami": {
-        "game_date": "2026-12-27",
-        "away_name": "LA Chargers",
-        "home_name": "Miami",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -3.84
       },
       "2026-12-27|San Francisco|Kansas City": {
         "game_date": "2026-12-27",
@@ -434,7 +410,7 @@
         "away_name": "Utah Jazz",
         "home_name": "Sacramento Kings",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -3.5,
         "prediction": -1.26
       },
       "2026-12-27|Portland Trail Blazers|Detroit Pistons": {
