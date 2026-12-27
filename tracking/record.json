@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 02:35 PM PST",
+  "updated_at": "2026-12-27 03:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,12 +102,12 @@
     },
     "nba": {
       "all": {
-        "w": 70,
+        "w": 71,
         "l": 74,
         "p": 0
       },
       "edge_1": {
-        "w": 44,
+        "w": 45,
         "l": 45,
         "p": 0
       },
@@ -357,14 +357,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-27|Oklahoma City Thunder|Houston Rockets": {
-        "game_date": "2026-12-27",
-        "away_name": "Oklahoma City Thunder",
-        "home_name": "Houston Rockets",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 16.01
-      },
       "2026-12-27|Washington Wizards|Cleveland Cavaliers": {
         "game_date": "2026-12-27",
         "away_name": "Washington Wizards",
@@ -386,7 +378,7 @@
         "away_name": "Brooklyn Nets",
         "home_name": "New York Knicks",
         "neutral": 0,
-        "spread": 10.5,
+        "spread": 11.5,
         "prediction": 9.79
       },
       "2026-12-27|Milwaukee Bucks|Orlando Magic": {
@@ -403,7 +395,7 @@
         "home_name": "Sacramento Kings",
         "neutral": 0,
         "spread": -3.5,
-        "prediction": -1.26
+        "prediction": -1.25
       },
       "2026-12-27|Portland Trail Blazers|Detroit Pistons": {
         "game_date": "2026-12-27",
