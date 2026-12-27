@@ -27,9 +27,9 @@
         "B. Brown (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "5:34 - 3rd",
+      "status_detail": "15:00 - 4th",
       "away_score": 16,
-      "home_score": 27,
+      "home_score": 31,
       "pick_result": null
     },
     {
@@ -57,7 +57,7 @@
         "D. Kent (CB, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "4:11 - 3rd",
+      "status_detail": "15:00 - 4th",
       "away_score": 10,
       "home_score": 0,
       "pick_result": null
@@ -87,7 +87,7 @@
         "R. Bateman (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "4:52 - 3rd",
+      "status_detail": "10:36 - 4th",
       "away_score": 6,
       "home_score": 20,
       "pick_result": null
@@ -143,8 +143,8 @@
         "J. Reagor (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "3:57 - 3rd",
-      "away_score": 12,
+      "status_detail": "12:32 - 4th",
+      "away_score": 19,
       "home_score": 10,
       "pick_result": null
     },
@@ -172,9 +172,9 @@
         "D. Parham (G, Doubtful)"
       ],
       "game_state": "Live",
-      "status_detail": "4:55 - 3rd",
+      "status_detail": "14:16 - 4th",
       "away_score": 0,
-      "home_score": 24,
+      "home_score": 31,
       "pick_result": null
     },
     {
@@ -232,7 +232,7 @@
         "D. London (WR, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "2:50 - 3rd",
+      "status_detail": "12:51 - 4th",
       "away_score": 23,
       "home_score": 9,
       "pick_result": null
@@ -368,5 +368,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-27 12:08 PM PST"
+  "scores_updated_at": "2026-12-27 12:28 PM PST"
 }

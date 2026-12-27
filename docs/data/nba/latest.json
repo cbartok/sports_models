@@ -320,9 +320,9 @@
       "home_name": "Denver Nuggets",
       "away_score": null,
       "home_score": null,
-      "spread": 10.5,
+      "spread": 11.5,
       "prediction": 8.15,
-      "difference": -2.35,
+      "difference": -3.35,
       "home_off_delta": 0.01,
       "home_def_delta": 1.14,
       "away_off_delta": 0.65,
@@ -449,5 +449,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-27 12:08 PM PST"
+  "scores_updated_at": "2026-12-27 12:28 PM PST"
 }
