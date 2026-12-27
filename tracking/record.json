@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 06:28 PM PST",
+  "updated_at": "2026-12-26 06:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -427,7 +427,7 @@
         "home_name": "LA Clippers",
         "neutral": 0,
         "spread": -9.5,
-        "prediction": -11.41
+        "prediction": -11.4
       }
     },
     "tennis": {}
