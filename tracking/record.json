@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 05:35 PM PST",
+  "updated_at": "2026-12-26 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,12 +102,12 @@
     },
     "nba": {
       "all": {
-        "w": 67,
+        "w": 68,
         "l": 72,
         "p": 0
       },
       "edge_1": {
-        "w": 42,
+        "w": 43,
         "l": 44,
         "p": 0
       },
@@ -413,14 +413,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-26|New Orleans Pelicans|Brooklyn Nets": {
-        "game_date": "2026-12-26",
-        "away_name": "New Orleans Pelicans",
-        "home_name": "Brooklyn Nets",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 4.05
-      },
       "2026-12-26|Toronto Raptors|Orlando Magic": {
         "game_date": "2026-12-26",
         "away_name": "Toronto Raptors",
