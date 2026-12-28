@@ -19,12 +19,17 @@
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
       "difference": null,
-      "start_time_utc": "2026-12-28T19:00Z",
+      "start_time_utc": "2026-12-28T19:00:00Z",
       "start_time_pt": "11:00 AM PT",
       "open_spread": 2.5,
       "spread_move": null,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Live",
+      "status_detail": "End of 3rd",
+      "away_score": 34,
+      "home_score": 12,
+      "pick_result": null
     },
     {
       "date": "Dec 28",
@@ -43,12 +48,17 @@
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
       "difference": -2.52,
-      "start_time_utc": "2026-12-28T22:00Z",
+      "start_time_utc": "2026-12-28T22:00:00Z",
       "start_time_pt": "2:00 PM PT",
       "open_spread": 5.5,
       "spread_move": 8.0,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 5:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 29",
@@ -458,5 +468,6 @@
       "away_injuries": [],
       "home_injuries": []
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-28 01:28 PM PST"
 }
