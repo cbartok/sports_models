@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 06:06 PM PST",
+  "updated_at": "2026-12-27 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,17 +103,17 @@
     "nba": {
       "all": {
         "w": 73,
-        "l": 77,
+        "l": 78,
         "p": 0
       },
       "edge_1": {
         "w": 47,
-        "l": 47,
+        "l": 48,
         "p": 0
       },
       "edge_2": {
         "w": 22,
-        "l": 26,
+        "l": 27,
         "p": 0
       },
       "edge_3": {
@@ -348,14 +348,6 @@
         "neutral": 0,
         "spread": 1.5,
         "prediction": 3.8
-      },
-      "2026-12-27|Atlanta Hawks|San Antonio Spurs": {
-        "game_date": "2026-12-27",
-        "away_name": "Atlanta Hawks",
-        "home_name": "San Antonio Spurs",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 3.33
       },
       "2026-12-27|Indiana Pacers|Denver Nuggets": {
         "game_date": "2026-12-27",
