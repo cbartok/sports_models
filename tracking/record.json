@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 05:05 PM PST",
+  "updated_at": "2026-12-27 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,12 +103,12 @@
     "nba": {
       "all": {
         "w": 71,
-        "l": 74,
+        "l": 76,
         "p": 0
       },
       "edge_1": {
         "w": 45,
-        "l": 45,
+        "l": 46,
         "p": 0
       },
       "edge_2": {
@@ -341,14 +341,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-27|Washington Wizards|Cleveland Cavaliers": {
-        "game_date": "2026-12-27",
-        "away_name": "Washington Wizards",
-        "home_name": "Cleveland Cavaliers",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 10.13
-      },
       "2026-12-27|Charlotte Hornets|Miami Heat": {
         "game_date": "2026-12-27",
         "away_name": "Charlotte Hornets",
@@ -364,14 +356,6 @@
         "neutral": 0,
         "spread": 11.5,
         "prediction": 9.79
-      },
-      "2026-12-27|Milwaukee Bucks|Orlando Magic": {
-        "game_date": "2026-12-27",
-        "away_name": "Milwaukee Bucks",
-        "home_name": "Orlando Magic",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 7.22
       },
       "2026-12-27|Utah Jazz|Sacramento Kings": {
         "game_date": "2026-12-27",
@@ -418,7 +402,7 @@
         "away_name": "Philadelphia 76ers",
         "home_name": "LA Clippers",
         "neutral": 0,
-        "spread": -10.5,
+        "spread": -11.5,
         "prediction": -5.99
       },
       "2026-12-27|Memphis Grizzlies|Los Angeles Lakers": {
@@ -426,7 +410,7 @@
         "away_name": "Memphis Grizzlies",
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": 1.5,
         "prediction": -3.55
       }
     },
