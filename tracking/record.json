@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 01:00 AM PST",
+  "updated_at": "2026-12-28 05:01 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -141,7 +141,96 @@
     }
   },
   "pending": {
-    "cbb": {},
+    "cbb": {
+      "2026-12-28|Charleston Southern|Old Dominion": {
+        "game_date": "2026-12-28",
+        "away_name": "Charleston Southern",
+        "home_name": "Old Dominion",
+        "neutral": 0,
+        "spread": 12.5,
+        "prediction": 11.66
+      },
+      "2026-12-28|Gardner-Webb|Kentucky": {
+        "game_date": "2026-12-28",
+        "away_name": "Gardner-Webb",
+        "home_name": "Kentucky",
+        "neutral": 0,
+        "spread": 30.5,
+        "prediction": 36.74
+      },
+      "2026-12-28|Jackson State|Ole Miss": {
+        "game_date": "2026-12-28",
+        "away_name": "Jackson State",
+        "home_name": "Ole Miss",
+        "neutral": 0,
+        "spread": 34.5,
+        "prediction": 32.89
+      },
+      "2026-12-28|Campbell|Mississippi State": {
+        "game_date": "2026-12-28",
+        "away_name": "Campbell",
+        "home_name": "Mississippi State",
+        "neutral": 0,
+        "spread": 18.5,
+        "prediction": 15.56
+      },
+      "2026-12-28|Mississippi Valley State|Texas Tech": {
+        "game_date": "2026-12-28",
+        "away_name": "Mississippi Valley State",
+        "home_name": "Texas Tech",
+        "neutral": 0,
+        "spread": 37.5,
+        "prediction": 39.04
+      },
+      "2026-12-28|Stetson|Central Arkansas": {
+        "game_date": "2026-12-28",
+        "away_name": "Stetson",
+        "home_name": "Central Arkansas",
+        "neutral": 0,
+        "spread": 14.5,
+        "prediction": 13.38
+      },
+      "2026-12-28|Louisiana-Monroe|Oklahoma": {
+        "game_date": "2026-12-28",
+        "away_name": "Louisiana-Monroe",
+        "home_name": "Oklahoma",
+        "neutral": 0,
+        "spread": 27.5,
+        "prediction": 28.76
+      },
+      "2026-12-28|Washington State|LSU": {
+        "game_date": "2026-12-28",
+        "away_name": "Washington State",
+        "home_name": "LSU",
+        "neutral": 0,
+        "spread": 20.5,
+        "prediction": 21.44
+      },
+      "2026-12-28|West Florida|Tarleton State": {
+        "game_date": "2026-12-28",
+        "away_name": "West Florida",
+        "home_name": "Tarleton State",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 9.88
+      },
+      "2026-12-28|Incarnate Word|Arizona": {
+        "game_date": "2026-12-28",
+        "away_name": "Incarnate Word",
+        "home_name": "Arizona",
+        "neutral": 0,
+        "spread": 36.5,
+        "prediction": 41.49
+      },
+      "2026-12-28|Cornell|Washington": {
+        "game_date": "2026-12-28",
+        "away_name": "Cornell",
+        "home_name": "Washington",
+        "neutral": 0,
+        "spread": 14.5,
+        "prediction": 11.98
+      }
+    },
     "cfb": {
       "2026-12-28|Army|Virginia Tech": {
         "game_date": "2026-12-28",
