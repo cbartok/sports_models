@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 06:28 PM PST",
+  "updated_at": "2026-12-27 06:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,17 +102,17 @@
     },
     "nba": {
       "all": {
-        "w": 73,
+        "w": 74,
         "l": 78,
         "p": 0
       },
       "edge_1": {
-        "w": 47,
+        "w": 48,
         "l": 48,
         "p": 0
       },
       "edge_2": {
-        "w": 22,
+        "w": 23,
         "l": 27,
         "p": 0
       },
@@ -341,14 +341,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-27|Portland Trail Blazers|Detroit Pistons": {
-        "game_date": "2026-12-27",
-        "away_name": "Portland Trail Blazers",
-        "home_name": "Detroit Pistons",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 3.8
-      },
       "2026-12-27|Indiana Pacers|Denver Nuggets": {
         "game_date": "2026-12-27",
         "away_name": "Indiana Pacers",
