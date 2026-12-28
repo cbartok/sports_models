@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 05:35 PM PST",
+  "updated_at": "2026-12-27 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,12 +102,12 @@
     },
     "nba": {
       "all": {
-        "w": 71,
+        "w": 73,
         "l": 77,
         "p": 0
       },
       "edge_1": {
-        "w": 45,
+        "w": 47,
         "l": 47,
         "p": 0
       },
@@ -341,22 +341,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-27|Charlotte Hornets|Miami Heat": {
-        "game_date": "2026-12-27",
-        "away_name": "Charlotte Hornets",
-        "home_name": "Miami Heat",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 9.43
-      },
-      "2026-12-27|Brooklyn Nets|New York Knicks": {
-        "game_date": "2026-12-27",
-        "away_name": "Brooklyn Nets",
-        "home_name": "New York Knicks",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 9.79
-      },
       "2026-12-27|Portland Trail Blazers|Detroit Pistons": {
         "game_date": "2026-12-27",
         "away_name": "Portland Trail Blazers",
