@@ -24,7 +24,7 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "10:28 - 3rd",
       "away_score": 27,
       "home_score": 12,
       "pick_result": null
@@ -34,14 +34,14 @@
       "away_name": "Duke",
       "home_name": "Arizona",
       "neutral": 1,
-      "spread": 12.5,
+      "spread": 13.5,
       "prediction": 5.53,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": -6.97,
+      "difference": -7.97,
       "is_bowl": 1,
       "is_cfp": 0,
       "start_time_utc": "2026-12-28T22:00:00Z",
@@ -431,5 +431,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-28 12:48 PM PST"
+  "scores_updated_at": "2026-12-28 01:08 PM PST"
 }
