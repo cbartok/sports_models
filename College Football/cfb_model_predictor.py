@@ -1,6 +1,7 @@
 import argparse
 import json
 import os
+import re
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -97,32 +98,76 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
     results = data[["date", "away_name", "home_name", "neutral", "spread"]].copy()
     results["prediction"] = np.round(predictions, 2)
 
+    def _is_bowl_date(d_str):
+        s = str(d_str or "").strip()
+        if s.startswith("Jan"):
+            return 1
+        if s.startswith("Dec"):
+            try:
+                return 1 if int(s.split()[1]) >= 13 else 0
+            except Exception:
+                return 0
+        return 0
+
+    results["is_bowl"] = [_is_bowl_date(d) for d in results["date"]]
+    results["is_cfp"] = data["is_cfp"].fillna(0).astype(int).values if "is_cfp" in data.columns else 0
+
     # Empirical starting-QB-out adjustment (2024-2025 FBS study, n=220: +4.5 pts for TR>0, +1.5 pts for TR<=0).
-    # Only triggers on confirmed official conference Out/Doubtful reports (Gridiron & Wine) matching ESPN's season passing leader.
+    # Unified across Gridiron & Wine injury reports and Covers Bowl Opt-Out Tracker (no double-counting).
     gw_map = _fetch_gridiron_injuries()
     leaders_map = _fetch_espn_cfb_passing_leaders(cfb_data, week_start, week_end) if gw_map else {}
+    bowl_opt_map = _fetch_covers_bowl_opt_outs() if any(results["is_bowl"]) else {}
     tr_z = getattr(cfb_data, "_last_tr_rating", {})
     qb_adjs, qb_notes = [], []
+    opt_adjs, opt_notes = [], []
     for _, row in results.iterrows():
         an, hn = row["away_name"], row["home_name"]
+        is_bowl_row = int(row["is_bowl"]) == 1
+        a_bowl = _match_bowl_opt_team(an, bowl_opt_map) if is_bowl_row else None
+        h_bowl = _match_bowl_opt_team(hn, bowl_opt_map) if is_bowl_row else None
+
         a_qb, h_qb = leaders_map.get((an, hn), ("", ""))
-        a_out = _is_cfb_starter_qb_out(a_qb, _match_covers_team(an, gw_map))
-        h_out = _is_cfb_starter_qb_out(h_qb, _match_covers_team(hn, gw_map))
+        a_out_gw = _is_cfb_starter_qb_out(a_qb, _match_covers_team(an, gw_map))
+        h_out_gw = _is_cfb_starter_qb_out(h_qb, _match_covers_team(hn, gw_map))
+        a_out = a_out_gw or bool(a_bowl and a_bowl["qb_out"])
+        h_out = h_out_gw or bool(h_bowl and h_bowl["qb_out"])
+        a_qb_lbl = a_qb or (a_bowl["qb_name"] if (a_bowl and a_bowl["qb_name"]) else "Starter")
+        h_qb_lbl = h_qb or (h_bowl["qb_name"] if (h_bowl and h_bowl["qb_name"]) else "Starter")
+
         adj = 0.0
         parts = []
         if a_out:
             pen = 4.5 if tr_z.get(an, 0.0) > 0.0 else 1.5
             adj += pen
-            parts.append(f"{an} QB {a_qb} Out (+{pen:.1f})")
+            parts.append(f"{an} QB {a_qb_lbl} Out (+{pen:.1f})")
         if h_out:
             pen = 4.5 if tr_z.get(hn, 0.0) > 0.0 else 1.5
             adj -= pen
-            parts.append(f"{hn} QB {h_qb} Out (-{pen:.1f})")
+            parts.append(f"{hn} QB {h_qb_lbl} Out (-{pen:.1f})")
         qb_adjs.append(round(adj, 2))
         qb_notes.append(" · ".join(parts))
 
+        # Bowl non-QB lost-snaps & head-coach departure adjustment (0.90 pts / 1,000 non-QB snaps + 2.0 pts / HC out, capped +/-7.0)
+        opt_adj = 0.0
+        opt_note = ""
+        if is_bowl_row and (a_bowl or h_bowl):
+            a_sn = a_bowl["non_qb_snaps"] if a_bowl else 0
+            h_sn = h_bowl["non_qb_snaps"] if h_bowl else 0
+            a_hc = int(a_bowl["hc_out"]) if a_bowl else 0
+            h_hc = int(h_bowl["hc_out"]) if h_bowl else 0
+            raw_opt = 0.90 * ((a_sn - h_sn) / 1000.0) + 2.0 * (a_hc - h_hc)
+            opt_adj = round(max(-7.0, min(7.0, raw_opt)), 2)
+            if abs(opt_adj) >= 0.25 or a_sn > 0 or h_sn > 0 or a_hc or h_hc:
+                a_desc = f"{an} {a_sn:,} sn" + (" + HC" if a_hc else "")
+                h_desc = f"{hn} {h_sn:,} sn" + (" + HC" if h_hc else "")
+                opt_note = f"Opt-outs: {a_desc} vs. {h_desc} ({opt_adj:+.2f})"
+        opt_adjs.append(opt_adj)
+        opt_notes.append(opt_note)
+
     results["qb_out_adj"] = qb_adjs
     results["qb_out_note"] = qb_notes
+    results["bowl_opt_out_adj"] = opt_adjs
+    results["bowl_opt_out_note"] = opt_notes
 
     # Backyard-only semi-home adjustment on neutral-site/bowl games (<=150 mi vs >=300 mi, capped +/-1.25 pts)
     game_venues = getattr(cfb_data, "_last_game_venues", {})
@@ -149,22 +194,14 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
     results["semi_home_team"] = semi_teams
     results["semi_home_dist_mi"] = semi_dists
     results["semi_home_adj"] = semi_adjs
-    results["prediction"] = np.round(results["prediction"] + results["qb_out_adj"] + np.asarray(semi_adjs, dtype=float), 2)
+    results["prediction"] = np.round(
+        results["prediction"]
+        + results["qb_out_adj"]
+        + results["bowl_opt_out_adj"]
+        + np.asarray(semi_adjs, dtype=float),
+        2,
+    )
     results["difference"] = np.round(results["prediction"] - results["spread"], 2)
-
-    def _is_bowl_date(d_str):
-        s = str(d_str or "").strip()
-        if s.startswith("Jan"):
-            return 1
-        if s.startswith("Dec"):
-            try:
-                return 1 if int(s.split()[1]) >= 13 else 0
-            except Exception:
-                return 0
-        return 0
-
-    results["is_bowl"] = [_is_bowl_date(d) for d in results["date"]]
-    results["is_cfp"] = data["is_cfp"].fillna(0).astype(int).values if "is_cfp" in data.columns else 0
     game_times = getattr(cfb_data, "_last_game_times", {})
     results["start_time_utc"] = [
         game_times.get((str(a), str(h)), ("", ""))[0]
@@ -215,6 +252,7 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
         pit_df["away_out_count"] = [len(_match_covers_team(an, gw_map)) for an in results["away_name"]]
         pit_df["home_out_count"] = [len(_match_covers_team(hn, gw_map)) for hn in results["home_name"]]
         pit_df["qb_out_adj"] = results["qb_out_adj"].values
+        pit_df["bowl_opt_out_adj"] = results["bowl_opt_out_adj"].values
         pit_df["prediction"] = results["prediction"].values
         pit_df["difference"] = results["difference"].values
         pit_df = pit_df.drop_duplicates(subset=["away_name", "home_name"])
@@ -407,6 +445,112 @@ def _match_covers_team(canonical, covers_map):
             if best is None or len(k) < len(best[0]):
                 best = (k, v)
     return best[1] if best else []
+
+
+_BOWL_OPT_ALIASES = {
+    "brigham young": "byu",
+    "miami (fl)": "miami",
+    "miami fl": "miami",
+    "pitt": "pittsburgh",
+    "florida atlantic": "fau",
+    "middle tennessee state": "middle tennessee",
+    "southern california": "usc",
+    "louisiana state": "lsu",
+    "southern methodist": "smu",
+    "texas christian": "tcu",
+    "north carolina state": "nc state",
+    "mississippi": "ole miss",
+    "central florida": "ucf",
+    "nevada-las vegas": "unlv",
+    "texas-san antonio": "utsa",
+    "texas-el paso": "utep",
+    "connecticut": "uconn",
+    "massachusetts": "umass",
+    "louisiana-lafayette": "louisiana",
+    "appalachian state": "app state",
+}
+
+
+def _norm_bowl_team(name):
+    s = re.sub(r"\s+", " ", str(name or "").strip().lower())
+    return _BOWL_OPT_ALIASES.get(s, s)
+
+
+def _fetch_covers_bowl_opt_outs(url="https://www.covers.com/ncaaf/bowl-game-opt-out-tracker"):
+    """Scrape Covers Bowl Opt-Out Tracker for per-team lost non-QB snaps, QB out, and HC out (best-effort)."""
+    try:
+        import requests
+        from bs4 import BeautifulSoup
+        hdr = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0.0.0 Safari/537.36"}
+        resp = requests.get(url, headers=hdr, timeout=15)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "lxml")
+
+        parsed = {}
+        for tb in soup.find_all("table"):
+            prev_h = tb.find_previous(["h2", "h3", "h4"])
+            heading = prev_h.get_text(" ", strip=True) if prev_h else ""
+            m = re.match(r"^(.+?)\s+opt-outs,\s+injuries\s+&\s+transfers", heading, re.I)
+            if not m:
+                continue
+            team_key = _norm_bowl_team(m.group(1))
+            non_qb_snaps = 0
+            qb_out = False
+            qb_name = ""
+            qb_max_snaps = 0
+            hc_out = False
+            n_out = 0
+
+            for tr in tb.find_all("tr")[1:]:
+                cols = [td.get_text(" ", strip=True) for td in tr.find_all(["th", "td"])]
+                if len(cols) < 3:
+                    continue
+                name_pos, status, snaps_raw = cols[0], cols[1], cols[2]
+                st_low = status.lower()
+                if "will play" in st_low or "returning" in st_low or "expected to play" in st_low:
+                    continue
+                parts = [p.strip() for p in name_pos.rsplit(",", 1)]
+                pname = parts[0]
+                pos = parts[1].upper() if len(parts) > 1 else ""
+                sm = re.search(r"(\d[\d,]*)", snaps_raw)
+                snaps = int(sm.group(1).replace(",", "")) if sm else 0
+                n_out += 1
+                if pos == "HC":
+                    hc_out = True
+                elif pos in ("OC", "DC"):
+                    continue
+                elif pos == "QB":
+                    if snaps >= 150:
+                        qb_out = True
+                        if snaps > qb_max_snaps:
+                            qb_max_snaps = snaps
+                            qb_name = pname
+                else:
+                    non_qb_snaps += snaps
+
+            parsed[team_key] = {
+                "non_qb_snaps": non_qb_snaps,
+                "qb_out": qb_out,
+                "qb_name": qb_name,
+                "hc_out": hc_out,
+                "n_out": n_out,
+            }
+        print(f"Loaded Covers bowl opt-out tracker for {len(parsed)} teams.")
+        return parsed
+    except Exception as exc:
+        print(f"Skipping Covers bowl opt-out tracker ({exc})")
+        return {}
+
+
+def _match_bowl_opt_team(canonical, opt_map):
+    if not opt_map:
+        return None
+    key = _norm_bowl_team(canonical)
+    if key in opt_map:
+        return opt_map[key]
+    # Also try stripped parentheses (e.g. "Miami (OH)" stays distinct from "Miami")
+    alt = re.sub(r"[().]", "", key).strip()
+    return opt_map.get(alt)
 
 def export_github_pages_json(results_df, target_date=None, data_dir="../docs/data/cfb"):
     """Overwrite latest.json for the GitHub Pages dashboard (no daily archive bloat)."""
