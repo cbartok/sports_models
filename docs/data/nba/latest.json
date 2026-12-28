@@ -309,8 +309,8 @@
       "start_time_utc": "2026-12-28T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "6:15 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -318,8 +318,8 @@
       "home_abbr": "DEN",
       "away_name": "Indiana Pacers",
       "home_name": "Denver Nuggets",
-      "away_score": 83,
-      "home_score": 104,
+      "away_score": 102,
+      "home_score": 125,
       "spread": 12.5,
       "prediction": 8.63,
       "difference": -3.87,
@@ -339,7 +339,7 @@
         "Aaron Nesmith (Out)",
         "Quenton Jackson (Out)"
       ],
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "espn_id": "401910204",
@@ -349,7 +349,7 @@
       "start_time_pt": "5:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "5:21 - 3rd",
+      "status_detail": "8:44 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -357,8 +357,8 @@
       "home_abbr": "GSW",
       "away_name": "Minnesota Timberwolves",
       "home_name": "Golden State Warriors",
-      "away_score": 67,
-      "home_score": 71,
+      "away_score": 84,
+      "home_score": 86,
       "spread": 1.5,
       "prediction": -0.27,
       "difference": -1.77,
@@ -387,7 +387,7 @@
       "start_time_pt": "6:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "6:46 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -395,8 +395,8 @@
       "home_abbr": "LAC",
       "away_name": "Philadelphia 76ers",
       "home_name": "LA Clippers",
-      "away_score": 61,
-      "home_score": 58,
+      "away_score": 73,
+      "home_score": 66,
       "spread": -11.5,
       "prediction": -8.71,
       "difference": 2.79,
@@ -424,7 +424,7 @@
       "start_time_pt": "6:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "1:45 - 2nd",
+      "status_detail": "11:12 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -432,8 +432,8 @@
       "home_abbr": "LAL",
       "away_name": "Memphis Grizzlies",
       "home_name": "Los Angeles Lakers",
-      "away_score": 49,
-      "home_score": 45,
+      "away_score": 60,
+      "home_score": 49,
       "spread": 1.5,
       "prediction": -1.28,
       "difference": -2.78,
@@ -453,5 +453,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-27 07:08 PM PST"
+  "scores_updated_at": "2026-12-27 07:28 PM PST"
 }

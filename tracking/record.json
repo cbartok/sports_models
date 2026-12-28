@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 07:05 PM PST",
+  "updated_at": "2026-12-27 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,22 +103,22 @@
     "nba": {
       "all": {
         "w": 74,
-        "l": 78,
+        "l": 79,
         "p": 0
       },
       "edge_1": {
         "w": 48,
-        "l": 48,
+        "l": 49,
         "p": 0
       },
       "edge_2": {
         "w": 23,
-        "l": 27,
+        "l": 28,
         "p": 0
       },
       "edge_3": {
         "w": 7,
-        "l": 12,
+        "l": 13,
         "p": 0
       }
     },
@@ -341,14 +341,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-27|Indiana Pacers|Denver Nuggets": {
-        "game_date": "2026-12-27",
-        "away_name": "Indiana Pacers",
-        "home_name": "Denver Nuggets",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 8.63
-      },
       "2026-12-27|Minnesota Timberwolves|Golden State Warriors": {
         "game_date": "2026-12-27",
         "away_name": "Minnesota Timberwolves",
