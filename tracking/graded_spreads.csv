@@ -1111,9 +1111,11 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-27,nba,Brooklyn Nets,New York Knicks,0,11.5,9.79,-1.71,106,115,9,W
 2026-12-27,nba,Charlotte Hornets,Miami Heat,0,10.5,9.43,-1.07,129,123,-6,W
 2026-12-27,nba,Indiana Pacers,Denver Nuggets,0,12.5,8.63,-3.87,102,125,23,L
+2026-12-27,nba,Memphis Grizzlies,Los Angeles Lakers,0,1.5,-1.28,-2.78,98,110,12,L
 2026-12-27,nba,Milwaukee Bucks,Orlando Magic,0,8.5,7.22,-1.28,92,113,21,L
 2026-12-27,nba,Minnesota Timberwolves,Golden State Warriors,0,1.5,-0.27,-1.77,104,105,1,W
 2026-12-27,nba,Oklahoma City Thunder,Houston Rockets,0,17.5,16.01,-1.49,119,102,-17,W
+2026-12-27,nba,Philadelphia 76ers,LA Clippers,0,-11.5,-8.71,2.79,119,117,-2,W
 2026-12-27,nba,Portland Trail Blazers,Detroit Pistons,0,1.5,3.8,2.3,97,104,7,W
 2026-12-27,nba,Utah Jazz,Sacramento Kings,0,-3.5,-1.25,2.25,122,117,-5,L
 2026-12-27,nba,Washington Wizards,Cleveland Cavaliers,0,10.5,10.13,-0.37,104,123,19,L
