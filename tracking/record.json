@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 06:05 AM PST",
+  "updated_at": "2026-12-28 08:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -163,7 +163,7 @@
         "away_name": "Jackson State",
         "home_name": "Ole Miss",
         "neutral": 0,
-        "spread": 34.5,
+        "spread": 33.5,
         "prediction": 32.89
       },
       "2026-12-28|Campbell|Mississippi State": {
@@ -187,7 +187,7 @@
         "away_name": "Stetson",
         "home_name": "Central Arkansas",
         "neutral": 0,
-        "spread": 14.5,
+        "spread": 13.5,
         "prediction": 13.38
       },
       "2026-12-28|Louisiana-Monroe|Oklahoma": {
@@ -203,7 +203,7 @@
         "away_name": "Washington State",
         "home_name": "LSU",
         "neutral": 0,
-        "spread": 20.5,
+        "spread": 19.5,
         "prediction": 21.44
       },
       "2026-12-28|West Florida|Tarleton State": {
@@ -211,7 +211,7 @@
         "away_name": "West Florida",
         "home_name": "Tarleton State",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 8.5,
         "prediction": 9.88
       },
       "2026-12-28|Incarnate Word|Arizona": {
@@ -227,7 +227,7 @@
         "away_name": "Cornell",
         "home_name": "Washington",
         "neutral": 0,
-        "spread": 14.5,
+        "spread": 15.5,
         "prediction": 11.98
       }
     },
@@ -237,7 +237,7 @@
         "away_name": "Army",
         "home_name": "Virginia Tech",
         "neutral": 1,
-        "spread": -3.5,
+        "spread": -4.5,
         "prediction": 2.41
       },
       "2026-12-28|Duke|Arizona": {
@@ -391,7 +391,7 @@
         "away_name": "NY Giants",
         "home_name": "Detroit",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 7.0,
         "prediction": 8.67
       },
       "2026-12-31|Baltimore|Cincinnati": {

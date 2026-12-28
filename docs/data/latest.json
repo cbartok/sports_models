@@ -4,7 +4,7 @@
   "games": [
     {
       "date": "Dec 28",
-      "start_time_utc": "2026-12-28T22:00Z",
+      "start_time_utc": "2026-12-28T22:00:00Z",
       "start_time_pt": "2:00 PM PT",
       "away_name": "Charleston Southern",
       "home_name": "Old Dominion",
@@ -16,11 +16,16 @@
       "prediction": 11.66,
       "difference": -0.84,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 5:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 28",
-      "start_time_utc": "2026-12-29T00:00Z",
+      "start_time_utc": "2026-12-29T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Gardner-Webb",
       "home_name": "Kentucky",
@@ -32,11 +37,16 @@
       "prediction": 36.74,
       "difference": 6.24,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 28",
-      "start_time_utc": "2026-12-29T00:00Z",
+      "start_time_utc": "2026-12-29T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "away_name": "Jackson State",
       "home_name": "Ole Miss",
@@ -44,15 +54,20 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 34.5,
+      "spread": 33.5,
       "prediction": 32.89,
-      "difference": -1.61,
+      "difference": -0.61,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 7:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 28",
-      "start_time_utc": "2026-12-29T00:30Z",
+      "start_time_utc": "2026-12-29T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "away_name": "Campbell",
       "home_name": "Mississippi State",
@@ -64,11 +79,16 @@
       "prediction": 15.56,
       "difference": -2.94,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 28",
-      "start_time_utc": "2026-12-29T00:30Z",
+      "start_time_utc": "2026-12-29T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "away_name": "Mississippi Valley State",
       "home_name": "Texas Tech",
@@ -80,11 +100,16 @@
       "prediction": 39.04,
       "difference": 1.54,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 28",
-      "start_time_utc": "2026-12-29T00:30Z",
+      "start_time_utc": "2026-12-29T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "away_name": "Stetson",
       "home_name": "Central Arkansas",
@@ -92,15 +117,20 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 14.5,
+      "spread": 13.5,
       "prediction": 13.38,
-      "difference": -1.12,
+      "difference": -0.12,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 28",
-      "start_time_utc": "2026-12-29T01:00Z",
+      "start_time_utc": "2026-12-29T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_name": "Louisiana-Monroe",
       "home_name": "Oklahoma",
@@ -112,11 +142,16 @@
       "prediction": 28.76,
       "difference": 1.26,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 28",
-      "start_time_utc": "2026-12-29T01:00Z",
+      "start_time_utc": "2026-12-29T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_name": "Washington State",
       "home_name": "LSU",
@@ -124,15 +159,20 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 20.5,
+      "spread": 19.5,
       "prediction": 21.44,
-      "difference": 0.94,
+      "difference": 1.94,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 28",
-      "start_time_utc": "2026-12-29T01:00Z",
+      "start_time_utc": "2026-12-29T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_name": "West Florida",
       "home_name": "Tarleton State",
@@ -140,15 +180,20 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 6.5,
+      "spread": 8.5,
       "prediction": 9.88,
-      "difference": 3.38,
+      "difference": 1.38,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 8:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 28",
-      "start_time_utc": "2026-12-29T02:00Z",
+      "start_time_utc": "2026-12-29T02:00:00Z",
       "start_time_pt": "6:00 PM PT",
       "away_name": "Incarnate Word",
       "home_name": "Arizona",
@@ -160,11 +205,16 @@
       "prediction": 41.49,
       "difference": 4.99,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 9:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 28",
-      "start_time_utc": "2026-12-29T03:00Z",
+      "start_time_utc": "2026-12-29T03:00:00Z",
       "start_time_pt": "7:00 PM PT",
       "away_name": "Cornell",
       "home_name": "Washington",
@@ -172,11 +222,17 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 14.5,
+      "spread": 15.5,
       "prediction": 11.98,
-      "difference": -2.52,
+      "difference": -3.52,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 10:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-28 08:08 AM PST"
 }

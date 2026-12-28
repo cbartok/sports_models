@@ -7,22 +7,27 @@
       "away_name": "Army",
       "home_name": "Virginia Tech",
       "neutral": 1,
-      "spread": -3.5,
+      "spread": -4.5,
       "prediction": 2.41,
       "qb_out_adj": 0.0,
       "qb_out_note": "",
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": 5.91,
+      "difference": 6.91,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-28T19:00Z",
+      "start_time_utc": "2026-12-28T19:00:00Z",
       "start_time_pt": "11:00 AM PT",
       "open_spread": 2.5,
       "spread_move": -6.0,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 28",
@@ -39,12 +44,17 @@
       "difference": -4.47,
       "is_bowl": 1,
       "is_cfp": 0,
-      "start_time_utc": "2026-12-28T22:00Z",
+      "start_time_utc": "2026-12-28T22:00:00Z",
       "start_time_pt": "2:00 PM PT",
       "open_spread": 5.5,
       "spread_move": 4.5,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/28 - 5:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 29",
@@ -420,5 +430,6 @@
       "away_injuries": [],
       "home_injuries": []
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-28 08:08 AM PST"
 }
