@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 08:28 PM PST",
+  "updated_at": "2026-12-27 08:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,7 +47,7 @@
     },
     "nfl": {
       "all": {
-        "w": 37,
+        "w": 38,
         "l": 21,
         "p": 2
       },
@@ -297,14 +297,6 @@
       }
     },
     "nfl": {
-      "2026-12-27|Jacksonville|Dallas": {
-        "game_date": "2026-12-27",
-        "away_name": "Jacksonville",
-        "home_name": "Dallas",
-        "neutral": 0,
-        "spread": -3.0,
-        "prediction": -3.61
-      },
       "2026-12-28|NY Giants|Detroit": {
         "game_date": "2026-12-28",
         "away_name": "NY Giants",
