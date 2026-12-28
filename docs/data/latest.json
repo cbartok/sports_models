@@ -18,9 +18,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:17 - 2nd",
-      "away_score": 51,
-      "home_score": 43,
+      "status_detail": "8:02 - 2nd",
+      "away_score": 65,
+      "home_score": 59,
       "pick_result": null
     },
     {
@@ -33,9 +33,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 30.5,
+      "spread": 29.5,
       "prediction": 36.74,
-      "difference": 6.24,
+      "difference": 7.24,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -96,9 +96,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 37.5,
+      "spread": 36.5,
       "prediction": 39.04,
-      "difference": 1.54,
+      "difference": 2.54,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -180,9 +180,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 8.5,
+      "spread": 7.5,
       "prediction": 9.88,
-      "difference": 1.38,
+      "difference": 2.38,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -234,5 +234,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-28 03:08 PM PST"
+  "scores_updated_at": "2026-12-28 03:28 PM PST"
 }
