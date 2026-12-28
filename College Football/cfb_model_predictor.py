@@ -139,11 +139,11 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
         if a_out:
             pen = 4.5 if tr_z.get(an, 0.0) > 0.0 else 1.5
             adj += pen
-            parts.append(f"{an} QB {a_qb_lbl} Out (+{pen:.1f})")
+            parts.append(f"{an} QB {a_qb_lbl} Out")
         if h_out:
             pen = 4.5 if tr_z.get(hn, 0.0) > 0.0 else 1.5
             adj -= pen
-            parts.append(f"{hn} QB {h_qb_lbl} Out (-{pen:.1f})")
+            parts.append(f"{hn} QB {h_qb_lbl} Out")
         qb_adjs.append(round(adj, 2))
         qb_notes.append(" · ".join(parts))
 
@@ -160,7 +160,7 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
             if abs(opt_adj) >= 0.25 or a_sn > 0 or h_sn > 0 or a_hc or h_hc:
                 a_desc = f"{an} {a_sn:,} sn" + (" + HC" if a_hc else "")
                 h_desc = f"{hn} {h_sn:,} sn" + (" + HC" if h_hc else "")
-                opt_note = f"Opt-outs: {a_desc} vs. {h_desc} ({opt_adj:+.2f})"
+                opt_note = f"Out/Portal: {a_desc} · {h_desc}"
         opt_adjs.append(opt_adj)
         opt_notes.append(opt_note)
 
@@ -506,9 +506,11 @@ def _fetch_covers_bowl_opt_outs(url="https://www.covers.com/ncaaf/bowl-game-opt-
                 if len(cols) < 3:
                     continue
                 name_pos, status, snaps_raw = cols[0], cols[1], cols[2]
+                notes_low = cols[3].lower() if len(cols) > 3 else ""
                 st_low = status.lower()
                 if "will play" in st_low or "returning" in st_low or "expected to play" in st_low:
                     continue
+                is_questionable = "questionable" in st_low
                 parts = [p.strip() for p in name_pos.rsplit(",", 1)]
                 pname = parts[0]
                 pos = parts[1].upper() if len(parts) > 1 else ""
@@ -516,17 +518,18 @@ def _fetch_covers_bowl_opt_outs(url="https://www.covers.com/ncaaf/bowl-game-opt-
                 snaps = int(sm.group(1).replace(",", "")) if sm else 0
                 n_out += 1
                 if pos == "HC":
-                    hc_out = True
+                    if "coaching through" not in notes_low:
+                        hc_out = True
                 elif pos in ("OC", "DC"):
                     continue
                 elif pos == "QB":
-                    if snaps >= 150:
+                    if snaps >= 150 and not is_questionable:
                         qb_out = True
                         if snaps > qb_max_snaps:
                             qb_max_snaps = snaps
                             qb_name = pname
                 else:
-                    non_qb_snaps += snaps
+                    non_qb_snaps += int(round(0.5 * snaps)) if is_questionable else snaps
 
             parsed[team_key] = {
                 "non_qb_snaps": non_qb_snaps,
