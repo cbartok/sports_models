@@ -348,8 +348,8 @@
       "start_time_utc": "2026-12-28T01:30:00Z",
       "start_time_pt": "5:30 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "2:25 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -357,8 +357,8 @@
       "home_abbr": "GSW",
       "away_name": "Minnesota Timberwolves",
       "home_name": "Golden State Warriors",
-      "away_score": 101,
-      "home_score": 100,
+      "away_score": 104,
+      "home_score": 105,
       "spread": 1.5,
       "prediction": -0.27,
       "difference": -1.77,
@@ -377,7 +377,7 @@
         "Terrence Shannon Jr. (Out)",
         "Bones Hyland (Out)"
       ],
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "espn_id": "401910205",
@@ -387,7 +387,7 @@
       "start_time_pt": "6:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "11:36 - 4th",
+      "status_detail": "3:25 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -395,8 +395,8 @@
       "home_abbr": "LAC",
       "away_name": "Philadelphia 76ers",
       "home_name": "LA Clippers",
-      "away_score": 89,
-      "home_score": 85,
+      "away_score": 110,
+      "home_score": 106,
       "spread": -11.5,
       "prediction": -8.71,
       "difference": 2.79,
@@ -424,7 +424,7 @@
       "start_time_pt": "6:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "3:40 - 3rd",
+      "status_detail": "6:39 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -432,8 +432,8 @@
       "home_abbr": "LAL",
       "away_name": "Memphis Grizzlies",
       "home_name": "Los Angeles Lakers",
-      "away_score": 67,
-      "home_score": 78,
+      "away_score": 83,
+      "home_score": 93,
       "spread": 1.5,
       "prediction": -1.28,
       "difference": -2.78,
@@ -453,5 +453,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-27 07:48 PM PST"
+  "scores_updated_at": "2026-12-27 08:08 PM PST"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 07:35 PM PST",
+  "updated_at": "2026-12-27 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,12 +102,12 @@
     },
     "nba": {
       "all": {
-        "w": 74,
+        "w": 75,
         "l": 79,
         "p": 0
       },
       "edge_1": {
-        "w": 48,
+        "w": 49,
         "l": 49,
         "p": 0
       },
@@ -341,14 +341,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-27|Minnesota Timberwolves|Golden State Warriors": {
-        "game_date": "2026-12-27",
-        "away_name": "Minnesota Timberwolves",
-        "home_name": "Golden State Warriors",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.27
-      },
       "2026-12-27|Philadelphia 76ers|LA Clippers": {
         "game_date": "2026-12-27",
         "away_name": "Philadelphia 76ers",
