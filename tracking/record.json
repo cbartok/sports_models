@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:06 AM PST",
+  "updated_at": "2026-12-28 11:35 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -523,7 +523,7 @@
         "away_name": "New Orleans Pelicans",
         "home_name": "Toronto Raptors",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 4.5,
         "prediction": 2.99
       },
       "2026-12-28|Cleveland Cavaliers|Boston Celtics": {
@@ -548,7 +548,7 @@
         "home_name": "Denver Nuggets",
         "neutral": 0,
         "spread": 5.5,
-        "prediction": 8.38
+        "prediction": 8.42
       }
     },
     "tennis": {}
