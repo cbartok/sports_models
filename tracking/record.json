@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:35 AM PST",
+  "updated_at": "2026-12-28 11:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -147,7 +147,7 @@
         "away_name": "Charleston Southern",
         "home_name": "Old Dominion",
         "neutral": 0,
-        "spread": 12.5,
+        "spread": 11.5,
         "prediction": 11.66
       },
       "2026-12-28|Gardner-Webb|Kentucky": {
@@ -227,7 +227,7 @@
         "away_name": "Cornell",
         "home_name": "Washington",
         "neutral": 0,
-        "spread": 15.5,
+        "spread": 16.5,
         "prediction": 11.98
       }
     },
