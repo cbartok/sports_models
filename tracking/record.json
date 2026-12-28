@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 03:48 PM PST",
+  "updated_at": "2026-12-27 04:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -418,8 +418,8 @@
         "away_name": "Indiana Pacers",
         "home_name": "Denver Nuggets",
         "neutral": 0,
-        "spread": 12.5,
-        "prediction": 9.69
+        "spread": 11.5,
+        "prediction": 9.1
       },
       "2026-12-27|Minnesota Timberwolves|Golden State Warriors": {
         "game_date": "2026-12-27",
@@ -442,7 +442,7 @@
         "away_name": "Memphis Grizzlies",
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
-        "spread": 2.5,
+        "spread": -1.5,
         "prediction": 1.57
       }
     },
