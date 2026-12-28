@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 01:48 PM PST",
+  "updated_at": "2026-12-28 02:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -531,7 +531,7 @@
         "away_name": "Cleveland Cavaliers",
         "home_name": "Boston Celtics",
         "neutral": 0,
-        "spread": 10.5,
+        "spread": 9.5,
         "prediction": 10.68
       },
       "2026-12-28|Golden State Warriors|Phoenix Suns": {
