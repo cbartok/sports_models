@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 02:28 PM PST",
+  "updated_at": "2026-12-28 02:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -539,7 +539,7 @@
         "away_name": "Minnesota Timberwolves",
         "home_name": "Denver Nuggets",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 5.5,
         "prediction": 9.04
       }
     },
