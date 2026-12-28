@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 02:05 PM PST",
+  "updated_at": "2026-12-28 02:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -26,22 +26,22 @@
     "cfb": {
       "all": {
         "w": 18,
-        "l": 18,
+        "l": 19,
         "p": 0
       },
       "edge_1": {
         "w": 16,
-        "l": 15,
+        "l": 16,
         "p": 0
       },
       "edge_2": {
         "w": 11,
-        "l": 13,
+        "l": 14,
         "p": 0
       },
       "edge_3": {
         "w": 8,
-        "l": 12,
+        "l": 13,
         "p": 0
       }
     },
@@ -227,19 +227,11 @@
         "away_name": "Cornell",
         "home_name": "Washington",
         "neutral": 0,
-        "spread": 15.5,
+        "spread": 16.5,
         "prediction": 11.98
       }
     },
     "cfb": {
-      "2026-12-28|Army|Virginia Tech": {
-        "game_date": "2026-12-28",
-        "away_name": "Army",
-        "home_name": "Virginia Tech",
-        "neutral": 1,
-        "spread": -6.5,
-        "prediction": 2.41
-      },
       "2026-12-28|Duke|Arizona": {
         "game_date": "2026-12-28",
         "away_name": "Duke",
@@ -531,7 +523,7 @@
         "away_name": "Cleveland Cavaliers",
         "home_name": "Boston Celtics",
         "neutral": 0,
-        "spread": 9.5,
+        "spread": 10.5,
         "prediction": 10.68
       },
       "2026-12-28|Golden State Warriors|Phoenix Suns": {
@@ -547,7 +539,7 @@
         "away_name": "Minnesota Timberwolves",
         "home_name": "Denver Nuggets",
         "neutral": 0,
-        "spread": 5.5,
+        "spread": 6.5,
         "prediction": 9.04
       }
     },

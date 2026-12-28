@@ -56,9 +56,9 @@
       "home_name": "Boston Celtics",
       "away_score": null,
       "home_score": null,
-      "spread": 9.5,
+      "spread": 10.5,
       "prediction": 10.68,
-      "difference": 1.18,
+      "difference": 0.18,
       "home_off_delta": 1.26,
       "home_def_delta": 1.13,
       "away_off_delta": 1.33,
@@ -126,9 +126,9 @@
       "home_name": "Denver Nuggets",
       "away_score": null,
       "home_score": null,
-      "spread": 5.5,
+      "spread": 6.5,
       "prediction": 9.04,
-      "difference": 3.54,
+      "difference": 2.54,
       "home_off_delta": 0.26,
       "home_def_delta": 1.02,
       "away_off_delta": -0.81,
@@ -148,5 +148,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-28 02:08 PM PST"
+  "scores_updated_at": "2026-12-28 02:28 PM PST"
 }
