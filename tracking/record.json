@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 04:05 PM PST",
+  "updated_at": "2026-12-27 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -48,12 +48,12 @@
     "nfl": {
       "all": {
         "w": 36,
-        "l": 20,
+        "l": 21,
         "p": 2
       },
       "edge_1": {
         "w": 18,
-        "l": 16,
+        "l": 17,
         "p": 1
       },
       "edge_2": {
@@ -313,14 +313,6 @@
         "spread": -1.5,
         "prediction": -0.26
       },
-      "2026-12-27|Tennessee|Las Vegas": {
-        "game_date": "2026-12-27",
-        "away_name": "Tennessee",
-        "home_name": "Las Vegas",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 0.68
-      },
       "2026-12-28|NY Giants|Detroit": {
         "game_date": "2026-12-28",
         "away_name": "NY Giants",
@@ -442,7 +434,7 @@
         "away_name": "Memphis Grizzlies",
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": 2.5,
         "prediction": 1.57
       }
     },
