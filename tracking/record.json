@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 05:28 PM PST",
+  "updated_at": "2026-12-27 05:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,17 +103,17 @@
     "nba": {
       "all": {
         "w": 71,
-        "l": 76,
+        "l": 77,
         "p": 0
       },
       "edge_1": {
         "w": 45,
-        "l": 46,
+        "l": 47,
         "p": 0
       },
       "edge_2": {
         "w": 22,
-        "l": 25,
+        "l": 26,
         "p": 0
       },
       "edge_3": {
@@ -357,14 +357,6 @@
         "spread": 11.5,
         "prediction": 9.79
       },
-      "2026-12-27|Utah Jazz|Sacramento Kings": {
-        "game_date": "2026-12-27",
-        "away_name": "Utah Jazz",
-        "home_name": "Sacramento Kings",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -1.25
-      },
       "2026-12-27|Portland Trail Blazers|Detroit Pistons": {
         "game_date": "2026-12-27",
         "away_name": "Portland Trail Blazers",
@@ -395,7 +387,7 @@
         "home_name": "Golden State Warriors",
         "neutral": 0,
         "spread": 1.5,
-        "prediction": -0.26
+        "prediction": -0.27
       },
       "2026-12-27|Philadelphia 76ers|LA Clippers": {
         "game_date": "2026-12-27",
@@ -403,7 +395,7 @@
         "home_name": "LA Clippers",
         "neutral": 0,
         "spread": -11.5,
-        "prediction": -5.99
+        "prediction": -8.69
       },
       "2026-12-27|Memphis Grizzlies|Los Angeles Lakers": {
         "game_date": "2026-12-27",
@@ -411,7 +403,7 @@
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
         "spread": 1.5,
-        "prediction": -3.55
+        "prediction": -1.29
       }
     },
     "tennis": {}
