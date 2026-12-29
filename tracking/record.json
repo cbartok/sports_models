@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 08:08 PM PST",
+  "updated_at": "2026-12-28 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -49,12 +49,12 @@
       "all": {
         "w": 38,
         "l": 21,
-        "p": 2
+        "p": 3
       },
       "edge_1": {
         "w": 19,
         "l": 17,
-        "p": 1
+        "p": 2
       },
       "edge_2": {
         "w": 11,
@@ -290,14 +290,6 @@
       }
     },
     "nfl": {
-      "2026-12-28|NY Giants|Detroit": {
-        "game_date": "2026-12-28",
-        "away_name": "NY Giants",
-        "home_name": "Detroit",
-        "neutral": 0,
-        "spread": 7.0,
-        "prediction": 8.67
-      },
       "2026-12-31|Baltimore|Cincinnati": {
         "game_date": "2026-12-31",
         "away_name": "Baltimore",

@@ -26,11 +26,11 @@
         "G. Manu (OT, Out)",
         "B. Miller (OT, Out)"
       ],
-      "game_state": "Live",
-      "status_detail": "2:00 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 10,
       "home_score": 17,
-      "pick_result": null
+      "pick_result": "P"
     },
     {
       "date": "Dec 31",
@@ -422,5 +422,5 @@
       ]
     }
   ],
-  "scores_updated_at": "2026-12-28 08:08 PM PST"
+  "scores_updated_at": "2026-12-28 08:28 PM PST"
 }
