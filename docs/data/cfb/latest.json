@@ -65,7 +65,7 @@
       "away_name": "Oklahoma State",
       "home_name": "Clemson",
       "neutral": 1,
-      "spread": 4.0,
+      "spread": 4.5,
       "prediction": -10.23,
       "is_bowl": 1,
       "is_cfp": 0,
@@ -76,7 +76,7 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": -14.23,
+      "difference": -14.73,
       "start_time_utc": "2026-12-29T22:30:00Z",
       "start_time_pt": "2:30 PM PT",
       "open_spread": 2.5,
@@ -426,5 +426,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-29 10:28 AM PST"
+  "scores_updated_at": "2026-12-29 10:48 AM PST"
 }
