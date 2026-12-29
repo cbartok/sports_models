@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28 04:05 PM PST",
+  "updated_at": "2026-12-28 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 497,
-        "l": 460,
+        "l": 461,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-28|Charleston Southern|Old Dominion": {
-        "game_date": "2026-12-28",
-        "away_name": "Charleston Southern",
-        "home_name": "Old Dominion",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 11.66
-      },
       "2026-12-28|Gardner-Webb|Kentucky": {
         "game_date": "2026-12-28",
         "away_name": "Gardner-Webb",
