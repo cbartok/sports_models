@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 01:00 AM PST",
+  "updated_at": "2026-12-29 05:01 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -141,7 +141,448 @@
     }
   },
   "pending": {
-    "cbb": {},
+    "cbb": {
+      "2026-12-29|Virginia|Clemson": {
+        "game_date": "2026-12-29",
+        "away_name": "Virginia",
+        "home_name": "Clemson",
+        "neutral": 0,
+        "spread": -10.5,
+        "prediction": -10.62
+      },
+      "2026-12-29|Harvard|Bryant": {
+        "game_date": "2026-12-29",
+        "away_name": "Harvard",
+        "home_name": "Bryant",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": -0.89
+      },
+      "2026-12-29|Houston Christian|Oklahoma State": {
+        "game_date": "2026-12-29",
+        "away_name": "Houston Christian",
+        "home_name": "Oklahoma State",
+        "neutral": 0,
+        "spread": 23.5,
+        "prediction": 22.24
+      },
+      "2026-12-29|Stonehill|Dartmouth": {
+        "game_date": "2026-12-29",
+        "away_name": "Stonehill",
+        "home_name": "Dartmouth",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 5.95
+      },
+      "2026-12-29|Texas A&M-Corpus Christi|Houston": {
+        "game_date": "2026-12-29",
+        "away_name": "Texas A&M-Corpus Christi",
+        "home_name": "Houston",
+        "neutral": 0,
+        "spread": 34.5,
+        "prediction": 32.94
+      },
+      "2026-12-29|Bethune-Cookman|Cincinnati": {
+        "game_date": "2026-12-29",
+        "away_name": "Bethune-Cookman",
+        "home_name": "Cincinnati",
+        "neutral": 0,
+        "spread": 23.5,
+        "prediction": 19.7
+      },
+      "2026-12-29|Coppin State|UMBC": {
+        "game_date": "2026-12-29",
+        "away_name": "Coppin State",
+        "home_name": "UMBC",
+        "neutral": 0,
+        "spread": 5.5,
+        "prediction": 3.38
+      },
+      "2026-12-29|Delaware State|Rutgers": {
+        "game_date": "2026-12-29",
+        "away_name": "Delaware State",
+        "home_name": "Rutgers",
+        "neutral": 0,
+        "spread": 28.5,
+        "prediction": 30.42
+      },
+      "2026-12-29|LIU|Florida": {
+        "game_date": "2026-12-29",
+        "away_name": "LIU",
+        "home_name": "Florida",
+        "neutral": 0,
+        "spread": 42.5,
+        "prediction": 38.63
+      },
+      "2026-12-29|Maine|Brown": {
+        "game_date": "2026-12-29",
+        "away_name": "Maine",
+        "home_name": "Brown",
+        "neutral": 0,
+        "spread": 9.5,
+        "prediction": 7.76
+      },
+      "2026-12-29|South Carolina State|South Carolina": {
+        "game_date": "2026-12-29",
+        "away_name": "South Carolina State",
+        "home_name": "South Carolina",
+        "neutral": 0,
+        "spread": 25.5,
+        "prediction": 26.32
+      },
+      "2026-12-29|Syracuse|Florida State": {
+        "game_date": "2026-12-29",
+        "away_name": "Syracuse",
+        "home_name": "Florida State",
+        "neutral": 0,
+        "spread": -2.5,
+        "prediction": 0.22
+      },
+      "2026-12-29|Columbia|Albany (NY)": {
+        "game_date": "2026-12-29",
+        "away_name": "Columbia",
+        "home_name": "Albany (NY)",
+        "neutral": 0,
+        "spread": -7.5,
+        "prediction": -9.44
+      },
+      "2026-12-29|Radford|Maryland": {
+        "game_date": "2026-12-29",
+        "away_name": "Radford",
+        "home_name": "Maryland",
+        "neutral": 0,
+        "spread": 21.5,
+        "prediction": 18.08
+      },
+      "2026-12-29|Drake|Indiana State": {
+        "game_date": "2026-12-29",
+        "away_name": "Drake",
+        "home_name": "Indiana State",
+        "neutral": 0,
+        "spread": -4.5,
+        "prediction": -2.27
+      },
+      "2026-12-29|Fairleigh Dickinson|Villanova": {
+        "game_date": "2026-12-29",
+        "away_name": "Fairleigh Dickinson",
+        "home_name": "Villanova",
+        "neutral": 0,
+        "spread": 25.5,
+        "prediction": 27.08
+      },
+      "2026-12-29|Iona|Merrimack": {
+        "game_date": "2026-12-29",
+        "away_name": "Iona",
+        "home_name": "Merrimack",
+        "neutral": 0,
+        "spread": 3.5,
+        "prediction": 4.23
+      },
+      "2026-12-29|Marist|Mount St. Mary's": {
+        "game_date": "2026-12-29",
+        "away_name": "Marist",
+        "home_name": "Mount St. Mary's",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": -1.59
+      },
+      "2026-12-29|Mississippi Valley State|Baylor": {
+        "game_date": "2026-12-29",
+        "away_name": "Mississippi Valley State",
+        "home_name": "Baylor",
+        "neutral": 0,
+        "spread": 38.5,
+        "prediction": 35.68
+      },
+      "2026-12-29|Norfolk State|Tennessee": {
+        "game_date": "2026-12-29",
+        "away_name": "Norfolk State",
+        "home_name": "Tennessee",
+        "neutral": 0,
+        "spread": 30.5,
+        "prediction": 35.48
+      },
+      "2026-12-29|North Florida|Georgia": {
+        "game_date": "2026-12-29",
+        "away_name": "North Florida",
+        "home_name": "Georgia",
+        "neutral": 0,
+        "spread": 24.5,
+        "prediction": 24.47
+      },
+      "2026-12-29|Northern Iowa|Belmont": {
+        "game_date": "2026-12-29",
+        "away_name": "Northern Iowa",
+        "home_name": "Belmont",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 6.45
+      },
+      "2026-12-29|Quinnipiac|Rider": {
+        "game_date": "2026-12-29",
+        "away_name": "Quinnipiac",
+        "home_name": "Rider",
+        "neutral": 0,
+        "spread": -6.5,
+        "prediction": -3.92
+      },
+      "2026-12-29|Seattle|Illinois": {
+        "game_date": "2026-12-29",
+        "away_name": "Seattle",
+        "home_name": "Illinois",
+        "neutral": 0,
+        "spread": 28.5,
+        "prediction": 28.87
+      },
+      "2026-12-29|Siena|Fairfield": {
+        "game_date": "2026-12-29",
+        "away_name": "Siena",
+        "home_name": "Fairfield",
+        "neutral": 0,
+        "spread": -3.5,
+        "prediction": -1.81
+      },
+      "2026-12-29|Northwestern State|Stephen F. Austin": {
+        "game_date": "2026-12-29",
+        "away_name": "Northwestern State",
+        "home_name": "Stephen F. Austin",
+        "neutral": 0,
+        "spread": 7.5,
+        "prediction": 7.58
+      },
+      "2026-12-29|Alcorn State|Vanderbilt": {
+        "game_date": "2026-12-29",
+        "away_name": "Alcorn State",
+        "home_name": "Vanderbilt",
+        "neutral": 0,
+        "spread": 49.5,
+        "prediction": 46.26
+      },
+      "2026-12-29|Chicago State|Northwestern": {
+        "game_date": "2026-12-29",
+        "away_name": "Chicago State",
+        "home_name": "Northwestern",
+        "neutral": 0,
+        "spread": 15.5,
+        "prediction": 16.17
+      },
+      "2026-12-29|Denver|Colorado": {
+        "game_date": "2026-12-29",
+        "away_name": "Denver",
+        "home_name": "Colorado",
+        "neutral": 0,
+        "spread": 15.5,
+        "prediction": 16.58
+      },
+      "2026-12-29|Illinois State|Evansville": {
+        "game_date": "2026-12-29",
+        "away_name": "Illinois State",
+        "home_name": "Evansville",
+        "neutral": 0,
+        "spread": -6.5,
+        "prediction": -4.68
+      },
+      "2026-12-29|LSU New Orleans|Kansas": {
+        "game_date": "2026-12-29",
+        "away_name": "LSU New Orleans",
+        "home_name": "Kansas",
+        "neutral": 0,
+        "spread": 37.5,
+        "prediction": 41.73
+      },
+      "2026-12-29|NC State|Miami (FL)": {
+        "game_date": "2026-12-29",
+        "away_name": "NC State",
+        "home_name": "Miami (FL)",
+        "neutral": 0,
+        "spread": 8.5,
+        "prediction": 12.45
+      },
+      "2026-12-29|New Hampshire|Iowa State": {
+        "game_date": "2026-12-29",
+        "away_name": "New Hampshire",
+        "home_name": "Iowa State",
+        "neutral": 0,
+        "spread": 36.5,
+        "prediction": 35.82
+      },
+      "2026-12-29|Omaha|Kansas State": {
+        "game_date": "2026-12-29",
+        "away_name": "Omaha",
+        "home_name": "Kansas State",
+        "neutral": 0,
+        "spread": 17.5,
+        "prediction": 15.51
+      },
+      "2026-12-29|Oral Roberts|TCU": {
+        "game_date": "2026-12-29",
+        "away_name": "Oral Roberts",
+        "home_name": "TCU",
+        "neutral": 0,
+        "spread": 23.5,
+        "prediction": 23.02
+      },
+      "2026-12-29|Penn|Michigan State": {
+        "game_date": "2026-12-29",
+        "away_name": "Penn",
+        "home_name": "Michigan State",
+        "neutral": 0,
+        "spread": 24.5,
+        "prediction": 22.99
+      },
+      "2026-12-29|Prairie View|Texas A&M": {
+        "game_date": "2026-12-29",
+        "away_name": "Prairie View",
+        "home_name": "Texas A&M",
+        "neutral": 0,
+        "spread": 36.5,
+        "prediction": 33.64
+      },
+      "2026-12-29|Texas A&M-Commerce|Texas": {
+        "game_date": "2026-12-29",
+        "away_name": "Texas A&M-Commerce",
+        "home_name": "Texas",
+        "neutral": 0,
+        "spread": 36.5,
+        "prediction": 39.65
+      },
+      "2026-12-29|Texas-Rio Grande Valley|Arkansas": {
+        "game_date": "2026-12-29",
+        "away_name": "Texas-Rio Grande Valley",
+        "home_name": "Arkansas",
+        "neutral": 0,
+        "spread": 23.5,
+        "prediction": 23.91
+      },
+      "2026-12-29|UIC|Murray State": {
+        "game_date": "2026-12-29",
+        "away_name": "UIC",
+        "home_name": "Murray State",
+        "neutral": 0,
+        "spread": 11.5,
+        "prediction": 11.35
+      },
+      "2026-12-29|UTSA|Minnesota": {
+        "game_date": "2026-12-29",
+        "away_name": "UTSA",
+        "home_name": "Minnesota",
+        "neutral": 0,
+        "spread": 21.5,
+        "prediction": 26.04
+      },
+      "2026-12-29|Morgan State|Auburn": {
+        "game_date": "2026-12-29",
+        "away_name": "Morgan State",
+        "home_name": "Auburn",
+        "neutral": 0,
+        "spread": 39.5,
+        "prediction": 41.11
+      },
+      "2026-12-29|South Dakota|Iowa": {
+        "game_date": "2026-12-29",
+        "away_name": "South Dakota",
+        "home_name": "Iowa",
+        "neutral": 0,
+        "spread": 22.5,
+        "prediction": 25.76
+      },
+      "2026-12-29|Fresno State|UC-Irvine": {
+        "game_date": "2026-12-29",
+        "away_name": "Fresno State",
+        "home_name": "UC-Irvine",
+        "neutral": 0,
+        "spread": 11.5,
+        "prediction": 10.56
+      },
+      "2026-12-29|Lamar|Boise State": {
+        "game_date": "2026-12-29",
+        "away_name": "Lamar",
+        "home_name": "Boise State",
+        "neutral": 0,
+        "spread": 18.5,
+        "prediction": 14.4
+      },
+      "2026-12-29|Pacific|Utah State": {
+        "game_date": "2026-12-29",
+        "away_name": "Pacific",
+        "home_name": "Utah State",
+        "neutral": 0,
+        "spread": 22.5,
+        "prediction": 21.34
+      },
+      "2026-12-29|Southern Illinois|Arizona State": {
+        "game_date": "2026-12-29",
+        "away_name": "Southern Illinois",
+        "home_name": "Arizona State",
+        "neutral": 0,
+        "spread": 17.5,
+        "prediction": 14.11
+      },
+      "2026-12-29|Valparaiso|Bradley": {
+        "game_date": "2026-12-29",
+        "away_name": "Valparaiso",
+        "home_name": "Bradley",
+        "neutral": 0,
+        "spread": -5.5,
+        "prediction": -4.62
+      },
+      "2026-12-29|Air Force|Utah": {
+        "game_date": "2026-12-29",
+        "away_name": "Air Force",
+        "home_name": "Utah",
+        "neutral": 0,
+        "spread": 12.5,
+        "prediction": 10.87
+      },
+      "2026-12-29|Pepperdine|Loyola Marymount": {
+        "game_date": "2026-12-29",
+        "away_name": "Pepperdine",
+        "home_name": "Loyola Marymount",
+        "neutral": 0,
+        "spread": -2.5,
+        "prediction": 0.55
+      },
+      "2026-12-29|Princeton|Saint Mary's": {
+        "game_date": "2026-12-29",
+        "away_name": "Princeton",
+        "home_name": "Saint Mary's",
+        "neutral": 0,
+        "spread": 14.5,
+        "prediction": 14.79
+      },
+      "2026-12-29|Samford|Alabama": {
+        "game_date": "2026-12-29",
+        "away_name": "Samford",
+        "home_name": "Alabama",
+        "neutral": 0,
+        "spread": 26.5,
+        "prediction": 27.86
+      },
+      "2026-12-29|San Diego State|UCLA": {
+        "game_date": "2026-12-29",
+        "away_name": "San Diego State",
+        "home_name": "UCLA",
+        "neutral": 0,
+        "spread": 9.5,
+        "prediction": 9.98
+      },
+      "2026-12-29|South Dakota State|Nevada": {
+        "game_date": "2026-12-29",
+        "away_name": "South Dakota State",
+        "home_name": "Nevada",
+        "neutral": 0,
+        "spread": 19.5,
+        "prediction": 15.09
+      },
+      "2026-12-29|Yale|San Francisco": {
+        "game_date": "2026-12-29",
+        "away_name": "Yale",
+        "home_name": "San Francisco",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 4.84
+      }
+    },
     "cfb": {
       "2026-12-29|East Carolina|South Carolina": {
         "game_date": "2026-12-29",
