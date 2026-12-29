@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 02:35 PM PST",
+  "updated_at": "2026-12-29 02:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -26,22 +26,22 @@
     "cfb": {
       "all": {
         "w": 19,
-        "l": 19,
+        "l": 20,
         "p": 0
       },
       "edge_1": {
         "w": 17,
-        "l": 16,
+        "l": 17,
         "p": 0
       },
       "edge_2": {
         "w": 11,
-        "l": 14,
+        "l": 15,
         "p": 0
       },
       "edge_3": {
         "w": 8,
-        "l": 13,
+        "l": 14,
         "p": 0
       }
     },
@@ -195,7 +195,7 @@
         "away_name": "Syracuse",
         "home_name": "Florida State",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -1.5,
         "prediction": 0.22
       },
       "2026-12-29|Columbia|Albany (NY)": {
@@ -411,7 +411,7 @@
         "away_name": "Texas-Rio Grande Valley",
         "home_name": "Arkansas",
         "neutral": 0,
-        "spread": 23.5,
+        "spread": 22.5,
         "prediction": 23.91
       },
       "2026-12-29|UIC|Murray State": {
@@ -544,14 +544,6 @@
       }
     },
     "cfb": {
-      "2026-12-29|East Carolina|South Carolina": {
-        "game_date": "2026-12-29",
-        "away_name": "East Carolina",
-        "home_name": "South Carolina",
-        "neutral": 1,
-        "spread": 14.5,
-        "prediction": 19.46
-      },
       "2026-12-29|Houston|Oregon": {
         "game_date": "2026-12-29",
         "away_name": "Houston",
