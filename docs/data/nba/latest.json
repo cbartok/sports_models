@@ -115,7 +115,7 @@
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Live",
-      "status_detail": "1:47 - 3rd",
+      "status_detail": "6:44 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -123,8 +123,8 @@
       "home_abbr": "DEN",
       "away_name": "Minnesota Timberwolves",
       "home_name": "Denver Nuggets",
-      "away_score": 84,
-      "home_score": 69,
+      "away_score": 98,
+      "home_score": 88,
       "spread": 6.5,
       "prediction": 8.94,
       "difference": 2.44,
@@ -147,5 +147,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-28 09:28 PM PST"
+  "scores_updated_at": "2026-12-28 09:48 PM PST"
 }
