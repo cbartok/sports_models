@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 05:35 PM PST",
+  "updated_at": "2026-12-28 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -25,12 +25,12 @@
     },
     "cfb": {
       "all": {
-        "w": 18,
+        "w": 19,
         "l": 19,
         "p": 0
       },
       "edge_1": {
-        "w": 16,
+        "w": 17,
         "l": 16,
         "p": 0
       },
@@ -211,7 +211,7 @@
         "away_name": "Incarnate Word",
         "home_name": "Arizona",
         "neutral": 0,
-        "spread": 37.5,
+        "spread": 36.5,
         "prediction": 41.49
       },
       "2026-12-28|Cornell|Washington": {
@@ -224,14 +224,6 @@
       }
     },
     "cfb": {
-      "2026-12-28|Duke|Arizona": {
-        "game_date": "2026-12-28",
-        "away_name": "Duke",
-        "home_name": "Arizona",
-        "neutral": 1,
-        "spread": 12.5,
-        "prediction": 10.98
-      },
       "2026-12-29|East Carolina|South Carolina": {
         "game_date": "2026-12-29",
         "away_name": "East Carolina",
