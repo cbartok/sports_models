@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-28 08:48 PM PST",
+  "updated_at": "2026-12-28 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 500,
-        "l": 467,
+        "l": 468,
         "p": 0
       },
       "edge_1": {
         "w": 314,
-        "l": 291,
+        "l": 292,
         "p": 0
       },
       "edge_2": {
         "w": 155,
-        "l": 151,
+        "l": 152,
         "p": 0
       },
       "edge_3": {
         "w": 68,
-        "l": 64,
+        "l": 65,
         "p": 0
       }
     },
@@ -141,16 +141,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-28|Cornell|Washington": {
-        "game_date": "2026-12-28",
-        "away_name": "Cornell",
-        "home_name": "Washington",
-        "neutral": 0,
-        "spread": 16.5,
-        "prediction": 11.98
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-29|East Carolina|South Carolina": {
         "game_date": "2026-12-29",
