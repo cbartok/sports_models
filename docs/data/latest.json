@@ -18,9 +18,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:00 - 1st",
-      "away_score": 19,
-      "home_score": 28,
+      "status_detail": "0:30 - 1st",
+      "away_score": 32,
+      "home_score": 36,
       "pick_result": null
     },
     {
@@ -1160,5 +1160,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-29 09:28 AM PST"
+  "scores_updated_at": "2026-12-29 09:48 AM PST"
 }
