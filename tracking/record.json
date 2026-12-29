@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 08:08 AM PST",
+  "updated_at": "2026-12-29 08:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -347,7 +347,7 @@
         "away_name": "Northwestern State",
         "home_name": "Stephen F. Austin",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 7.5,
         "prediction": 7.58
       },
       "2026-12-29|Alcorn State|Vanderbilt": {
@@ -403,7 +403,7 @@
         "away_name": "New Hampshire",
         "home_name": "Iowa State",
         "neutral": 0,
-        "spread": 36.5,
+        "spread": 35.5,
         "prediction": 35.82
       },
       "2026-12-29|Omaha|Kansas State": {
@@ -515,7 +515,7 @@
         "away_name": "Southern Illinois",
         "home_name": "Arizona State",
         "neutral": 0,
-        "spread": 17.5,
+        "spread": 18.5,
         "prediction": 14.11
       },
       "2026-12-29|Valparaiso|Bradley": {
