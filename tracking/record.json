@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 02:08 PM PST",
+  "updated_at": "2026-12-29 02:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -163,7 +163,7 @@
         "away_name": "Delaware State",
         "home_name": "Rutgers",
         "neutral": 0,
-        "spread": 28.5,
+        "spread": 29.5,
         "prediction": 30.42
       },
       "2026-12-29|LIU|Florida": {
@@ -227,7 +227,7 @@
         "away_name": "Fairleigh Dickinson",
         "home_name": "Villanova",
         "neutral": 0,
-        "spread": 28.5,
+        "spread": 27.5,
         "prediction": 27.08
       },
       "2026-12-29|Iona|Merrimack": {
@@ -235,7 +235,7 @@
         "away_name": "Iona",
         "home_name": "Merrimack",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 3.5,
         "prediction": 4.23
       },
       "2026-12-29|Marist|Mount St. Mary's": {
@@ -259,7 +259,7 @@
         "away_name": "Norfolk State",
         "home_name": "Tennessee",
         "neutral": 0,
-        "spread": 30.5,
+        "spread": 29.5,
         "prediction": 35.48
       },
       "2026-12-29|North Florida|Georgia": {
@@ -307,7 +307,7 @@
         "away_name": "Northwestern State",
         "home_name": "Stephen F. Austin",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 7.5,
         "prediction": 7.58
       },
       "2026-12-29|Alcorn State|Vanderbilt": {
@@ -835,7 +835,7 @@
         "away_name": "LA Clippers",
         "home_name": "Indiana Pacers",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 9.5,
         "prediction": 9.72
       },
       "2026-12-29|Miami Heat|Dallas Mavericks": {

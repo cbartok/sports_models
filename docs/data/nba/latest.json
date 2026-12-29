@@ -100,9 +100,9 @@
       "home_name": "Indiana Pacers",
       "away_score": null,
       "home_score": null,
-      "spread": 8.5,
+      "spread": 9.5,
       "prediction": 9.72,
-      "difference": 1.22,
+      "difference": 0.22,
       "home_off_delta": -0.03,
       "home_def_delta": 0.06,
       "away_off_delta": -1.49,
@@ -341,5 +341,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-29 02:08 PM PST"
+  "scores_updated_at": "2026-12-29 02:28 PM PST"
 }
