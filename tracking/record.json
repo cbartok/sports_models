@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 03:05 PM PST",
+  "updated_at": "2026-12-29 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -291,7 +291,7 @@
         "away_name": "Seattle",
         "home_name": "Illinois",
         "neutral": 0,
-        "spread": 28.5,
+        "spread": 27.5,
         "prediction": 28.87
       },
       "2026-12-29|Siena|Fairfield": {
@@ -411,7 +411,7 @@
         "away_name": "Texas-Rio Grande Valley",
         "home_name": "Arkansas",
         "neutral": 0,
-        "spread": 22.5,
+        "spread": 23.5,
         "prediction": 23.91
       },
       "2026-12-29|UIC|Murray State": {
@@ -459,7 +459,7 @@
         "away_name": "Lamar",
         "home_name": "Boise State",
         "neutral": 0,
-        "spread": 19.5,
+        "spread": 20.5,
         "prediction": 14.4
       },
       "2026-12-29|Pacific|Utah State": {
@@ -549,7 +549,7 @@
         "away_name": "Houston",
         "home_name": "Oregon",
         "neutral": 1,
-        "spread": 6.0,
+        "spread": 6.5,
         "prediction": 6.39
       },
       "2026-12-29|Oklahoma State|Clemson": {
