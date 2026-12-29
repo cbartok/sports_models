@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-28 06:35 PM PST",
+  "updated_at": "2026-12-28 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 498,
-        "l": 463,
+        "w": 499,
+        "l": 464,
         "p": 0
       },
       "edge_1": {
         "w": 313,
-        "l": 287,
+        "l": 288,
         "p": 0
       },
       "edge_2": {
         "w": 155,
-        "l": 148,
+        "l": 149,
         "p": 0
       },
       "edge_3": {
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-28|Campbell|Mississippi State": {
-        "game_date": "2026-12-28",
-        "away_name": "Campbell",
-        "home_name": "Mississippi State",
-        "neutral": 0,
-        "spread": 18.5,
-        "prediction": 15.56
-      },
-      "2026-12-28|Stetson|Central Arkansas": {
-        "game_date": "2026-12-28",
-        "away_name": "Stetson",
-        "home_name": "Central Arkansas",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 13.38
-      },
       "2026-12-28|Louisiana-Monroe|Oklahoma": {
         "game_date": "2026-12-28",
         "away_name": "Louisiana-Monroe",
