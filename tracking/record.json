@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 10:05 AM PST",
+  "updated_at": "2026-12-29 10:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -227,7 +227,7 @@
         "away_name": "South Carolina State",
         "home_name": "South Carolina",
         "neutral": 0,
-        "spread": 25.5,
+        "spread": 26.5,
         "prediction": 26.32
       },
       "2026-12-29|Syracuse|Florida State": {
@@ -403,7 +403,7 @@
         "away_name": "New Hampshire",
         "home_name": "Iowa State",
         "neutral": 0,
-        "spread": 35.5,
+        "spread": 36.5,
         "prediction": 35.82
       },
       "2026-12-29|Omaha|Kansas State": {
