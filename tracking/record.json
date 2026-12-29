@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 06:05 AM PST",
+  "updated_at": "2026-12-29 08:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -187,7 +187,7 @@
         "away_name": "Bethune-Cookman",
         "home_name": "Cincinnati",
         "neutral": 0,
-        "spread": 23.5,
+        "spread": 22.5,
         "prediction": 19.7
       },
       "2026-12-29|Coppin State|UMBC": {
@@ -211,7 +211,7 @@
         "away_name": "LIU",
         "home_name": "Florida",
         "neutral": 0,
-        "spread": 42.5,
+        "spread": 40.5,
         "prediction": 38.63
       },
       "2026-12-29|Maine|Brown": {
@@ -259,7 +259,7 @@
         "away_name": "Drake",
         "home_name": "Indiana State",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -3.5,
         "prediction": -2.27
       },
       "2026-12-29|Fairleigh Dickinson|Villanova": {
@@ -267,7 +267,7 @@
         "away_name": "Fairleigh Dickinson",
         "home_name": "Villanova",
         "neutral": 0,
-        "spread": 25.5,
+        "spread": 27.5,
         "prediction": 27.08
       },
       "2026-12-29|Iona|Merrimack": {
@@ -275,7 +275,7 @@
         "away_name": "Iona",
         "home_name": "Merrimack",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 4.5,
         "prediction": 4.23
       },
       "2026-12-29|Marist|Mount St. Mary's": {
@@ -283,7 +283,7 @@
         "away_name": "Marist",
         "home_name": "Mount St. Mary's",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": -2.5,
         "prediction": -1.59
       },
       "2026-12-29|Mississippi Valley State|Baylor": {
@@ -291,7 +291,7 @@
         "away_name": "Mississippi Valley State",
         "home_name": "Baylor",
         "neutral": 0,
-        "spread": 38.5,
+        "spread": 36.5,
         "prediction": 35.68
       },
       "2026-12-29|Norfolk State|Tennessee": {
@@ -307,7 +307,7 @@
         "away_name": "North Florida",
         "home_name": "Georgia",
         "neutral": 0,
-        "spread": 24.5,
+        "spread": 25.5,
         "prediction": 24.47
       },
       "2026-12-29|Northern Iowa|Belmont": {
@@ -347,7 +347,7 @@
         "away_name": "Northwestern State",
         "home_name": "Stephen F. Austin",
         "neutral": 0,
-        "spread": 7.5,
+        "spread": 8.5,
         "prediction": 7.58
       },
       "2026-12-29|Alcorn State|Vanderbilt": {
@@ -355,7 +355,7 @@
         "away_name": "Alcorn State",
         "home_name": "Vanderbilt",
         "neutral": 0,
-        "spread": 49.5,
+        "spread": 48.5,
         "prediction": 46.26
       },
       "2026-12-29|Chicago State|Northwestern": {
@@ -371,7 +371,7 @@
         "away_name": "Denver",
         "home_name": "Colorado",
         "neutral": 0,
-        "spread": 15.5,
+        "spread": 13.5,
         "prediction": 16.58
       },
       "2026-12-29|Illinois State|Evansville": {
@@ -411,7 +411,7 @@
         "away_name": "Omaha",
         "home_name": "Kansas State",
         "neutral": 0,
-        "spread": 17.5,
+        "spread": 18.5,
         "prediction": 15.51
       },
       "2026-12-29|Oral Roberts|TCU": {
@@ -451,7 +451,7 @@
         "away_name": "Texas-Rio Grande Valley",
         "home_name": "Arkansas",
         "neutral": 0,
-        "spread": 23.5,
+        "spread": 22.5,
         "prediction": 23.91
       },
       "2026-12-29|UIC|Murray State": {
@@ -475,7 +475,7 @@
         "away_name": "Morgan State",
         "home_name": "Auburn",
         "neutral": 0,
-        "spread": 39.5,
+        "spread": 38.5,
         "prediction": 41.11
       },
       "2026-12-29|South Dakota|Iowa": {
@@ -483,7 +483,7 @@
         "away_name": "South Dakota",
         "home_name": "Iowa",
         "neutral": 0,
-        "spread": 22.5,
+        "spread": 21.5,
         "prediction": 25.76
       },
       "2026-12-29|Fresno State|UC-Irvine": {
@@ -499,7 +499,7 @@
         "away_name": "Lamar",
         "home_name": "Boise State",
         "neutral": 0,
-        "spread": 18.5,
+        "spread": 19.5,
         "prediction": 14.4
       },
       "2026-12-29|Pacific|Utah State": {
@@ -523,7 +523,7 @@
         "away_name": "Valparaiso",
         "home_name": "Bradley",
         "neutral": 0,
-        "spread": -5.5,
+        "spread": -6.5,
         "prediction": -4.62
       },
       "2026-12-29|Air Force|Utah": {
@@ -531,7 +531,7 @@
         "away_name": "Air Force",
         "home_name": "Utah",
         "neutral": 0,
-        "spread": 12.5,
+        "spread": 11.5,
         "prediction": 10.87
       },
       "2026-12-29|Pepperdine|Loyola Marymount": {
@@ -555,7 +555,7 @@
         "away_name": "Samford",
         "home_name": "Alabama",
         "neutral": 0,
-        "spread": 26.5,
+        "spread": 25.5,
         "prediction": 27.86
       },
       "2026-12-29|San Diego State|UCLA": {
@@ -571,7 +571,7 @@
         "away_name": "South Dakota State",
         "home_name": "Nevada",
         "neutral": 0,
-        "spread": 19.5,
+        "spread": 17.5,
         "prediction": 15.09
       },
       "2026-12-29|Yale|San Francisco": {
@@ -579,7 +579,7 @@
         "away_name": "Yale",
         "home_name": "San Francisco",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 5.5,
         "prediction": 4.84
       }
     },
@@ -597,7 +597,7 @@
         "away_name": "Houston",
         "home_name": "Oregon",
         "neutral": 1,
-        "spread": 3.5,
+        "spread": 4.5,
         "prediction": 6.39
       },
       "2026-12-29|Oklahoma State|Clemson": {
