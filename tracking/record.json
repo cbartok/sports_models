@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 02:05 PM PST",
+  "updated_at": "2026-12-29 02:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -155,7 +155,7 @@
         "away_name": "Coppin State",
         "home_name": "UMBC",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 7.5,
         "prediction": 3.38
       },
       "2026-12-29|Delaware State|Rutgers": {
@@ -187,7 +187,7 @@
         "away_name": "South Carolina State",
         "home_name": "South Carolina",
         "neutral": 0,
-        "spread": 26.5,
+        "spread": 25.5,
         "prediction": 26.32
       },
       "2026-12-29|Syracuse|Florida State": {
