@@ -165,9 +165,9 @@
       "home_name": "Memphis Grizzlies",
       "away_score": null,
       "home_score": null,
-      "spread": -3.5,
+      "spread": -4.5,
       "prediction": -0.8,
-      "difference": 2.7,
+      "difference": 3.7,
       "home_off_delta": 0.87,
       "home_def_delta": 0.94,
       "away_off_delta": -0.71,
@@ -334,5 +334,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-29 03:08 PM PST"
+  "scores_updated_at": "2026-12-29 03:28 PM PST"
 }

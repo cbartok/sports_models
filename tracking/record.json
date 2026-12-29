@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 03:08 PM PST",
+  "updated_at": "2026-12-29 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -251,7 +251,7 @@
         "away_name": "Mississippi Valley State",
         "home_name": "Baylor",
         "neutral": 0,
-        "spread": 36.5,
+        "spread": 35.5,
         "prediction": 35.68
       },
       "2026-12-29|Norfolk State|Tennessee": {
@@ -331,7 +331,7 @@
         "away_name": "Denver",
         "home_name": "Colorado",
         "neutral": 0,
-        "spread": 13.5,
+        "spread": 14.5,
         "prediction": 16.58
       },
       "2026-12-29|Illinois State|Evansville": {
@@ -459,7 +459,7 @@
         "away_name": "Lamar",
         "home_name": "Boise State",
         "neutral": 0,
-        "spread": 20.5,
+        "spread": 19.5,
         "prediction": 14.4
       },
       "2026-12-29|Pacific|Utah State": {
@@ -843,7 +843,7 @@
         "away_name": "San Antonio Spurs",
         "home_name": "Memphis Grizzlies",
         "neutral": 0,
-        "spread": -3.5,
+        "spread": -4.5,
         "prediction": -0.8
       },
       "2026-12-29|Milwaukee Bucks|Oklahoma City Thunder": {
