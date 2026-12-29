@@ -1,37 +1,7 @@
 {
-  "slate_date": "2026-12-28",
-  "updated_at": "2026-12-28 05:04 AM PST",
+  "slate_date": "2026-12-29",
+  "updated_at": "2026-12-29 05:05 AM PST",
   "games": [
-    {
-      "date": "Dec 28",
-      "away_name": "NY Giants",
-      "home_name": "Detroit",
-      "neutral": 0,
-      "spread": 7.0,
-      "start_time_utc": "2026-12-29T01:15:00Z",
-      "start_time_pt": "5:15 PM PT",
-      "away_qb": "J.J. McCarthy",
-      "home_qb": "Jared Goff",
-      "starter_qb_out": false,
-      "starter_qb_questionable": false,
-      "non_qb_inj_adj": 1.13,
-      "prediction": 8.67,
-      "difference": 1.67,
-      "away_injuries": [
-        "J. Runyan (G, Out)",
-        "D. Banks (CB, Out)",
-        "P. Adebo (CB, Out)"
-      ],
-      "home_injuries": [
-        "G. Manu (OT, Out)",
-        "B. Miller (OT, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final",
-      "away_score": 10,
-      "home_score": 17,
-      "pick_result": "P"
-    },
     {
       "date": "Dec 31",
       "away_name": "Baltimore",
@@ -44,18 +14,12 @@
       "home_qb": "Joe Burrow",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.83,
-      "prediction": 7.01,
-      "difference": -1.49,
-      "away_injuries": [
-        "K. Martin (CB, Out)",
-        "A. Randall (RB, Out)",
-        "N. Wiggins (CB, Out)"
-      ],
+      "non_qb_inj_adj": 0.0,
+      "prediction": 6.18,
+      "difference": -2.32,
+      "away_injuries": [],
       "home_injuries": [
-        "C. Young (WR, Out)",
-        "C. Brown (RB, Out)",
-        "L. Robinson (DT, Out)"
+        "S. Stewart (DE, Doubtful)"
       ]
     },
     {
@@ -63,25 +27,21 @@
       "away_name": "Kansas City",
       "home_name": "LA Chargers",
       "neutral": 0,
-      "spread": -7.5,
+      "spread": -7.0,
       "start_time_utc": "2027-01-03T01:00Z",
       "start_time_pt": "5:00 PM PT",
       "away_qb": "Patrick Mahomes",
       "home_qb": "Justin Herbert",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.21,
-      "prediction": -6.91,
-      "difference": 0.59,
+      "non_qb_inj_adj": 0.2,
+      "prediction": -6.92,
+      "difference": 0.08,
       "away_injuries": [
-        "G. Nussmeier (QB, Out)",
-        "H. Butker (PK, Out)",
-        "D. Pounds (OT, Out)"
+        "F. Anudike-Uzomah (DE, Doubtful)"
       ],
       "home_injuries": [
-        "J. Browning (QB, Out)",
-        "G. Desrosiers Jr. (RB, Out)",
-        "R. Mickens (S, Out)"
+        "I. World (OT, Out)"
       ]
     },
     {
@@ -96,44 +56,32 @@
       "home_qb": "Trevor Lawrence",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -0.21,
-      "prediction": 8.84,
-      "difference": 1.84,
+      "non_qb_inj_adj": 0.14,
+      "prediction": 9.19,
+      "difference": 2.19,
       "away_injuries": [
-        "A. Kaliakmanis (QB, Out)",
-        "E. Pole (OT, Out)",
-        "T. Togiai (G, Out)"
+        "Q. Martin (S, Doubtful)"
       ],
-      "home_injuries": [
-        "D. Faalele (G, Out)",
-        "T. Hunter (WR, Out)",
-        "B. Thomas Jr. (DE, Out)"
-      ]
+      "home_injuries": []
     },
     {
       "date": "Jan 3",
       "away_name": "Buffalo",
       "home_name": "Miami",
       "neutral": 0,
-      "spread": -14.5,
+      "spread": -17.5,
       "start_time_utc": "2027-01-03T18:00Z",
       "start_time_pt": "10:00 AM PT",
       "away_qb": "Josh Allen",
       "home_qb": "Kyle McCord",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -0.43,
-      "prediction": -13.98,
-      "difference": 0.52,
-      "away_injuries": [
-        "J. Kilgore (S, Out)",
-        "J. Bowry (OT, Out)",
-        "M. Danna (DE, Out)"
-      ],
+      "non_qb_inj_adj": 0.0,
+      "prediction": -13.55,
+      "difference": 3.95,
+      "away_injuries": [],
       "home_injuries": [
-        "B. Cook (QB, Out)",
-        "C. Washington Jr. (RB, Out)",
-        "J. Brents (CB, Out)"
+        "M. Willis (QB, Out)"
       ]
     },
     {
@@ -148,18 +96,14 @@
       "home_qb": "Tommy DeVito",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.71,
-      "prediction": -2.49,
-      "difference": 0.51,
+      "non_qb_inj_adj": 0.44,
+      "prediction": -2.76,
+      "difference": 0.24,
       "away_injuries": [
-        "S. Ehlinger (QB, Out)",
-        "T. Onyedim (DT, Out)",
-        "T. Rapp (S, Out)"
+        "A. Singleton (LB, Out)"
       ],
       "home_injuries": [
-        "D. Maye (QB, Out)",
-        "K. Prunty (CB, Out)",
-        "D. Crownover (OT, Out)"
+        "D. Maye (QB, Out)"
       ]
     },
     {
@@ -174,17 +118,16 @@
       "home_qb": "Caleb Williams",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.23,
-      "prediction": 0.64,
-      "difference": -3.86,
+      "non_qb_inj_adj": 0.07,
+      "prediction": 0.49,
+      "difference": -4.01,
       "away_injuries": [
         "G. Manu (OT, Out)",
-        "B. Miller (OT, Out)"
+        "B. Miller (OT, Doubtful)"
       ],
       "home_injuries": [
-        "C. Keenum (QB, Out)",
-        "S. Ahmed (RB, Out)",
-        "J. van den Berg (DT, Out)"
+        "K. Gordon (CB, Doubtful)",
+        "K. Monangai (RB, Doubtful)"
       ]
     },
     {
@@ -192,25 +135,19 @@
       "away_name": "Indianapolis",
       "home_name": "Cleveland",
       "neutral": 0,
-      "spread": 5.5,
+      "spread": 4.5,
       "start_time_utc": "2027-01-03T18:00Z",
       "start_time_pt": "10:00 AM PT",
       "away_qb": "Anthony Richardson",
       "home_qb": "Shedeur Sanders",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -0.13,
-      "prediction": 3.44,
-      "difference": -2.06,
-      "away_injuries": [
-        "S. Buechele (QB, Out)",
-        "J. Walley (CB, Out)",
-        "C.J. Ravenell (DE, Out)"
-      ],
+      "non_qb_inj_adj": -0.3,
+      "prediction": 3.27,
+      "difference": -1.23,
+      "away_injuries": [],
       "home_injuries": [
-        "T. Green (QB, Out)",
-        "I. Bond (WR, Out)",
-        "J. Jefferson (LB, Out)"
+        "M. Collins (DT, Out)"
       ]
     },
     {
@@ -218,25 +155,22 @@
       "away_name": "LA Rams",
       "home_name": "Tampa Bay",
       "neutral": 0,
-      "spread": -4.5,
+      "spread": -3.5,
       "start_time_utc": "2027-01-03T18:00Z",
       "start_time_pt": "10:00 AM PT",
       "away_qb": "Matthew Stafford",
       "home_qb": "Baker Mayfield",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -0.26,
-      "prediction": -1.73,
-      "difference": 2.77,
+      "non_qb_inj_adj": -0.69,
+      "prediction": -2.16,
+      "difference": 1.34,
       "away_injuries": [
-        "T. Simpson (QB, Out)",
-        "B. Presley (WR, Out)",
-        "M. Pulley (S, Out)"
+        "O. Speights (LB, Doubtful)"
       ],
       "home_injuries": [
-        "E. Stick (QB, Out)",
-        "A. Winfield Jr. (S, Out)",
-        "J. Pyburn (LB, Out)"
+        "J. Trotter (LB, Out)",
+        "B. Irving (RB, Out)"
       ]
     },
     {
@@ -244,25 +178,22 @@
       "away_name": "Las Vegas",
       "home_name": "Arizona",
       "neutral": 0,
-      "spread": -6.0,
+      "spread": -5.5,
       "start_time_utc": "2027-01-03T21:05Z",
       "start_time_pt": "1:05 PM PT",
       "away_qb": "Fernando Mendoza",
-      "home_qb": "Carson Beck (Slovis Out)",
-      "starter_qb_out": true,
-      "starter_qb_questionable": false,
-      "non_qb_inj_adj": 1.53,
-      "prediction": -3.16,
-      "difference": 2.84,
+      "home_qb": "Kedon Slovis / Carson Beck (50/50)",
+      "starter_qb_out": false,
+      "starter_qb_questionable": true,
+      "non_qb_inj_adj": 0.46,
+      "prediction": -3.11,
+      "difference": 2.39,
       "away_injuries": [
-        "M. Crosby (DE, Out)",
-        "D. Thornton Jr. (WR, Out)",
-        "J. Pegues (DT, Out)"
+        "T. Linderbaum (C, Out)"
       ],
       "home_injuries": [
-        "K. Slovis (QB, Out)",
-        "J. Aguilar (QB, Out)",
-        "W. Williams Jr. (S, Out)"
+        "K. Slovis (QB, Questionable)",
+        "J. Gaines II (G, Out)"
       ]
     },
     {
@@ -277,18 +208,14 @@
       "home_qb": "Geno Smith / Cade Klubnik (50/50)",
       "starter_qb_out": false,
       "starter_qb_questionable": true,
-      "non_qb_inj_adj": 0.29,
-      "prediction": 1.18,
-      "difference": 5.68,
-      "away_injuries": [
-        "C. Wentz (QB, Out)",
-        "M. Brosmer (QB, Out)",
-        "J. Pierre (CB, Out)"
-      ],
+      "non_qb_inj_adj": -0.19,
+      "prediction": 0.7,
+      "difference": 5.2,
+      "away_injuries": [],
       "home_injuries": [
         "G. Smith (QB, Questionable)",
-        "D. Parham (G, Out)",
-        "J. Woods (TE, Out)"
+        "T. Baron (DE, Out)",
+        "D. Parham (G, Doubtful)"
       ]
     },
     {
@@ -296,25 +223,22 @@
       "away_name": "NY Giants",
       "home_name": "Dallas",
       "neutral": 0,
-      "spread": 2.5,
+      "spread": 3.0,
       "start_time_utc": "2027-01-03T18:00Z",
       "start_time_pt": "10:00 AM PT",
-      "away_qb": "J.J. McCarthy",
+      "away_qb": "J.J. McCarthy / Jameis Winston (50/50)",
       "home_qb": "Dak Prescott",
       "starter_qb_out": false,
-      "starter_qb_questionable": false,
-      "non_qb_inj_adj": 1.36,
-      "prediction": 5.76,
-      "difference": 3.26,
+      "starter_qb_questionable": true,
+      "non_qb_inj_adj": 0.0,
+      "prediction": 4.4,
+      "difference": 1.4,
       "away_injuries": [
-        "J. Runyan (G, Out)",
-        "D. Banks (CB, Out)",
-        "P. Adebo (CB, Out)"
+        "J.J. McCarthy (QB, Questionable)"
       ],
       "home_injuries": [
-        "M. Hooker (S, Out)",
-        "O. Ogbonnia (DT, Out)",
-        "Z. Pickens (DT, Out)"
+        "L. Schoonmaker (TE, Out)",
+        "S. Revel Jr. (CB, Out)"
       ]
     },
     {
@@ -329,19 +253,14 @@
       "home_qb": "Daniel Jones",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -1.58,
-      "prediction": -2.14,
-      "difference": 0.86,
+      "non_qb_inj_adj": 0.0,
+      "prediction": -0.56,
+      "difference": 2.44,
       "away_injuries": [
         "T. Shough (QB, Out)",
-        "N. Shepherd (DT, Out)",
-        "A. Richards (OT, Out)"
+        "B. Brown (WR, Doubtful)"
       ],
-      "home_injuries": [
-        "J. Strand (QB, Out)",
-        "C.J. Henderson (CB, Out)",
-        "A. Hooper (TE, Out)"
-      ]
+      "home_injuries": []
     },
     {
       "date": "Jan 3",
@@ -355,18 +274,15 @@
       "home_qb": "Brock Purdy",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -0.94,
-      "prediction": 14.98,
-      "difference": -2.52,
+      "non_qb_inj_adj": -0.24,
+      "prediction": 15.68,
+      "difference": -1.82,
       "away_injuries": [
-        "J. Jones (CB, Out)",
-        "R. Woolen (CB, Out)",
-        "W. Shipley (RB, Out)"
+        "J. Trotter Jr. (LB, Doubtful)"
       ],
       "home_injuries": [
-        "K. Rourke (QB, Out)",
-        "D. Puni (G, Out)",
-        "D. Samuel Sr. (WR, Out)"
+        "R. Height (DE, Out)",
+        "I. Guerendo (RB, Out)"
       ]
     },
     {
@@ -381,46 +297,52 @@
       "home_qb": "Cam Ward",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -1.11,
-      "prediction": 4.08,
-      "difference": 5.58,
+      "non_qb_inj_adj": 0.0,
+      "prediction": 5.19,
+      "difference": 6.69,
       "away_injuries": [
-        "C. Rush (QB, Out)",
         "M. Rudolph (QB, Out)",
-        "K. Wetjen (WR, Out)"
+        "D. Kent (CB, Out)"
       ],
-      "home_injuries": [
-        "C. Zavala (G, Out)",
-        "C. Tate (WR, Out)",
-        "C. Thornton (CB, Out)"
-      ]
+      "home_injuries": []
     },
     {
       "date": "Jan 3",
       "away_name": "Seattle",
       "home_name": "Carolina",
       "neutral": 0,
-      "spread": -3.5,
+      "spread": -3.0,
       "start_time_utc": "2027-01-03T18:00Z",
       "start_time_pt": "10:00 AM PT",
       "away_qb": "Sam Darnold",
       "home_qb": "Bryce Young",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.98,
-      "prediction": -1.41,
-      "difference": 2.09,
-      "away_injuries": [
-        "N. Mullens (QB, Out)",
-        "I. Charles (WR, Out)",
-        "C. Lundt (OT, Out)"
-      ],
+      "non_qb_inj_adj": -0.21,
+      "prediction": -2.6,
+      "difference": 0.4,
+      "away_injuries": [],
       "home_injuries": [
-        "H. King (QB, Out)",
-        "I. Ekwonu (OT, Out)",
-        "D. Waller (TE, Out)"
+        "D. Lewis (G, Doubtful)"
       ]
+    },
+    {
+      "date": "Jan 4",
+      "away_name": "Houston",
+      "home_name": "Green Bay",
+      "neutral": 0,
+      "spread": 3.5,
+      "start_time_utc": "2027-01-05T01:15Z",
+      "start_time_pt": "5:15 PM PT",
+      "away_qb": "C.J. Stroud",
+      "home_qb": "Jordan Love",
+      "starter_qb_out": false,
+      "starter_qb_questionable": false,
+      "non_qb_inj_adj": 0.0,
+      "prediction": 4.35,
+      "difference": 0.85,
+      "away_injuries": [],
+      "home_injuries": []
     }
-  ],
-  "scores_updated_at": "2026-12-28 08:28 PM PST"
+  ]
 }
