@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 09:05 AM PST",
+  "updated_at": "2026-12-29 09:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -179,7 +179,7 @@
         "away_name": "Texas A&M-Corpus Christi",
         "home_name": "Houston",
         "neutral": 0,
-        "spread": 34.5,
+        "spread": 33.5,
         "prediction": 32.94
       },
       "2026-12-29|Bethune-Cookman|Cincinnati": {
@@ -475,7 +475,7 @@
         "away_name": "Morgan State",
         "home_name": "Auburn",
         "neutral": 0,
-        "spread": 38.5,
+        "spread": 39.5,
         "prediction": 41.11
       },
       "2026-12-29|South Dakota|Iowa": {
