@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 03:35 PM PST",
+  "updated_at": "2026-12-29 03:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -283,7 +283,7 @@
         "away_name": "Quinnipiac",
         "home_name": "Rider",
         "neutral": 0,
-        "spread": -6.5,
+        "spread": -7.5,
         "prediction": -3.92
       },
       "2026-12-29|Seattle|Illinois": {
@@ -331,7 +331,7 @@
         "away_name": "Denver",
         "home_name": "Colorado",
         "neutral": 0,
-        "spread": 14.5,
+        "spread": 13.5,
         "prediction": 16.58
       },
       "2026-12-29|Illinois State|Evansville": {
@@ -387,7 +387,7 @@
         "away_name": "Penn",
         "home_name": "Michigan State",
         "neutral": 0,
-        "spread": 24.5,
+        "spread": 25.5,
         "prediction": 22.99
       },
       "2026-12-29|Prairie View|Texas A&M": {
@@ -427,7 +427,7 @@
         "away_name": "UTSA",
         "home_name": "Minnesota",
         "neutral": 0,
-        "spread": 21.5,
+        "spread": 22.5,
         "prediction": 26.04
       },
       "2026-12-29|Morgan State|Auburn": {
