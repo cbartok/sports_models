@@ -18,9 +18,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "19:36 - 2nd",
-      "away_score": 32,
-      "home_score": 36,
+      "status_detail": "11:44 - 2nd",
+      "away_score": 51,
+      "home_score": 51,
       "pick_result": null
     },
     {
@@ -75,9 +75,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 6.5,
+      "spread": 7.5,
       "prediction": 5.95,
-      "difference": -0.55,
+      "difference": -1.55,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -1160,5 +1160,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-29 10:08 AM PST"
+  "scores_updated_at": "2026-12-29 10:28 AM PST"
 }
