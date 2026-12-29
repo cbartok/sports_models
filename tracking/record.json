@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 10:28 AM PST",
+  "updated_at": "2026-12-29 10:35 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -900,7 +900,7 @@
         "home_name": "Oklahoma City Thunder",
         "neutral": 0,
         "spread": 12.5,
-        "prediction": 14.26
+        "prediction": 15.38
       },
       "2026-12-29|Brooklyn Nets|Portland Trail Blazers": {
         "game_date": "2026-12-29",
@@ -915,15 +915,15 @@
         "away_name": "Philadelphia 76ers",
         "home_name": "Sacramento Kings",
         "neutral": 0,
-        "spread": -8.5,
-        "prediction": -6.23
+        "spread": -9.5,
+        "prediction": -5.58
       },
       "2026-12-29|Houston Rockets|Los Angeles Lakers": {
         "game_date": "2026-12-29",
         "away_name": "Houston Rockets",
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
-        "spread": -3.5,
+        "spread": -2.5,
         "prediction": -3.42
       }
     },
