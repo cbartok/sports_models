@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 11:08 AM PST",
+  "updated_at": "2026-12-29 11:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -515,7 +515,7 @@
         "away_name": "Valparaiso",
         "home_name": "Bradley",
         "neutral": 0,
-        "spread": -6.5,
+        "spread": -5.5,
         "prediction": -4.62
       },
       "2026-12-29|Air Force|Utah": {
@@ -597,7 +597,7 @@
         "away_name": "Oklahoma State",
         "home_name": "Clemson",
         "neutral": 1,
-        "spread": 4.5,
+        "spread": 5.5,
         "prediction": -10.23
       },
       "2026-12-30|Louisville|Auburn": {
