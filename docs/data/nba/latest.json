@@ -88,9 +88,9 @@
       "home_name": "Phoenix Suns",
       "away_score": null,
       "home_score": null,
-      "spread": 9.5,
+      "spread": 8.5,
       "prediction": 7.11,
-      "difference": -2.39,
+      "difference": -1.39,
       "home_off_delta": 1.1,
       "home_def_delta": 0.79,
       "away_off_delta": -0.71,
@@ -147,5 +147,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-28 04:08 PM PST"
+  "scores_updated_at": "2026-12-28 04:28 PM PST"
 }
