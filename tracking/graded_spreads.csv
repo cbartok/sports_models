@@ -1143,5 +1143,6 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-28,cfb,Duke,Arizona,1,12.5,10.98,-1.52,14,24,10,W
 2026-12-28,nba,Cleveland Cavaliers,Boston Celtics,0,9.5,10.68,1.18,120,134,14,W
 2026-12-28,nba,Golden State Warriors,Phoenix Suns,0,8.5,7.11,-1.39,107,110,3,W
+2026-12-28,nba,Minnesota Timberwolves,Denver Nuggets,0,6.5,8.94,2.44,113,101,-12,L
 2026-12-28,nba,New Orleans Pelicans,Toronto Raptors,0,4.5,3.73,-0.77,95,108,13,L
 2026-12-28,nfl,NY Giants,Detroit,0,7.0,8.67,1.67,10,17,7,P
