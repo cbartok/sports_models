@@ -26,7 +26,7 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "5:22 - 2nd",
+      "status_detail": "0:25 - 2nd",
       "away_score": 24,
       "home_score": 21,
       "pick_result": null
@@ -36,7 +36,7 @@
       "away_name": "Houston",
       "home_name": "Oregon",
       "neutral": 1,
-      "spread": 4.5,
+      "spread": 6.0,
       "prediction": 6.39,
       "is_bowl": 1,
       "is_cfp": 0,
@@ -47,7 +47,7 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": 1.89,
+      "difference": 0.39,
       "start_time_utc": "2026-12-30T02:00:00Z",
       "start_time_pt": "6:00 PM PT",
       "open_spread": 3.5,
@@ -426,5 +426,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-29 12:28 PM PST"
+  "scores_updated_at": "2026-12-29 12:48 PM PST"
 }

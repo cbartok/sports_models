@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29 12:35 PM PST",
+  "updated_at": "2026-12-29 12:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 500,
-        "l": 469,
+        "l": 470,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|Harvard|Bryant": {
-        "game_date": "2026-12-29",
-        "away_name": "Harvard",
-        "home_name": "Bryant",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.89
-      },
       "2026-12-29|Houston Christian|Oklahoma State": {
         "game_date": "2026-12-29",
         "away_name": "Houston Christian",
@@ -589,7 +581,7 @@
         "away_name": "Houston",
         "home_name": "Oregon",
         "neutral": 1,
-        "spread": 4.5,
+        "spread": 6.0,
         "prediction": 6.39
       },
       "2026-12-29|Oklahoma State|Clemson": {
