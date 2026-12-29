@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-29 01:05 PM PST",
+  "updated_at": "2026-12-29 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 500,
-        "l": 470,
+        "w": 501,
+        "l": 472,
         "p": 0
       },
       "edge_1": {
-        "w": 314,
-        "l": 292,
+        "w": 315,
+        "l": 293,
         "p": 0
       },
       "edge_2": {
@@ -142,30 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|Houston Christian|Oklahoma State": {
-        "game_date": "2026-12-29",
-        "away_name": "Houston Christian",
-        "home_name": "Oklahoma State",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 22.24
-      },
-      "2026-12-29|Stonehill|Dartmouth": {
-        "game_date": "2026-12-29",
-        "away_name": "Stonehill",
-        "home_name": "Dartmouth",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 5.95
-      },
-      "2026-12-29|Texas A&M-Corpus Christi|Houston": {
-        "game_date": "2026-12-29",
-        "away_name": "Texas A&M-Corpus Christi",
-        "home_name": "Houston",
-        "neutral": 0,
-        "spread": 33.5,
-        "prediction": 32.94
-      },
       "2026-12-29|Bethune-Cookman|Cincinnati": {
         "game_date": "2026-12-29",
         "away_name": "Bethune-Cookman",
@@ -251,7 +227,7 @@
         "away_name": "Fairleigh Dickinson",
         "home_name": "Villanova",
         "neutral": 0,
-        "spread": 27.5,
+        "spread": 28.5,
         "prediction": 27.08
       },
       "2026-12-29|Iona|Merrimack": {
