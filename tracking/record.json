@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 06:48 PM PST",
+  "updated_at": "2026-12-28 07:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,7 +103,7 @@
     "nba": {
       "all": {
         "w": 76,
-        "l": 80,
+        "l": 81,
         "p": 0
       },
       "edge_1": {
@@ -454,14 +454,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-28|New Orleans Pelicans|Toronto Raptors": {
-        "game_date": "2026-12-28",
-        "away_name": "New Orleans Pelicans",
-        "home_name": "Toronto Raptors",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 3.73
-      },
       "2026-12-28|Cleveland Cavaliers|Boston Celtics": {
         "game_date": "2026-12-28",
         "away_name": "Cleveland Cavaliers",
@@ -484,7 +476,7 @@
         "home_name": "Denver Nuggets",
         "neutral": 0,
         "spread": 6.5,
-        "prediction": 8.92
+        "prediction": 8.94
       }
     },
     "tennis": {}
