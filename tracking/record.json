@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-28 07:05 PM PST",
+  "updated_at": "2026-12-28 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 499,
-        "l": 464,
+        "w": 500,
+        "l": 466,
         "p": 0
       },
       "edge_1": {
-        "w": 313,
-        "l": 288,
+        "w": 314,
+        "l": 290,
         "p": 0
       },
       "edge_2": {
         "w": 155,
-        "l": 149,
+        "l": 150,
         "p": 0
       },
       "edge_3": {
@@ -142,30 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-28|Louisiana-Monroe|Oklahoma": {
-        "game_date": "2026-12-28",
-        "away_name": "Louisiana-Monroe",
-        "home_name": "Oklahoma",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 28.76
-      },
-      "2026-12-28|Washington State|LSU": {
-        "game_date": "2026-12-28",
-        "away_name": "Washington State",
-        "home_name": "LSU",
-        "neutral": 0,
-        "spread": 19.5,
-        "prediction": 21.44
-      },
-      "2026-12-28|West Florida|Tarleton State": {
-        "game_date": "2026-12-28",
-        "away_name": "West Florida",
-        "home_name": "Tarleton State",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 9.88
-      },
       "2026-12-28|Incarnate Word|Arizona": {
         "game_date": "2026-12-28",
         "away_name": "Incarnate Word",
