@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-28 06:08 PM PST",
+  "updated_at": "2026-12-28 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 497,
+        "w": 498,
         "l": 463,
         "p": 0
       },
       "edge_1": {
-        "w": 312,
+        "w": 313,
         "l": 287,
         "p": 0
       },
@@ -149,14 +149,6 @@
         "neutral": 0,
         "spread": 18.5,
         "prediction": 15.56
-      },
-      "2026-12-28|Mississippi Valley State|Texas Tech": {
-        "game_date": "2026-12-28",
-        "away_name": "Mississippi Valley State",
-        "home_name": "Texas Tech",
-        "neutral": 0,
-        "spread": 37.5,
-        "prediction": 39.04
       },
       "2026-12-28|Stetson|Central Arkansas": {
         "game_date": "2026-12-28",
