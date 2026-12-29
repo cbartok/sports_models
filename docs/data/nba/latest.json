@@ -7,7 +7,7 @@
       "espn_id": "401910207",
       "date": "2026-12-28",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2026-12-29T00:30Z",
+      "start_time_utc": "2026-12-29T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -34,17 +34,18 @@
         "Scottie Barnes (Out)",
         "Kawhi Leonard (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": "L"
     },
     {
       "espn_id": "401910208",
       "date": "2026-12-28",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-29T01:00Z",
+      "start_time_utc": "2026-12-29T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "2:10 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -52,8 +53,8 @@
       "home_abbr": "BOS",
       "away_name": "Cleveland Cavaliers",
       "home_name": "Boston Celtics",
-      "away_score": 117,
-      "home_score": 130,
+      "away_score": 120,
+      "home_score": 134,
       "spread": 9.5,
       "prediction": 10.68,
       "difference": 1.18,
@@ -66,17 +67,18 @@
       "home_injuries": [],
       "away_injuries": [
         "Jaylon Tyson (Out)"
-      ]
+      ],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910209",
       "date": "2026-12-28",
       "tip_pt": "6:00 PM PT",
-      "start_time_utc": "2026-12-29T02:00Z",
+      "start_time_utc": "2026-12-29T02:00:00Z",
       "start_time_pt": "6:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "6:22 - 3rd",
+      "status_detail": "4:48 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -84,8 +86,8 @@
       "home_abbr": "PHX",
       "away_name": "Golden State Warriors",
       "home_name": "Phoenix Suns",
-      "away_score": 59,
-      "home_score": 80,
+      "away_score": 93,
+      "home_score": 103,
       "spread": 8.5,
       "prediction": 7.11,
       "difference": -1.39,
@@ -102,17 +104,18 @@
         "De'Anthony Melton (Out)",
         "Stephen Curry (Out)",
         "Draymond Green (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910210",
       "date": "2026-12-28",
       "tip_pt": "7:30 PM PT",
-      "start_time_utc": "2026-12-29T03:30Z",
+      "start_time_utc": "2026-12-29T03:30:00Z",
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/28 - 10:30 PM EST",
+      "game_state": "Live",
+      "status_detail": "2:05 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -120,8 +123,8 @@
       "home_abbr": "DEN",
       "away_name": "Minnesota Timberwolves",
       "home_name": "Denver Nuggets",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": 24,
+      "home_score": 19,
       "spread": 6.5,
       "prediction": 8.94,
       "difference": 2.44,
@@ -140,7 +143,9 @@
         "Terrence Shannon Jr. (Out)",
         "Bones Hyland (Out)",
         "Joan Beringer (Out)"
-      ]
+      ],
+      "pick_result": null
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-28 08:08 PM PST"
 }

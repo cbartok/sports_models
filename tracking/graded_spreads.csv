@@ -1131,6 +1131,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-28,cbb,Campbell,Mississippi State,0,18.5,15.56,-2.94,67,89,22,L
 2026-12-28,cbb,Charleston Southern,Old Dominion,0,11.5,11.66,0.16,83,84,1,L
 2026-12-28,cbb,Gardner-Webb,Kentucky,0,29.5,36.74,7.24,60,73,13,L
+2026-12-28,cbb,Incarnate Word,Arizona,0,36.5,41.49,4.99,61,91,30,L
 2026-12-28,cbb,Jackson State,Ole Miss,0,33.5,32.89,-0.61,49,94,45,L
 2026-12-28,cbb,Louisiana-Monroe,Oklahoma,0,27.5,28.76,1.26,60,69,9,L
 2026-12-28,cbb,Mississippi Valley State,Texas Tech,0,37.5,39.04,1.54,55,93,38,W
@@ -1139,4 +1140,5 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-28,cbb,West Florida,Tarleton State,0,7.5,9.88,2.38,70,77,7,L
 2026-12-28,cfb,Army,Virginia Tech,1,-6.5,2.41,8.91,34,18,-16,L
 2026-12-28,cfb,Duke,Arizona,1,12.5,10.98,-1.52,14,24,10,W
+2026-12-28,nba,Cleveland Cavaliers,Boston Celtics,0,9.5,10.68,1.18,120,134,14,W
 2026-12-28,nba,New Orleans Pelicans,Toronto Raptors,0,4.5,3.73,-0.77,95,108,13,L
