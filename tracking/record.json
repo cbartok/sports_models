@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29 11:05 AM PST",
+  "updated_at": "2026-12-29 11:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 500,
-        "l": 468,
+        "l": 469,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|Virginia|Clemson": {
-        "game_date": "2026-12-29",
-        "away_name": "Virginia",
-        "home_name": "Clemson",
-        "neutral": 0,
-        "spread": -10.5,
-        "prediction": -10.62
-      },
       "2026-12-29|Harvard|Bryant": {
         "game_date": "2026-12-29",
         "away_name": "Harvard",

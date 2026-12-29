@@ -17,11 +17,11 @@
       "difference": -0.12,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "5:20 - 2nd",
-      "away_score": 64,
-      "home_score": 61,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 74,
+      "home_score": 65,
+      "pick_result": "L"
     },
     {
       "date": "Dec 29",
@@ -38,10 +38,10 @@
       "difference": 0.61,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/29 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:45 - 1st",
+      "away_score": 7,
+      "home_score": 3,
       "pick_result": null
     },
     {
@@ -59,10 +59,10 @@
       "difference": -1.26,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/29 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "17:06 - 1st",
+      "away_score": 1,
+      "home_score": 5,
       "pick_result": null
     },
     {
@@ -80,10 +80,10 @@
       "difference": -1.55,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/29 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "18:14 - 1st",
+      "away_score": 3,
+      "home_score": 5,
       "pick_result": null
     },
     {
@@ -101,10 +101,10 @@
       "difference": -0.56,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/29 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:23 - 1st",
+      "away_score": 8,
+      "home_score": 9,
       "pick_result": null
     },
     {
@@ -1160,5 +1160,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-29 10:48 AM PST"
+  "scores_updated_at": "2026-12-29 11:08 AM PST"
 }
