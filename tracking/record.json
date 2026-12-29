@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 01:35 PM PST",
+  "updated_at": "2026-12-29 01:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -155,7 +155,7 @@
         "away_name": "Coppin State",
         "home_name": "UMBC",
         "neutral": 0,
-        "spread": 5.5,
+        "spread": 6.5,
         "prediction": 3.38
       },
       "2026-12-29|Delaware State|Rutgers": {
@@ -435,7 +435,7 @@
         "away_name": "Morgan State",
         "home_name": "Auburn",
         "neutral": 0,
-        "spread": 39.5,
+        "spread": 40.5,
         "prediction": 41.11
       },
       "2026-12-29|South Dakota|Iowa": {
