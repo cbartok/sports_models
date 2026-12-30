@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 09:35 AM PST",
+  "updated_at": "2026-12-30 09:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -747,7 +747,7 @@
         "away_name": "Washington Wizards",
         "home_name": "Toronto Raptors",
         "neutral": 0,
-        "spread": 7.5,
+        "spread": 8.5,
         "prediction": 3.0
       },
       "2026-12-30|Boston Celtics|Chicago Bulls": {
