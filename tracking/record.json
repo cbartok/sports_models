@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 10:46 AM PST",
+  "updated_at": "2026-12-30 10:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -501,7 +501,7 @@
         "away_name": "Penn State",
         "home_name": "Kentucky",
         "neutral": 1,
-        "spread": 2.5,
+        "spread": 3.0,
         "prediction": -0.99
       },
       "2026-12-31|Baylor|Missouri": {
