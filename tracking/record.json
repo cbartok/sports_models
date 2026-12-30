@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 03:35 PM PST",
+  "updated_at": "2026-12-30 03:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -251,7 +251,7 @@
         "away_name": "Rhode Island",
         "home_name": "St. Joseph's",
         "neutral": 0,
-        "spread": 5.5,
+        "spread": 6.5,
         "prediction": 4.32
       },
       "2026-12-30|Richmond|George Mason": {
@@ -469,7 +469,7 @@
         "away_name": "Miami (FL)",
         "home_name": "Utah",
         "neutral": 1,
-        "spread": 1.5,
+        "spread": -1.5,
         "prediction": -1.97
       },
       "2027-01-01|Brigham Young|Georgia": {

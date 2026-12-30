@@ -36,7 +36,7 @@
       "away_name": "Miami (FL)",
       "home_name": "Utah",
       "neutral": 1,
-      "spread": 1.5,
+      "spread": -1.5,
       "prediction": -1.97,
       "is_bowl": 1,
       "is_cfp": 1,
@@ -47,7 +47,7 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": -3.47,
+      "difference": -0.47,
       "start_time_utc": "2026-12-31T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "open_spread": -1.5,
@@ -84,8 +84,8 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "5:08 - 4th",
-      "away_score": 24,
+      "status_detail": "0:21 - 4th",
+      "away_score": 27,
       "home_score": 20,
       "pick_result": null
     },
@@ -354,5 +354,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-30 03:28 PM PST"
+  "scores_updated_at": "2026-12-30 03:48 PM PST"
 }
