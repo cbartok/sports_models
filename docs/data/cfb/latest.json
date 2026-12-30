@@ -26,9 +26,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "End of 1st",
+      "status_detail": "8:46 - 2nd",
       "away_score": 7,
-      "home_score": 3,
+      "home_score": 10,
       "pick_result": null
     },
     {
@@ -65,7 +65,7 @@
       "away_name": "Penn State",
       "home_name": "Kentucky",
       "neutral": 1,
-      "spread": 1.5,
+      "spread": 2.5,
       "prediction": -0.91,
       "is_bowl": 1,
       "is_cfp": 0,
@@ -76,7 +76,7 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": -2.41,
+      "difference": -3.41,
       "start_time_utc": "2026-12-30T20:00:00Z",
       "start_time_pt": "12:00 PM PT",
       "open_spread": 3.0,
@@ -354,5 +354,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-30 09:08 AM PST"
+  "scores_updated_at": "2026-12-30 09:28 AM PST"
 }

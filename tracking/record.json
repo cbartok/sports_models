@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 09:08 AM PST",
+  "updated_at": "2026-12-30 09:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -155,7 +155,7 @@
         "away_name": "Chattanooga",
         "home_name": "Western Carolina",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 2.5,
         "prediction": 5.82
       },
       "2026-12-30|Army|Holy Cross": {
@@ -163,7 +163,7 @@
         "away_name": "Army",
         "home_name": "Holy Cross",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -1.5,
         "prediction": 0.47
       },
       "2026-12-30|Boston University|Loyola (MD)": {
@@ -211,7 +211,7 @@
         "away_name": "Lafayette",
         "home_name": "Navy",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": 1.5,
         "prediction": -0.29
       },
       "2026-12-30|Oregon|Ohio State": {
@@ -501,7 +501,7 @@
         "away_name": "Penn State",
         "home_name": "Kentucky",
         "neutral": 1,
-        "spread": 1.5,
+        "spread": 2.5,
         "prediction": -0.91
       },
       "2026-12-31|Baylor|Missouri": {
@@ -739,7 +739,7 @@
         "away_name": "New Orleans Pelicans",
         "home_name": "Detroit Pistons",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 9.5,
         "prediction": 8.18
       },
       "2026-12-30|Washington Wizards|Toronto Raptors": {
