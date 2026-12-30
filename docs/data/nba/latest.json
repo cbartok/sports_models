@@ -167,9 +167,9 @@
       "home_name": "Utah Jazz",
       "away_score": null,
       "home_score": null,
-      "spread": -4.5,
+      "spread": -5.5,
       "prediction": -5.95,
-      "difference": -1.45,
+      "difference": -0.45,
       "home_off_delta": 1.3,
       "home_def_delta": -0.24,
       "away_off_delta": 0.88,
@@ -224,5 +224,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-30 11:08 AM PST"
+  "scores_updated_at": "2026-12-30 11:28 AM PST"
 }

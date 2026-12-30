@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 11:08 AM PST",
+  "updated_at": "2026-12-30 11:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -259,7 +259,7 @@
         "away_name": "Northern Illinois",
         "home_name": "Youngstown State",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": -2.5,
         "prediction": -0.95
       },
       "2026-12-30|St. John's (NY)|Providence": {
@@ -315,7 +315,7 @@
         "away_name": "IUPUI",
         "home_name": "Northern Kentucky",
         "neutral": 0,
-        "spread": 2.5,
+        "spread": 1.5,
         "prediction": 2.96
       },
       "2026-12-30|La Salle|Dayton": {
@@ -763,7 +763,7 @@
         "away_name": "New York Knicks",
         "home_name": "Utah Jazz",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -5.5,
         "prediction": -5.95
       },
       "2026-12-30|Houston Rockets|Golden State Warriors": {
