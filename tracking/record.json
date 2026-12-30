@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 02:48 PM PST",
+  "updated_at": "2026-12-30 03:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -676,15 +676,15 @@
         "home_name": "Detroit Pistons",
         "neutral": 0,
         "spread": 10.5,
-        "prediction": 10.68
+        "prediction": 12.85
       },
       "2026-12-30|Washington Wizards|Toronto Raptors": {
         "game_date": "2026-12-30",
         "away_name": "Washington Wizards",
         "home_name": "Toronto Raptors",
         "neutral": 0,
-        "spread": 8.5,
-        "prediction": 3.66
+        "spread": 7.5,
+        "prediction": 1.87
       },
       "2026-12-30|Boston Celtics|Chicago Bulls": {
         "game_date": "2026-12-30",
