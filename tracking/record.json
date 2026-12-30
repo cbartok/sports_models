@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 02:35 PM PST",
+  "updated_at": "2026-12-30 02:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -509,7 +509,7 @@
         "away_name": "Miami (FL)",
         "home_name": "Utah",
         "neutral": 1,
-        "spread": -1.5,
+        "spread": 1.5,
         "prediction": -1.97
       },
       "2027-01-01|Brigham Young|Georgia": {
