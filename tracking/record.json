@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-29 04:05 PM PST",
+  "updated_at": "2026-12-29 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 501,
-        "l": 472,
+        "l": 473,
         "p": 0
       },
       "edge_1": {
         "w": 315,
-        "l": 293,
+        "l": 294,
         "p": 0
       },
       "edge_2": {
         "w": 155,
-        "l": 152,
+        "l": 153,
         "p": 0
       },
       "edge_3": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|Bethune-Cookman|Cincinnati": {
-        "game_date": "2026-12-29",
-        "away_name": "Bethune-Cookman",
-        "home_name": "Cincinnati",
-        "neutral": 0,
-        "spread": 22.5,
-        "prediction": 19.7
-      },
       "2026-12-29|Coppin State|UMBC": {
         "game_date": "2026-12-29",
         "away_name": "Coppin State",
@@ -307,7 +299,7 @@
         "away_name": "Northwestern State",
         "home_name": "Stephen F. Austin",
         "neutral": 0,
-        "spread": 7.5,
+        "spread": 8.5,
         "prediction": 7.58
       },
       "2026-12-29|Alcorn State|Vanderbilt": {
@@ -331,7 +323,7 @@
         "away_name": "Denver",
         "home_name": "Colorado",
         "neutral": 0,
-        "spread": 13.5,
+        "spread": 14.5,
         "prediction": 16.58
       },
       "2026-12-29|Illinois State|Evansville": {
@@ -371,7 +363,7 @@
         "away_name": "Omaha",
         "home_name": "Kansas State",
         "neutral": 0,
-        "spread": 18.5,
+        "spread": 19.5,
         "prediction": 15.51
       },
       "2026-12-29|Oral Roberts|TCU": {
@@ -483,7 +475,7 @@
         "away_name": "Valparaiso",
         "home_name": "Bradley",
         "neutral": 0,
-        "spread": -6.5,
+        "spread": -5.5,
         "prediction": -4.62
       },
       "2026-12-29|Air Force|Utah": {

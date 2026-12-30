@@ -1146,6 +1146,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-28,nba,Minnesota Timberwolves,Denver Nuggets,0,6.5,8.94,2.44,113,101,-12,L
 2026-12-28,nba,New Orleans Pelicans,Toronto Raptors,0,4.5,3.73,-0.77,95,108,13,L
 2026-12-28,nfl,NY Giants,Detroit,0,7.0,8.67,1.67,10,17,7,P
+2026-12-29,cbb,Bethune-Cookman,Cincinnati,0,22.5,19.7,-2.8,59,94,35,L
 2026-12-29,cbb,Harvard,Bryant,0,-1.5,-0.89,0.61,75,51,-24,L
 2026-12-29,cbb,Houston Christian,Oklahoma State,0,23.5,22.24,-1.26,52,87,35,L
 2026-12-29,cbb,Stonehill,Dartmouth,0,7.5,5.95,-1.55,55,47,-8,W
