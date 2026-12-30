@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 02:05 PM PST",
+  "updated_at": "2026-12-30 02:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -219,7 +219,7 @@
         "away_name": "St. John's (NY)",
         "home_name": "Providence",
         "neutral": 0,
-        "spread": -3.5,
+        "spread": -2.5,
         "prediction": -5.08
       },
       "2026-12-30|Tennessee Tech|Wofford": {
@@ -331,7 +331,7 @@
         "away_name": "Wright State",
         "home_name": "Cleveland State",
         "neutral": 0,
-        "spread": -12.5,
+        "spread": -11.5,
         "prediction": -12.07
       },
       "2026-12-30|Duke|Georgia Tech": {
@@ -427,7 +427,7 @@
         "away_name": "East Carolina",
         "home_name": "Memphis",
         "neutral": 0,
-        "spread": 16.5,
+        "spread": 17.5,
         "prediction": 20.06
       }
     },
