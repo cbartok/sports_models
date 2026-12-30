@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29 08:28 PM PST",
+  "updated_at": "2026-12-29 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 524,
-        "l": 492,
+        "l": 496,
         "p": 0
       },
       "edge_1": {
         "w": 327,
-        "l": 310,
+        "l": 314,
         "p": 0
       },
       "edge_2": {
         "w": 163,
-        "l": 160,
+        "l": 162,
         "p": 0
       },
       "edge_3": {
         "w": 75,
-        "l": 70,
+        "l": 71,
         "p": 0
       }
     },
@@ -158,22 +158,6 @@
         "spread": -2.5,
         "prediction": 0.55
       },
-      "2026-12-29|Princeton|Saint Mary's": {
-        "game_date": "2026-12-29",
-        "away_name": "Princeton",
-        "home_name": "Saint Mary's",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 14.79
-      },
-      "2026-12-29|Samford|Alabama": {
-        "game_date": "2026-12-29",
-        "away_name": "Samford",
-        "home_name": "Alabama",
-        "neutral": 0,
-        "spread": 24.5,
-        "prediction": 27.86
-      },
       "2026-12-29|San Diego State|UCLA": {
         "game_date": "2026-12-29",
         "away_name": "San Diego State",
@@ -181,22 +165,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 9.98
-      },
-      "2026-12-29|South Dakota State|Nevada": {
-        "game_date": "2026-12-29",
-        "away_name": "South Dakota State",
-        "home_name": "Nevada",
-        "neutral": 0,
-        "spread": 17.5,
-        "prediction": 15.09
-      },
-      "2026-12-29|Yale|San Francisco": {
-        "game_date": "2026-12-29",
-        "away_name": "Yale",
-        "home_name": "San Francisco",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 4.84
       }
     },
     "cfb": {
