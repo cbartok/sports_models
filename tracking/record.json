@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 10:28 AM PST",
+  "updated_at": "2026-12-30 10:36 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -756,7 +756,7 @@
         "home_name": "Chicago Bulls",
         "neutral": 0,
         "spread": -12.5,
-        "prediction": -11.74
+        "prediction": -12.48
       },
       "2026-12-30|Philadelphia 76ers|Phoenix Suns": {
         "game_date": "2026-12-30",
@@ -772,7 +772,7 @@
         "home_name": "Utah Jazz",
         "neutral": 0,
         "spread": -4.5,
-        "prediction": -5.52
+        "prediction": -5.95
       },
       "2026-12-30|Houston Rockets|Golden State Warriors": {
         "game_date": "2026-12-30",
