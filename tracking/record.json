@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29 07:48 PM PST",
+  "updated_at": "2026-12-29 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 522,
-        "l": 489,
+        "l": 492,
         "p": 0
       },
       "edge_1": {
         "w": 326,
-        "l": 308,
+        "l": 310,
         "p": 0
       },
       "edge_2": {
         "w": 162,
-        "l": 159,
+        "l": 160,
         "p": 0
       },
       "edge_3": {
         "w": 74,
-        "l": 69,
+        "l": 70,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|Fresno State|UC-Irvine": {
-        "game_date": "2026-12-29",
-        "away_name": "Fresno State",
-        "home_name": "UC-Irvine",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 10.56
-      },
       "2026-12-29|Lamar|Boise State": {
         "game_date": "2026-12-29",
         "away_name": "Lamar",
@@ -157,22 +149,6 @@
         "neutral": 0,
         "spread": 19.5,
         "prediction": 14.4
-      },
-      "2026-12-29|Pacific|Utah State": {
-        "game_date": "2026-12-29",
-        "away_name": "Pacific",
-        "home_name": "Utah State",
-        "neutral": 0,
-        "spread": 22.5,
-        "prediction": 21.34
-      },
-      "2026-12-29|Southern Illinois|Arizona State": {
-        "game_date": "2026-12-29",
-        "away_name": "Southern Illinois",
-        "home_name": "Arizona State",
-        "neutral": 0,
-        "spread": 18.5,
-        "prediction": 14.11
       },
       "2026-12-29|Valparaiso|Bradley": {
         "game_date": "2026-12-29",
