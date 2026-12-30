@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 12:08 PM PST",
+  "updated_at": "2026-12-30 12:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -283,7 +283,7 @@
         "away_name": "Colgate",
         "home_name": "Bucknell",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -3.5,
         "prediction": -5.79
       },
       "2026-12-30|Davidson|Duquesne": {
@@ -371,7 +371,7 @@
         "away_name": "Wright State",
         "home_name": "Cleveland State",
         "neutral": 0,
-        "spread": -11.5,
+        "spread": -12.5,
         "prediction": -12.07
       },
       "2026-12-30|Duke|Georgia Tech": {
@@ -739,7 +739,7 @@
         "away_name": "Philadelphia 76ers",
         "home_name": "Phoenix Suns",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 4.5,
         "prediction": 0.79
       },
       "2026-12-30|New York Knicks|Utah Jazz": {
