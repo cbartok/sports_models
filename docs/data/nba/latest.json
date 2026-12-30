@@ -300,8 +300,8 @@
       "start_time_utc": "2026-12-30T03:30:00Z",
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
-      "game_state": "Live",
-      "status_detail": "1:02 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -309,7 +309,7 @@
       "home_abbr": "LAL",
       "away_name": "Houston Rockets",
       "home_name": "Los Angeles Lakers",
-      "away_score": 111,
+      "away_score": 113,
       "home_score": 131,
       "spread": -1.5,
       "prediction": -0.31,
@@ -324,8 +324,8 @@
       "away_injuries": [
         "Tari Eason (Out)"
       ],
-      "pick_result": null
+      "pick_result": "W"
     }
   ],
-  "scores_updated_at": "2026-12-29 10:08 PM PST"
+  "scores_updated_at": "2026-12-29 10:28 PM PST"
 }

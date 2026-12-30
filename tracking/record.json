@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 10:08 PM PST",
+  "updated_at": "2026-12-29 10:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,12 +102,12 @@
     },
     "nba": {
       "all": {
-        "w": 81,
+        "w": 82,
         "l": 87,
         "p": 0
       },
       "edge_1": {
-        "w": 54,
+        "w": 55,
         "l": 55,
         "p": 0
       },
@@ -388,16 +388,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-29|Houston Rockets|Los Angeles Lakers": {
-        "game_date": "2026-12-29",
-        "away_name": "Houston Rockets",
-        "home_name": "Los Angeles Lakers",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.31
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }
