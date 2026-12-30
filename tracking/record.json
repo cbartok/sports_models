@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-29 08:08 PM PST",
+  "updated_at": "2026-12-29 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 522,
+        "w": 524,
         "l": 492,
         "p": 0
       },
       "edge_1": {
-        "w": 326,
+        "w": 327,
         "l": 310,
         "p": 0
       },
       "edge_2": {
-        "w": 162,
+        "w": 163,
         "l": 160,
         "p": 0
       },
       "edge_3": {
-        "w": 74,
+        "w": 75,
         "l": 70,
         "p": 0
       }
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|Lamar|Boise State": {
-        "game_date": "2026-12-29",
-        "away_name": "Lamar",
-        "home_name": "Boise State",
-        "neutral": 0,
-        "spread": 19.5,
-        "prediction": 14.4
-      },
-      "2026-12-29|Valparaiso|Bradley": {
-        "game_date": "2026-12-29",
-        "away_name": "Valparaiso",
-        "home_name": "Bradley",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -4.62
-      },
       "2026-12-29|Air Force|Utah": {
         "game_date": "2026-12-29",
         "away_name": "Air Force",

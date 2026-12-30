@@ -1162,6 +1162,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-29,cbb,Iona,Merrimack,0,3.5,4.23,0.73,61,64,3,L
 2026-12-29,cbb,LIU,Florida,0,40.5,38.63,-1.87,48,77,29,W
 2026-12-29,cbb,LSU New Orleans,Kansas,0,36.5,41.73,5.23,58,93,35,L
+2026-12-29,cbb,Lamar,Boise State,0,19.5,14.4,-5.1,106,118,12,W
 2026-12-29,cbb,Maine,Brown,0,9.5,7.76,-1.74,46,62,16,L
 2026-12-29,cbb,Marist,Mount St. Mary's,0,-2.5,-1.59,0.91,66,71,5,W
 2026-12-29,cbb,Mississippi Valley State,Baylor,0,35.5,35.68,0.18,49,112,63,W
@@ -1191,6 +1192,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-29,cbb,Texas-Rio Grande Valley,Arkansas,0,23.5,23.91,0.41,67,84,17,L
 2026-12-29,cbb,UIC,Murray State,0,12.5,11.35,-1.15,64,102,38,L
 2026-12-29,cbb,UTSA,Minnesota,0,22.5,26.04,3.54,56,91,35,W
+2026-12-29,cbb,Valparaiso,Bradley,0,-5.5,-4.62,0.88,78,82,4,W
 2026-12-29,cbb,Virginia,Clemson,0,-10.5,-10.62,-0.12,74,65,-9,L
 2026-12-29,cfb,East Carolina,South Carolina,1,14.5,19.46,4.96,27,35,8,L
 2026-12-29,cfb,Oklahoma State,Clemson,1,5.5,-10.23,-15.73,44,21,-23,W
