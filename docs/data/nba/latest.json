@@ -7,7 +7,7 @@
       "espn_id": "401910211",
       "date": "2026-12-29",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-30T00:00Z",
+      "start_time_utc": "2026-12-30T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -36,13 +36,14 @@
       ],
       "away_injuries": [
         "Jalen Smith (Out)"
-      ]
+      ],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910212",
       "date": "2026-12-29",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-30T00:00Z",
+      "start_time_utc": "2026-12-30T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -73,13 +74,14 @@
         "Franz Wagner (Out)",
         "Paolo Banchero (Out)",
         "Goga Bitadze (Out)"
-      ]
+      ],
+      "pick_result": "W"
     },
     {
       "espn_id": "401910213",
       "date": "2026-12-29",
       "tip_pt": "4:00 PM PT",
-      "start_time_utc": "2026-12-30T00:00Z",
+      "start_time_utc": "2026-12-30T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -108,17 +110,18 @@
       ],
       "away_injuries": [
         "Darius Garland (Out)"
-      ]
+      ],
+      "pick_result": "L"
     },
     {
       "espn_id": "401910214",
       "date": "2026-12-29",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-30T01:00Z",
+      "start_time_utc": "2026-12-30T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "10:34 - 3rd",
+      "status_detail": "5:37 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -126,8 +129,8 @@
       "home_abbr": "DAL",
       "away_name": "Miami Heat",
       "home_name": "Dallas Mavericks",
-      "away_score": 47,
-      "home_score": 69,
+      "away_score": 63,
+      "home_score": 80,
       "spread": -2.5,
       "prediction": 0.45,
       "difference": 2.95,
@@ -141,17 +144,18 @@
         "Kyrie Irving (Out)",
         "P.J. Washington (Out)"
       ],
-      "away_injuries": []
+      "away_injuries": [],
+      "pick_result": null
     },
     {
       "espn_id": "401910215",
       "date": "2026-12-29",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-30T01:00Z",
+      "start_time_utc": "2026-12-30T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "6:39 - 3rd",
+      "status_detail": "3:07 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -159,8 +163,8 @@
       "home_abbr": "MEM",
       "away_name": "San Antonio Spurs",
       "home_name": "Memphis Grizzlies",
-      "away_score": 78,
-      "home_score": 54,
+      "away_score": 87,
+      "home_score": 66,
       "spread": -5.5,
       "prediction": -4.96,
       "difference": 0.54,
@@ -177,17 +181,18 @@
       "away_injuries": [
         "Keldon Johnson (Out)",
         "De'Aaron Fox (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910216",
       "date": "2026-12-29",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2026-12-30T01:00Z",
+      "start_time_utc": "2026-12-30T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "4:47 - 3rd",
+      "status_detail": "0.0 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -195,8 +200,8 @@
       "home_abbr": "OKC",
       "away_name": "Milwaukee Bucks",
       "home_name": "Oklahoma City Thunder",
-      "away_score": 64,
-      "home_score": 74,
+      "away_score": 77,
+      "home_score": 88,
       "spread": 12.5,
       "prediction": 15.38,
       "difference": 2.88,
@@ -217,13 +222,14 @@
         "Kyle Kuzma (Out)",
         "Myles Turner (Out)",
         "Jaime Jaquez Jr. (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910217",
       "date": "2026-12-29",
       "tip_pt": "7:00 PM PT",
-      "start_time_utc": "2026-12-30T03:00Z",
+      "start_time_utc": "2026-12-30T03:00:00Z",
       "start_time_pt": "7:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -235,8 +241,8 @@
       "home_abbr": "POR",
       "away_name": "Brooklyn Nets",
       "home_name": "Portland Trail Blazers",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 9.5,
       "prediction": 7.77,
       "difference": -1.73,
@@ -249,13 +255,14 @@
       "home_injuries": [],
       "away_injuries": [
         "Nolan Traore (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910218",
       "date": "2026-12-29",
       "tip_pt": "7:00 PM PT",
-      "start_time_utc": "2026-12-30T03:00Z",
+      "start_time_utc": "2026-12-30T03:00:00Z",
       "start_time_pt": "7:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -267,8 +274,8 @@
       "home_abbr": "SAC",
       "away_name": "Philadelphia 76ers",
       "home_name": "Sacramento Kings",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -10.5,
       "prediction": -6.21,
       "difference": 4.29,
@@ -284,13 +291,14 @@
       "away_injuries": [
         "Joel Embiid (Q)",
         "Jaylen Brown (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910219",
       "date": "2026-12-29",
       "tip_pt": "7:30 PM PT",
-      "start_time_utc": "2026-12-30T03:30Z",
+      "start_time_utc": "2026-12-30T03:30:00Z",
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -302,8 +310,8 @@
       "home_abbr": "LAL",
       "away_name": "Houston Rockets",
       "home_name": "Los Angeles Lakers",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 1.5,
       "prediction": -2.88,
       "difference": -4.38,
@@ -318,7 +326,9 @@
       ],
       "away_injuries": [
         "Tari Eason (Out)"
-      ]
+      ],
+      "pick_result": null
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-29 06:48 PM PST"
 }

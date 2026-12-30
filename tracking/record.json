@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-29 06:35 PM PST",
+  "updated_at": "2026-12-29 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 512,
-        "l": 480,
+        "w": 514,
+        "l": 481,
         "p": 0
       },
       "edge_1": {
-        "w": 320,
+        "w": 321,
         "l": 301,
         "p": 0
       },
       "edge_2": {
-        "w": 157,
+        "w": 158,
         "l": 155,
         "p": 0
       },
       "edge_3": {
-        "w": 70,
+        "w": 71,
         "l": 67,
         "p": 0
       }
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|Iona|Merrimack": {
-        "game_date": "2026-12-29",
-        "away_name": "Iona",
-        "home_name": "Merrimack",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 4.23
-      },
-      "2026-12-29|Northwestern State|Stephen F. Austin": {
-        "game_date": "2026-12-29",
-        "away_name": "Northwestern State",
-        "home_name": "Stephen F. Austin",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 7.58
-      },
       "2026-12-29|Alcorn State|Vanderbilt": {
         "game_date": "2026-12-29",
         "away_name": "Alcorn State",
@@ -270,14 +254,6 @@
         "spread": 12.5,
         "prediction": 11.35
       },
-      "2026-12-29|UTSA|Minnesota": {
-        "game_date": "2026-12-29",
-        "away_name": "UTSA",
-        "home_name": "Minnesota",
-        "neutral": 0,
-        "spread": 22.5,
-        "prediction": 26.04
-      },
       "2026-12-29|Morgan State|Auburn": {
         "game_date": "2026-12-29",
         "away_name": "Morgan State",
@@ -355,7 +331,7 @@
         "away_name": "Princeton",
         "home_name": "Saint Mary's",
         "neutral": 0,
-        "spread": 14.5,
+        "spread": 13.5,
         "prediction": 14.79
       },
       "2026-12-29|Samford|Alabama": {
