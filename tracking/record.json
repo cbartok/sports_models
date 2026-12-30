@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-30 12:35 PM PST",
+  "updated_at": "2026-12-30 12:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 526,
-        "l": 499,
+        "w": 527,
+        "l": 500,
         "p": 0
       },
       "edge_1": {
-        "w": 328,
+        "w": 329,
         "l": 317,
         "p": 0
       },
       "edge_2": {
-        "w": 164,
+        "w": 165,
         "l": 164,
         "p": 0
       },
       "edge_3": {
-        "w": 76,
+        "w": 77,
         "l": 73,
         "p": 0
       }
@@ -158,22 +158,6 @@
         "spread": -9.5,
         "prediction": -9.8
       },
-      "2026-12-30|New Haven|Nebraska": {
-        "game_date": "2026-12-30",
-        "away_name": "New Haven",
-        "home_name": "Nebraska",
-        "neutral": 0,
-        "spread": 37.5,
-        "prediction": 40.91
-      },
-      "2026-12-30|Stanford|Notre Dame": {
-        "game_date": "2026-12-30",
-        "away_name": "Stanford",
-        "home_name": "Notre Dame",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 6.25
-      },
       "2026-12-30|Temple|Rice": {
         "game_date": "2026-12-30",
         "away_name": "Temple",
@@ -307,7 +291,7 @@
         "away_name": "IUPUI",
         "home_name": "Northern Kentucky",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": 2.5,
         "prediction": 2.96
       },
       "2026-12-30|La Salle|Dayton": {
@@ -435,7 +419,7 @@
         "away_name": "VCU",
         "home_name": "St. Bonaventure",
         "neutral": 0,
-        "spread": -5.5,
+        "spread": -6.5,
         "prediction": -7.42
       },
       "2026-12-30|Xavier|Georgetown": {
@@ -549,7 +533,7 @@
         "away_name": "Miami (FL)",
         "home_name": "Utah",
         "neutral": 1,
-        "spread": 1.5,
+        "spread": -1.5,
         "prediction": -1.97
       },
       "2027-01-01|Brigham Young|Georgia": {
@@ -755,7 +739,7 @@
         "away_name": "Houston Rockets",
         "home_name": "Golden State Warriors",
         "neutral": 0,
-        "spread": -8.5,
+        "spread": -7.5,
         "prediction": -8.72
       }
     },
