@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29 07:05 PM PST",
+  "updated_at": "2026-12-29 07:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 514,
-        "l": 481,
+        "w": 519,
+        "l": 488,
         "p": 0
       },
       "edge_1": {
-        "w": 321,
-        "l": 301,
+        "w": 324,
+        "l": 307,
         "p": 0
       },
       "edge_2": {
-        "w": 158,
-        "l": 155,
+        "w": 160,
+        "l": 159,
         "p": 0
       },
       "edge_3": {
-        "w": 71,
-        "l": 67,
+        "w": 72,
+        "l": 69,
         "p": 0
       }
     },
@@ -142,46 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|Alcorn State|Vanderbilt": {
-        "game_date": "2026-12-29",
-        "away_name": "Alcorn State",
-        "home_name": "Vanderbilt",
-        "neutral": 0,
-        "spread": 48.5,
-        "prediction": 46.26
-      },
-      "2026-12-29|Chicago State|Northwestern": {
-        "game_date": "2026-12-29",
-        "away_name": "Chicago State",
-        "home_name": "Northwestern",
-        "neutral": 0,
-        "spread": 15.5,
-        "prediction": 16.17
-      },
-      "2026-12-29|Denver|Colorado": {
-        "game_date": "2026-12-29",
-        "away_name": "Denver",
-        "home_name": "Colorado",
-        "neutral": 0,
-        "spread": 14.5,
-        "prediction": 16.58
-      },
-      "2026-12-29|Illinois State|Evansville": {
-        "game_date": "2026-12-29",
-        "away_name": "Illinois State",
-        "home_name": "Evansville",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -4.68
-      },
-      "2026-12-29|LSU New Orleans|Kansas": {
-        "game_date": "2026-12-29",
-        "away_name": "LSU New Orleans",
-        "home_name": "Kansas",
-        "neutral": 0,
-        "spread": 36.5,
-        "prediction": 41.73
-      },
       "2026-12-29|NC State|Miami (FL)": {
         "game_date": "2026-12-29",
         "away_name": "NC State",
@@ -189,62 +149,6 @@
         "neutral": 0,
         "spread": 8.5,
         "prediction": 12.45
-      },
-      "2026-12-29|New Hampshire|Iowa State": {
-        "game_date": "2026-12-29",
-        "away_name": "New Hampshire",
-        "home_name": "Iowa State",
-        "neutral": 0,
-        "spread": 34.5,
-        "prediction": 35.82
-      },
-      "2026-12-29|Omaha|Kansas State": {
-        "game_date": "2026-12-29",
-        "away_name": "Omaha",
-        "home_name": "Kansas State",
-        "neutral": 0,
-        "spread": 19.5,
-        "prediction": 15.51
-      },
-      "2026-12-29|Oral Roberts|TCU": {
-        "game_date": "2026-12-29",
-        "away_name": "Oral Roberts",
-        "home_name": "TCU",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 23.02
-      },
-      "2026-12-29|Penn|Michigan State": {
-        "game_date": "2026-12-29",
-        "away_name": "Penn",
-        "home_name": "Michigan State",
-        "neutral": 0,
-        "spread": 25.5,
-        "prediction": 22.99
-      },
-      "2026-12-29|Prairie View|Texas A&M": {
-        "game_date": "2026-12-29",
-        "away_name": "Prairie View",
-        "home_name": "Texas A&M",
-        "neutral": 0,
-        "spread": 35.5,
-        "prediction": 33.64
-      },
-      "2026-12-29|Texas A&M-Commerce|Texas": {
-        "game_date": "2026-12-29",
-        "away_name": "Texas A&M-Commerce",
-        "home_name": "Texas",
-        "neutral": 0,
-        "spread": 36.5,
-        "prediction": 39.65
-      },
-      "2026-12-29|Texas-Rio Grande Valley|Arkansas": {
-        "game_date": "2026-12-29",
-        "away_name": "Texas-Rio Grande Valley",
-        "home_name": "Arkansas",
-        "neutral": 0,
-        "spread": 23.5,
-        "prediction": 23.91
       },
       "2026-12-29|UIC|Murray State": {
         "game_date": "2026-12-29",
