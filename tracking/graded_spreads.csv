@@ -1147,6 +1147,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-28,nba,New Orleans Pelicans,Toronto Raptors,0,4.5,3.73,-0.77,95,108,13,L
 2026-12-28,nfl,NY Giants,Detroit,0,7.0,8.67,1.67,10,17,7,P
 2026-12-29,cbb,Bethune-Cookman,Cincinnati,0,22.5,19.7,-2.8,59,94,35,L
+2026-12-29,cbb,Columbia,Albany (NY),0,-7.5,-9.44,-1.94,80,75,-5,L
 2026-12-29,cbb,Coppin State,UMBC,0,7.5,3.38,-4.12,75,63,-12,W
 2026-12-29,cbb,Delaware State,Rutgers,0,29.5,30.42,0.92,51,104,53,W
 2026-12-29,cbb,Harvard,Bryant,0,-1.5,-0.89,0.61,75,51,-24,L
@@ -1155,6 +1156,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-29,cbb,Maine,Brown,0,9.5,7.76,-1.74,46,62,16,L
 2026-12-29,cbb,South Carolina State,South Carolina,0,25.5,26.32,0.82,63,99,36,W
 2026-12-29,cbb,Stonehill,Dartmouth,0,7.5,5.95,-1.55,55,47,-8,W
+2026-12-29,cbb,Syracuse,Florida State,0,-1.5,0.22,1.72,53,67,14,W
 2026-12-29,cbb,Texas A&M-Corpus Christi,Houston,0,33.5,32.94,-0.56,58,95,37,L
 2026-12-29,cbb,Virginia,Clemson,0,-10.5,-10.62,-0.12,74,65,-9,L
 2026-12-29,cfb,East Carolina,South Carolina,1,14.5,19.46,4.96,27,35,8,L

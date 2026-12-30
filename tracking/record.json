@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-29 05:08 PM PST",
+  "updated_at": "2026-12-29 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 505,
-        "l": 474,
+        "w": 506,
+        "l": 475,
         "p": 0
       },
       "edge_1": {
-        "w": 317,
-        "l": 295,
+        "w": 318,
+        "l": 296,
         "p": 0
       },
       "edge_2": {
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|Syracuse|Florida State": {
-        "game_date": "2026-12-29",
-        "away_name": "Syracuse",
-        "home_name": "Florida State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.22
-      },
-      "2026-12-29|Columbia|Albany (NY)": {
-        "game_date": "2026-12-29",
-        "away_name": "Columbia",
-        "home_name": "Albany (NY)",
-        "neutral": 0,
-        "spread": -7.5,
-        "prediction": -9.44
-      },
       "2026-12-29|Radford|Maryland": {
         "game_date": "2026-12-29",
         "away_name": "Radford",
