@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29 04:35 PM PST",
+  "updated_at": "2026-12-29 04:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 501,
+        "w": 502,
         "l": 473,
         "p": 0
       },
@@ -149,14 +149,6 @@
         "neutral": 0,
         "spread": 7.5,
         "prediction": 3.38
-      },
-      "2026-12-29|Delaware State|Rutgers": {
-        "game_date": "2026-12-29",
-        "away_name": "Delaware State",
-        "home_name": "Rutgers",
-        "neutral": 0,
-        "spread": 29.5,
-        "prediction": 30.42
       },
       "2026-12-29|LIU|Florida": {
         "game_date": "2026-12-29",
@@ -339,7 +331,7 @@
         "away_name": "LSU New Orleans",
         "home_name": "Kansas",
         "neutral": 0,
-        "spread": 37.5,
+        "spread": 36.5,
         "prediction": 41.73
       },
       "2026-12-29|NC State|Miami (FL)": {
@@ -355,7 +347,7 @@
         "away_name": "New Hampshire",
         "home_name": "Iowa State",
         "neutral": 0,
-        "spread": 35.5,
+        "spread": 34.5,
         "prediction": 35.82
       },
       "2026-12-29|Omaha|Kansas State": {
@@ -387,7 +379,7 @@
         "away_name": "Prairie View",
         "home_name": "Texas A&M",
         "neutral": 0,
-        "spread": 36.5,
+        "spread": 35.5,
         "prediction": 33.64
       },
       "2026-12-29|Texas A&M-Commerce|Texas": {
