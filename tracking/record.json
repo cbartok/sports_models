@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 04:08 PM PST",
+  "updated_at": "2026-12-29 04:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -355,7 +355,7 @@
         "away_name": "New Hampshire",
         "home_name": "Iowa State",
         "neutral": 0,
-        "spread": 36.5,
+        "spread": 35.5,
         "prediction": 35.82
       },
       "2026-12-29|Omaha|Kansas State": {
@@ -411,7 +411,7 @@
         "away_name": "UIC",
         "home_name": "Murray State",
         "neutral": 0,
-        "spread": 11.5,
+        "spread": 12.5,
         "prediction": 11.35
       },
       "2026-12-29|UTSA|Minnesota": {
@@ -459,7 +459,7 @@
         "away_name": "Pacific",
         "home_name": "Utah State",
         "neutral": 0,
-        "spread": 21.5,
+        "spread": 22.5,
         "prediction": 21.34
       },
       "2026-12-29|Southern Illinois|Arizona State": {
@@ -515,7 +515,7 @@
         "away_name": "San Diego State",
         "home_name": "UCLA",
         "neutral": 0,
-        "spread": 9.5,
+        "spread": 8.5,
         "prediction": 9.98
       },
       "2026-12-29|South Dakota State|Nevada": {
@@ -531,7 +531,7 @@
         "away_name": "Yale",
         "home_name": "San Francisco",
         "neutral": 0,
-        "spread": 5.5,
+        "spread": 6.5,
         "prediction": 4.84
       }
     },
