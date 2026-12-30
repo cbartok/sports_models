@@ -1146,6 +1146,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-28,nba,Minnesota Timberwolves,Denver Nuggets,0,6.5,8.94,2.44,113,101,-12,L
 2026-12-28,nba,New Orleans Pelicans,Toronto Raptors,0,4.5,3.73,-0.77,95,108,13,L
 2026-12-28,nfl,NY Giants,Detroit,0,7.0,8.67,1.67,10,17,7,P
+2026-12-29,cbb,Air Force,Utah,0,11.5,10.87,-0.63,98,95,-3,W
 2026-12-29,cbb,Alcorn State,Vanderbilt,0,48.5,46.26,-2.24,71,106,35,W
 2026-12-29,cbb,Bethune-Cookman,Cincinnati,0,22.5,19.7,-2.8,59,94,35,L
 2026-12-29,cbb,Chicago State,Northwestern,0,15.5,16.17,0.67,62,83,21,W
@@ -1200,6 +1201,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-29,cbb,Virginia,Clemson,0,-10.5,-10.62,-0.12,74,65,-9,L
 2026-12-29,cbb,Yale,San Francisco,0,6.5,4.84,-1.66,61,77,16,L
 2026-12-29,cfb,East Carolina,South Carolina,1,14.5,19.46,4.96,27,35,8,L
+2026-12-29,cfb,Houston,Oregon,1,6.5,6.39,-0.11,16,38,22,L
 2026-12-29,cfb,Oklahoma State,Clemson,1,5.5,-10.23,-15.73,44,21,-23,W
 2026-12-29,nba,Brooklyn Nets,Portland Trail Blazers,0,9.5,7.77,-1.73,118,132,14,L
 2026-12-29,nba,Chicago Bulls,Atlanta Hawks,0,5.5,3.94,-1.56,111,112,1,W

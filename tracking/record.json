@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29 09:28 PM PST",
+  "updated_at": "2026-12-29 09:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 525,
+        "w": 526,
         "l": 496,
         "p": 0
       },
@@ -26,7 +26,7 @@
     "cfb": {
       "all": {
         "w": 20,
-        "l": 20,
+        "l": 21,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|Air Force|Utah": {
-        "game_date": "2026-12-29",
-        "away_name": "Air Force",
-        "home_name": "Utah",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 10.87
-      },
       "2026-12-29|San Diego State|UCLA": {
         "game_date": "2026-12-29",
         "away_name": "San Diego State",
@@ -160,14 +152,6 @@
       }
     },
     "cfb": {
-      "2026-12-29|Houston|Oregon": {
-        "game_date": "2026-12-29",
-        "away_name": "Houston",
-        "home_name": "Oregon",
-        "neutral": 1,
-        "spread": 6.5,
-        "prediction": 6.39
-      },
       "2026-12-30|Louisville|Auburn": {
         "game_date": "2026-12-30",
         "away_name": "Louisville",
