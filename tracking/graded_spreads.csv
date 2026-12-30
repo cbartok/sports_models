@@ -1213,8 +1213,11 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-29,nba,Orlando Magic,Charlotte Hornets,0,1.5,1.58,0.08,79,102,23,W
 2026-12-29,nba,Philadelphia 76ers,Sacramento Kings,0,-10.5,-7.09,3.41,128,85,-43,L
 2026-12-29,nba,San Antonio Spurs,Memphis Grizzlies,0,-5.5,-4.96,0.54,123,104,-19,L
+2026-12-30,cbb,Army,Holy Cross,0,-1.5,0.47,1.97,75,56,-19,L
+2026-12-30,cbb,Boston University,Loyola (MD),0,-9.5,-9.8,-0.3,77,70,-7,L
 2026-12-30,cbb,Chattanooga,Western Carolina,0,2.5,5.82,3.32,72,73,1,L
 2026-12-30,cbb,New Haven,Nebraska,0,37.5,40.91,3.41,53,93,40,W
 2026-12-30,cbb,Stanford,Notre Dame,0,6.5,6.25,-0.25,49,60,11,L
+2026-12-30,cbb,Temple,Rice,0,-1.5,-0.55,0.95,59,60,1,W
 2026-12-30,cbb,Toledo,Michigan,0,24.5,20.21,-4.29,61,86,25,L
 2026-12-30,cfb,Louisville,Auburn,1,14.5,4.93,-9.57,17,61,44,L

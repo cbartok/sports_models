@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30 01:05 PM PST",
+  "updated_at": "2026-12-30 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 527,
-        "l": 500,
+        "w": 528,
+        "l": 502,
         "p": 0
       },
       "edge_1": {
         "w": 329,
-        "l": 317,
+        "l": 318,
         "p": 0
       },
       "edge_2": {
@@ -142,30 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-30|Army|Holy Cross": {
-        "game_date": "2026-12-30",
-        "away_name": "Army",
-        "home_name": "Holy Cross",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.47
-      },
-      "2026-12-30|Boston University|Loyola (MD)": {
-        "game_date": "2026-12-30",
-        "away_name": "Boston University",
-        "home_name": "Loyola (MD)",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -9.8
-      },
-      "2026-12-30|Temple|Rice": {
-        "game_date": "2026-12-30",
-        "away_name": "Temple",
-        "home_name": "Rice",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.55
-      },
       "2026-12-30|California|UNC": {
         "game_date": "2026-12-30",
         "away_name": "California",
@@ -203,7 +179,7 @@
         "away_name": "American",
         "home_name": "Lehigh",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": -2.5,
         "prediction": -2.1
       },
       "2026-12-30|Akron|UMass": {
@@ -533,7 +509,7 @@
         "away_name": "Miami (FL)",
         "home_name": "Utah",
         "neutral": 1,
-        "spread": -1.5,
+        "spread": 1.5,
         "prediction": -1.97
       },
       "2027-01-01|Brigham Young|Georgia": {
