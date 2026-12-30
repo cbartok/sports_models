@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-30 03:05 PM PST",
+  "updated_at": "2026-12-30 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 528,
-        "l": 502,
+        "w": 530,
+        "l": 504,
         "p": 0
       },
       "edge_1": {
-        "w": 329,
-        "l": 318,
+        "w": 331,
+        "l": 320,
         "p": 0
       },
       "edge_2": {
         "w": 165,
-        "l": 164,
+        "l": 166,
         "p": 0
       },
       "edge_3": {
@@ -142,38 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-30|California|UNC": {
-        "game_date": "2026-12-30",
-        "away_name": "California",
-        "home_name": "UNC",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.83
-      },
-      "2026-12-30|Lafayette|Navy": {
-        "game_date": "2026-12-30",
-        "away_name": "Lafayette",
-        "home_name": "Navy",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.29
-      },
-      "2026-12-30|Oregon|Ohio State": {
-        "game_date": "2026-12-30",
-        "away_name": "Oregon",
-        "home_name": "Ohio State",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 6.97
-      },
-      "2026-12-30|Seton Hall|DePaul": {
-        "game_date": "2026-12-30",
-        "away_name": "Seton Hall",
-        "home_name": "DePaul",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 3.0
-      },
       "2026-12-30|American|Lehigh": {
         "game_date": "2026-12-30",
         "away_name": "American",
@@ -283,7 +251,7 @@
         "away_name": "Milwaukee",
         "home_name": "Detroit",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -3.5,
         "prediction": -2.95
       },
       "2026-12-30|Rhode Island|St. Joseph's": {
