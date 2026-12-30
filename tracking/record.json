@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-29 06:05 PM PST",
+  "updated_at": "2026-12-29 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 507,
-        "l": 475,
+        "w": 511,
+        "l": 480,
         "p": 0
       },
       "edge_1": {
-        "w": 319,
-        "l": 296,
+        "w": 320,
+        "l": 301,
         "p": 0
       },
       "edge_2": {
         "w": 157,
-        "l": 153,
+        "l": 155,
         "p": 0
       },
       "edge_3": {
         "w": 70,
-        "l": 65,
+        "l": 67,
         "p": 0
       }
     },
     "cfb": {
       "all": {
-        "w": 19,
+        "w": 20,
         "l": 20,
         "p": 0
       },
       "edge_1": {
-        "w": 17,
+        "w": 18,
         "l": 17,
         "p": 0
       },
       "edge_2": {
-        "w": 11,
+        "w": 12,
         "l": 15,
         "p": 0
       },
       "edge_3": {
-        "w": 8,
+        "w": 9,
         "l": 14,
         "p": 0
       }
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|Drake|Indiana State": {
-        "game_date": "2026-12-29",
-        "away_name": "Drake",
-        "home_name": "Indiana State",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -2.27
-      },
-      "2026-12-29|Fairleigh Dickinson|Villanova": {
-        "game_date": "2026-12-29",
-        "away_name": "Fairleigh Dickinson",
-        "home_name": "Villanova",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 27.08
-      },
       "2026-12-29|Iona|Merrimack": {
         "game_date": "2026-12-29",
         "away_name": "Iona",
@@ -173,62 +157,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": -1.59
-      },
-      "2026-12-29|Mississippi Valley State|Baylor": {
-        "game_date": "2026-12-29",
-        "away_name": "Mississippi Valley State",
-        "home_name": "Baylor",
-        "neutral": 0,
-        "spread": 35.5,
-        "prediction": 35.68
-      },
-      "2026-12-29|Norfolk State|Tennessee": {
-        "game_date": "2026-12-29",
-        "away_name": "Norfolk State",
-        "home_name": "Tennessee",
-        "neutral": 0,
-        "spread": 29.5,
-        "prediction": 35.48
-      },
-      "2026-12-29|North Florida|Georgia": {
-        "game_date": "2026-12-29",
-        "away_name": "North Florida",
-        "home_name": "Georgia",
-        "neutral": 0,
-        "spread": 25.5,
-        "prediction": 24.47
-      },
-      "2026-12-29|Northern Iowa|Belmont": {
-        "game_date": "2026-12-29",
-        "away_name": "Northern Iowa",
-        "home_name": "Belmont",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 6.45
-      },
-      "2026-12-29|Quinnipiac|Rider": {
-        "game_date": "2026-12-29",
-        "away_name": "Quinnipiac",
-        "home_name": "Rider",
-        "neutral": 0,
-        "spread": -7.5,
-        "prediction": -3.92
-      },
-      "2026-12-29|Seattle|Illinois": {
-        "game_date": "2026-12-29",
-        "away_name": "Seattle",
-        "home_name": "Illinois",
-        "neutral": 0,
-        "spread": 27.5,
-        "prediction": 28.87
-      },
-      "2026-12-29|Siena|Fairfield": {
-        "game_date": "2026-12-29",
-        "away_name": "Siena",
-        "home_name": "Fairfield",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -1.81
       },
       "2026-12-29|Northwestern State|Stephen F. Austin": {
         "game_date": "2026-12-29",
@@ -479,14 +407,6 @@
         "neutral": 1,
         "spread": 6.5,
         "prediction": 6.39
-      },
-      "2026-12-29|Oklahoma State|Clemson": {
-        "game_date": "2026-12-29",
-        "away_name": "Oklahoma State",
-        "home_name": "Clemson",
-        "neutral": 1,
-        "spread": 5.5,
-        "prediction": -10.23
       },
       "2026-12-30|Louisville|Auburn": {
         "game_date": "2026-12-30",
