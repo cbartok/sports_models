@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 06:02 PM PST",
+  "updated_at": "2026-12-29 06:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -803,7 +803,7 @@
         "away_name": "Houston Rockets",
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
-        "spread": -3.5,
+        "spread": -2.5,
         "prediction": -3.18
       }
     },
