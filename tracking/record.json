@@ -1,47 +1,47 @@
 {
-  "updated_at": "2026-12-30 12:05 PM PST",
+  "updated_at": "2026-12-30 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 526,
-        "l": 498,
+        "l": 499,
         "p": 0
       },
       "edge_1": {
         "w": 328,
-        "l": 316,
+        "l": 317,
         "p": 0
       },
       "edge_2": {
         "w": 164,
-        "l": 163,
+        "l": 164,
         "p": 0
       },
       "edge_3": {
         "w": 76,
-        "l": 72,
+        "l": 73,
         "p": 0
       }
     },
     "cfb": {
       "all": {
         "w": 20,
-        "l": 21,
+        "l": 22,
         "p": 0
       },
       "edge_1": {
         "w": 18,
-        "l": 17,
+        "l": 18,
         "p": 0
       },
       "edge_2": {
         "w": 12,
-        "l": 15,
+        "l": 16,
         "p": 0
       },
       "edge_3": {
         "w": 9,
-        "l": 14,
+        "l": 15,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-30|Chattanooga|Western Carolina": {
-        "game_date": "2026-12-30",
-        "away_name": "Chattanooga",
-        "home_name": "Western Carolina",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 5.82
-      },
       "2026-12-30|Army|Holy Cross": {
         "game_date": "2026-12-30",
         "away_name": "Army",
@@ -299,7 +291,7 @@
         "away_name": "Davidson",
         "home_name": "Duquesne",
         "neutral": 0,
-        "spread": -3.5,
+        "spread": -4.5,
         "prediction": -5.2
       },
       "2026-12-30|Green Bay|Oakland": {
@@ -480,14 +472,6 @@
       }
     },
     "cfb": {
-      "2026-12-30|Louisville|Auburn": {
-        "game_date": "2026-12-30",
-        "away_name": "Louisville",
-        "home_name": "Auburn",
-        "neutral": 1,
-        "spread": 14.5,
-        "prediction": 4.93
-      },
       "2026-12-30|Penn State|Kentucky": {
         "game_date": "2026-12-30",
         "away_name": "Penn State",
