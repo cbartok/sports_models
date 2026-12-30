@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 10:05 AM PST",
+  "updated_at": "2026-12-30 10:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -283,7 +283,7 @@
         "away_name": "Tennessee Tech",
         "home_name": "Wofford",
         "neutral": 0,
-        "spread": -11.5,
+        "spread": -10.5,
         "prediction": -9.08
       },
       "2026-12-30|USC|Purdue": {
@@ -299,7 +299,7 @@
         "away_name": "Colgate",
         "home_name": "Bucknell",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -3.5,
         "prediction": -5.79
       },
       "2026-12-30|Davidson|Duquesne": {
@@ -435,7 +435,7 @@
         "away_name": "South Florida",
         "home_name": "Tulsa",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 4.5,
         "prediction": 4.1
       },
       "2026-12-30|Stetson|Little Rock": {
