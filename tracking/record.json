@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-29 07:08 PM PST",
+  "updated_at": "2026-12-29 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 519,
-        "l": 488,
+        "w": 522,
+        "l": 489,
         "p": 0
       },
       "edge_1": {
-        "w": 324,
-        "l": 307,
+        "w": 326,
+        "l": 308,
         "p": 0
       },
       "edge_2": {
-        "w": 160,
+        "w": 162,
         "l": 159,
         "p": 0
       },
       "edge_3": {
-        "w": 72,
+        "w": 74,
         "l": 69,
         "p": 0
       }
@@ -103,17 +103,17 @@
     "nba": {
       "all": {
         "w": 80,
-        "l": 83,
+        "l": 85,
         "p": 0
       },
       "edge_1": {
         "w": 53,
-        "l": 52,
+        "l": 53,
         "p": 0
       },
       "edge_2": {
         "w": 24,
-        "l": 30,
+        "l": 31,
         "p": 0
       },
       "edge_3": {
@@ -142,38 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|NC State|Miami (FL)": {
-        "game_date": "2026-12-29",
-        "away_name": "NC State",
-        "home_name": "Miami (FL)",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 12.45
-      },
-      "2026-12-29|UIC|Murray State": {
-        "game_date": "2026-12-29",
-        "away_name": "UIC",
-        "home_name": "Murray State",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 11.35
-      },
-      "2026-12-29|Morgan State|Auburn": {
-        "game_date": "2026-12-29",
-        "away_name": "Morgan State",
-        "home_name": "Auburn",
-        "neutral": 0,
-        "spread": 40.5,
-        "prediction": 41.11
-      },
-      "2026-12-29|South Dakota|Iowa": {
-        "game_date": "2026-12-29",
-        "away_name": "South Dakota",
-        "home_name": "Iowa",
-        "neutral": 0,
-        "spread": 21.5,
-        "prediction": 25.76
-      },
       "2026-12-29|Fresno State|UC-Irvine": {
         "game_date": "2026-12-29",
         "away_name": "Fresno State",
@@ -533,22 +501,6 @@
         "neutral": 0,
         "spread": -2.5,
         "prediction": 0.45
-      },
-      "2026-12-29|San Antonio Spurs|Memphis Grizzlies": {
-        "game_date": "2026-12-29",
-        "away_name": "San Antonio Spurs",
-        "home_name": "Memphis Grizzlies",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -4.96
-      },
-      "2026-12-29|Milwaukee Bucks|Oklahoma City Thunder": {
-        "game_date": "2026-12-29",
-        "away_name": "Milwaukee Bucks",
-        "home_name": "Oklahoma City Thunder",
-        "neutral": 0,
-        "spread": 12.5,
-        "prediction": 15.38
       },
       "2026-12-29|Brooklyn Nets|Portland Trail Blazers": {
         "game_date": "2026-12-29",

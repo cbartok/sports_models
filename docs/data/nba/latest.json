@@ -121,7 +121,7 @@
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "End of 3rd",
+      "status_detail": "5:47 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -129,8 +129,8 @@
       "home_abbr": "DAL",
       "away_name": "Miami Heat",
       "home_name": "Dallas Mavericks",
-      "away_score": 77,
-      "home_score": 92,
+      "away_score": 97,
+      "home_score": 100,
       "spread": -2.5,
       "prediction": 0.45,
       "difference": 2.95,
@@ -154,8 +154,8 @@
       "start_time_utc": "2026-12-30T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "7:31 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -163,8 +163,8 @@
       "home_abbr": "MEM",
       "away_name": "San Antonio Spurs",
       "home_name": "Memphis Grizzlies",
-      "away_score": 106,
-      "home_score": 83,
+      "away_score": 123,
+      "home_score": 104,
       "spread": -5.5,
       "prediction": -4.96,
       "difference": 0.54,
@@ -182,7 +182,7 @@
         "Keldon Johnson (Out)",
         "De'Aaron Fox (Out)"
       ],
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "espn_id": "401910216",
@@ -191,8 +191,8 @@
       "start_time_utc": "2026-12-30T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "3:51 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -200,8 +200,8 @@
       "home_abbr": "OKC",
       "away_name": "Milwaukee Bucks",
       "home_name": "Oklahoma City Thunder",
-      "away_score": 96,
-      "home_score": 106,
+      "away_score": 104,
+      "home_score": 116,
       "spread": 12.5,
       "prediction": 15.38,
       "difference": 2.88,
@@ -223,7 +223,7 @@
         "Myles Turner (Out)",
         "Jaime Jaquez Jr. (Out)"
       ],
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "espn_id": "401910217",
@@ -232,8 +232,8 @@
       "start_time_utc": "2026-12-30T03:00:00Z",
       "start_time_pt": "7:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/29 - 10:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "3:15 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -241,8 +241,8 @@
       "home_abbr": "POR",
       "away_name": "Brooklyn Nets",
       "home_name": "Portland Trail Blazers",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 16,
+      "home_score": 20,
       "spread": 9.5,
       "prediction": 7.77,
       "difference": -1.73,
@@ -265,8 +265,8 @@
       "start_time_utc": "2026-12-30T03:00:00Z",
       "start_time_pt": "7:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/29 - 10:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "4:46 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -274,8 +274,8 @@
       "home_abbr": "SAC",
       "away_name": "Philadelphia 76ers",
       "home_name": "Sacramento Kings",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 20,
+      "home_score": 7,
       "spread": -10.5,
       "prediction": -7.09,
       "difference": 3.41,
@@ -327,5 +327,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-29 07:08 PM PST"
+  "scores_updated_at": "2026-12-29 07:28 PM PST"
 }
