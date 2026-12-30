@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30 03:08 PM PST",
+  "updated_at": "2026-12-30 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 530,
-        "l": 504,
+        "l": 505,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-30|American|Lehigh": {
-        "game_date": "2026-12-30",
-        "away_name": "American",
-        "home_name": "Lehigh",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -2.1
-      },
       "2026-12-30|Akron|UMass": {
         "game_date": "2026-12-30",
         "away_name": "Akron",
@@ -387,7 +379,7 @@
         "away_name": "Morehead State",
         "home_name": "UT-Martin",
         "neutral": 0,
-        "spread": 10.5,
+        "spread": 9.5,
         "prediction": 9.66
       },
       "2026-12-30|East Carolina|Memphis": {
