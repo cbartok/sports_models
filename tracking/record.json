@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-29 05:35 PM PST",
+  "updated_at": "2026-12-29 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 506,
+        "w": 507,
         "l": 475,
         "p": 0
       },
       "edge_1": {
-        "w": 318,
+        "w": 319,
         "l": 296,
         "p": 0
       },
       "edge_2": {
-        "w": 156,
+        "w": 157,
         "l": 153,
         "p": 0
       },
       "edge_3": {
-        "w": 69,
+        "w": 70,
         "l": 65,
         "p": 0
       }
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-29|Radford|Maryland": {
-        "game_date": "2026-12-29",
-        "away_name": "Radford",
-        "home_name": "Maryland",
-        "neutral": 0,
-        "spread": 21.5,
-        "prediction": 18.08
-      },
       "2026-12-29|Drake|Indiana State": {
         "game_date": "2026-12-29",
         "away_name": "Drake",
