@@ -301,7 +301,7 @@
       "start_time_pt": "7:30 PM PT",
       "status": "Preview",
       "game_state": "Live",
-      "status_detail": "8:07 - 4th",
+      "status_detail": "1:02 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -309,8 +309,8 @@
       "home_abbr": "LAL",
       "away_name": "Houston Rockets",
       "home_name": "Los Angeles Lakers",
-      "away_score": 89,
-      "home_score": 104,
+      "away_score": 111,
+      "home_score": 131,
       "spread": -1.5,
       "prediction": -0.31,
       "difference": 1.19,
@@ -327,5 +327,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-29 09:48 PM PST"
+  "scores_updated_at": "2026-12-29 10:08 PM PST"
 }

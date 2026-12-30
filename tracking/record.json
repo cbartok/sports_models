@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-29 09:48 PM PST",
+  "updated_at": "2026-12-29 10:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 526,
-        "l": 496,
+        "l": 497,
         "p": 0
       },
       "edge_1": {
         "w": 328,
-        "l": 314,
+        "l": 315,
         "p": 0
       },
       "edge_2": {
@@ -141,16 +141,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-29|San Diego State|UCLA": {
-        "game_date": "2026-12-29",
-        "away_name": "San Diego State",
-        "home_name": "UCLA",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 9.98
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2026-12-30|Louisville|Auburn": {
         "game_date": "2026-12-30",
