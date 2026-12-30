@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 06:48 PM PST",
+  "updated_at": "2026-12-29 07:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -660,15 +660,15 @@
         "home_name": "Sacramento Kings",
         "neutral": 0,
         "spread": -10.5,
-        "prediction": -6.21
+        "prediction": -7.09
       },
       "2026-12-29|Houston Rockets|Los Angeles Lakers": {
         "game_date": "2026-12-29",
         "away_name": "Houston Rockets",
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
-        "spread": 1.5,
-        "prediction": -2.88
+        "spread": -1.5,
+        "prediction": -0.28
       }
     },
     "tennis": {}
