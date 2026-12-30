@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 08:08 AM PST",
+  "updated_at": "2026-12-30 08:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -147,7 +147,7 @@
         "away_name": "Toledo",
         "home_name": "Michigan",
         "neutral": 0,
-        "spread": 24.5,
+        "spread": 25.5,
         "prediction": 20.21
       },
       "2026-12-30|Chattanooga|Western Carolina": {
@@ -371,7 +371,7 @@
         "away_name": "Saint Louis",
         "home_name": "Fordham",
         "neutral": 0,
-        "spread": -5.5,
+        "spread": -4.5,
         "prediction": -5.72
       },
       "2026-12-30|The Citadel|UNC Greensboro": {
@@ -483,7 +483,7 @@
         "away_name": "East Carolina",
         "home_name": "Memphis",
         "neutral": 0,
-        "spread": 18.5,
+        "spread": 17.5,
         "prediction": 20.06
       }
     },
