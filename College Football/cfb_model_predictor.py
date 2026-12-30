@@ -115,8 +115,8 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
     # Empirical starting-QB-out adjustment (2024-2025 FBS study, n=220: +4.5 pts for TR>0, +1.5 pts for TR<=0).
     # Unified across Gridiron & Wine injury reports and Covers Bowl Opt-Out Tracker (no double-counting).
     gw_map = _fetch_gridiron_injuries()
-    leaders_map = _fetch_espn_cfb_passing_leaders(cfb_data, week_start, week_end) if gw_map else {}
     bowl_opt_map = _fetch_covers_bowl_opt_outs() if any(results["is_bowl"]) else {}
+    leaders_map = _fetch_espn_cfb_passing_leaders(cfb_data, week_start, week_end) if (gw_map or bowl_opt_map) else {}
     tr_z = getattr(cfb_data, "_last_tr_rating", {})
     qb_adjs, qb_notes = [], []
     opt_adjs, opt_notes = [], []
@@ -129,10 +129,12 @@ def predict_week(start_date=None, end_date=None, output_csv="cfb_predictions.csv
         a_qb, h_qb = leaders_map.get((an, hn), ("", ""))
         a_out_gw = _is_cfb_starter_qb_out(a_qb, _match_covers_team(an, gw_map))
         h_out_gw = _is_cfb_starter_qb_out(h_qb, _match_covers_team(hn, gw_map))
-        a_out = a_out_gw or bool(a_bowl and a_bowl["qb_out"])
-        h_out = h_out_gw or bool(h_bowl and h_bowl["qb_out"])
-        a_qb_lbl = a_qb or (a_bowl["qb_name"] if (a_bowl and a_bowl["qb_name"]) else "Starter")
-        h_qb_lbl = h_qb or (h_bowl["qb_name"] if (h_bowl and h_bowl["qb_name"]) else "Starter")
+        a_out_bowl, a_bowl_qb = _is_bowl_starter_qb_out(a_qb, a_bowl)
+        h_out_bowl, h_bowl_qb = _is_bowl_starter_qb_out(h_qb, h_bowl)
+        a_out = a_out_gw or a_out_bowl
+        h_out = h_out_gw or h_out_bowl
+        a_qb_lbl = a_qb or a_bowl_qb or "Starter"
+        h_qb_lbl = h_qb or h_bowl_qb or "Starter"
 
         adj = 0.0
         parts = []
@@ -495,9 +497,7 @@ def _fetch_covers_bowl_opt_outs(url="https://www.covers.com/ncaaf/bowl-game-opt-
                 continue
             team_key = _norm_bowl_team(m.group(1))
             non_qb_snaps = 0
-            qb_out = False
-            qb_name = ""
-            qb_max_snaps = 0
+            out_qbs = []
             hc_out = False
             n_out = 0
 
@@ -509,6 +509,10 @@ def _fetch_covers_bowl_opt_outs(url="https://www.covers.com/ncaaf/bowl-game-opt-
                 notes_low = cols[3].lower() if len(cols) > 3 else ""
                 st_low = status.lower()
                 if "will play" in st_low or "returning" in st_low or "expected to play" in st_low:
+                    continue
+                # Skip stale early-season injuries (out since Week 1-9): already baked into regular-season ratings.
+                wk_m = re.search(r"hasn'?t\s+played\s+since\s+week\s+(\d+)", notes_low)
+                if wk_m and int(wk_m.group(1)) <= 9:
                     continue
                 is_questionable = "questionable" in st_low
                 parts = [p.strip() for p in name_pos.rsplit(",", 1)]
@@ -524,17 +528,14 @@ def _fetch_covers_bowl_opt_outs(url="https://www.covers.com/ncaaf/bowl-game-opt-
                     continue
                 elif pos == "QB":
                     if snaps >= 150 and not is_questionable:
-                        qb_out = True
-                        if snaps > qb_max_snaps:
-                            qb_max_snaps = snaps
-                            qb_name = pname
+                        out_qbs.append((pname, snaps))
                 else:
                     non_qb_snaps += int(round(0.5 * snaps)) if is_questionable else snaps
 
+            out_qbs.sort(key=lambda x: x[1], reverse=True)
             parsed[team_key] = {
                 "non_qb_snaps": non_qb_snaps,
-                "qb_out": qb_out,
-                "qb_name": qb_name,
+                "out_qbs": out_qbs,
                 "hc_out": hc_out,
                 "n_out": n_out,
             }
@@ -543,6 +544,29 @@ def _fetch_covers_bowl_opt_outs(url="https://www.covers.com/ncaaf/bowl-game-opt-
     except Exception as exc:
         print(f"Skipping Covers bowl opt-out tracker ({exc})")
         return {}
+
+
+def _is_bowl_starter_qb_out(espn_qb_name, bowl_info):
+    """Confirm a Covers bowl QB opt-out is the team's starting QB (ESPN passing leader, or >=350 snaps fallback)."""
+    if not bowl_info or not bowl_info.get("out_qbs"):
+        return False, ""
+    out_qbs = bowl_info["out_qbs"]
+    if espn_qb_name:
+        def _clean(s):
+            s = re.sub(r"\b(jr|sr|ii|iii|iv)\b\.?", "", str(s).lower())
+            return re.sub(r"[^a-z\s]", "", s).split()
+        q_toks = _clean(espn_qb_name)
+        if q_toks:
+            for pname, _ in out_qbs:
+                p_toks = _clean(pname)
+                if not p_toks:
+                    continue
+                if p_toks[-1] == q_toks[-1] and (len(p_toks) == 1 or len(q_toks) == 1 or p_toks[0][0] == q_toks[0][0]):
+                    return True, pname
+        return False, ""
+    # Fallback only when ESPN has no passing leader for the team
+    top_name, top_snaps = out_qbs[0]
+    return (True, top_name) if top_snaps >= 350 else (False, "")
 
 
 def _match_bowl_opt_team(canonical, opt_map):
