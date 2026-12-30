@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 01:28 PM PST",
+  "updated_at": "2026-12-30 01:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -715,8 +715,8 @@
         "away_name": "Houston Rockets",
         "home_name": "Golden State Warriors",
         "neutral": 0,
-        "spread": -7.5,
-        "prediction": -9.05
+        "spread": -4.5,
+        "prediction": -4.8
       }
     },
     "tennis": {}
