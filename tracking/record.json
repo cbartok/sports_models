@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 02:08 PM PST",
+  "updated_at": "2026-12-30 02:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -355,7 +355,7 @@
         "away_name": "Colorado State",
         "home_name": "Wisconsin",
         "neutral": 0,
-        "spread": 10.5,
+        "spread": 11.5,
         "prediction": 9.66
       },
       "2026-12-30|George Washington|Loyola (IL)": {
@@ -387,7 +387,7 @@
         "away_name": "Stetson",
         "home_name": "Little Rock",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 7.5,
         "prediction": 4.09
       },
       "2026-12-30|VCU|St. Bonaventure": {
@@ -675,7 +675,7 @@
         "away_name": "New Orleans Pelicans",
         "home_name": "Detroit Pistons",
         "neutral": 0,
-        "spread": 9.5,
+        "spread": 10.5,
         "prediction": 10.22
       },
       "2026-12-30|Washington Wizards|Toronto Raptors": {

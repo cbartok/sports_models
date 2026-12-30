@@ -21,9 +21,9 @@
       "home_name": "Detroit Pistons",
       "away_score": null,
       "home_score": null,
-      "spread": 9.5,
+      "spread": 10.5,
       "prediction": 10.22,
-      "difference": 0.72,
+      "difference": -0.28,
       "home_off_delta": -0.14,
       "home_def_delta": -0.6,
       "away_off_delta": -2.42,
@@ -228,5 +228,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-30 02:08 PM PST"
+  "scores_updated_at": "2026-12-30 02:28 PM PST"
 }
