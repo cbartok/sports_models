@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 06:28 PM PST",
+  "updated_at": "2026-12-29 06:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,13 +102,13 @@
     },
     "nba": {
       "all": {
-        "w": 78,
-        "l": 82,
+        "w": 80,
+        "l": 83,
         "p": 0
       },
       "edge_1": {
-        "w": 52,
-        "l": 51,
+        "w": 53,
+        "l": 52,
         "p": 0
       },
       "edge_2": {
@@ -646,30 +646,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-29|Chicago Bulls|Atlanta Hawks": {
-        "game_date": "2026-12-29",
-        "away_name": "Chicago Bulls",
-        "home_name": "Atlanta Hawks",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 3.94
-      },
-      "2026-12-29|Orlando Magic|Charlotte Hornets": {
-        "game_date": "2026-12-29",
-        "away_name": "Orlando Magic",
-        "home_name": "Charlotte Hornets",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.58
-      },
-      "2026-12-29|LA Clippers|Indiana Pacers": {
-        "game_date": "2026-12-29",
-        "away_name": "LA Clippers",
-        "home_name": "Indiana Pacers",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 10.25
-      },
       "2026-12-29|Miami Heat|Dallas Mavericks": {
         "game_date": "2026-12-29",
         "away_name": "Miami Heat",
@@ -707,16 +683,16 @@
         "away_name": "Philadelphia 76ers",
         "home_name": "Sacramento Kings",
         "neutral": 0,
-        "spread": -8.5,
-        "prediction": -4.51
+        "spread": -10.5,
+        "prediction": -6.21
       },
       "2026-12-29|Houston Rockets|Los Angeles Lakers": {
         "game_date": "2026-12-29",
         "away_name": "Houston Rockets",
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
-        "spread": -2.5,
-        "prediction": -3.18
+        "spread": 1.5,
+        "prediction": -2.88
       }
     },
     "tennis": {}
