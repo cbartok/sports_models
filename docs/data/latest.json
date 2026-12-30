@@ -39,9 +39,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:54 - 2nd",
-      "away_score": 51,
-      "home_score": 56,
+      "status_detail": "2:11 - 2nd",
+      "away_score": 70,
+      "home_score": 73,
       "pick_result": null
     },
     {
@@ -60,9 +60,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:48 - 1st",
-      "away_score": 24,
-      "home_score": 11,
+      "status_detail": "Halftime",
+      "away_score": 40,
+      "home_score": 30,
       "pick_result": null
     },
     {
@@ -81,9 +81,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:08 - 1st",
-      "away_score": 24,
-      "home_score": 26,
+      "status_detail": "Halftime",
+      "away_score": 35,
+      "home_score": 40,
       "pick_result": null
     },
     {
@@ -102,9 +102,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:30 - 1st",
-      "away_score": 19,
-      "home_score": 37,
+      "status_detail": "Halftime",
+      "away_score": 25,
+      "home_score": 57,
       "pick_result": null
     },
     {
@@ -123,9 +123,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:34 - 1st",
-      "away_score": 14,
-      "home_score": 22,
+      "status_detail": "Halftime",
+      "away_score": 21,
+      "home_score": 36,
       "pick_result": null
     },
     {
@@ -144,9 +144,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:20 - 1st",
-      "away_score": 19,
-      "home_score": 15,
+      "status_detail": "Halftime",
+      "away_score": 34,
+      "home_score": 32,
       "pick_result": null
     },
     {
@@ -910,5 +910,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-30 11:28 AM PST"
+  "scores_updated_at": "2026-12-30 11:48 AM PST"
 }
