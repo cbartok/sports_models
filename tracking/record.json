@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 07:35 PM PST",
+  "updated_at": "2026-12-29 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,17 +102,17 @@
     },
     "nba": {
       "all": {
-        "w": 80,
+        "w": 81,
         "l": 85,
         "p": 0
       },
       "edge_1": {
-        "w": 53,
+        "w": 54,
         "l": 53,
         "p": 0
       },
       "edge_2": {
-        "w": 24,
+        "w": 25,
         "l": 31,
         "p": 0
       },
@@ -494,14 +494,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-29|Miami Heat|Dallas Mavericks": {
-        "game_date": "2026-12-29",
-        "away_name": "Miami Heat",
-        "home_name": "Dallas Mavericks",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": 0.45
-      },
       "2026-12-29|Brooklyn Nets|Portland Trail Blazers": {
         "game_date": "2026-12-29",
         "away_name": "Brooklyn Nets",

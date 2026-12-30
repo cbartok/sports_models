@@ -1193,6 +1193,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-29,cfb,Oklahoma State,Clemson,1,5.5,-10.23,-15.73,44,21,-23,W
 2026-12-29,nba,Chicago Bulls,Atlanta Hawks,0,5.5,3.94,-1.56,111,112,1,W
 2026-12-29,nba,LA Clippers,Indiana Pacers,0,8.5,10.25,1.75,118,120,2,L
+2026-12-29,nba,Miami Heat,Dallas Mavericks,0,-2.5,0.45,2.95,99,115,16,W
 2026-12-29,nba,Milwaukee Bucks,Oklahoma City Thunder,0,12.5,15.38,2.88,104,116,12,L
 2026-12-29,nba,Orlando Magic,Charlotte Hornets,0,1.5,1.58,0.08,79,102,23,W
 2026-12-29,nba,San Antonio Spurs,Memphis Grizzlies,0,-5.5,-4.96,0.54,123,104,-19,L
