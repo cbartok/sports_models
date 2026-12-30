@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 03:48 PM PST",
+  "updated_at": "2026-12-29 04:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -827,7 +827,7 @@
         "away_name": "LA Clippers",
         "home_name": "Indiana Pacers",
         "neutral": 0,
-        "spread": 9.5,
+        "spread": 8.5,
         "prediction": 10.25
       },
       "2026-12-29|Miami Heat|Dallas Mavericks": {
@@ -843,8 +843,8 @@
         "away_name": "San Antonio Spurs",
         "home_name": "Memphis Grizzlies",
         "neutral": 0,
-        "spread": -4.5,
-        "prediction": -0.8
+        "spread": -6.5,
+        "prediction": -0.71
       },
       "2026-12-29|Milwaukee Bucks|Oklahoma City Thunder": {
         "game_date": "2026-12-29",
@@ -875,7 +875,7 @@
         "away_name": "Houston Rockets",
         "home_name": "Los Angeles Lakers",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": -3.5,
         "prediction": -3.18
       }
     },
