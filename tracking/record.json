@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-30 05:35 PM PST",
+  "updated_at": "2026-12-30 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 531,
+        "w": 532,
         "l": 511,
         "p": 0
       },
       "edge_1": {
-        "w": 332,
+        "w": 333,
         "l": 324,
         "p": 0
       },
       "edge_2": {
-        "w": 165,
+        "w": 166,
         "l": 168,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-30|Colgate|Bucknell": {
-        "game_date": "2026-12-30",
-        "away_name": "Colgate",
-        "home_name": "Bucknell",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -5.79
-      },
       "2026-12-30|Davidson|Duquesne": {
         "game_date": "2026-12-30",
         "away_name": "Davidson",
