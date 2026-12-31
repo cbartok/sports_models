@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 09:05 AM PST",
+  "updated_at": "2026-12-31 09:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -155,7 +155,7 @@
         "away_name": "Southern Miss",
         "home_name": "Georgia State",
         "neutral": 0,
-        "spread": 7.5,
+        "spread": 6.5,
         "prediction": 8.21
       },
       "2026-12-31|Troy|Appalachian State": {
@@ -195,7 +195,7 @@
         "away_name": "Drexel",
         "home_name": "William & Mary",
         "neutral": 0,
-        "spread": 10.5,
+        "spread": 9.5,
         "prediction": 6.67
       },
       "2026-12-31|Florida Gulf Coast|Central Arkansas": {
@@ -219,7 +219,7 @@
         "away_name": "North Alabama",
         "home_name": "Bellarmine",
         "neutral": 0,
-        "spread": 5.5,
+        "spread": 4.5,
         "prediction": 6.78
       },
       "2026-12-31|North Carolina A&T|Elon": {
