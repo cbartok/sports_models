@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 10:08 AM PST",
+  "updated_at": "2026-12-31 10:35 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -740,7 +740,7 @@
         "home_name": "Sacramento Kings",
         "neutral": 0,
         "spread": -4.5,
-        "prediction": -3.23
+        "prediction": -3.05
       },
       "2026-12-31|Los Angeles Lakers|New Orleans Pelicans": {
         "game_date": "2026-12-31",
@@ -756,7 +756,7 @@
         "home_name": "Oklahoma City Thunder",
         "neutral": 0,
         "spread": 2.5,
-        "prediction": 6.12
+        "prediction": 6.0
       },
       "2026-12-31|New York Knicks|Phoenix Suns": {
         "game_date": "2026-12-31",
