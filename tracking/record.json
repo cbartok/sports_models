@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-31 03:05 PM PST",
+  "updated_at": "2026-12-31 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 548,
-        "l": 534,
+        "w": 549,
+        "l": 538,
         "p": 0
       },
       "edge_1": {
         "w": 343,
-        "l": 338,
+        "l": 340,
         "p": 0
       },
       "edge_2": {
         "w": 171,
-        "l": 174,
+        "l": 176,
         "p": 0
       },
       "edge_3": {
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-31|Cal State Bakersfield|Utah Valley": {
-        "game_date": "2026-12-31",
-        "away_name": "Cal State Bakersfield",
-        "home_name": "Utah Valley",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 5.55
-      },
-      "2026-12-31|Cal State Northridge|Sacramento State": {
-        "game_date": "2026-12-31",
-        "away_name": "Cal State Northridge",
-        "home_name": "Sacramento State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.52
-      },
       "2026-12-31|Eastern Kentucky|West Florida": {
         "game_date": "2026-12-31",
         "away_name": "Eastern Kentucky",
@@ -182,22 +166,6 @@
         "spread": 7.5,
         "prediction": 5.49
       },
-      "2026-12-31|Northeastern|College of Charleston": {
-        "game_date": "2026-12-31",
-        "away_name": "Northeastern",
-        "home_name": "College of Charleston",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 7.36
-      },
-      "2026-12-31|Northern Arizona|Weber State": {
-        "game_date": "2026-12-31",
-        "away_name": "Northern Arizona",
-        "home_name": "Weber State",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -1.94
-      },
       "2026-12-31|Portland State|Montana State": {
         "game_date": "2026-12-31",
         "away_name": "Portland State",
@@ -205,14 +173,6 @@
         "neutral": 0,
         "spread": 7.5,
         "prediction": 6.02
-      },
-      "2026-12-31|South Alabama|Marshall": {
-        "game_date": "2026-12-31",
-        "away_name": "South Alabama",
-        "home_name": "Marshall",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 9.05
       },
       "2026-12-31|Southeast Missouri State|Eastern Illinois": {
         "game_date": "2026-12-31",
