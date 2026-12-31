@@ -155,8 +155,8 @@
       "start_time_utc": "2026-12-31T02:00:00Z",
       "start_time_pt": "6:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "5.9 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -164,8 +164,8 @@
       "home_abbr": "UTA",
       "away_name": "New York Knicks",
       "home_name": "Utah Jazz",
-      "away_score": 111,
-      "home_score": 108,
+      "away_score": 115,
+      "home_score": 111,
       "spread": -5.5,
       "prediction": -6.18,
       "difference": -0.68,
@@ -184,7 +184,7 @@
       "away_injuries": [
         "Miles McBride (Out)"
       ],
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "espn_id": "401910225",
@@ -194,7 +194,7 @@
       "start_time_pt": "7:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "45.0 - 3rd",
+      "status_detail": "4:23 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -202,8 +202,8 @@
       "home_abbr": "GSW",
       "away_name": "Houston Rockets",
       "home_name": "Golden State Warriors",
-      "away_score": 84,
-      "home_score": 80,
+      "away_score": 96,
+      "home_score": 101,
       "spread": -5.5,
       "prediction": -7.38,
       "difference": -1.88,
@@ -225,5 +225,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-30 08:48 PM PST"
+  "scores_updated_at": "2026-12-30 09:08 PM PST"
 }
