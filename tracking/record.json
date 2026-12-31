@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 02:28 PM PST",
+  "updated_at": "2026-12-31 02:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -588,7 +588,7 @@
         "home_name": "Sacramento Kings",
         "neutral": 0,
         "spread": -5.5,
-        "prediction": -3.05
+        "prediction": -3.03
       },
       "2026-12-31|Los Angeles Lakers|New Orleans Pelicans": {
         "game_date": "2026-12-31",
@@ -596,7 +596,7 @@
         "home_name": "New Orleans Pelicans",
         "neutral": 0,
         "spread": -10.5,
-        "prediction": -14.79
+        "prediction": -14.78
       },
       "2026-12-31|Miami Heat|Oklahoma City Thunder": {
         "game_date": "2026-12-31",
@@ -604,7 +604,7 @@
         "home_name": "Oklahoma City Thunder",
         "neutral": 0,
         "spread": 2.5,
-        "prediction": 6.01
+        "prediction": 6.03
       },
       "2026-12-31|New York Knicks|Phoenix Suns": {
         "game_date": "2026-12-31",
@@ -612,7 +612,7 @@
         "home_name": "Phoenix Suns",
         "neutral": 0,
         "spread": 1.5,
-        "prediction": 2.5
+        "prediction": 2.49
       }
     },
     "tennis": {
