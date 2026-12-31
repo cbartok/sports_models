@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30 07:35 PM PST",
+  "updated_at": "2026-12-30 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 539,
+        "w": 540,
         "l": 522,
         "p": 0
       },
@@ -149,14 +149,6 @@
         "neutral": 0,
         "spread": -4.5,
         "prediction": -2.75
-      },
-      "2026-12-30|South Florida|Tulsa": {
-        "game_date": "2026-12-30",
-        "away_name": "South Florida",
-        "home_name": "Tulsa",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 4.1
       },
       "2026-12-30|Lindenwood|SIU-Edwardsville": {
         "game_date": "2026-12-30",
