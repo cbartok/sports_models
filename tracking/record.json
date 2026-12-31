@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-31 12:05 PM PST",
+  "updated_at": "2026-12-31 12:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 540,
-        "l": 526,
+        "w": 542,
+        "l": 527,
         "p": 0
       },
       "edge_1": {
-        "w": 338,
+        "w": 339,
         "l": 334,
         "p": 0
       },
@@ -142,30 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-31|Monmouth|Stony Brook": {
-        "game_date": "2026-12-31",
-        "away_name": "Monmouth",
-        "home_name": "Stony Brook",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 7.43
-      },
-      "2026-12-31|Southern Miss|Georgia State": {
-        "game_date": "2026-12-31",
-        "away_name": "Southern Miss",
-        "home_name": "Georgia State",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 8.21
-      },
-      "2026-12-31|Troy|Appalachian State": {
-        "game_date": "2026-12-31",
-        "away_name": "Troy",
-        "home_name": "Appalachian State",
-        "neutral": 0,
-        "spread": 8.5,
-        "prediction": 9.1
-      },
       "2026-12-31|Arkansas State|James Madison": {
         "game_date": "2026-12-31",
         "away_name": "Arkansas State",
