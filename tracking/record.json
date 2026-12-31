@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30 07:48 PM PST",
+  "updated_at": "2026-12-30 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 540,
-        "l": 522,
+        "l": 524,
         "p": 0
       },
       "edge_1": {
         "w": 338,
-        "l": 331,
+        "l": 332,
         "p": 0
       },
       "edge_2": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-30|George Washington|Loyola (IL)": {
-        "game_date": "2026-12-30",
-        "away_name": "George Washington",
-        "home_name": "Loyola (IL)",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -2.75
-      },
       "2026-12-30|Lindenwood|SIU-Edwardsville": {
         "game_date": "2026-12-30",
         "away_name": "Lindenwood",
@@ -157,14 +149,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 3.62
-      },
-      "2026-12-30|Morehead State|UT-Martin": {
-        "game_date": "2026-12-30",
-        "away_name": "Morehead State",
-        "home_name": "UT-Martin",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 9.66
       },
       "2026-12-30|East Carolina|Memphis": {
         "game_date": "2026-12-30",
