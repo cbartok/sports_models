@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 12:08 PM PST",
+  "updated_at": "2026-12-31 12:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -315,7 +315,7 @@
         "away_name": "South Alabama",
         "home_name": "Marshall",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 9.5,
         "prediction": 9.05
       },
       "2026-12-31|Southeast Missouri State|Eastern Illinois": {
@@ -339,7 +339,7 @@
         "away_name": "Marquette",
         "home_name": "Creighton",
         "neutral": 0,
-        "spread": 2.5,
+        "spread": 1.5,
         "prediction": -0.68
       },
       "2026-12-31|Middle Tennessee|Jacksonville State": {
@@ -347,7 +347,7 @@
         "away_name": "Middle Tennessee",
         "home_name": "Jacksonville State",
         "neutral": 0,
-        "spread": 2.5,
+        "spread": 1.5,
         "prediction": 0.43
       },
       "2026-12-31|Southern Utah|Eastern Washington": {
@@ -715,7 +715,7 @@
         "away_name": "Brooklyn Nets",
         "home_name": "Sacramento Kings",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -5.5,
         "prediction": -3.05
       },
       "2026-12-31|Los Angeles Lakers|New Orleans Pelicans": {
@@ -739,7 +739,7 @@
         "away_name": "New York Knicks",
         "home_name": "Phoenix Suns",
         "neutral": 0,
-        "spread": -2.5,
+        "spread": 1.5,
         "prediction": -2.25
       }
     },
