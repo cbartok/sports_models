@@ -1272,6 +1272,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-31,cbb,Campbell,UNC Wilmington,0,6.5,9.05,2.55,78,85,7,W
 2026-12-31,cbb,Drexel,William & Mary,0,10.5,6.67,-3.83,76,90,14,L
 2026-12-31,cbb,Florida Gulf Coast,Central Arkansas,0,7.5,8.1,0.6,67,64,-3,L
+2026-12-31,cbb,Florida International,New Mexico State,0,2.5,3.08,0.58,82,71,-11,L
 2026-12-31,cbb,Jacksonville,UT Arlington,0,3.5,3.39,-0.11,76,65,-11,W
 2026-12-31,cbb,Louisiana,Georgia Southern,0,-1.5,0.04,1.54,74,77,3,W
 2026-12-31,cbb,Louisiana Tech,Coastal Carolina,0,-1.5,0.23,1.73,86,68,-18,L
@@ -1280,9 +1281,12 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-31,cbb,Monmouth,Stony Brook,0,7.5,7.43,-0.07,54,56,2,W
 2026-12-31,cbb,North Alabama,Bellarmine,0,4.5,6.78,2.28,73,63,-10,L
 2026-12-31,cbb,North Carolina A&T,Elon,0,6.5,7.97,1.47,74,65,-9,L
+2026-12-31,cbb,North Florida,Abilene Christian,0,7.5,5.49,-2.01,76,69,-7,W
 2026-12-31,cbb,Northeastern,College of Charleston,0,7.5,7.36,-0.14,79,102,23,L
 2026-12-31,cbb,Northern Arizona,Weber State,0,-4.5,-1.94,2.56,81,67,-14,L
+2026-12-31,cbb,Portland State,Montana State,0,7.5,6.02,-1.48,74,79,5,W
 2026-12-31,cbb,South Alabama,Marshall,0,9.5,9.05,-0.45,73,70,-3,W
+2026-12-31,cbb,Southeast Missouri State,Eastern Illinois,0,-4.5,-2.44,2.06,88,64,-24,L
 2026-12-31,cbb,Southern Miss,Georgia State,0,6.5,8.21,1.71,64,82,18,W
 2026-12-31,cbb,Troy,Appalachian State,0,8.5,9.1,0.6,85,75,-10,L
 2026-12-31,cbb,West Georgia,Lipscomb,0,5.5,6.62,1.12,74,83,9,W

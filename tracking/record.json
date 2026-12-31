@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-31 03:08 PM PST",
+  "updated_at": "2026-12-31 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 549,
-        "l": 538,
+        "w": 551,
+        "l": 540,
         "p": 0
       },
       "edge_1": {
-        "w": 343,
-        "l": 340,
+        "w": 345,
+        "l": 341,
         "p": 0
       },
       "edge_2": {
-        "w": 171,
-        "l": 176,
+        "w": 172,
+        "l": 177,
         "p": 0
       },
       "edge_3": {
@@ -149,38 +149,6 @@
         "neutral": 0,
         "spread": 1.5,
         "prediction": 0.18
-      },
-      "2026-12-31|Florida International|New Mexico State": {
-        "game_date": "2026-12-31",
-        "away_name": "Florida International",
-        "home_name": "New Mexico State",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 3.08
-      },
-      "2026-12-31|North Florida|Abilene Christian": {
-        "game_date": "2026-12-31",
-        "away_name": "North Florida",
-        "home_name": "Abilene Christian",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 5.49
-      },
-      "2026-12-31|Portland State|Montana State": {
-        "game_date": "2026-12-31",
-        "away_name": "Portland State",
-        "home_name": "Montana State",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 6.02
-      },
-      "2026-12-31|Southeast Missouri State|Eastern Illinois": {
-        "game_date": "2026-12-31",
-        "away_name": "Southeast Missouri State",
-        "home_name": "Eastern Illinois",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -2.44
       },
       "2026-12-31|Cal Poly|UC-Riverside": {
         "game_date": "2026-12-31",
