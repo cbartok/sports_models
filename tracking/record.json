@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 02:05 PM PST",
+  "updated_at": "2026-12-31 02:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 545,
+        "w": 546,
         "l": 532,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-31|Jacksonville|UT Arlington": {
-        "game_date": "2026-12-31",
-        "away_name": "Jacksonville",
-        "home_name": "UT Arlington",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 3.39
-      },
       "2026-12-31|Louisiana|Georgia Southern": {
         "game_date": "2026-12-31",
         "away_name": "Louisiana",
@@ -339,7 +331,7 @@
         "away_name": "UConn",
         "home_name": "Butler",
         "neutral": 0,
-        "spread": -8.5,
+        "spread": -9.5,
         "prediction": -10.7
       },
       "2026-12-31|Cornell|Gonzaga": {
