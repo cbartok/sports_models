@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:48 AM PST",
+  "updated_at": "2026-12-31 12:02 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -767,6 +767,84 @@
         "prediction": -2.25
       }
     },
-    "tennis": {}
+    "tennis": {
+      "wta_188953": {
+        "match_date": "2027-01-01",
+        "tour": "WTA",
+        "tournament": "Brisbane International presented by ANZ",
+        "player_a": "Kayla Day",
+        "player_b": "Jodie Burrage",
+        "best_bet_side": "A",
+        "best_bet_player": "Kayla Day",
+        "best_ml": -201,
+        "best_ev": 0.1164
+      },
+      "wta_188951": {
+        "match_date": "2027-01-01",
+        "tour": "WTA",
+        "tournament": "Brisbane International presented by ANZ",
+        "player_a": "Lucia Bronzetti",
+        "player_b": "Tahlia Kokkinis",
+        "best_bet_side": "B",
+        "best_bet_player": "Tahlia Kokkinis",
+        "best_ml": 235,
+        "best_ev": 0.3032
+      },
+      "wta_188958": {
+        "match_date": "2027-01-01",
+        "tour": "WTA",
+        "tournament": "Brisbane International presented by ANZ",
+        "player_a": "Olivia Gadecki",
+        "player_b": "Oleksandra Oliynykova",
+        "best_bet_side": "B",
+        "best_bet_player": "Oleksandra Oliynykova",
+        "best_ml": 198,
+        "best_ev": 0.8524
+      },
+      "wta_188950": {
+        "match_date": "2027-01-01",
+        "tour": "WTA",
+        "tournament": "Brisbane International presented by ANZ",
+        "player_a": "Rebecca Sramkova",
+        "player_b": "Polina Kudermetova",
+        "best_bet_side": "B",
+        "best_bet_player": "Polina Kudermetova",
+        "best_ml": -124,
+        "best_ev": 0.1218
+      },
+      "wta_188957": {
+        "match_date": "2027-01-01",
+        "tour": "WTA",
+        "tournament": "Brisbane International presented by ANZ",
+        "player_a": "Katarzyna Kawa",
+        "player_b": "Jil Teichmann",
+        "best_bet_side": "A",
+        "best_bet_player": "Katarzyna Kawa",
+        "best_ml": 152,
+        "best_ev": 0.0584
+      },
+      "wta_188954": {
+        "match_date": "2027-01-01",
+        "tour": "WTA",
+        "tournament": "Brisbane International presented by ANZ",
+        "player_a": "Storm Hunter",
+        "player_b": "Zhang Shuai",
+        "best_bet_side": "A",
+        "best_bet_player": "Storm Hunter",
+        "best_ml": 145,
+        "best_ev": 0.1442
+      },
+      "wta_188959": {
+        "match_date": "2027-01-01",
+        "tour": "WTA",
+        "tournament": "Brisbane International presented by ANZ",
+        "player_a": "Teodora Kostovic",
+        "player_b": "Maria Timofeeva",
+        "best_bet_side": "A",
+        "best_bet_player": "Teodora Kostovic",
+        "best_ml": 211,
+        "best_ev": 0.0975
+      }
+    }
   }
 }
