@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 03:28 PM PST",
+  "updated_at": "2026-12-31 03:36 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,7 +102,7 @@
     },
     "nba": {
       "all": {
-        "w": 85,
+        "w": 86,
         "l": 94,
         "p": 0
       },
@@ -478,14 +478,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-31|Denver Nuggets|Minnesota Timberwolves": {
-        "game_date": "2026-12-31",
-        "away_name": "Denver Nuggets",
-        "home_name": "Minnesota Timberwolves",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -2.88
-      },
       "2026-12-31|Brooklyn Nets|Sacramento Kings": {
         "game_date": "2026-12-31",
         "away_name": "Brooklyn Nets",
@@ -500,7 +492,7 @@
         "home_name": "New Orleans Pelicans",
         "neutral": 0,
         "spread": -10.5,
-        "prediction": -14.78
+        "prediction": -13.42
       },
       "2026-12-31|Miami Heat|Oklahoma City Thunder": {
         "game_date": "2026-12-31",
