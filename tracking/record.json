@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 03:48 PM PST",
+  "updated_at": "2026-12-30 04:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -636,7 +636,7 @@
         "home_name": "Detroit Pistons",
         "neutral": 0,
         "spread": 10.5,
-        "prediction": 12.85
+        "prediction": 12.91
       },
       "2026-12-30|Washington Wizards|Toronto Raptors": {
         "game_date": "2026-12-30",
@@ -659,7 +659,7 @@
         "away_name": "Philadelphia 76ers",
         "home_name": "Phoenix Suns",
         "neutral": 0,
-        "spread": 4.5,
+        "spread": 3.5,
         "prediction": 5.81
       },
       "2026-12-30|New York Knicks|Utah Jazz": {
@@ -676,7 +676,7 @@
         "home_name": "Golden State Warriors",
         "neutral": 0,
         "spread": -4.5,
-        "prediction": -4.53
+        "prediction": -5.12
       }
     },
     "tennis": {}
