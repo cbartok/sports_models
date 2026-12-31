@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 12:02 PM PST",
+  "updated_at": "2026-12-31 12:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -715,8 +715,8 @@
         "away_name": "LA Clippers",
         "home_name": "Cleveland Cavaliers",
         "neutral": 0,
-        "spread": 11.5,
-        "prediction": 11.86
+        "spread": 10.5,
+        "prediction": 11.28
       },
       "2026-12-31|Orlando Magic|Indiana Pacers": {
         "game_date": "2026-12-31",
