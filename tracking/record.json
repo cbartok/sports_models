@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 08:08 AM PST",
+  "updated_at": "2026-12-31 08:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -179,7 +179,7 @@
         "away_name": "Austin Peay",
         "home_name": "Queens (NC)",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 7.5,
         "prediction": 7.48
       },
       "2026-12-31|Campbell|UNC Wilmington": {
@@ -567,7 +567,7 @@
         "away_name": "Baltimore",
         "home_name": "Cincinnati",
         "neutral": 0,
-        "spread": 11.5,
+        "spread": 10.5,
         "prediction": 7.49
       },
       "2027-01-02|Kansas City|LA Chargers": {

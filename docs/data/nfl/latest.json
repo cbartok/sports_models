@@ -7,7 +7,7 @@
       "away_name": "Baltimore",
       "home_name": "Cincinnati",
       "neutral": 0,
-      "spread": 11.5,
+      "spread": 10.5,
       "start_time_utc": "2027-01-01T01:15:00Z",
       "start_time_pt": "5:15 PM PT",
       "away_qb": "Jacoby Brissett",
@@ -16,7 +16,7 @@
       "starter_qb_questionable": false,
       "non_qb_inj_adj": 1.31,
       "prediction": 7.49,
-      "difference": -4.01,
+      "difference": -3.01,
       "away_injuries": [
         "C. Awuzie (CB, Out)",
         "R. Stanley (OT, Out)",
@@ -337,5 +337,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-31 08:08 AM PST"
+  "scores_updated_at": "2026-12-31 08:28 AM PST"
 }
