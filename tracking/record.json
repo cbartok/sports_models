@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 08:28 PM PST",
+  "updated_at": "2026-12-30 08:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,17 +102,17 @@
     },
     "nba": {
       "all": {
-        "w": 83,
+        "w": 84,
         "l": 89,
         "p": 0
       },
       "edge_1": {
-        "w": 56,
+        "w": 57,
         "l": 56,
         "p": 0
       },
       "edge_2": {
-        "w": 26,
+        "w": 27,
         "l": 33,
         "p": 0
       },
@@ -374,14 +374,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-30|Philadelphia 76ers|Phoenix Suns": {
-        "game_date": "2026-12-30",
-        "away_name": "Philadelphia 76ers",
-        "home_name": "Phoenix Suns",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 5.81
-      },
       "2026-12-30|New York Knicks|Utah Jazz": {
         "game_date": "2026-12-30",
         "away_name": "New York Knicks",
