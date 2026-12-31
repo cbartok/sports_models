@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:08 AM PST",
+  "updated_at": "2026-12-31 11:35 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -708,7 +708,7 @@
         "home_name": "Atlanta Hawks",
         "neutral": 0,
         "spread": 10.5,
-        "prediction": 10.64
+        "prediction": 9.73
       },
       "2026-12-31|LA Clippers|Cleveland Cavaliers": {
         "game_date": "2026-12-31",
@@ -716,7 +716,7 @@
         "home_name": "Cleveland Cavaliers",
         "neutral": 0,
         "spread": 11.5,
-        "prediction": 11.66
+        "prediction": 11.86
       },
       "2026-12-31|Orlando Magic|Indiana Pacers": {
         "game_date": "2026-12-31",
@@ -724,7 +724,7 @@
         "home_name": "Indiana Pacers",
         "neutral": 0,
         "spread": 1.5,
-        "prediction": 2.15
+        "prediction": 2.65
       },
       "2026-12-31|Denver Nuggets|Minnesota Timberwolves": {
         "game_date": "2026-12-31",
@@ -748,7 +748,7 @@
         "home_name": "New Orleans Pelicans",
         "neutral": 0,
         "spread": -10.5,
-        "prediction": -12.54
+        "prediction": -14.78
       },
       "2026-12-31|Miami Heat|Oklahoma City Thunder": {
         "game_date": "2026-12-31",
