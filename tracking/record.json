@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 10:35 AM PST",
+  "updated_at": "2026-12-31 10:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -187,7 +187,7 @@
         "away_name": "Campbell",
         "home_name": "UNC Wilmington",
         "neutral": 0,
-        "spread": 7.5,
+        "spread": 6.5,
         "prediction": 9.05
       },
       "2026-12-31|Drexel|William & Mary": {
@@ -195,7 +195,7 @@
         "away_name": "Drexel",
         "home_name": "William & Mary",
         "neutral": 0,
-        "spread": 9.5,
+        "spread": 10.5,
         "prediction": 6.67
       },
       "2026-12-31|Florida Gulf Coast|Central Arkansas": {
@@ -477,7 +477,7 @@
         "away_name": "Baylor",
         "home_name": "Missouri",
         "neutral": 1,
-        "spread": 2.5,
+        "spread": 3.0,
         "prediction": 3.65
       },
       "2026-12-31|Florida|Nebraska": {
@@ -723,7 +723,7 @@
         "away_name": "Orlando Magic",
         "home_name": "Indiana Pacers",
         "neutral": 0,
-        "spread": 2.5,
+        "spread": 1.5,
         "prediction": 2.15
       },
       "2026-12-31|Denver Nuggets|Minnesota Timberwolves": {

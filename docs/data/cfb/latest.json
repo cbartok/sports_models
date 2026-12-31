@@ -7,7 +7,7 @@
       "away_name": "Baylor",
       "home_name": "Missouri",
       "neutral": 1,
-      "spread": 2.5,
+      "spread": 3.0,
       "prediction": 3.65,
       "is_bowl": 1,
       "is_cfp": 0,
@@ -18,7 +18,7 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": 1.15,
+      "difference": 0.65,
       "start_time_utc": "2027-01-01T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "open_spread": 3.0,
@@ -55,7 +55,7 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "0:41 - 2nd",
+      "status_detail": "Halftime",
       "away_score": 7,
       "home_score": 8,
       "pick_result": null
@@ -287,5 +287,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-31 10:28 AM PST"
+  "scores_updated_at": "2026-12-31 10:48 AM PST"
 }
