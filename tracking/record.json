@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 12:44 PM PST",
+  "updated_at": "2026-12-31 12:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -25,7 +25,7 @@
     },
     "cfb": {
       "all": {
-        "w": 21,
+        "w": 22,
         "l": 23,
         "p": 0
       },
@@ -456,14 +456,6 @@
         "spread": 3.5,
         "prediction": 3.65
       },
-      "2026-12-31|Florida|Nebraska": {
-        "game_date": "2026-12-31",
-        "away_name": "Florida",
-        "home_name": "Nebraska",
-        "neutral": 1,
-        "spread": -1.5,
-        "prediction": -0.63
-      },
       "2026-12-31|SMU|UCLA": {
         "game_date": "2026-12-31",
         "away_name": "SMU",
@@ -699,7 +691,7 @@
         "away_name": "Denver Nuggets",
         "home_name": "Minnesota Timberwolves",
         "neutral": 0,
-        "spread": -1.5,
+        "spread": -2.5,
         "prediction": -2.88
       },
       "2026-12-31|Brooklyn Nets|Sacramento Kings": {
