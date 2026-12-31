@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 09:08 PM PST",
+  "updated_at": "2026-12-30 09:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,12 +103,12 @@
     "nba": {
       "all": {
         "w": 84,
-        "l": 90,
+        "l": 91,
         "p": 0
       },
       "edge_1": {
         "w": 57,
-        "l": 56,
+        "l": 57,
         "p": 0
       },
       "edge_2": {
@@ -364,16 +364,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-30|Houston Rockets|Golden State Warriors": {
-        "game_date": "2026-12-30",
-        "away_name": "Houston Rockets",
-        "home_name": "Golden State Warriors",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -7.38
-      }
-    },
+    "nba": {},
     "tennis": {}
   }
 }

@@ -193,8 +193,8 @@
       "start_time_utc": "2026-12-31T03:00:00Z",
       "start_time_pt": "7:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "10.6 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -222,8 +222,8 @@
         "Fred VanVleet (Out)",
         "Kevin Durant (Out)"
       ],
-      "pick_result": null
+      "pick_result": "L"
     }
   ],
-  "scores_updated_at": "2026-12-30 09:28 PM PST"
+  "scores_updated_at": "2026-12-30 09:48 PM PST"
 }
