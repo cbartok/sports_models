@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-30 06:35 PM PST",
+  "updated_at": "2026-12-30 06:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 535,
-        "l": 518,
+        "w": 537,
+        "l": 519,
         "p": 0
       },
       "edge_1": {
-        "w": 334,
-        "l": 328,
+        "w": 336,
+        "l": 329,
         "p": 0
       },
       "edge_2": {
-        "w": 167,
+        "w": 168,
         "l": 171,
         "p": 0
       },
@@ -102,22 +102,22 @@
     },
     "nba": {
       "all": {
-        "w": 82,
+        "w": 83,
         "l": 87,
         "p": 0
       },
       "edge_1": {
-        "w": 55,
+        "w": 56,
         "l": 55,
         "p": 0
       },
       "edge_2": {
-        "w": 25,
+        "w": 26,
         "l": 32,
         "p": 0
       },
       "edge_3": {
-        "w": 7,
+        "w": 8,
         "l": 14,
         "p": 0
       }
@@ -142,30 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-30|Saint Louis|Fordham": {
-        "game_date": "2026-12-30",
-        "away_name": "Saint Louis",
-        "home_name": "Fordham",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -5.72
-      },
-      "2026-12-30|Duke|Georgia Tech": {
-        "game_date": "2026-12-30",
-        "away_name": "Duke",
-        "home_name": "Georgia Tech",
-        "neutral": 0,
-        "spread": -21.5,
-        "prediction": -18.97
-      },
-      "2026-12-30|Tulane|UAB": {
-        "game_date": "2026-12-30",
-        "away_name": "Tulane",
-        "home_name": "UAB",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 2.88
-      },
       "2026-12-30|Colorado State|Wisconsin": {
         "game_date": "2026-12-30",
         "away_name": "Colorado State",
@@ -478,14 +454,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-30|New Orleans Pelicans|Detroit Pistons": {
-        "game_date": "2026-12-30",
-        "away_name": "New Orleans Pelicans",
-        "home_name": "Detroit Pistons",
-        "neutral": 0,
-        "spread": 9.5,
-        "prediction": 12.91
-      },
       "2026-12-30|Washington Wizards|Toronto Raptors": {
         "game_date": "2026-12-30",
         "away_name": "Washington Wizards",
@@ -523,7 +491,7 @@
         "away_name": "Houston Rockets",
         "home_name": "Golden State Warriors",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -5.5,
         "prediction": -5.05
       }
     },
