@@ -12,6 +12,7 @@ Data sources (all free, zero API keys):
 """
 
 from concurrent.futures import ThreadPoolExecutor, as_completed
+import re
 
 import numpy as np
 import pandas as pd
