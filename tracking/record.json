@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 04:05 PM PST",
+  "updated_at": "2026-12-30 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -25,22 +25,22 @@
     },
     "cfb": {
       "all": {
-        "w": 20,
+        "w": 21,
         "l": 22,
         "p": 0
       },
       "edge_1": {
-        "w": 18,
+        "w": 19,
         "l": 18,
         "p": 0
       },
       "edge_2": {
-        "w": 12,
+        "w": 13,
         "l": 16,
         "p": 0
       },
       "edge_3": {
-        "w": 9,
+        "w": 10,
         "l": 15,
         "p": 0
       }
@@ -299,7 +299,7 @@
         "away_name": "Duke",
         "home_name": "Georgia Tech",
         "neutral": 0,
-        "spread": -20.5,
+        "spread": -21.5,
         "prediction": -18.97
       },
       "2026-12-30|Tulane|UAB": {
@@ -392,14 +392,6 @@
       }
     },
     "cfb": {
-      "2026-12-30|Penn State|Kentucky": {
-        "game_date": "2026-12-30",
-        "away_name": "Penn State",
-        "home_name": "Kentucky",
-        "neutral": 1,
-        "spread": 3.0,
-        "prediction": -0.99
-      },
       "2026-12-31|Baylor|Missouri": {
         "game_date": "2026-12-31",
         "away_name": "Baylor",
@@ -635,7 +627,7 @@
         "away_name": "New Orleans Pelicans",
         "home_name": "Detroit Pistons",
         "neutral": 0,
-        "spread": 10.5,
+        "spread": 9.5,
         "prediction": 12.91
       },
       "2026-12-30|Washington Wizards|Toronto Raptors": {
