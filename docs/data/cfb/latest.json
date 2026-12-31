@@ -19,19 +19,24 @@
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
       "difference": 1.15,
-      "start_time_utc": "2027-01-01T00:30Z",
+      "start_time_utc": "2027-01-01T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "open_spread": 3.0,
       "spread_move": -0.5,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/31 - 7:30 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 31",
       "away_name": "Florida",
       "home_name": "Nebraska",
       "neutral": 1,
-      "spread": -2.5,
+      "spread": -1.5,
       "prediction": -0.63,
       "is_bowl": 1,
       "is_cfp": 0,
@@ -42,13 +47,18 @@
       "semi_home_team": "Florida",
       "semi_home_dist_mi": 108.0,
       "semi_home_adj": -0.78,
-      "difference": 1.87,
-      "start_time_utc": "2026-12-31T17:00Z",
+      "difference": 0.87,
+      "start_time_utc": "2026-12-31T17:00:00Z",
       "start_time_pt": "9:00 AM PT",
       "open_spread": -3.0,
       "spread_move": 0.5,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/31 - 12:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 31",
@@ -67,19 +77,24 @@
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
       "difference": 3.61,
-      "start_time_utc": "2026-12-31T19:00Z",
+      "start_time_utc": "2026-12-31T19:00:00Z",
       "start_time_pt": "11:00 AM PT",
       "open_spread": 4.5,
       "spread_move": 6.0,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/31 - 2:00 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Dec 31",
       "away_name": "USC",
       "home_name": "Ole Miss",
       "neutral": 1,
-      "spread": 3.5,
+      "spread": 6.0,
       "prediction": 3.77,
       "is_bowl": 1,
       "is_cfp": 0,
@@ -90,13 +105,18 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": 0.27,
-      "start_time_utc": "2026-12-31T20:45Z",
+      "difference": -2.23,
+      "start_time_utc": "2026-12-31T20:45:00Z",
       "start_time_pt": "12:45 PM PT",
       "open_spread": -1.5,
       "spread_move": 5.0,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [],
+      "game_state": "Preview",
+      "status_detail": "12/31 - 3:45 PM EST",
+      "away_score": null,
+      "home_score": null,
+      "pick_result": null
     },
     {
       "date": "Jan 1",
@@ -266,5 +286,6 @@
       "away_injuries": [],
       "home_injuries": []
     }
-  ]
+  ],
+  "scores_updated_at": "2026-12-31 08:08 AM PST"
 }
