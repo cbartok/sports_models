@@ -55,7 +55,7 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "12:39 - 2nd",
+      "status_detail": "4:37 - 2nd",
       "away_score": 7,
       "home_score": 5,
       "pick_result": null
@@ -94,7 +94,7 @@
       "away_name": "USC",
       "home_name": "Ole Miss",
       "neutral": 1,
-      "spread": 6.5,
+      "spread": 7.5,
       "prediction": 3.77,
       "is_bowl": 1,
       "is_cfp": 0,
@@ -105,7 +105,7 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": -2.73,
+      "difference": -3.73,
       "start_time_utc": "2026-12-31T20:45:00Z",
       "start_time_pt": "12:45 PM PT",
       "open_spread": -1.5,
@@ -287,5 +287,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-31 09:48 AM PST"
+  "scores_updated_at": "2026-12-31 10:08 AM PST"
 }

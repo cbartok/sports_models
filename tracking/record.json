@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 10:05 AM PST",
+  "updated_at": "2026-12-31 10:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -203,7 +203,7 @@
         "away_name": "Florida Gulf Coast",
         "home_name": "Central Arkansas",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 7.5,
         "prediction": 8.1
       },
       "2026-12-31|Louisiana-Monroe|Old Dominion": {
@@ -243,7 +243,7 @@
         "away_name": "Louisiana",
         "home_name": "Georgia Southern",
         "neutral": 0,
-        "spread": 1.5,
+        "spread": -1.5,
         "prediction": 0.04
       },
       "2026-12-31|Louisiana Tech|Coastal Carolina": {
@@ -307,7 +307,7 @@
         "away_name": "North Florida",
         "home_name": "Abilene Christian",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 7.5,
         "prediction": 5.49
       },
       "2026-12-31|Northeastern|College of Charleston": {
@@ -411,7 +411,7 @@
         "away_name": "UC-Irvine",
         "home_name": "Long Beach State",
         "neutral": 0,
-        "spread": -9.5,
+        "spread": -10.5,
         "prediction": -9.35
       },
       "2026-12-31|Western Kentucky|Kennesaw State": {
@@ -467,7 +467,7 @@
         "away_name": "UCSB",
         "home_name": "California Baptist",
         "neutral": 0,
-        "spread": -8.5,
+        "spread": -9.5,
         "prediction": -10.48
       }
     },
@@ -501,7 +501,7 @@
         "away_name": "USC",
         "home_name": "Ole Miss",
         "neutral": 1,
-        "spread": 6.5,
+        "spread": 7.5,
         "prediction": 3.77
       },
       "2027-01-02|Iowa State|LSU": {
