@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-30 07:05 PM PST",
+  "updated_at": "2026-12-30 07:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 537,
-        "l": 519,
+        "w": 539,
+        "l": 522,
         "p": 0
       },
       "edge_1": {
-        "w": 336,
-        "l": 329,
+        "w": 338,
+        "l": 331,
         "p": 0
       },
       "edge_2": {
-        "w": 168,
+        "w": 169,
         "l": 171,
         "p": 0
       },
       "edge_3": {
-        "w": 78,
+        "w": 79,
         "l": 75,
         "p": 0
       }
@@ -103,22 +103,22 @@
     "nba": {
       "all": {
         "w": 83,
-        "l": 87,
+        "l": 89,
         "p": 0
       },
       "edge_1": {
         "w": 56,
-        "l": 55,
+        "l": 56,
         "p": 0
       },
       "edge_2": {
         "w": 26,
-        "l": 32,
+        "l": 33,
         "p": 0
       },
       "edge_3": {
         "w": 8,
-        "l": 14,
+        "l": 15,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-30|Colorado State|Wisconsin": {
-        "game_date": "2026-12-30",
-        "away_name": "Colorado State",
-        "home_name": "Wisconsin",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 9.66
-      },
       "2026-12-30|George Washington|Loyola (IL)": {
         "game_date": "2026-12-30",
         "away_name": "George Washington",
@@ -158,14 +150,6 @@
         "spread": -4.5,
         "prediction": -2.75
       },
-      "2026-12-30|Louisville|Virginia Tech": {
-        "game_date": "2026-12-30",
-        "away_name": "Louisville",
-        "home_name": "Virginia Tech",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -0.46
-      },
       "2026-12-30|South Florida|Tulsa": {
         "game_date": "2026-12-30",
         "away_name": "South Florida",
@@ -173,30 +157,6 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 4.1
-      },
-      "2026-12-30|Stetson|Little Rock": {
-        "game_date": "2026-12-30",
-        "away_name": "Stetson",
-        "home_name": "Little Rock",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 4.09
-      },
-      "2026-12-30|VCU|St. Bonaventure": {
-        "game_date": "2026-12-30",
-        "away_name": "VCU",
-        "home_name": "St. Bonaventure",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -7.42
-      },
-      "2026-12-30|Xavier|Georgetown": {
-        "game_date": "2026-12-30",
-        "away_name": "Xavier",
-        "home_name": "Georgetown",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -3.01
       },
       "2026-12-30|Lindenwood|SIU-Edwardsville": {
         "game_date": "2026-12-30",
@@ -454,22 +414,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-30|Washington Wizards|Toronto Raptors": {
-        "game_date": "2026-12-30",
-        "away_name": "Washington Wizards",
-        "home_name": "Toronto Raptors",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 1.87
-      },
-      "2026-12-30|Boston Celtics|Chicago Bulls": {
-        "game_date": "2026-12-30",
-        "away_name": "Boston Celtics",
-        "home_name": "Chicago Bulls",
-        "neutral": 0,
-        "spread": -12.5,
-        "prediction": -11.74
-      },
       "2026-12-30|Philadelphia 76ers|Phoenix Suns": {
         "game_date": "2026-12-30",
         "away_name": "Philadelphia 76ers",

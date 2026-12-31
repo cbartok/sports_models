@@ -47,8 +47,8 @@
       "start_time_utc": "2026-12-31T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "29.6 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -77,7 +77,7 @@
         "Justin Champagnie (Out)",
         "Will Riley (Out)"
       ],
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "espn_id": "401910222",
@@ -86,8 +86,8 @@
       "start_time_utc": "2026-12-31T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "6:45 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -95,8 +95,8 @@
       "home_abbr": "CHI",
       "away_name": "Boston Celtics",
       "home_name": "Chicago Bulls",
-      "away_score": 103,
-      "home_score": 90,
+      "away_score": 115,
+      "home_score": 100,
       "spread": -12.5,
       "prediction": -11.74,
       "difference": 0.76,
@@ -110,7 +110,7 @@
         "Jalen Smith (Out)"
       ],
       "away_injuries": [],
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "espn_id": "401910223",
@@ -120,7 +120,7 @@
       "start_time_pt": "6:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "9:45 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -128,8 +128,8 @@
       "home_abbr": "PHX",
       "away_name": "Philadelphia 76ers",
       "home_name": "Phoenix Suns",
-      "away_score": 58,
-      "home_score": 55,
+      "away_score": 65,
+      "home_score": 64,
       "spread": 3.5,
       "prediction": 5.81,
       "difference": 2.31,
@@ -156,7 +156,7 @@
       "start_time_pt": "6:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "3:22 - 2nd",
+      "status_detail": "Halftime",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -164,8 +164,8 @@
       "home_abbr": "UTA",
       "away_name": "New York Knicks",
       "home_name": "Utah Jazz",
-      "away_score": 61,
-      "home_score": 49,
+      "away_score": 67,
+      "home_score": 57,
       "spread": -5.5,
       "prediction": -6.18,
       "difference": -0.68,
@@ -193,8 +193,8 @@
       "start_time_utc": "2026-12-31T03:00:00Z",
       "start_time_pt": "7:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/30 - 10:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "3:16 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -202,8 +202,8 @@
       "home_abbr": "GSW",
       "away_name": "Houston Rockets",
       "home_name": "Golden State Warriors",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 20,
+      "home_score": 21,
       "spread": -5.5,
       "prediction": -7.38,
       "difference": -1.88,
@@ -225,5 +225,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-30 07:08 PM PST"
+  "scores_updated_at": "2026-12-30 07:28 PM PST"
 }
