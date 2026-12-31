@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 12:35 PM PST",
+  "updated_at": "2026-12-31 12:44 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -552,7 +552,7 @@
         "home_name": "LA Chargers",
         "neutral": 0,
         "spread": -7.5,
-        "prediction": -7.12
+        "prediction": -6.13
       },
       "2027-01-02|Washington|Jacksonville": {
         "game_date": "2027-01-02",
@@ -560,14 +560,14 @@
         "home_name": "Jacksonville",
         "neutral": 0,
         "spread": 6.5,
-        "prediction": 9.05
+        "prediction": 9.82
       },
       "2027-01-03|Buffalo|Miami": {
         "game_date": "2027-01-03",
         "away_name": "Buffalo",
         "home_name": "Miami",
         "neutral": 0,
-        "spread": -15.5,
+        "spread": -16.5,
         "prediction": -13.55
       },
       "2027-01-03|Denver|New England": {
@@ -576,14 +576,14 @@
         "home_name": "New England",
         "neutral": 0,
         "spread": -2.5,
-        "prediction": -3.23
+        "prediction": -2.76
       },
       "2027-01-03|Detroit|Chicago": {
         "game_date": "2027-01-03",
         "away_name": "Detroit",
         "home_name": "Chicago",
         "neutral": 0,
-        "spread": 5.5,
+        "spread": 6.0,
         "prediction": 0.35
       },
       "2027-01-03|Indianapolis|Cleveland": {
@@ -591,7 +591,7 @@
         "away_name": "Indianapolis",
         "home_name": "Cleveland",
         "neutral": 0,
-        "spread": 6.0,
+        "spread": 6.5,
         "prediction": 3.21
       },
       "2027-01-03|LA Rams|Tampa Bay": {
@@ -607,15 +607,15 @@
         "away_name": "Las Vegas",
         "home_name": "Arizona",
         "neutral": 0,
-        "spread": -6.0,
-        "prediction": -3.57
+        "spread": -5.5,
+        "prediction": -4.69
       },
       "2027-01-03|Minnesota|NY Jets": {
         "game_date": "2027-01-03",
         "away_name": "Minnesota",
         "home_name": "NY Jets",
         "neutral": 0,
-        "spread": -4.5,
+        "spread": -3.5,
         "prediction": 0.89
       },
       "2027-01-03|NY Giants|Dallas": {
@@ -623,7 +623,7 @@
         "away_name": "NY Giants",
         "home_name": "Dallas",
         "neutral": 0,
-        "spread": 2.5,
+        "spread": 3.0,
         "prediction": 3.94
       },
       "2027-01-03|New Orleans|Atlanta": {
@@ -640,7 +640,7 @@
         "home_name": "San Francisco",
         "neutral": 0,
         "spread": 16.5,
-        "prediction": 15.92
+        "prediction": 17.43
       },
       "2027-01-03|Pittsburgh|Tennessee": {
         "game_date": "2027-01-03",
@@ -648,7 +648,7 @@
         "home_name": "Tennessee",
         "neutral": 0,
         "spread": -2.5,
-        "prediction": 5.19
+        "prediction": 0.98
       },
       "2027-01-03|Seattle|Carolina": {
         "game_date": "2027-01-03",
