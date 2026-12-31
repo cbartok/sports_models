@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30 05:05 PM PST",
+  "updated_at": "2026-12-30 05:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 530,
-        "l": 505,
+        "l": 507,
         "p": 0
       },
       "edge_1": {
         "w": 331,
-        "l": 320,
+        "l": 321,
         "p": 0
       },
       "edge_2": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-30|Akron|UMass": {
-        "game_date": "2026-12-30",
-        "away_name": "Akron",
-        "home_name": "UMass",
-        "neutral": 0,
-        "spread": -3.5,
-        "prediction": -2.97
-      },
       "2026-12-30|ETSU|Mercer": {
         "game_date": "2026-12-30",
         "away_name": "ETSU",
@@ -165,14 +157,6 @@
         "neutral": 0,
         "spread": -6.5,
         "prediction": -7.88
-      },
-      "2026-12-30|Northern Illinois|Youngstown State": {
-        "game_date": "2026-12-30",
-        "away_name": "Northern Illinois",
-        "home_name": "Youngstown State",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -0.95
       },
       "2026-12-30|St. John's (NY)|Providence": {
         "game_date": "2026-12-30",
