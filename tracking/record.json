@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 05:03 AM PST",
+  "updated_at": "2026-12-31 05:04 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -567,8 +567,8 @@
         "away_name": "Baltimore",
         "home_name": "Cincinnati",
         "neutral": 0,
-        "spread": 10.5,
-        "prediction": 6.18
+        "spread": 11.5,
+        "prediction": 7.49
       },
       "2027-01-02|Kansas City|LA Chargers": {
         "game_date": "2027-01-02",
@@ -591,7 +591,7 @@
         "away_name": "Buffalo",
         "home_name": "Miami",
         "neutral": 0,
-        "spread": -17.5,
+        "spread": -15.5,
         "prediction": -13.55
       },
       "2027-01-03|Denver|New England": {
@@ -600,7 +600,7 @@
         "home_name": "New England",
         "neutral": 0,
         "spread": -2.5,
-        "prediction": -2.76
+        "prediction": -3.23
       },
       "2027-01-03|Detroit|Chicago": {
         "game_date": "2027-01-03",
@@ -615,8 +615,8 @@
         "away_name": "Indianapolis",
         "home_name": "Cleveland",
         "neutral": 0,
-        "spread": 4.5,
-        "prediction": 3.57
+        "spread": 6.0,
+        "prediction": 3.21
       },
       "2027-01-03|LA Rams|Tampa Bay": {
         "game_date": "2027-01-03",
@@ -624,7 +624,7 @@
         "home_name": "Tampa Bay",
         "neutral": 0,
         "spread": -3.5,
-        "prediction": -2.16
+        "prediction": -1.73
       },
       "2027-01-03|Las Vegas|Arizona": {
         "game_date": "2027-01-03",
@@ -647,7 +647,7 @@
         "away_name": "NY Giants",
         "home_name": "Dallas",
         "neutral": 0,
-        "spread": 3.5,
+        "spread": 2.5,
         "prediction": 3.94
       },
       "2027-01-03|New Orleans|Atlanta": {
@@ -655,7 +655,7 @@
         "away_name": "New Orleans",
         "home_name": "Atlanta",
         "neutral": 0,
-        "spread": -3.0,
+        "spread": -2.5,
         "prediction": -0.56
       },
       "2027-01-03|Philadelphia|San Francisco": {
@@ -664,7 +664,7 @@
         "home_name": "San Francisco",
         "neutral": 0,
         "spread": 16.5,
-        "prediction": 15.52
+        "prediction": 15.92
       },
       "2027-01-03|Pittsburgh|Tennessee": {
         "game_date": "2027-01-03",
