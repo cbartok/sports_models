@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-30 05:08 PM PST",
+  "updated_at": "2026-12-30 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 530,
-        "l": 507,
+        "w": 531,
+        "l": 511,
         "p": 0
       },
       "edge_1": {
-        "w": 331,
-        "l": 321,
+        "w": 332,
+        "l": 324,
         "p": 0
       },
       "edge_2": {
         "w": 165,
-        "l": 166,
+        "l": 168,
         "p": 0
       },
       "edge_3": {
         "w": 77,
-        "l": 73,
+        "l": 74,
         "p": 0
       }
     },
@@ -142,46 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-30|ETSU|Mercer": {
-        "game_date": "2026-12-30",
-        "away_name": "ETSU",
-        "home_name": "Mercer",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.12
-      },
-      "2026-12-30|Furman|VMI": {
-        "game_date": "2026-12-30",
-        "away_name": "Furman",
-        "home_name": "VMI",
-        "neutral": 0,
-        "spread": -6.5,
-        "prediction": -7.88
-      },
-      "2026-12-30|St. John's (NY)|Providence": {
-        "game_date": "2026-12-30",
-        "away_name": "St. John's (NY)",
-        "home_name": "Providence",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -5.08
-      },
-      "2026-12-30|Tennessee Tech|Wofford": {
-        "game_date": "2026-12-30",
-        "away_name": "Tennessee Tech",
-        "home_name": "Wofford",
-        "neutral": 0,
-        "spread": -10.5,
-        "prediction": -9.08
-      },
-      "2026-12-30|USC|Purdue": {
-        "game_date": "2026-12-30",
-        "away_name": "USC",
-        "home_name": "Purdue",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": -0.77
-      },
       "2026-12-30|Colgate|Bucknell": {
         "game_date": "2026-12-30",
         "away_name": "Colgate",
