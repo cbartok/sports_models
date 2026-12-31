@@ -112,10 +112,10 @@
       "spread_move": 5.0,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "12/31 - 3:45 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "5:10 - 1st",
+      "away_score": 7,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -287,5 +287,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-31 12:48 PM PST"
+  "scores_updated_at": "2026-12-31 01:08 PM PST"
 }

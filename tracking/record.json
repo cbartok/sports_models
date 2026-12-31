@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-31 01:05 PM PST",
+  "updated_at": "2026-12-31 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 542,
-        "l": 527,
+        "w": 543,
+        "l": 531,
         "p": 0
       },
       "edge_1": {
         "w": 339,
-        "l": 334,
+        "l": 336,
         "p": 0
       },
       "edge_2": {
         "w": 169,
-        "l": 172,
+        "l": 173,
         "p": 0
       },
       "edge_3": {
         "w": 79,
-        "l": 75,
+        "l": 76,
         "p": 0
       }
     },
@@ -150,14 +150,6 @@
         "spread": 2.5,
         "prediction": 5.3
       },
-      "2026-12-31|Austin Peay|Queens (NC)": {
-        "game_date": "2026-12-31",
-        "away_name": "Austin Peay",
-        "home_name": "Queens (NC)",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 7.48
-      },
       "2026-12-31|Campbell|UNC Wilmington": {
         "game_date": "2026-12-31",
         "away_name": "Campbell",
@@ -166,30 +158,6 @@
         "spread": 6.5,
         "prediction": 9.05
       },
-      "2026-12-31|Drexel|William & Mary": {
-        "game_date": "2026-12-31",
-        "away_name": "Drexel",
-        "home_name": "William & Mary",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 6.67
-      },
-      "2026-12-31|Florida Gulf Coast|Central Arkansas": {
-        "game_date": "2026-12-31",
-        "away_name": "Florida Gulf Coast",
-        "home_name": "Central Arkansas",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 8.1
-      },
-      "2026-12-31|Louisiana-Monroe|Old Dominion": {
-        "game_date": "2026-12-31",
-        "away_name": "Louisiana-Monroe",
-        "home_name": "Old Dominion",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 12.96
-      },
       "2026-12-31|North Alabama|Bellarmine": {
         "game_date": "2026-12-31",
         "away_name": "North Alabama",
@@ -197,14 +165,6 @@
         "neutral": 0,
         "spread": 4.5,
         "prediction": 6.78
-      },
-      "2026-12-31|North Carolina A&T|Elon": {
-        "game_date": "2026-12-31",
-        "away_name": "North Carolina A&T",
-        "home_name": "Elon",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 7.97
       },
       "2026-12-31|Jacksonville|UT Arlington": {
         "game_date": "2026-12-31",
@@ -387,7 +347,7 @@
         "away_name": "UC-Irvine",
         "home_name": "Long Beach State",
         "neutral": 0,
-        "spread": -10.5,
+        "spread": -9.5,
         "prediction": -9.35
       },
       "2026-12-31|Western Kentucky|Kennesaw State": {
