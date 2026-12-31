@@ -354,34 +354,52 @@ class NflDataLayer:
                 return (q_low in qbs) or (q_last in qbs)
         return False
 
-    def _fetch_espn_backup_qb(self, team_espn_id, canonical_team, starter_qb_name, espn_qb_statuses):
-        """Return (backup_display_name, backup_shrunk_epa) from ESPN's live depth chart (falls back to QB_PRIOR_EPA)."""
+    def _fetch_espn_qb_depth_chart(self, team_espn_id):
+        """Return ordered list of QB display names from ESPN's live depth chart (cached per team)."""
         if not team_espn_id:
-            return "", QB_PRIOR_EPA
+            return []
+        cache = getattr(self, "_espn_qb_dc_cache", None)
+        if cache is None:
+            cache = {}
+            self._espn_qb_dc_cache = cache
+        tid = str(team_espn_id)
+        if tid in cache:
+            return cache[tid]
+        qbs = []
         try:
-            url = f"{ESPN_NFL_BASE_URL}/teams/{team_espn_id}/depthcharts"
+            url = f"{ESPN_NFL_BASE_URL}/teams/{tid}/depthcharts"
             data = self.session.get(url, timeout=10).json()
-            starter_norm = "".join(ch for ch in str(starter_qb_name).lower() if ch.isalnum())
-            starter_last = str(starter_qb_name).strip().lower().split()[-1] if starter_qb_name else ""
-            qb_by_name = getattr(self, "_qb_latest_by_name", {})
             for item in data.get("items", []) or data.get("depthchart", []):
                 pos_map = item.get("positions", {})
                 if "qb" not in pos_map:
                     continue
                 for ath in pos_map["qb"].get("athletes", []):
                     bname = str(ath.get("displayName") or "").strip()
-                    if not bname:
-                        continue
-                    bnorm = "".join(ch for ch in bname.lower() if ch.isalnum())
-                    blast = bname.lower().split()[-1]
-                    if bnorm == starter_norm or (starter_last and blast == starter_last):
-                        continue
-                    bst = self._get_qb_status(canonical_team, bname, espn_qb_statuses)
-                    if bst in ("Out", "Doubtful"):
-                        continue
-                    return bname, float(qb_by_name.get(bnorm, QB_PRIOR_EPA))
+                    if bname and bname not in qbs:
+                        qbs.append(bname)
+                if qbs:
+                    break
         except Exception:
             pass
+        cache[tid] = qbs
+        return qbs
+
+    def _fetch_espn_backup_qb(self, team_espn_id, canonical_team, starter_qb_name, espn_qb_statuses):
+        """Return (backup_display_name, backup_shrunk_epa) from ESPN's live depth chart (falls back to QB_PRIOR_EPA)."""
+        if not team_espn_id:
+            return "", QB_PRIOR_EPA
+        starter_norm = "".join(ch for ch in str(starter_qb_name).lower() if ch.isalnum())
+        starter_last = str(starter_qb_name).strip().lower().split()[-1] if starter_qb_name else ""
+        qb_by_name = getattr(self, "_qb_latest_by_name", {})
+        for bname in self._fetch_espn_qb_depth_chart(team_espn_id):
+            bnorm = "".join(ch for ch in bname.lower() if ch.isalnum())
+            blast = bname.lower().split()[-1]
+            if bnorm == starter_norm or (starter_last and blast == starter_last):
+                continue
+            bst = self._get_qb_status(canonical_team, bname, espn_qb_statuses)
+            if bst in ("Out", "Doubtful"):
+                continue
+            return bname, float(qb_by_name.get(bnorm, QB_PRIOR_EPA))
         return "", QB_PRIOR_EPA
 
     def create_dataframe(self, start_day, end_day, include_completed=False):
@@ -462,6 +480,35 @@ class NflDataLayer:
 
             hqb = qb_lookup.get((hqb_id, season, wk), qb_latest.get(hqb_id, QB_PRIOR_EPA))
             aqb = qb_lookup.get((aqb_id, season, wk), qb_latest.get(aqb_id, QB_PRIOR_EPA))
+
+            # For upcoming games, prefer ESPN's live depth chart QB1 to catch healthy coach benchings
+            # (e.g., Will Howard -> Drew Allar) and starters returning from injury.
+            if not bool(g.get("completed", False)):
+                qb_by_name = getattr(self, "_qb_latest_by_name", {})
+                for side_is_home in (True, False):
+                    tid = g.get("home_espn_id", "") if side_is_home else g.get("away_espn_id", "")
+                    tname = g["home_name"] if side_is_home else g["away_name"]
+                    cur_name = hqb_name if side_is_home else aqb_name
+                    dc_qbs = self._fetch_espn_qb_depth_chart(tid)
+                    if not dc_qbs:
+                        continue
+                    dc_qb1 = dc_qbs[0]
+                    def _strip_suf(s):
+                        return re.sub(r"\b(jr|sr|ii|iii|iv)\b\.?", "", str(s or "").lower()).strip()
+                    dc_clean = _strip_suf(dc_qb1)
+                    cur_clean = _strip_suf(cur_name)
+                    dc_norm = "".join(ch for ch in dc_clean if ch.isalnum())
+                    cur_norm = "".join(ch for ch in cur_clean if ch.isalnum())
+                    dc_last = dc_clean.split()[-1] if dc_clean else ""
+                    cur_last = cur_clean.split()[-1] if cur_clean else ""
+                    if dc_norm != cur_norm and (not cur_last or dc_last != cur_last):
+                        new_epa = float(qb_by_name.get(dc_norm, qb_by_name.get("".join(ch for ch in dc_qb1.lower() if ch.isalnum()), QB_PRIOR_EPA)))
+                        print(f"  [QB Depth Chart] {tname}: {cur_name} -> {dc_qb1} (EPA={new_epa:+.4f})")
+                        if side_is_home:
+                            hqb_name, hqb = dc_qb1, new_epa
+                        else:
+                            aqb_name, aqb = dc_qb1, new_epa
+
             h_qb_status = self._get_qb_status(g["home_name"], hqb_name, espn_qb_statuses)
             a_qb_status = self._get_qb_status(g["away_name"], aqb_name, espn_qb_statuses)
             h_starter_out = h_qb_status in ("Out", "Doubtful")
