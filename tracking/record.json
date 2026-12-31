@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-31 02:35 PM PST",
+  "updated_at": "2026-12-31 02:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 547,
-        "l": 533,
+        "w": 548,
+        "l": 534,
         "p": 0
       },
       "edge_1": {
-        "w": 342,
+        "w": 343,
         "l": 338,
         "p": 0
       },
@@ -25,22 +25,22 @@
     },
     "cfb": {
       "all": {
-        "w": 22,
+        "w": 23,
         "l": 23,
         "p": 0
       },
       "edge_1": {
-        "w": 19,
+        "w": 20,
         "l": 18,
         "p": 0
       },
       "edge_2": {
-        "w": 13,
+        "w": 14,
         "l": 16,
         "p": 0
       },
       "edge_3": {
-        "w": 10,
+        "w": 11,
         "l": 15,
         "p": 0
       }
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-31|Louisiana|Georgia Southern": {
-        "game_date": "2026-12-31",
-        "away_name": "Louisiana",
-        "home_name": "Georgia Southern",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.04
-      },
-      "2026-12-31|Missouri State|Sam Houston State": {
-        "game_date": "2026-12-31",
-        "away_name": "Missouri State",
-        "home_name": "Sam Houston State",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 13.85
-      },
       "2026-12-31|Cal State Bakersfield|Utah Valley": {
         "game_date": "2026-12-31",
         "away_name": "Cal State Bakersfield",
@@ -315,7 +299,7 @@
         "away_name": "UConn",
         "home_name": "Butler",
         "neutral": 0,
-        "spread": -9.5,
+        "spread": -10.5,
         "prediction": -10.7
       },
       "2026-12-31|Cornell|Gonzaga": {
@@ -347,7 +331,7 @@
         "away_name": "Tennessee State",
         "home_name": "Southern Indiana",
         "neutral": 0,
-        "spread": -9.5,
+        "spread": -8.5,
         "prediction": -7.68
       },
       "2026-12-31|UCSB|California Baptist": {
@@ -367,14 +351,6 @@
         "neutral": 1,
         "spread": 3.5,
         "prediction": 3.65
-      },
-      "2026-12-31|SMU|UCLA": {
-        "game_date": "2026-12-31",
-        "away_name": "SMU",
-        "home_name": "UCLA",
-        "neutral": 1,
-        "spread": 10.5,
-        "prediction": 14.11
       },
       "2026-12-31|USC|Ole Miss": {
         "game_date": "2026-12-31",
