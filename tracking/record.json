@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-31 02:08 PM PST",
+  "updated_at": "2026-12-31 02:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 546,
-        "l": 532,
+        "w": 547,
+        "l": 533,
         "p": 0
       },
       "edge_1": {
-        "w": 341,
-        "l": 337,
+        "w": 342,
+        "l": 338,
         "p": 0
       },
       "edge_2": {
@@ -102,13 +102,13 @@
     },
     "nba": {
       "all": {
-        "w": 84,
-        "l": 92,
+        "w": 85,
+        "l": 94,
         "p": 0
       },
       "edge_1": {
         "w": 57,
-        "l": 57,
+        "l": 59,
         "p": 0
       },
       "edge_2": {
@@ -149,22 +149,6 @@
         "neutral": 0,
         "spread": -1.5,
         "prediction": 0.04
-      },
-      "2026-12-31|Louisiana Tech|Coastal Carolina": {
-        "game_date": "2026-12-31",
-        "away_name": "Louisiana Tech",
-        "home_name": "Coastal Carolina",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.23
-      },
-      "2026-12-31|West Georgia|Lipscomb": {
-        "game_date": "2026-12-31",
-        "away_name": "West Georgia",
-        "home_name": "Lipscomb",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 6.62
       },
       "2026-12-31|Missouri State|Sam Houston State": {
         "game_date": "2026-12-31",
@@ -590,30 +574,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-31|Milwaukee Bucks|Atlanta Hawks": {
-        "game_date": "2026-12-31",
-        "away_name": "Milwaukee Bucks",
-        "home_name": "Atlanta Hawks",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 9.73
-      },
-      "2026-12-31|LA Clippers|Cleveland Cavaliers": {
-        "game_date": "2026-12-31",
-        "away_name": "LA Clippers",
-        "home_name": "Cleveland Cavaliers",
-        "neutral": 0,
-        "spread": 10.5,
-        "prediction": 11.28
-      },
-      "2026-12-31|Orlando Magic|Indiana Pacers": {
-        "game_date": "2026-12-31",
-        "away_name": "Orlando Magic",
-        "home_name": "Indiana Pacers",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.65
-      },
       "2026-12-31|Denver Nuggets|Minnesota Timberwolves": {
         "game_date": "2026-12-31",
         "away_name": "Denver Nuggets",
