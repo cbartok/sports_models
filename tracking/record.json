@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 08:28 AM PST",
+  "updated_at": "2026-12-31 08:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -163,7 +163,7 @@
         "away_name": "Troy",
         "home_name": "Appalachian State",
         "neutral": 0,
-        "spread": 7.5,
+        "spread": 8.5,
         "prediction": 9.1
       },
       "2026-12-31|Arkansas State|James Madison": {
@@ -467,7 +467,7 @@
         "away_name": "UCSB",
         "home_name": "California Baptist",
         "neutral": 0,
-        "spread": -9.5,
+        "spread": -8.5,
         "prediction": -10.48
       }
     },
@@ -501,7 +501,7 @@
         "away_name": "USC",
         "home_name": "Ole Miss",
         "neutral": 1,
-        "spread": 6.0,
+        "spread": 6.5,
         "prediction": 3.77
       },
       "2027-01-02|Iowa State|LSU": {
