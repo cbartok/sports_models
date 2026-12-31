@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:05 AM PST",
+  "updated_at": "2026-12-31 11:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -267,7 +267,7 @@
         "away_name": "Missouri State",
         "home_name": "Sam Houston State",
         "neutral": 0,
-        "spread": 14.5,
+        "spread": 13.5,
         "prediction": 13.85
       },
       "2026-12-31|Cal State Bakersfield|Utah Valley": {
@@ -477,7 +477,7 @@
         "away_name": "Baylor",
         "home_name": "Missouri",
         "neutral": 1,
-        "spread": 3.0,
+        "spread": 3.5,
         "prediction": 3.65
       },
       "2026-12-31|Florida|Nebraska": {
