@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 05:01 AM PST",
+  "updated_at": "2026-12-31 05:03 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -478,7 +478,7 @@
         "home_name": "Missouri",
         "neutral": 1,
         "spread": 2.5,
-        "prediction": 3.73
+        "prediction": 3.65
       },
       "2026-12-31|Florida|Nebraska": {
         "game_date": "2026-12-31",
@@ -486,15 +486,15 @@
         "home_name": "Nebraska",
         "neutral": 1,
         "spread": -2.5,
-        "prediction": -0.5
+        "prediction": -0.63
       },
       "2026-12-31|SMU|UCLA": {
         "game_date": "2026-12-31",
         "away_name": "SMU",
         "home_name": "UCLA",
         "neutral": 1,
-        "spread": 8.5,
-        "prediction": 13.95
+        "spread": 10.5,
+        "prediction": 14.11
       },
       "2026-12-31|USC|Ole Miss": {
         "game_date": "2026-12-31",
@@ -502,15 +502,15 @@
         "home_name": "Ole Miss",
         "neutral": 1,
         "spread": 3.5,
-        "prediction": 3.75
+        "prediction": 3.77
       },
       "2027-01-02|Iowa State|LSU": {
         "game_date": "2027-01-02",
         "away_name": "Iowa State",
         "home_name": "LSU",
         "neutral": 1,
-        "spread": 6.5,
-        "prediction": 15.28
+        "spread": 7.0,
+        "prediction": 14.78
       },
       "2027-01-02|Memphis|Louisiana Tech": {
         "game_date": "2027-01-02",
@@ -518,7 +518,7 @@
         "home_name": "Louisiana Tech",
         "neutral": 1,
         "spread": -10.5,
-        "prediction": -3.3
+        "prediction": -3.28
       },
       "2027-01-02|Ohio|North Dakota State": {
         "game_date": "2027-01-02",
@@ -526,7 +526,7 @@
         "home_name": "North Dakota State",
         "neutral": 1,
         "spread": 10.0,
-        "prediction": 12.38
+        "prediction": 12.39
       },
       "2027-01-02|Oklahoma|Wisconsin": {
         "game_date": "2027-01-02",
@@ -534,7 +534,7 @@
         "home_name": "Wisconsin",
         "neutral": 1,
         "spread": -2.5,
-        "prediction": 0.32
+        "prediction": 0.31
       },
       "2027-01-01|Brigham Young|Georgia": {
         "game_date": "2027-01-01",
@@ -542,7 +542,7 @@
         "home_name": "Georgia",
         "neutral": 1,
         "spread": 17.5,
-        "prediction": 19.91
+        "prediction": 19.94
       },
       "2027-01-01|Iowa|Notre Dame": {
         "game_date": "2027-01-01",
@@ -550,7 +550,7 @@
         "home_name": "Notre Dame",
         "neutral": 1,
         "spread": 10.0,
-        "prediction": 9.54
+        "prediction": 9.46
       },
       "2027-01-01|Texas|Wake Forest": {
         "game_date": "2027-01-01",
@@ -558,7 +558,7 @@
         "home_name": "Wake Forest",
         "neutral": 1,
         "spread": -3.5,
-        "prediction": -0.34
+        "prediction": -0.56
       }
     },
     "nfl": {
