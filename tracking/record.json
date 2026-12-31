@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30 08:08 PM PST",
+  "updated_at": "2026-12-30 08:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 540,
-        "l": 524,
+        "l": 525,
         "p": 0
       },
       "edge_1": {
         "w": 338,
-        "l": 332,
+        "l": 333,
         "p": 0
       },
       "edge_2": {
@@ -26,7 +26,7 @@
     "cfb": {
       "all": {
         "w": 21,
-        "l": 22,
+        "l": 23,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-30|Lindenwood|SIU-Edwardsville": {
-        "game_date": "2026-12-30",
-        "away_name": "Lindenwood",
-        "home_name": "SIU-Edwardsville",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 3.62
-      },
       "2026-12-30|East Carolina|Memphis": {
         "game_date": "2026-12-30",
         "away_name": "East Carolina",
@@ -223,14 +215,6 @@
         "neutral": 1,
         "spread": -2.5,
         "prediction": 0.32
-      },
-      "2026-12-30|Miami (FL)|Utah": {
-        "game_date": "2026-12-30",
-        "away_name": "Miami (FL)",
-        "home_name": "Utah",
-        "neutral": 1,
-        "spread": -1.5,
-        "prediction": -1.97
       },
       "2027-01-01|Brigham Young|Georgia": {
         "game_date": "2027-01-01",

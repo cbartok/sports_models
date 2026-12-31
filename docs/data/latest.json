@@ -861,11 +861,11 @@
       "difference": -1.88,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "0:00 - 2nd",
+      "game_state": "Final",
+      "status_detail": "Final",
       "away_score": 62,
       "home_score": 74,
-      "pick_result": null
+      "pick_result": "L"
     },
     {
       "date": "Dec 30",
@@ -904,11 +904,11 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "16:05 - 2nd",
-      "away_score": 36,
-      "home_score": 52,
+      "status_detail": "10:06 - 2nd",
+      "away_score": 47,
+      "home_score": 60,
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-30 08:08 PM PST"
+  "scores_updated_at": "2026-12-30 08:28 PM PST"
 }
