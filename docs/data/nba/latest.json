@@ -10,8 +10,8 @@
       "start_time_utc": "2026-12-31T00:00:00Z",
       "start_time_pt": "4:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "12/30 - 7:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "3:30 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "DET",
       "away_name": "New Orleans Pelicans",
       "home_name": "Detroit Pistons",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 13,
+      "home_score": 21,
       "spread": 9.5,
       "prediction": 12.91,
       "difference": 3.41,
@@ -226,5 +226,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-30 04:08 PM PST"
+  "scores_updated_at": "2026-12-30 04:28 PM PST"
 }
