@@ -7,7 +7,7 @@
       "away_name": "Brigham Young",
       "home_name": "Georgia",
       "neutral": 1,
-      "spread": 17.5,
+      "spread": 18.5,
       "prediction": 19.94,
       "is_bowl": 1,
       "is_cfp": 1,
@@ -18,7 +18,7 @@
       "semi_home_team": "Georgia",
       "semi_home_dist_mi": 57.0,
       "semi_home_adj": 1.04,
-      "difference": 2.44,
+      "difference": 1.44,
       "start_time_utc": "2027-01-01T21:00:00Z",
       "start_time_pt": "1:00 PM PT",
       "open_spread": 17.5,
@@ -55,9 +55,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:17 - 3rd",
+      "status_detail": "End of 3rd",
       "away_score": 21,
-      "home_score": 21,
+      "home_score": 28,
       "pick_result": null
     },
     {
@@ -186,5 +186,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2027-01-01 11:28 AM PST"
+  "scores_updated_at": "2027-01-01 11:48 AM PST"
 }

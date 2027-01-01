@@ -18,9 +18,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "7:55 - 1st",
-      "away_score": 17,
-      "home_score": 13,
+      "status_detail": "Halftime",
+      "away_score": 28,
+      "home_score": 33,
       "pick_result": null
     },
     {
@@ -39,9 +39,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:47 - 1st",
-      "away_score": 19,
-      "home_score": 21,
+      "status_detail": "1:19 - 1st",
+      "away_score": 37,
+      "home_score": 39,
       "pick_result": null
     },
     {
@@ -60,9 +60,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:59 - 1st",
-      "away_score": 20,
-      "home_score": 18,
+      "status_detail": "Halftime",
+      "away_score": 37,
+      "home_score": 28,
       "pick_result": null
     },
     {
@@ -81,9 +81,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:13 - 1st",
-      "away_score": 9,
-      "home_score": 25,
+      "status_detail": "1:04 - 1st",
+      "away_score": 28,
+      "home_score": 41,
       "pick_result": null
     },
     {
@@ -102,9 +102,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:59 - 1st",
-      "away_score": 13,
-      "home_score": 19,
+      "status_detail": "Halftime",
+      "away_score": 29,
+      "home_score": 33,
       "pick_result": null
     },
     {
@@ -123,9 +123,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "6:58 - 1st",
-      "away_score": 24,
-      "home_score": 24,
+      "status_detail": "Halftime",
+      "away_score": 31,
+      "home_score": 39,
       "pick_result": null
     },
     {
@@ -255,5 +255,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2027-01-01 11:28 AM PST"
+  "scores_updated_at": "2027-01-01 11:48 AM PST"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:35 AM PST",
+  "updated_at": "2027-01-01 11:48 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -277,7 +277,7 @@
         "away_name": "Brigham Young",
         "home_name": "Georgia",
         "neutral": 1,
-        "spread": 17.5,
+        "spread": 18.5,
         "prediction": 19.94
       },
       "2027-01-01|Iowa|Notre Dame": {
@@ -427,7 +427,7 @@
         "away_name": "San Antonio Spurs",
         "home_name": "Washington Wizards",
         "neutral": 0,
-        "spread": -12.5,
+        "spread": -11.5,
         "prediction": -10.2
       },
       "2027-01-01|Orlando Magic|Detroit Pistons": {
@@ -451,7 +451,7 @@
         "away_name": "Philadelphia 76ers",
         "home_name": "Milwaukee Bucks",
         "neutral": 0,
-        "spread": -13.5,
+        "spread": -12.5,
         "prediction": -8.81
       },
       "2027-01-01|Dallas Mavericks|Houston Rockets": {
