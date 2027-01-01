@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31 04:35 PM PST",
+  "updated_at": "2026-12-31 04:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 555,
-        "l": 541,
+        "l": 542,
         "p": 0
       },
       "edge_1": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-31|Cal Poly|UC-Riverside": {
-        "game_date": "2026-12-31",
-        "away_name": "Cal Poly",
-        "home_name": "UC-Riverside",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 1.53
-      },
       "2026-12-31|Charlotte|Florida Atlantic": {
         "game_date": "2026-12-31",
         "away_name": "Charlotte",

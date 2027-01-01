@@ -1267,6 +1267,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-30,nba,Washington Wizards,Toronto Raptors,0,7.5,1.87,-5.63,100,113,13,L
 2026-12-31,cbb,Arkansas State,James Madison,0,2.5,5.3,2.8,93,96,3,W
 2026-12-31,cbb,Austin Peay,Queens (NC),0,7.5,7.48,-0.02,70,86,16,L
+2026-12-31,cbb,Cal Poly,UC-Riverside,0,1.5,1.53,0.03,73,70,-3,L
 2026-12-31,cbb,Cal State Bakersfield,Utah Valley,0,6.5,5.55,-0.95,64,77,13,L
 2026-12-31,cbb,Cal State Northridge,Sacramento State,0,-1.5,0.52,2.02,81,66,-15,L
 2026-12-31,cbb,Campbell,UNC Wilmington,0,6.5,9.05,2.55,78,85,7,W

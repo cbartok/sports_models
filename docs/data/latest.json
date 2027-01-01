@@ -563,11 +563,11 @@
       "difference": 0.03,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "1:04 - OT",
-      "away_score": 70,
-      "home_score": 64,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final/OT",
+      "away_score": 73,
+      "home_score": 70,
+      "pick_result": "L"
     },
     {
       "date": "Dec 31",
@@ -669,9 +669,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "12:52 - 2nd",
-      "away_score": 51,
-      "home_score": 50,
+      "status_detail": "6:49 - 2nd",
+      "away_score": 58,
+      "home_score": 64,
       "pick_result": null
     },
     {
@@ -690,9 +690,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "8:39 - 2nd",
-      "away_score": 52,
-      "home_score": 63,
+      "status_detail": "2:17 - 2nd",
+      "away_score": 64,
+      "home_score": 76,
       "pick_result": null
     },
     {
@@ -711,9 +711,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "9:07 - 2nd",
-      "away_score": 54,
-      "home_score": 34,
+      "status_detail": "1:38 - 2nd",
+      "away_score": 56,
+      "home_score": 48,
       "pick_result": null
     },
     {
@@ -732,9 +732,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:53 - 2nd",
-      "away_score": 39,
-      "home_score": 38,
+      "status_detail": "3:32 - 2nd",
+      "away_score": 51,
+      "home_score": 48,
       "pick_result": null
     },
     {
@@ -753,9 +753,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "12:40 - 1st",
-      "away_score": 10,
-      "home_score": 11,
+      "status_detail": "3:39 - 1st",
+      "away_score": 33,
+      "home_score": 22,
       "pick_result": null
     },
     {
@@ -864,5 +864,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-31 04:28 PM PST"
+  "scores_updated_at": "2026-12-31 04:48 PM PST"
 }
