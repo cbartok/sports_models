@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 08:48 AM PST",
+  "updated_at": "2027-01-01 09:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -421,7 +421,56 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {},
+    "nba": {
+      "2027-01-01|San Antonio Spurs|Washington Wizards": {
+        "game_date": "2027-01-01",
+        "away_name": "San Antonio Spurs",
+        "home_name": "Washington Wizards",
+        "neutral": 0,
+        "spread": -12.5,
+        "prediction": -12.98
+      },
+      "2027-01-01|Orlando Magic|Detroit Pistons": {
+        "game_date": "2027-01-01",
+        "away_name": "Orlando Magic",
+        "home_name": "Detroit Pistons",
+        "neutral": 0,
+        "spread": 6.5,
+        "prediction": 7.19
+      },
+      "2027-01-01|LA Clippers|Toronto Raptors": {
+        "game_date": "2027-01-01",
+        "away_name": "LA Clippers",
+        "home_name": "Toronto Raptors",
+        "neutral": 0,
+        "spread": 9.5,
+        "prediction": 6.08
+      },
+      "2027-01-01|Philadelphia 76ers|Milwaukee Bucks": {
+        "game_date": "2027-01-01",
+        "away_name": "Philadelphia 76ers",
+        "home_name": "Milwaukee Bucks",
+        "neutral": 0,
+        "spread": -13.5,
+        "prediction": -8.81
+      },
+      "2027-01-01|Dallas Mavericks|Houston Rockets": {
+        "game_date": "2027-01-01",
+        "away_name": "Dallas Mavericks",
+        "home_name": "Houston Rockets",
+        "neutral": 0,
+        "spread": 13.5,
+        "prediction": 9.74
+      },
+      "2027-01-01|Boston Celtics|Utah Jazz": {
+        "game_date": "2027-01-01",
+        "away_name": "Boston Celtics",
+        "home_name": "Utah Jazz",
+        "neutral": 0,
+        "spread": -8.5,
+        "prediction": -10.45
+      }
+    },
     "tennis": {
       "wta_188990": {
         "match_date": "2027-01-01",
