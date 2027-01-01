@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-31 04:05 PM PST",
+  "updated_at": "2026-12-31 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 551,
+        "w": 553,
         "l": 540,
         "p": 0
       },
       "edge_1": {
-        "w": 345,
+        "w": 347,
         "l": 341,
         "p": 0
       },
       "edge_2": {
-        "w": 172,
+        "w": 173,
         "l": 177,
         "p": 0
       },
@@ -165,22 +165,6 @@
         "neutral": 0,
         "spread": 1.5,
         "prediction": -0.68
-      },
-      "2026-12-31|Middle Tennessee|Jacksonville State": {
-        "game_date": "2026-12-31",
-        "away_name": "Middle Tennessee",
-        "home_name": "Jacksonville State",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 0.43
-      },
-      "2026-12-31|Southern Utah|Eastern Washington": {
-        "game_date": "2026-12-31",
-        "away_name": "Southern Utah",
-        "home_name": "Eastern Washington",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 7.97
       },
       "2026-12-31|UC-San Diego|Cal State Fullerton": {
         "game_date": "2026-12-31",

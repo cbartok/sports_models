@@ -1277,6 +1277,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-31,cbb,Louisiana,Georgia Southern,0,-1.5,0.04,1.54,74,77,3,W
 2026-12-31,cbb,Louisiana Tech,Coastal Carolina,0,-1.5,0.23,1.73,86,68,-18,L
 2026-12-31,cbb,Louisiana-Monroe,Old Dominion,0,13.5,12.96,-0.54,61,68,7,W
+2026-12-31,cbb,Middle Tennessee,Jacksonville State,0,1.5,0.43,-1.07,61,62,1,W
 2026-12-31,cbb,Missouri State,Sam Houston State,0,13.5,13.85,0.35,76,70,-6,L
 2026-12-31,cbb,Monmouth,Stony Brook,0,7.5,7.43,-0.07,54,56,2,W
 2026-12-31,cbb,North Alabama,Bellarmine,0,4.5,6.78,2.28,73,63,-10,L
@@ -1288,6 +1289,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-31,cbb,South Alabama,Marshall,0,9.5,9.05,-0.45,73,70,-3,W
 2026-12-31,cbb,Southeast Missouri State,Eastern Illinois,0,-4.5,-2.44,2.06,88,64,-24,L
 2026-12-31,cbb,Southern Miss,Georgia State,0,6.5,8.21,1.71,64,82,18,W
+2026-12-31,cbb,Southern Utah,Eastern Washington,0,5.5,7.97,2.47,84,93,9,W
 2026-12-31,cbb,Troy,Appalachian State,0,8.5,9.1,0.6,85,75,-10,L
 2026-12-31,cbb,West Georgia,Lipscomb,0,5.5,6.62,1.12,74,83,9,W
 2026-12-31,cfb,Florida,Nebraska,1,-1.5,-0.63,0.87,18,22,4,W
