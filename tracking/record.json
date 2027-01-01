@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-31 05:05 PM PST",
+  "updated_at": "2026-12-31 05:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 555,
-        "l": 542,
+        "w": 556,
+        "l": 544,
         "p": 0
       },
       "edge_1": {
         "w": 348,
-        "l": 342,
+        "l": 344,
         "p": 0
       },
       "edge_2": {
         "w": 173,
-        "l": 178,
+        "l": 179,
         "p": 0
       },
       "edge_3": {
         "w": 79,
-        "l": 76,
+        "l": 77,
         "p": 0
       }
     },
@@ -150,30 +150,6 @@
         "spread": -2.5,
         "prediction": -2.09
       },
-      "2026-12-31|Northern Colorado|Montana": {
-        "game_date": "2026-12-31",
-        "away_name": "Northern Colorado",
-        "home_name": "Montana",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 4.14
-      },
-      "2026-12-31|UC-Irvine|Long Beach State": {
-        "game_date": "2026-12-31",
-        "away_name": "UC-Irvine",
-        "home_name": "Long Beach State",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -9.35
-      },
-      "2026-12-31|Western Kentucky|Kennesaw State": {
-        "game_date": "2026-12-31",
-        "away_name": "Western Kentucky",
-        "home_name": "Kennesaw State",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 2.02
-      },
       "2026-12-31|UConn|Butler": {
         "game_date": "2026-12-31",
         "away_name": "UConn",
@@ -295,7 +271,7 @@
         "away_name": "Baltimore",
         "home_name": "Cincinnati",
         "neutral": 0,
-        "spread": 10.5,
+        "spread": 11.5,
         "prediction": 7.49
       },
       "2027-01-02|Kansas City|LA Chargers": {
