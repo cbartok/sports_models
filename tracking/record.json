@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01 03:05 PM PST",
+  "updated_at": "2027-01-01 03:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 561,
+        "w": 563,
         "l": 553,
         "p": 0
       },
       "edge_1": {
-        "w": 349,
+        "w": 350,
         "l": 348,
         "p": 0
       },
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2027-01-01|Drake|Murray State": {
-        "game_date": "2027-01-01",
-        "away_name": "Drake",
-        "home_name": "Murray State",
-        "neutral": 0,
-        "spread": 15.5,
-        "prediction": 15.65
-      },
-      "2027-01-01|Presbyterian|Radford": {
-        "game_date": "2027-01-01",
-        "away_name": "Presbyterian",
-        "home_name": "Radford",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.79
-      },
       "2027-01-01|Charleston Southern|Longwood": {
         "game_date": "2027-01-01",
         "away_name": "Charleston Southern",

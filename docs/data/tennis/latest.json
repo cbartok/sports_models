@@ -1432,7 +1432,7 @@
       "status_detail": "2nd",
       "player_a": "Anna Siskova",
       "player_b": "Anna-Lena Friedsam",
-      "score": "6-1, 1-1",
+      "score": "6-1, 4-3",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Anna Siskova",
@@ -1489,10 +1489,10 @@
       "match_date": "2027-01-01",
       "start_time": "2027-01-01T22:00Z",
       "status": "Live",
-      "status_detail": "1st",
+      "status_detail": "2nd",
       "player_a": "Ekaterine Gorgodze",
       "player_b": "Mary Stoiana",
-      "score": "3-4",
+      "score": "3-6, 0-3",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Mary Stoiana",
@@ -1549,10 +1549,10 @@
       "match_date": "2027-01-01",
       "start_time": "2027-01-01T22:00Z",
       "status": "Live",
-      "status_detail": "1st",
+      "status_detail": "2nd",
       "player_a": "Elyse Tse",
       "player_b": "Guiomar Maristany Zuleta De Reales",
-      "score": "3-4",
+      "score": "3-6, 0-2",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Guiomar Maristany Zuleta De Reales",
@@ -3821,5 +3821,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2027-01-01 02:48 PM PST"
+  "scores_updated_at": "2027-01-01 03:08 PM PST"
 }
