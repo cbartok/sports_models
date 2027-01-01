@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 05:08 PM PST",
+  "updated_at": "2026-12-31 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 556,
+        "w": 557,
         "l": 544,
         "p": 0
       },
@@ -103,17 +103,17 @@
     "nba": {
       "all": {
         "w": 86,
-        "l": 94,
+        "l": 95,
         "p": 0
       },
       "edge_1": {
         "w": 57,
-        "l": 59,
+        "l": 60,
         "p": 0
       },
       "edge_2": {
         "w": 27,
-        "l": 33,
+        "l": 34,
         "p": 0
       },
       "edge_3": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-31|Charlotte|Florida Atlantic": {
-        "game_date": "2026-12-31",
-        "away_name": "Charlotte",
-        "home_name": "Florida Atlantic",
-        "neutral": 0,
-        "spread": -2.5,
-        "prediction": -2.09
-      },
       "2026-12-31|UConn|Butler": {
         "game_date": "2026-12-31",
         "away_name": "UConn",
@@ -179,7 +171,7 @@
         "away_name": "Utah Tech",
         "home_name": "Idaho",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 5.5,
         "prediction": 5.11
       },
       "2026-12-31|Tennessee State|Southern Indiana": {
@@ -398,14 +390,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-31|Brooklyn Nets|Sacramento Kings": {
-        "game_date": "2026-12-31",
-        "away_name": "Brooklyn Nets",
-        "home_name": "Sacramento Kings",
-        "neutral": 0,
-        "spread": -5.5,
-        "prediction": -3.03
-      },
       "2026-12-31|Los Angeles Lakers|New Orleans Pelicans": {
         "game_date": "2026-12-31",
         "away_name": "Los Angeles Lakers",

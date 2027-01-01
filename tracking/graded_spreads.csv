@@ -1271,6 +1271,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-31,cbb,Cal State Bakersfield,Utah Valley,0,6.5,5.55,-0.95,64,77,13,L
 2026-12-31,cbb,Cal State Northridge,Sacramento State,0,-1.5,0.52,2.02,81,66,-15,L
 2026-12-31,cbb,Campbell,UNC Wilmington,0,6.5,9.05,2.55,78,85,7,W
+2026-12-31,cbb,Charlotte,Florida Atlantic,0,-2.5,-2.09,0.41,77,82,5,W
 2026-12-31,cbb,Drexel,William & Mary,0,10.5,6.67,-3.83,76,90,14,L
 2026-12-31,cbb,Eastern Kentucky,West Florida,0,1.5,0.18,-1.32,70,69,-1,W
 2026-12-31,cbb,Florida Gulf Coast,Central Arkansas,0,7.5,8.1,0.6,67,64,-3,L
@@ -1302,6 +1303,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-31,cfb,Florida,Nebraska,1,-1.5,-0.63,0.87,18,22,4,W
 2026-12-31,cfb,SMU,UCLA,1,10.5,14.11,3.61,0,30,30,W
 2026-12-31,cfb,USC,Ole Miss,1,7.5,3.77,-3.73,24,35,11,L
+2026-12-31,nba,Brooklyn Nets,Sacramento Kings,0,-5.5,-3.03,2.47,129,105,-24,L
 2026-12-31,nba,Denver Nuggets,Minnesota Timberwolves,0,-2.5,-2.88,-0.38,123,114,-9,W
 2026-12-31,nba,LA Clippers,Cleveland Cavaliers,0,10.5,11.28,0.78,123,135,12,W
 2026-12-31,nba,Milwaukee Bucks,Atlanta Hawks,0,11.5,9.73,-1.77,111,128,17,L

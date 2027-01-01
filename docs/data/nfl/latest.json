@@ -27,10 +27,10 @@
         "C. Johnson (DE, Out)",
         "S. Stewart (DE, Out)"
       ],
-      "game_state": "Preview",
-      "status_detail": "12/31 - 8:15 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "8:14 - 1st",
+      "away_score": 0,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -343,5 +343,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-31 05:08 PM PST"
+  "scores_updated_at": "2026-12-31 05:28 PM PST"
 }
