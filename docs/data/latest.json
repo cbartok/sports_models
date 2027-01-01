@@ -75,9 +75,9 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "spread": 5.5,
+      "spread": 6.5,
       "prediction": 5.06,
-      "difference": -0.44,
+      "difference": -1.44,
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
@@ -255,5 +255,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2027-01-01 08:28 AM PST"
+  "scores_updated_at": "2027-01-01 08:48 AM PST"
 }
