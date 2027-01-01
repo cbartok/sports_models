@@ -7,7 +7,7 @@
       "espn_id": "401910235",
       "date": "2027-01-01",
       "tip_pt": "2:00 PM PT",
-      "start_time_utc": "2027-01-01T22:00Z",
+      "start_time_utc": "2027-01-01T22:00:00Z",
       "start_time_pt": "2:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -19,8 +19,8 @@
       "home_abbr": "WAS",
       "away_name": "San Antonio Spurs",
       "home_name": "Washington Wizards",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -12.5,
       "prediction": -12.98,
       "difference": -0.48,
@@ -39,13 +39,14 @@
       "away_injuries": [
         "Keldon Johnson (Out)",
         "De'Aaron Fox (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910236",
       "date": "2027-01-01",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2027-01-02T00:30Z",
+      "start_time_utc": "2027-01-02T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -57,8 +58,8 @@
       "home_abbr": "DET",
       "away_name": "Orlando Magic",
       "home_name": "Detroit Pistons",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 6.5,
       "prediction": 7.19,
       "difference": 0.69,
@@ -76,13 +77,14 @@
         "Franz Wagner (Out)",
         "Paolo Banchero (Out)",
         "Goga Bitadze (Out)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910237",
       "date": "2027-01-01",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2027-01-02T00:30Z",
+      "start_time_utc": "2027-01-02T00:30:00Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -94,8 +96,8 @@
       "home_abbr": "TOR",
       "away_name": "LA Clippers",
       "home_name": "Toronto Raptors",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 9.5,
       "prediction": 6.08,
       "difference": -3.42,
@@ -113,13 +115,14 @@
       ],
       "away_injuries": [
         "Baba Miller (Q)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910238",
       "date": "2027-01-01",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2027-01-02T01:00Z",
+      "start_time_utc": "2027-01-02T01:00:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -131,8 +134,8 @@
       "home_abbr": "MIL",
       "away_name": "Philadelphia 76ers",
       "home_name": "Milwaukee Bucks",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -13.5,
       "prediction": -8.81,
       "difference": 4.69,
@@ -151,13 +154,14 @@
       "away_injuries": [
         "VJ Edgecombe (Q)",
         "Kentavious Caldwell-Pope (Q)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910239",
       "date": "2027-01-01",
       "tip_pt": "5:30 PM PT",
-      "start_time_utc": "2027-01-02T01:30Z",
+      "start_time_utc": "2027-01-02T01:30:00Z",
       "start_time_pt": "5:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -169,8 +173,8 @@
       "home_abbr": "HOU",
       "away_name": "Dallas Mavericks",
       "home_name": "Houston Rockets",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": 13.5,
       "prediction": 9.74,
       "difference": -3.76,
@@ -188,13 +192,14 @@
         "Kyrie Irving (Out)",
         "P.J. Washington (Out)",
         "Caleb Martin (Q)"
-      ]
+      ],
+      "pick_result": null
     },
     {
       "espn_id": "401910240",
       "date": "2027-01-01",
       "tip_pt": "6:30 PM PT",
-      "start_time_utc": "2027-01-02T02:30Z",
+      "start_time_utc": "2027-01-02T02:30:00Z",
       "start_time_pt": "6:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -206,8 +211,8 @@
       "home_abbr": "UTA",
       "away_name": "Boston Celtics",
       "home_name": "Utah Jazz",
-      "away_score": 0,
-      "home_score": 0,
+      "away_score": null,
+      "home_score": null,
       "spread": -8.5,
       "prediction": -10.45,
       "difference": -1.95,
@@ -226,7 +231,9 @@
       "away_injuries": [
         "Jayson Tatum (Q)",
         "Mitchell Robinson (Q)"
-      ]
+      ],
+      "pick_result": null
     }
-  ]
+  ],
+  "scores_updated_at": "2027-01-01 09:08 AM PST"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:05 AM PST",
+  "updated_at": "2027-01-01 09:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -195,7 +195,7 @@
         "away_name": "Iona",
         "home_name": "Siena",
         "neutral": 0,
-        "spread": 8.5,
+        "spread": 7.5,
         "prediction": 6.38
       },
       "2027-01-01|Drake|Murray State": {
@@ -285,7 +285,7 @@
         "away_name": "Iowa",
         "home_name": "Notre Dame",
         "neutral": 1,
-        "spread": 10.5,
+        "spread": 11.5,
         "prediction": 9.39
       },
       "2027-01-01|Texas|Wake Forest": {

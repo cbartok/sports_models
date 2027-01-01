@@ -36,7 +36,7 @@
       "away_name": "Iowa",
       "home_name": "Notre Dame",
       "neutral": 1,
-      "spread": 10.5,
+      "spread": 11.5,
       "prediction": 9.39,
       "is_bowl": 1,
       "is_cfp": 1,
@@ -47,7 +47,7 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": -1.11,
+      "difference": -2.11,
       "start_time_utc": "2027-01-01T17:00:00Z",
       "start_time_pt": "9:00 AM PT",
       "open_spread": 10.0,
@@ -186,5 +186,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2027-01-01 08:08 AM PST"
+  "scores_updated_at": "2027-01-01 09:08 AM PST"
 }
