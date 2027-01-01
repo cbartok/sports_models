@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 05:35 PM PST",
+  "updated_at": "2026-12-31 06:02 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -435,8 +435,8 @@
         "player_b": "Tahlia Kokkinis",
         "best_bet_side": "B",
         "best_bet_player": "Tahlia Kokkinis",
-        "best_ml": 235,
-        "best_ev": 0.3032
+        "best_ml": 225,
+        "best_ev": 0.2643
       },
       "wta_188958": {
         "match_date": "2027-01-01",
@@ -468,8 +468,8 @@
         "player_b": "Jil Teichmann",
         "best_bet_side": "A",
         "best_bet_player": "Katarzyna Kawa",
-        "best_ml": 152,
-        "best_ev": 0.0584
+        "best_ml": 154,
+        "best_ev": 0.0668
       },
       "wta_188954": {
         "match_date": "2027-01-01",
@@ -479,8 +479,8 @@
         "player_b": "Zhang Shuai",
         "best_bet_side": "A",
         "best_bet_player": "Storm Hunter",
-        "best_ml": 145,
-        "best_ev": 0.1442
+        "best_ml": 158,
+        "best_ev": 0.2049
       },
       "wta_188959": {
         "match_date": "2027-01-01",
@@ -490,8 +490,8 @@
         "player_b": "Maria Timofeeva",
         "best_bet_side": "A",
         "best_bet_player": "Teodora Kostovic",
-        "best_ml": 211,
-        "best_ev": 0.0975
+        "best_ml": 215,
+        "best_ev": 0.1116
       }
     }
   }
