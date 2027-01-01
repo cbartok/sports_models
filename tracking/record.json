@@ -1,15 +1,15 @@
 {
-  "updated_at": "2027-01-01 01:35 PM PST",
+  "updated_at": "2027-01-01 01:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 561,
-        "l": 552,
+        "l": 553,
         "p": 0
       },
       "edge_1": {
         "w": 349,
-        "l": 347,
+        "l": 348,
         "p": 0
       },
       "edge_2": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2027-01-01|Iona|Siena": {
-        "game_date": "2027-01-01",
-        "away_name": "Iona",
-        "home_name": "Siena",
-        "neutral": 0,
-        "spread": 7.5,
-        "prediction": 6.38
-      },
       "2027-01-01|Drake|Murray State": {
         "game_date": "2027-01-01",
         "away_name": "Drake",
