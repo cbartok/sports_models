@@ -1,20 +1,20 @@
 {
-  "updated_at": "2027-01-01 01:05 PM PST",
+  "updated_at": "2027-01-01 01:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 558,
-        "l": 549,
+        "w": 560,
+        "l": 551,
         "p": 0
       },
       "edge_1": {
         "w": 348,
-        "l": 346,
+        "l": 347,
         "p": 0
       },
       "edge_2": {
         "w": 173,
-        "l": 180,
+        "l": 181,
         "p": 0
       },
       "edge_3": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2027-01-01|Canisius|Marist": {
-        "game_date": "2027-01-01",
-        "away_name": "Canisius",
-        "home_name": "Marist",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 11.35
-      },
       "2027-01-01|Gardner-Webb|Winthrop": {
         "game_date": "2027-01-01",
         "away_name": "Gardner-Webb",
@@ -158,14 +150,6 @@
         "spread": 5.5,
         "prediction": 7.17
       },
-      "2027-01-01|Merrimack|Manhattan": {
-        "game_date": "2027-01-01",
-        "away_name": "Merrimack",
-        "home_name": "Manhattan",
-        "neutral": 0,
-        "spread": -4.5,
-        "prediction": -4.13
-      },
       "2027-01-01|Niagara|Sacred Heart": {
         "game_date": "2027-01-01",
         "away_name": "Niagara",
@@ -173,22 +157,6 @@
         "neutral": 0,
         "spread": 5.5,
         "prediction": 5.06
-      },
-      "2027-01-01|St. Peter's|Quinnipiac": {
-        "game_date": "2027-01-01",
-        "away_name": "St. Peter's",
-        "home_name": "Quinnipiac",
-        "neutral": 0,
-        "spread": 3.5,
-        "prediction": 4.17
-      },
-      "2027-01-01|UNC Asheville|USC Upstate": {
-        "game_date": "2027-01-01",
-        "away_name": "UNC Asheville",
-        "home_name": "USC Upstate",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": -1.07
       },
       "2027-01-01|Iona|Siena": {
         "game_date": "2027-01-01",
