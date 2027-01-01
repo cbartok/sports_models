@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-31 04:08 PM PST",
+  "updated_at": "2026-12-31 04:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 553,
-        "l": 540,
+        "w": 555,
+        "l": 541,
         "p": 0
       },
       "edge_1": {
-        "w": 347,
-        "l": 341,
+        "w": 348,
+        "l": 342,
         "p": 0
       },
       "edge_2": {
         "w": 173,
-        "l": 177,
+        "l": 178,
         "p": 0
       },
       "edge_3": {
@@ -26,22 +26,22 @@
     "cfb": {
       "all": {
         "w": 23,
-        "l": 23,
+        "l": 24,
         "p": 0
       },
       "edge_1": {
         "w": 20,
-        "l": 18,
+        "l": 19,
         "p": 0
       },
       "edge_2": {
         "w": 14,
-        "l": 16,
+        "l": 17,
         "p": 0
       },
       "edge_3": {
         "w": 11,
-        "l": 15,
+        "l": 16,
         "p": 0
       }
     },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-31|Eastern Kentucky|West Florida": {
-        "game_date": "2026-12-31",
-        "away_name": "Eastern Kentucky",
-        "home_name": "West Florida",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": 0.18
-      },
       "2026-12-31|Cal Poly|UC-Riverside": {
         "game_date": "2026-12-31",
         "away_name": "Cal Poly",
@@ -157,22 +149,6 @@
         "neutral": 0,
         "spread": 1.5,
         "prediction": 1.53
-      },
-      "2026-12-31|Marquette|Creighton": {
-        "game_date": "2026-12-31",
-        "away_name": "Marquette",
-        "home_name": "Creighton",
-        "neutral": 0,
-        "spread": 1.5,
-        "prediction": -0.68
-      },
-      "2026-12-31|UC-San Diego|Cal State Fullerton": {
-        "game_date": "2026-12-31",
-        "away_name": "UC-San Diego",
-        "home_name": "Cal State Fullerton",
-        "neutral": 0,
-        "spread": 6.5,
-        "prediction": 6.3
       },
       "2026-12-31|Charlotte|Florida Atlantic": {
         "game_date": "2026-12-31",
@@ -263,14 +239,6 @@
         "neutral": 1,
         "spread": 3.5,
         "prediction": 3.65
-      },
-      "2026-12-31|USC|Ole Miss": {
-        "game_date": "2026-12-31",
-        "away_name": "USC",
-        "home_name": "Ole Miss",
-        "neutral": 1,
-        "spread": 7.5,
-        "prediction": 3.77
       },
       "2027-01-02|Iowa State|LSU": {
         "game_date": "2027-01-02",
@@ -475,7 +443,7 @@
         "away_name": "Los Angeles Lakers",
         "home_name": "New Orleans Pelicans",
         "neutral": 0,
-        "spread": -10.5,
+        "spread": -11.5,
         "prediction": -13.42
       },
       "2026-12-31|Miami Heat|Oklahoma City Thunder": {

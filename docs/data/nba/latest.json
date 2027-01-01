@@ -201,7 +201,7 @@
       "start_time_pt": "3:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "9:56 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -209,8 +209,8 @@
       "home_abbr": "SAC",
       "away_name": "Brooklyn Nets",
       "home_name": "Sacramento Kings",
-      "away_score": 66,
-      "home_score": 52,
+      "away_score": 68,
+      "home_score": 54,
       "spread": -5.5,
       "prediction": -3.03,
       "difference": 2.47,
@@ -246,9 +246,9 @@
       "home_name": "New Orleans Pelicans",
       "away_score": null,
       "home_score": null,
-      "spread": -10.5,
+      "spread": -11.5,
       "prediction": -13.42,
-      "difference": -2.92,
+      "difference": -1.92,
       "home_off_delta": -4.72,
       "home_def_delta": -0.53,
       "away_off_delta": -0.27,
@@ -340,5 +340,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-31 04:08 PM PST"
+  "scores_updated_at": "2026-12-31 04:28 PM PST"
 }

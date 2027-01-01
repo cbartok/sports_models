@@ -1271,12 +1271,14 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-31,cbb,Cal State Northridge,Sacramento State,0,-1.5,0.52,2.02,81,66,-15,L
 2026-12-31,cbb,Campbell,UNC Wilmington,0,6.5,9.05,2.55,78,85,7,W
 2026-12-31,cbb,Drexel,William & Mary,0,10.5,6.67,-3.83,76,90,14,L
+2026-12-31,cbb,Eastern Kentucky,West Florida,0,1.5,0.18,-1.32,70,69,-1,W
 2026-12-31,cbb,Florida Gulf Coast,Central Arkansas,0,7.5,8.1,0.6,67,64,-3,L
 2026-12-31,cbb,Florida International,New Mexico State,0,2.5,3.08,0.58,82,71,-11,L
 2026-12-31,cbb,Jacksonville,UT Arlington,0,3.5,3.39,-0.11,76,65,-11,W
 2026-12-31,cbb,Louisiana,Georgia Southern,0,-1.5,0.04,1.54,74,77,3,W
 2026-12-31,cbb,Louisiana Tech,Coastal Carolina,0,-1.5,0.23,1.73,86,68,-18,L
 2026-12-31,cbb,Louisiana-Monroe,Old Dominion,0,13.5,12.96,-0.54,61,68,7,W
+2026-12-31,cbb,Marquette,Creighton,0,1.5,-0.68,-2.18,81,91,10,L
 2026-12-31,cbb,Middle Tennessee,Jacksonville State,0,1.5,0.43,-1.07,61,62,1,W
 2026-12-31,cbb,Missouri State,Sam Houston State,0,13.5,13.85,0.35,76,70,-6,L
 2026-12-31,cbb,Monmouth,Stony Brook,0,7.5,7.43,-0.07,54,56,2,W
@@ -1291,9 +1293,11 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-31,cbb,Southern Miss,Georgia State,0,6.5,8.21,1.71,64,82,18,W
 2026-12-31,cbb,Southern Utah,Eastern Washington,0,5.5,7.97,2.47,84,93,9,W
 2026-12-31,cbb,Troy,Appalachian State,0,8.5,9.1,0.6,85,75,-10,L
+2026-12-31,cbb,UC-San Diego,Cal State Fullerton,0,6.5,6.3,-0.2,101,92,-9,W
 2026-12-31,cbb,West Georgia,Lipscomb,0,5.5,6.62,1.12,74,83,9,W
 2026-12-31,cfb,Florida,Nebraska,1,-1.5,-0.63,0.87,18,22,4,W
 2026-12-31,cfb,SMU,UCLA,1,10.5,14.11,3.61,0,30,30,W
+2026-12-31,cfb,USC,Ole Miss,1,7.5,3.77,-3.73,24,35,11,L
 2026-12-31,nba,Denver Nuggets,Minnesota Timberwolves,0,-2.5,-2.88,-0.38,123,114,-9,W
 2026-12-31,nba,LA Clippers,Cleveland Cavaliers,0,10.5,11.28,0.78,123,135,12,W
 2026-12-31,nba,Milwaukee Bucks,Atlanta Hawks,0,11.5,9.73,-1.77,111,128,17,L
