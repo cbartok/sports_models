@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-31 07:48 PM PST",
+  "updated_at": "2026-12-31 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 558,
-        "l": 546,
+        "l": 549,
         "p": 0
       },
       "edge_1": {
         "w": 348,
-        "l": 345,
+        "l": 346,
         "p": 0
       },
       "edge_2": {
@@ -26,7 +26,7 @@
     "cfb": {
       "all": {
         "w": 23,
-        "l": 24,
+        "l": 25,
         "p": 0
       },
       "edge_1": {
@@ -141,41 +141,8 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2026-12-31|Utah Tech|Idaho": {
-        "game_date": "2026-12-31",
-        "away_name": "Utah Tech",
-        "home_name": "Idaho",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 5.11
-      },
-      "2026-12-31|Tennessee State|Southern Indiana": {
-        "game_date": "2026-12-31",
-        "away_name": "Tennessee State",
-        "home_name": "Southern Indiana",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -7.68
-      },
-      "2026-12-31|UCSB|California Baptist": {
-        "game_date": "2026-12-31",
-        "away_name": "UCSB",
-        "home_name": "California Baptist",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -10.48
-      }
-    },
+    "cbb": {},
     "cfb": {
-      "2026-12-31|Baylor|Missouri": {
-        "game_date": "2026-12-31",
-        "away_name": "Baylor",
-        "home_name": "Missouri",
-        "neutral": 1,
-        "spread": 3.5,
-        "prediction": 3.65
-      },
       "2027-01-02|Iowa State|LSU": {
         "game_date": "2027-01-02",
         "away_name": "Iowa State",
