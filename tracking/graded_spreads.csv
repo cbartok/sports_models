@@ -1321,7 +1321,9 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-31,nba,San Antonio Spurs,Charlotte Hornets,0,-8.5,-8.25,0.25,115,93,-22,L
 2026-12-31,nfl,Baltimore,Cincinnati,0,11.5,7.49,-4.01,30,37,7,W
 2027-01-01,cbb,Canisius,Marist,0,13.5,11.35,-2.15,54,82,28,L
+2027-01-01,cbb,Gardner-Webb,Winthrop,0,5.5,7.17,1.67,72,90,18,W
 2027-01-01,cbb,Merrimack,Manhattan,0,-4.5,-4.13,0.37,72,68,-4,W
+2027-01-01,cbb,Niagara,Sacred Heart,0,5.5,5.06,-0.44,72,89,17,L
 2027-01-01,cbb,St. Peter's,Quinnipiac,0,3.5,4.17,0.67,60,61,1,L
 2027-01-01,cbb,UNC Asheville,USC Upstate,0,-1.5,-1.07,0.43,68,76,8,W
 2027-01-01,cfb,Iowa,Notre Dame,1,11.5,9.39,-2.11,21,34,13,L

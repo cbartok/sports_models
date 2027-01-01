@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01 01:08 PM PST",
+  "updated_at": "2027-01-01 01:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 560,
-        "l": 551,
+        "w": 561,
+        "l": 552,
         "p": 0
       },
       "edge_1": {
-        "w": 348,
+        "w": 349,
         "l": 347,
         "p": 0
       },
@@ -142,22 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2027-01-01|Gardner-Webb|Winthrop": {
-        "game_date": "2027-01-01",
-        "away_name": "Gardner-Webb",
-        "home_name": "Winthrop",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 7.17
-      },
-      "2027-01-01|Niagara|Sacred Heart": {
-        "game_date": "2027-01-01",
-        "away_name": "Niagara",
-        "home_name": "Sacred Heart",
-        "neutral": 0,
-        "spread": 5.5,
-        "prediction": 5.06
-      },
       "2027-01-01|Iona|Siena": {
         "game_date": "2027-01-01",
         "away_name": "Iona",
