@@ -1,38 +1,7 @@
 {
-  "slate_date": "2026-12-31",
-  "updated_at": "2026-12-31 12:44 PM PST",
+  "slate_date": "2027-01-01",
+  "updated_at": "2027-01-01 05:04 AM PST",
   "games": [
-    {
-      "date": "Dec 31",
-      "away_name": "Baltimore",
-      "home_name": "Cincinnati",
-      "neutral": 0,
-      "spread": 11.5,
-      "start_time_utc": "2027-01-01T01:15:00Z",
-      "start_time_pt": "5:15 PM PT",
-      "away_qb": "Jacoby Brissett",
-      "home_qb": "Joe Burrow",
-      "starter_qb_out": false,
-      "starter_qb_questionable": false,
-      "non_qb_inj_adj": 1.31,
-      "prediction": 7.49,
-      "difference": -4.01,
-      "away_injuries": [
-        "C. Awuzie (CB, Out)",
-        "R. Stanley (OT, Out)",
-        "K. Hamilton (S, Out)"
-      ],
-      "home_injuries": [
-        "D. Risner (G, Out)",
-        "C. Johnson (DE, Out)",
-        "S. Stewart (DE, Out)"
-      ],
-      "game_state": "Final",
-      "status_detail": "Final/OT",
-      "away_score": 30,
-      "home_score": 37,
-      "pick_result": "W"
-    },
     {
       "date": "Jan 2",
       "away_name": "Kansas City",
@@ -49,11 +18,12 @@
       "prediction": -6.13,
       "difference": 1.37,
       "away_injuries": [
+        "O. Norman-Lott (DT, Out)",
         "J. Canady (CB, Out)",
-        "F. Anudike-Uzomah (DE, Out)",
-        "O. Norman-Lott (DT, Out)"
+        "F. Anudike-Uzomah (DE, Out)"
       ],
       "home_injuries": [
+        "I. World (OT, Out)",
         "D. Henley (LB, Out)"
       ]
     },
@@ -77,7 +47,10 @@
         "Q. Martin (S, Out)",
         "P. Butler (S, Out)"
       ],
-      "home_injuries": []
+      "home_injuries": [
+        "W. Milum (G, Out)",
+        "B. Thomas Jr. (WR, Out)"
+      ]
     },
     {
       "date": "Jan 3",
@@ -133,9 +106,9 @@
       "home_qb": "Caleb Williams",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -0.07,
-      "prediction": 0.35,
-      "difference": -5.65,
+      "non_qb_inj_adj": 0.14,
+      "prediction": 0.56,
+      "difference": -5.44,
       "away_injuries": [
         "C. Hubbard (G, Out)"
       ],
@@ -176,9 +149,9 @@
       "home_qb": "Baker Mayfield",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": -0.26,
-      "prediction": -1.73,
-      "difference": 1.77,
+      "non_qb_inj_adj": 0.0,
+      "prediction": -1.47,
+      "difference": 2.03,
       "away_injuries": [
         "O. Speights (LB, Doubtful)"
       ],
@@ -191,7 +164,7 @@
       "away_name": "Las Vegas",
       "home_name": "Arizona",
       "neutral": 0,
-      "spread": -5.5,
+      "spread": -4.5,
       "start_time_utc": "2027-01-03T21:05Z",
       "start_time_pt": "1:05 PM PT",
       "away_qb": "Fernando Mendoza",
@@ -200,7 +173,7 @@
       "starter_qb_questionable": false,
       "non_qb_inj_adj": 0.0,
       "prediction": -4.69,
-      "difference": 0.81,
+      "difference": -0.19,
       "away_injuries": [],
       "home_injuries": [
         "K. Slovis (QB, Questionable)"
@@ -269,18 +242,21 @@
       "away_name": "Philadelphia",
       "home_name": "San Francisco",
       "neutral": 0,
-      "spread": 16.5,
+      "spread": 15.5,
       "start_time_utc": "2027-01-03T21:25Z",
       "start_time_pt": "1:25 PM PT",
       "away_qb": "Tanner McKee",
       "home_qb": "Brock Purdy",
       "starter_qb_out": false,
       "starter_qb_questionable": false,
-      "non_qb_inj_adj": 0.0,
-      "prediction": 17.43,
-      "difference": 0.93,
+      "non_qb_inj_adj": -0.14,
+      "prediction": 17.29,
+      "difference": 1.79,
       "away_injuries": [],
-      "home_injuries": []
+      "home_injuries": [
+        "I. Guerendo (RB, Out)",
+        "C. McCaffrey (RB, Doubtful)"
+      ]
     },
     {
       "date": "Jan 3",
@@ -298,7 +274,8 @@
       "prediction": 0.98,
       "difference": 3.48,
       "away_injuries": [
-        "M. Rudolph (QB, Out)"
+        "M. Rudolph (QB, Out)",
+        "D. Kent (CB, Out)"
       ],
       "home_injuries": []
     },
@@ -342,6 +319,5 @@
       ],
       "home_injuries": []
     }
-  ],
-  "scores_updated_at": "2026-12-31 08:48 PM PST"
+  ]
 }

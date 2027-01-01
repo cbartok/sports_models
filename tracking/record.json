@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 05:02 AM PST",
+  "updated_at": "2027-01-01 05:04 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -336,7 +336,7 @@
         "home_name": "Chicago",
         "neutral": 0,
         "spread": 6.0,
-        "prediction": 0.35
+        "prediction": 0.56
       },
       "2027-01-03|Indianapolis|Cleveland": {
         "game_date": "2027-01-03",
@@ -352,14 +352,14 @@
         "home_name": "Tampa Bay",
         "neutral": 0,
         "spread": -3.5,
-        "prediction": -1.73
+        "prediction": -1.47
       },
       "2027-01-03|Las Vegas|Arizona": {
         "game_date": "2027-01-03",
         "away_name": "Las Vegas",
         "home_name": "Arizona",
         "neutral": 0,
-        "spread": -5.5,
+        "spread": -4.5,
         "prediction": -4.69
       },
       "2027-01-03|Minnesota|NY Jets": {
@@ -391,8 +391,8 @@
         "away_name": "Philadelphia",
         "home_name": "San Francisco",
         "neutral": 0,
-        "spread": 16.5,
-        "prediction": 17.43
+        "spread": 15.5,
+        "prediction": 17.29
       },
       "2027-01-03|Pittsburgh|Tennessee": {
         "game_date": "2027-01-03",
