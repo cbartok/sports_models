@@ -55,8 +55,8 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "Halftime",
-      "away_score": 14,
+      "status_detail": "9:17 - 3rd",
+      "away_score": 21,
       "home_score": 21,
       "pick_result": null
     },
@@ -186,5 +186,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2027-01-01 11:08 AM PST"
+  "scores_updated_at": "2027-01-01 11:28 AM PST"
 }
