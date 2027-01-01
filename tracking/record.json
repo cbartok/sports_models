@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 01:28 PM PST",
+  "updated_at": "2027-01-01 01:35 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -372,7 +372,7 @@
         "home_name": "Washington Wizards",
         "neutral": 0,
         "spread": -11.5,
-        "prediction": -10.2
+        "prediction": -9.79
       },
       "2027-01-01|Orlando Magic|Detroit Pistons": {
         "game_date": "2027-01-01",
