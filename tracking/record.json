@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 10:28 PM PST",
+  "updated_at": "2026-12-31 11:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -125,18 +125,18 @@
     "tennis": {
       "all_ev": {
         "w": 9,
-        "l": 15,
-        "units": -6.21
+        "l": 16,
+        "units": -7.21
       },
       "ev_2_5": {
         "w": 9,
-        "l": 15,
-        "units": -6.21
+        "l": 16,
+        "units": -7.21
       },
       "ev_5_0": {
         "w": 7,
-        "l": 15,
-        "units": -8.37
+        "l": 16,
+        "units": -9.37
       }
     }
   },
@@ -325,18 +325,6 @@
     "mlb": {},
     "golf": {},
     "nba": {},
-    "tennis": {
-      "wta_188959": {
-        "match_date": "2027-01-01",
-        "tour": "WTA",
-        "tournament": "Brisbane International presented by ANZ",
-        "player_a": "Teodora Kostovic",
-        "player_b": "Maria Timofeeva",
-        "best_bet_side": "A",
-        "best_bet_player": "Teodora Kostovic",
-        "best_ml": 215,
-        "best_ev": 0.1116
-      }
-    }
+    "tennis": {}
   }
 }
