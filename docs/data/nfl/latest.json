@@ -28,9 +28,9 @@
         "S. Stewart (DE, Out)"
       ],
       "game_state": "Live",
-      "status_detail": "2:00 - 2nd",
-      "away_score": 10,
-      "home_score": 10,
+      "status_detail": "Halftime",
+      "away_score": 17,
+      "home_score": 17,
       "pick_result": null
     },
     {
@@ -343,5 +343,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2026-12-31 06:28 PM PST"
+  "scores_updated_at": "2026-12-31 06:48 PM PST"
 }
