@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 09:28 PM PST",
+  "updated_at": "2026-12-31 10:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -125,18 +125,18 @@
     "tennis": {
       "all_ev": {
         "w": 9,
-        "l": 14,
-        "units": -5.21
+        "l": 15,
+        "units": -6.21
       },
       "ev_2_5": {
         "w": 9,
-        "l": 14,
-        "units": -5.21
+        "l": 15,
+        "units": -6.21
       },
       "ev_5_0": {
         "w": 7,
-        "l": 14,
-        "units": -7.37
+        "l": 15,
+        "units": -8.37
       }
     }
   },
@@ -326,17 +326,6 @@
     "golf": {},
     "nba": {},
     "tennis": {
-      "wta_188957": {
-        "match_date": "2027-01-01",
-        "tour": "WTA",
-        "tournament": "Brisbane International presented by ANZ",
-        "player_a": "Katarzyna Kawa",
-        "player_b": "Jil Teichmann",
-        "best_bet_side": "A",
-        "best_bet_player": "Katarzyna Kawa",
-        "best_ml": 154,
-        "best_ev": 0.0668
-      },
       "wta_188959": {
         "match_date": "2027-01-01",
         "tour": "WTA",
