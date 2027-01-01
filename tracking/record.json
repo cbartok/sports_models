@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:05 AM PST",
+  "updated_at": "2027-01-01 11:08 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -293,7 +293,7 @@
         "away_name": "Texas",
         "home_name": "Wake Forest",
         "neutral": 1,
-        "spread": -3.0,
+        "spread": -3.5,
         "prediction": -0.59
       }
     },

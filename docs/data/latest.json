@@ -17,10 +17,10 @@
       "difference": -2.15,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "1/1 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:09 - 1st",
+      "away_score": 8,
+      "home_score": 0,
       "pick_result": null
     },
     {
@@ -38,10 +38,10 @@
       "difference": 1.67,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "1/1 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:46 - 1st",
+      "away_score": 2,
+      "home_score": 7,
       "pick_result": null
     },
     {
@@ -59,10 +59,10 @@
       "difference": 0.37,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "1/1 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:27 - 1st",
+      "away_score": 11,
+      "home_score": 7,
       "pick_result": null
     },
     {
@@ -80,10 +80,10 @@
       "difference": -0.44,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "1/1 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:33 - 1st",
+      "away_score": 2,
+      "home_score": 10,
       "pick_result": null
     },
     {
@@ -101,10 +101,10 @@
       "difference": 0.67,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "1/1 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "16:33 - 1st",
+      "away_score": 2,
+      "home_score": 8,
       "pick_result": null
     },
     {
@@ -122,10 +122,10 @@
       "difference": 0.43,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Preview",
-      "status_detail": "1/1 - 2:00 PM EST",
-      "away_score": null,
-      "home_score": null,
+      "game_state": "Live",
+      "status_detail": "15:45 - 1st",
+      "away_score": 3,
+      "home_score": 10,
       "pick_result": null
     },
     {
@@ -255,5 +255,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2027-01-01 10:48 AM PST"
+  "scores_updated_at": "2027-01-01 11:08 AM PST"
 }
