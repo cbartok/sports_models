@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 03:48 PM PST",
+  "updated_at": "2026-12-31 04:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -500,15 +500,15 @@
         "home_name": "Oklahoma City Thunder",
         "neutral": 0,
         "spread": 2.5,
-        "prediction": 6.03
+        "prediction": 5.98
       },
       "2026-12-31|New York Knicks|Phoenix Suns": {
         "game_date": "2026-12-31",
         "away_name": "New York Knicks",
         "home_name": "Phoenix Suns",
         "neutral": 0,
-        "spread": 1.5,
-        "prediction": 2.49
+        "spread": -1.5,
+        "prediction": 0.78
       }
     },
     "tennis": {
