@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:08 AM PST",
+  "updated_at": "2027-01-01 09:28 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -427,7 +427,7 @@
         "away_name": "San Antonio Spurs",
         "home_name": "Washington Wizards",
         "neutral": 0,
-        "spread": -12.5,
+        "spread": -11.5,
         "prediction": -12.98
       },
       "2027-01-01|Orlando Magic|Detroit Pistons": {
@@ -435,7 +435,7 @@
         "away_name": "Orlando Magic",
         "home_name": "Detroit Pistons",
         "neutral": 0,
-        "spread": 6.5,
+        "spread": 7.5,
         "prediction": 7.19
       },
       "2027-01-01|LA Clippers|Toronto Raptors": {
