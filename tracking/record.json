@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:48 AM PST",
+  "updated_at": "2027-01-01 10:05 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -428,7 +428,7 @@
         "home_name": "Washington Wizards",
         "neutral": 0,
         "spread": -11.5,
-        "prediction": -12.98
+        "prediction": -10.2
       },
       "2027-01-01|Orlando Magic|Detroit Pistons": {
         "game_date": "2027-01-01",
@@ -460,7 +460,7 @@
         "home_name": "Houston Rockets",
         "neutral": 0,
         "spread": 13.5,
-        "prediction": 9.74
+        "prediction": 9.9
       },
       "2027-01-01|Boston Celtics|Utah Jazz": {
         "game_date": "2027-01-01",
