@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 06:05 PM PST",
+  "updated_at": "2026-12-31 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 557,
+        "w": 558,
         "l": 544,
         "p": 0
       },
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2026-12-31|UConn|Butler": {
-        "game_date": "2026-12-31",
-        "away_name": "UConn",
-        "home_name": "Butler",
-        "neutral": 0,
-        "spread": -10.5,
-        "prediction": -10.7
-      },
       "2026-12-31|Cornell|Gonzaga": {
         "game_date": "2026-12-31",
         "away_name": "Cornell",
