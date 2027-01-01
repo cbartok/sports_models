@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 12:35 PM PST",
+  "updated_at": "2027-01-01 12:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -26,17 +26,17 @@
     "cfb": {
       "all": {
         "w": 23,
-        "l": 25,
+        "l": 26,
         "p": 0
       },
       "edge_1": {
         "w": 20,
-        "l": 19,
+        "l": 20,
         "p": 0
       },
       "edge_2": {
         "w": 14,
-        "l": 17,
+        "l": 18,
         "p": 0
       },
       "edge_3": {
@@ -280,14 +280,6 @@
         "spread": 18.5,
         "prediction": 19.94
       },
-      "2027-01-01|Iowa|Notre Dame": {
-        "game_date": "2027-01-01",
-        "away_name": "Iowa",
-        "home_name": "Notre Dame",
-        "neutral": 1,
-        "spread": 11.5,
-        "prediction": 9.39
-      },
       "2027-01-01|Texas|Wake Forest": {
         "game_date": "2027-01-01",
         "away_name": "Texas",
@@ -427,7 +419,7 @@
         "away_name": "San Antonio Spurs",
         "home_name": "Washington Wizards",
         "neutral": 0,
-        "spread": -12.5,
+        "spread": -11.5,
         "prediction": -10.2
       },
       "2027-01-01|Orlando Magic|Detroit Pistons": {

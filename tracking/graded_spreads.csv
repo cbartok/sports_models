@@ -1320,3 +1320,4 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-31,nba,Orlando Magic,Indiana Pacers,0,1.5,2.65,1.15,135,110,-25,L
 2026-12-31,nba,San Antonio Spurs,Charlotte Hornets,0,-8.5,-8.25,0.25,115,93,-22,L
 2026-12-31,nfl,Baltimore,Cincinnati,0,11.5,7.49,-4.01,30,37,7,W
+2027-01-01,cfb,Iowa,Notre Dame,1,11.5,9.39,-2.11,21,34,13,L
