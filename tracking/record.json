@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 05:04 AM PST",
+  "updated_at": "2027-01-01 06:02 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -422,6 +422,84 @@
     "mlb": {},
     "golf": {},
     "nba": {},
-    "tennis": {}
+    "tennis": {
+      "wta_188990": {
+        "match_date": "2027-01-01",
+        "tour": "WTA",
+        "tournament": "ASB Classic",
+        "player_a": "Anna Siskova",
+        "player_b": "Anna-Lena Friedsam",
+        "best_bet_side": "A",
+        "best_bet_player": "Anna Siskova",
+        "best_ml": -137,
+        "best_ev": 0.1023
+      },
+      "wta_188983": {
+        "match_date": "2027-01-01",
+        "tour": "WTA",
+        "tournament": "ASB Classic",
+        "player_a": "Veronika Erjavec",
+        "player_b": "Elizabeth Mandlik",
+        "best_bet_side": "A",
+        "best_bet_player": "Veronika Erjavec",
+        "best_ml": 121,
+        "best_ev": 0.1516
+      },
+      "wta_188985": {
+        "match_date": "2027-01-01",
+        "tour": "WTA",
+        "tournament": "ASB Classic",
+        "player_a": "Yeonwoo Ku",
+        "player_b": "Julia Grabher",
+        "best_bet_side": "B",
+        "best_bet_player": "Julia Grabher",
+        "best_ml": 149,
+        "best_ev": 0.2572
+      },
+      "wta_188961": {
+        "match_date": "2027-01-02",
+        "tour": "WTA",
+        "tournament": "Brisbane International presented by ANZ",
+        "player_a": "Noma Noha Akugue",
+        "player_b": "Olivia Gadecki",
+        "best_bet_side": "A",
+        "best_bet_player": "Noma Noha Akugue",
+        "best_ml": 144,
+        "best_ev": 0.676
+      },
+      "wta_188988": {
+        "match_date": "2027-01-02",
+        "tour": "WTA",
+        "tournament": "ASB Classic",
+        "player_a": "Nadia Podoroska",
+        "player_b": "Robin Montgomery",
+        "best_bet_side": "A",
+        "best_bet_player": "Nadia Podoroska",
+        "best_ml": 175,
+        "best_ev": 0.0673
+      },
+      "wta_188963": {
+        "match_date": "2027-01-02",
+        "tour": "WTA",
+        "tournament": "Brisbane International presented by ANZ",
+        "player_a": "Elizara Yaneva",
+        "player_b": "Zhang Shuai",
+        "best_bet_side": "A",
+        "best_bet_player": "Elizara Yaneva",
+        "best_ml": 163,
+        "best_ev": 0.5293
+      },
+      "wta_188962": {
+        "match_date": "2027-01-02",
+        "tour": "WTA",
+        "tournament": "Brisbane International presented by ANZ",
+        "player_a": "Jil Teichmann",
+        "player_b": "Maria Timofeeva",
+        "best_bet_side": "B",
+        "best_bet_player": "Maria Timofeeva",
+        "best_ml": -177,
+        "best_ev": 0.0673
+      }
+    }
   }
 }
