@@ -1432,7 +1432,7 @@
       "status_detail": "1st",
       "player_a": "Anna Siskova",
       "player_b": "Anna-Lena Friedsam",
-      "score": "0-0",
+      "score": "4-1",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Anna Siskova",
@@ -1492,7 +1492,7 @@
       "status_detail": "1st",
       "player_a": "Ekaterine Gorgodze",
       "player_b": "Mary Stoiana",
-      "score": "0-0",
+      "score": "3-1",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Mary Stoiana",
@@ -1548,18 +1548,18 @@
       "best_of": 3,
       "match_date": "2027-01-01",
       "start_time": "2027-01-01T22:00Z",
-      "status": "Preview",
-      "status_detail": "1/1 - 5:05 PM EST",
+      "status": "Live",
+      "status_detail": "1st",
       "player_a": "Elyse Tse",
       "player_b": "Guiomar Maristany Zuleta De Reales",
-      "score": "",
+      "score": "1-2",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Guiomar Maristany Zuleta De Reales",
       "fav_prob": 0.8469,
       "fair_ml_a_str": "+553",
       "fair_ml_b_str": "-553",
-      "locked": false,
+      "locked": true,
       "win_prob_a": 0.1531,
       "win_prob_b": 0.8469,
       "fair_ml_a": 553,
@@ -3821,5 +3821,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2027-01-01 02:08 PM PST"
+  "scores_updated_at": "2027-01-01 02:28 PM PST"
 }

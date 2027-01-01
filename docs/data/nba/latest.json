@@ -10,8 +10,8 @@
       "start_time_utc": "2027-01-01T22:00:00Z",
       "start_time_pt": "2:00 PM PT",
       "status": "Preview",
-      "game_state": "Preview",
-      "status_detail": "1/1 - 5:00 PM EST",
+      "game_state": "Live",
+      "status_detail": "2:29 - 1st",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "WAS",
       "away_name": "San Antonio Spurs",
       "home_name": "Washington Wizards",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 27,
+      "home_score": 24,
       "spread": -11.5,
       "prediction": -9.79,
       "difference": 1.71,
@@ -238,5 +238,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2027-01-01 02:08 PM PST"
+  "scores_updated_at": "2027-01-01 02:28 PM PST"
 }
