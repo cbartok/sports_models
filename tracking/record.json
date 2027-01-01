@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 07:35 PM PST",
+  "updated_at": "2026-12-31 07:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,22 +102,22 @@
     },
     "nba": {
       "all": {
-        "w": 86,
+        "w": 87,
         "l": 96,
         "p": 0
       },
       "edge_1": {
-        "w": 57,
+        "w": 58,
         "l": 61,
         "p": 0
       },
       "edge_2": {
-        "w": 27,
+        "w": 28,
         "l": 34,
         "p": 0
       },
       "edge_3": {
-        "w": 8,
+        "w": 9,
         "l": 15,
         "p": 0
       }
@@ -366,14 +366,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2026-12-31|Miami Heat|Oklahoma City Thunder": {
-        "game_date": "2026-12-31",
-        "away_name": "Miami Heat",
-        "home_name": "Oklahoma City Thunder",
-        "neutral": 0,
-        "spread": 2.5,
-        "prediction": 5.98
-      },
       "2026-12-31|New York Knicks|Phoenix Suns": {
         "game_date": "2026-12-31",
         "away_name": "New York Knicks",
