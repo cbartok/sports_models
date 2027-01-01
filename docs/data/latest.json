@@ -753,8 +753,8 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "15:08 - 2nd",
-      "away_score": 45,
+      "status_detail": "10:48 - 2nd",
+      "away_score": 57,
       "home_score": 36,
       "pick_result": null
     },
@@ -774,9 +774,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "11:25 - 1st",
-      "away_score": 21,
-      "home_score": 27,
+      "status_detail": "3:55 - 1st",
+      "away_score": 35,
+      "home_score": 51,
       "pick_result": null
     },
     {
@@ -795,9 +795,9 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "10:42 - 1st",
-      "away_score": 17,
-      "home_score": 22,
+      "status_detail": "3:12 - 1st",
+      "away_score": 27,
+      "home_score": 38,
       "pick_result": null
     },
     {
@@ -823,8 +823,8 @@
     },
     {
       "date": "Dec 31",
-      "start_time_utc": "2027-01-01T01:30:00Z",
-      "start_time_pt": "5:30 PM PT",
+      "start_time_utc": "2027-01-01T01:45:00Z",
+      "start_time_pt": "5:45 PM PT",
       "away_name": "Tennessee State",
       "home_name": "Southern Indiana",
       "neutral": 0,
@@ -837,7 +837,7 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Preview",
-      "status_detail": "12/31 - 8:30 PM EST",
+      "status_detail": "12/31 - 8:45 PM EST",
       "away_score": null,
       "home_score": null,
       "pick_result": null
@@ -864,5 +864,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2026-12-31 05:28 PM PST"
+  "scores_updated_at": "2026-12-31 05:48 PM PST"
 }
