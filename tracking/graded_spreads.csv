@@ -1316,5 +1316,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-31,nba,Los Angeles Lakers,New Orleans Pelicans,0,-11.5,-13.02,-1.52,116,111,-5,L
 2026-12-31,nba,Miami Heat,Oklahoma City Thunder,0,2.5,5.98,3.48,109,114,5,W
 2026-12-31,nba,Milwaukee Bucks,Atlanta Hawks,0,11.5,9.73,-1.77,111,128,17,L
+2026-12-31,nba,New York Knicks,Phoenix Suns,0,-1.5,1.32,2.82,102,121,19,W
 2026-12-31,nba,Orlando Magic,Indiana Pacers,0,1.5,2.65,1.15,135,110,-25,L
 2026-12-31,nba,San Antonio Spurs,Charlotte Hornets,0,-8.5,-8.25,0.25,115,93,-22,L
+2026-12-31,nfl,Baltimore,Cincinnati,0,11.5,7.49,-4.01,30,37,7,W

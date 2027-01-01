@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 08:08 PM PST",
+  "updated_at": "2026-12-31 08:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -47,22 +47,22 @@
     },
     "nfl": {
       "all": {
-        "w": 38,
+        "w": 39,
         "l": 21,
         "p": 3
       },
       "edge_1": {
-        "w": 19,
+        "w": 20,
         "l": 17,
         "p": 2
       },
       "edge_2": {
-        "w": 11,
+        "w": 12,
         "l": 10,
         "p": 0
       },
       "edge_3": {
-        "w": 6,
+        "w": 7,
         "l": 6,
         "p": 0
       }
@@ -102,17 +102,17 @@
     },
     "nba": {
       "all": {
-        "w": 87,
+        "w": 88,
         "l": 96,
         "p": 0
       },
       "edge_1": {
-        "w": 58,
+        "w": 59,
         "l": 61,
         "p": 0
       },
       "edge_2": {
-        "w": 28,
+        "w": 29,
         "l": 34,
         "p": 0
       },
@@ -201,14 +201,6 @@
       }
     },
     "nfl": {
-      "2026-12-31|Baltimore|Cincinnati": {
-        "game_date": "2026-12-31",
-        "away_name": "Baltimore",
-        "home_name": "Cincinnati",
-        "neutral": 0,
-        "spread": 11.5,
-        "prediction": 7.49
-      },
       "2027-01-02|Kansas City|LA Chargers": {
         "game_date": "2027-01-02",
         "away_name": "Kansas City",
@@ -332,16 +324,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2026-12-31|New York Knicks|Phoenix Suns": {
-        "game_date": "2026-12-31",
-        "away_name": "New York Knicks",
-        "home_name": "Phoenix Suns",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 1.32
-      }
-    },
+    "nba": {},
     "tennis": {
       "wta_188953": {
         "match_date": "2027-01-01",
