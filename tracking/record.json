@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 03:08 PM PST",
+  "updated_at": "2027-01-01 03:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -124,19 +124,19 @@
     },
     "tennis": {
       "all_ev": {
-        "w": 9,
+        "w": 10,
         "l": 16,
-        "units": -7.21
+        "units": -6.53
       },
       "ev_2_5": {
-        "w": 9,
+        "w": 10,
         "l": 16,
-        "units": -7.21
+        "units": -6.53
       },
       "ev_5_0": {
-        "w": 7,
+        "w": 8,
         "l": 16,
-        "units": -9.37
+        "units": -8.69
       }
     }
   },
@@ -392,17 +392,6 @@
       }
     },
     "tennis": {
-      "wta_188990": {
-        "match_date": "2027-01-01",
-        "tour": "WTA",
-        "tournament": "ASB Classic",
-        "player_a": "Anna Siskova",
-        "player_b": "Anna-Lena Friedsam",
-        "best_bet_side": "A",
-        "best_bet_player": "Anna Siskova",
-        "best_ml": -147,
-        "best_ev": 0.0707
-      },
       "wta_188983": {
         "match_date": "2027-01-01",
         "tour": "WTA",
