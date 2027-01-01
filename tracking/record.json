@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 12:03 AM PST",
+  "updated_at": "2027-01-01 05:00 AM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -141,7 +141,104 @@
     }
   },
   "pending": {
-    "cbb": {},
+    "cbb": {
+      "2027-01-01|Canisius|Marist": {
+        "game_date": "2027-01-01",
+        "away_name": "Canisius",
+        "home_name": "Marist",
+        "neutral": 0,
+        "spread": 12.5,
+        "prediction": 11.35
+      },
+      "2027-01-01|Gardner-Webb|Winthrop": {
+        "game_date": "2027-01-01",
+        "away_name": "Gardner-Webb",
+        "home_name": "Winthrop",
+        "neutral": 0,
+        "spread": 5.5,
+        "prediction": 7.17
+      },
+      "2027-01-01|Merrimack|Manhattan": {
+        "game_date": "2027-01-01",
+        "away_name": "Merrimack",
+        "home_name": "Manhattan",
+        "neutral": 0,
+        "spread": -4.5,
+        "prediction": -4.13
+      },
+      "2027-01-01|Niagara|Sacred Heart": {
+        "game_date": "2027-01-01",
+        "away_name": "Niagara",
+        "home_name": "Sacred Heart",
+        "neutral": 0,
+        "spread": 5.5,
+        "prediction": 5.06
+      },
+      "2027-01-01|St. Peter's|Quinnipiac": {
+        "game_date": "2027-01-01",
+        "away_name": "St. Peter's",
+        "home_name": "Quinnipiac",
+        "neutral": 0,
+        "spread": 3.5,
+        "prediction": 4.17
+      },
+      "2027-01-01|UNC Asheville|USC Upstate": {
+        "game_date": "2027-01-01",
+        "away_name": "UNC Asheville",
+        "home_name": "USC Upstate",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": -1.07
+      },
+      "2027-01-01|Iona|Siena": {
+        "game_date": "2027-01-01",
+        "away_name": "Iona",
+        "home_name": "Siena",
+        "neutral": 0,
+        "spread": 8.5,
+        "prediction": 6.38
+      },
+      "2027-01-01|Drake|Murray State": {
+        "game_date": "2027-01-01",
+        "away_name": "Drake",
+        "home_name": "Murray State",
+        "neutral": 0,
+        "spread": 15.5,
+        "prediction": 15.65
+      },
+      "2027-01-01|Presbyterian|Radford": {
+        "game_date": "2027-01-01",
+        "away_name": "Presbyterian",
+        "home_name": "Radford",
+        "neutral": 0,
+        "spread": 1.5,
+        "prediction": 2.79
+      },
+      "2027-01-01|Charleston Southern|Longwood": {
+        "game_date": "2027-01-01",
+        "away_name": "Charleston Southern",
+        "home_name": "Longwood",
+        "neutral": 0,
+        "spread": 2.5,
+        "prediction": 5.61
+      },
+      "2027-01-01|UIC|Belmont": {
+        "game_date": "2027-01-01",
+        "away_name": "UIC",
+        "home_name": "Belmont",
+        "neutral": 0,
+        "spread": -1.5,
+        "prediction": 0.24
+      },
+      "2027-01-01|Fairfield|Rider": {
+        "game_date": "2027-01-01",
+        "away_name": "Fairfield",
+        "home_name": "Rider",
+        "neutral": 0,
+        "spread": -9.5,
+        "prediction": -8.0
+      }
+    },
     "cfb": {
       "2027-01-02|Iowa State|LSU": {
         "game_date": "2027-01-02",
