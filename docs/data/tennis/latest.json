@@ -592,7 +592,7 @@
       "status_detail": "2nd",
       "player_a": "Katarzyna Kawa",
       "player_b": "Jil Teichmann",
-      "score": "4-6, 1-1",
+      "score": "4-6, 2-3",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Jil Teichmann",
@@ -709,10 +709,10 @@
       "match_date": "2027-01-01",
       "start_time": "2027-01-01T03:00Z",
       "status": "Live",
-      "status_detail": "1st",
+      "status_detail": "2nd",
       "player_a": "Teodora Kostovic",
       "player_b": "Maria Timofeeva",
-      "score": "6-6",
+      "score": "6-7(6), 1-1",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Maria Timofeeva",
@@ -759,5 +759,5 @@
       "best_kelly": 0.013
     }
   ],
-  "scores_updated_at": "2026-12-31 09:28 PM PST"
+  "scores_updated_at": "2026-12-31 09:48 PM PST"
 }
