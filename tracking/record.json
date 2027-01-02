@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:08 PM PST",
+  "updated_at": "2027-01-01 09:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -125,18 +125,18 @@
     "tennis": {
       "all_ev": {
         "w": 15,
-        "l": 21,
-        "units": -3.37
+        "l": 22,
+        "units": -4.37
       },
       "ev_2_5": {
         "w": 15,
-        "l": 21,
-        "units": -3.37
+        "l": 22,
+        "units": -4.37
       },
       "ev_5_0": {
         "w": 13,
-        "l": 20,
-        "units": -4.53
+        "l": 21,
+        "units": -5.53
       }
     }
   },
@@ -331,17 +331,6 @@
         "best_bet_player": "Maria Timofeeva",
         "best_ml": -175,
         "best_ev": 0.0717
-      },
-      "atp_189004": {
-        "match_date": "2027-01-02",
-        "tour": "ATP",
-        "tournament": "Brisbane International presented by ANZ",
-        "player_a": "Grigor Dimitrov",
-        "player_b": "Zachary Svajda",
-        "best_bet_side": "B",
-        "best_bet_player": "Zachary Svajda",
-        "best_ml": 113,
-        "best_ev": 0.0763
       },
       "atp_189005": {
         "match_date": "2027-01-02",
