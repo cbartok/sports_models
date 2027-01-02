@@ -2031,10 +2031,10 @@
       "match_date": "2027-01-02",
       "start_time": "2027-01-02T02:30Z",
       "status": "Live",
-      "status_detail": "2nd",
+      "status_detail": "3rd",
       "player_a": "Emiliana Arango",
       "player_b": "Justina Mikulskyte",
-      "score": "6-4, 3-5",
+      "score": "6-4, 4-6, 0-1",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Emiliana Arango",
@@ -2271,10 +2271,10 @@
       "match_date": "2027-01-02",
       "start_time": "2027-01-02T03:00Z",
       "status": "Live",
-      "status_detail": "2nd",
+      "status_detail": "3rd",
       "player_a": "Jil Teichmann",
       "player_b": "Maria Timofeeva",
-      "score": "7-6(7), 4-4",
+      "score": "7-6(7), 4-6, 0-0",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Maria Timofeeva",
@@ -3821,5 +3821,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2027-01-01 10:08 PM PST"
+  "scores_updated_at": "2027-01-01 10:28 PM PST"
 }
