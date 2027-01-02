@@ -205,7 +205,7 @@
       "start_time_pt": "6:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "6:43 - 3rd",
+      "status_detail": "12:00 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -213,8 +213,8 @@
       "home_abbr": "UTA",
       "away_name": "Boston Celtics",
       "home_name": "Utah Jazz",
-      "away_score": 85,
-      "home_score": 76,
+      "away_score": 97,
+      "home_score": 88,
       "spread": -8.5,
       "prediction": -7.9,
       "difference": 0.6,
@@ -237,5 +237,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2027-01-01 08:08 PM PST"
+  "scores_updated_at": "2027-01-01 08:28 PM PST"
 }
