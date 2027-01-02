@@ -65,7 +65,7 @@
       "away_name": "Texas",
       "home_name": "Wake Forest",
       "neutral": 1,
-      "spread": -3.0,
+      "spread": -3.5,
       "prediction": -0.59,
       "is_bowl": 1,
       "is_cfp": 1,
@@ -76,7 +76,7 @@
       "semi_home_team": null,
       "semi_home_dist_mi": null,
       "semi_home_adj": 0.0,
-      "difference": 2.41,
+      "difference": 2.91,
       "start_time_utc": "2027-01-02T21:00:00Z",
       "start_time_pt": "1:00 PM PT",
       "open_spread": -3.0,
@@ -186,5 +186,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2027-01-01 04:28 PM PST"
+  "scores_updated_at": "2027-01-01 05:48 PM PST"
 }

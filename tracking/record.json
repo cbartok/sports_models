@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 05:35 PM PST",
+  "updated_at": "2027-01-01 05:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -124,19 +124,19 @@
     },
     "tennis": {
       "all_ev": {
-        "w": 10,
+        "w": 11,
         "l": 18,
-        "units": -8.53
+        "units": -6.78
       },
       "ev_2_5": {
-        "w": 10,
+        "w": 11,
         "l": 18,
-        "units": -8.53
+        "units": -6.78
       },
       "ev_5_0": {
-        "w": 8,
+        "w": 9,
         "l": 18,
-        "units": -10.69
+        "units": -8.94
       }
     }
   },
@@ -189,7 +189,7 @@
         "away_name": "Texas",
         "home_name": "Wake Forest",
         "neutral": 1,
-        "spread": -3.0,
+        "spread": -3.5,
         "prediction": -0.59
       }
     },
@@ -360,17 +360,6 @@
       }
     },
     "tennis": {
-      "wta_188961": {
-        "match_date": "2027-01-02",
-        "tour": "WTA",
-        "tournament": "Brisbane International presented by ANZ",
-        "player_a": "Noma Noha Akugue",
-        "player_b": "Olivia Gadecki",
-        "best_bet_side": "A",
-        "best_bet_player": "Noma Noha Akugue",
-        "best_ml": 175,
-        "best_ev": 0.889
-      },
       "wta_188988": {
         "match_date": "2027-01-02",
         "tour": "WTA",
