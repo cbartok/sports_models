@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 07:35 PM PST",
+  "updated_at": "2027-01-01 08:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -102,7 +102,7 @@
     },
     "nba": {
       "all": {
-        "w": 89,
+        "w": 90,
         "l": 99,
         "p": 0
       },
@@ -124,19 +124,19 @@
     },
     "tennis": {
       "all_ev": {
-        "w": 13,
-        "l": 19,
-        "units": -3.44
+        "w": 15,
+        "l": 20,
+        "units": -2.37
       },
       "ev_2_5": {
-        "w": 13,
-        "l": 19,
-        "units": -3.44
+        "w": 15,
+        "l": 20,
+        "units": -2.37
       },
       "ev_5_0": {
-        "w": 11,
-        "l": 19,
-        "units": -5.6
+        "w": 13,
+        "l": 20,
+        "units": -4.53
       }
     }
   },
@@ -309,14 +309,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2027-01-01|Dallas Mavericks|Houston Rockets": {
-        "game_date": "2027-01-01",
-        "away_name": "Dallas Mavericks",
-        "home_name": "Houston Rockets",
-        "neutral": 0,
-        "spread": 13.5,
-        "prediction": 12.83
-      },
       "2027-01-01|Boston Celtics|Utah Jazz": {
         "game_date": "2027-01-01",
         "away_name": "Boston Celtics",
@@ -327,17 +319,6 @@
       }
     },
     "tennis": {
-      "wta_188988": {
-        "match_date": "2027-01-02",
-        "tour": "WTA",
-        "tournament": "ASB Classic",
-        "player_a": "Nadia Podoroska",
-        "player_b": "Robin Montgomery",
-        "best_bet_side": "A",
-        "best_bet_player": "Nadia Podoroska",
-        "best_ml": 175,
-        "best_ev": 0.0673
-      },
       "wta_188963": {
         "match_date": "2027-01-02",
         "tour": "WTA",
@@ -359,17 +340,6 @@
         "best_bet_player": "Maria Timofeeva",
         "best_ml": -175,
         "best_ev": 0.0717
-      },
-      "atp_189007": {
-        "match_date": "2027-01-02",
-        "tour": "ATP",
-        "tournament": "Brisbane International presented by ANZ",
-        "player_a": "Bu Yunchaokete",
-        "player_b": "Cruz Hewitt",
-        "best_bet_side": "A",
-        "best_bet_player": "Bu Yunchaokete",
-        "best_ml": -315,
-        "best_ev": 0.0525
       },
       "atp_189004": {
         "match_date": "2027-01-02",
@@ -414,17 +384,6 @@
         "best_bet_player": "Sara Sorribes Tormo",
         "best_ml": -110,
         "best_ev": 0.0471
-      },
-      "atp_189002": {
-        "match_date": "2027-01-02",
-        "tour": "ATP",
-        "tournament": "Brisbane International presented by ANZ",
-        "player_a": "Alexandre Muller",
-        "player_b": "Jacob Fearnley",
-        "best_bet_side": "A",
-        "best_bet_player": "Alexandre Muller",
-        "best_ml": 234,
-        "best_ev": 0.7535
       }
     }
   }

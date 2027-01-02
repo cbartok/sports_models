@@ -166,8 +166,8 @@
       "start_time_utc": "2027-01-02T01:30:00Z",
       "start_time_pt": "5:30 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "1:55 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -175,8 +175,8 @@
       "home_abbr": "HOU",
       "away_name": "Dallas Mavericks",
       "home_name": "Houston Rockets",
-      "away_score": 110,
-      "home_score": 102,
+      "away_score": 114,
+      "home_score": 104,
       "spread": 13.5,
       "prediction": 12.83,
       "difference": -0.67,
@@ -195,7 +195,7 @@
         "P.J. Washington (Out)",
         "Caleb Martin (Out)"
       ],
-      "pick_result": null
+      "pick_result": "W"
     },
     {
       "espn_id": "401910240",
@@ -205,7 +205,7 @@
       "start_time_pt": "6:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "Halftime",
+      "status_detail": "6:43 - 3rd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -213,8 +213,8 @@
       "home_abbr": "UTA",
       "away_name": "Boston Celtics",
       "home_name": "Utah Jazz",
-      "away_score": 74,
-      "home_score": 64,
+      "away_score": 85,
+      "home_score": 76,
       "spread": -8.5,
       "prediction": -7.9,
       "difference": 0.6,
@@ -237,5 +237,5 @@
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2027-01-01 07:48 PM PST"
+  "scores_updated_at": "2027-01-01 08:08 PM PST"
 }
