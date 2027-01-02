@@ -1,13 +1,13 @@
 {
   "slate_date": "2027-01-01",
-  "updated_at": "2027-01-01 07:05 PM PST",
+  "updated_at": "2027-01-01 07:35 PM PST",
   "model_mode": "FULL",
   "games": [
     {
       "espn_id": "401910235",
       "date": "2027-01-01",
       "tip_pt": "2:00 PM PT",
-      "start_time_utc": "2027-01-01T22:00:00Z",
+      "start_time_utc": "2027-01-01T22:00Z",
       "start_time_pt": "2:00 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -40,14 +40,13 @@
         "Julian Champagnie (Q)",
         "Stephon Castle (Q)",
         "De'Aaron Fox (Out)"
-      ],
-      "pick_result": "L"
+      ]
     },
     {
       "espn_id": "401910236",
       "date": "2027-01-01",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2027-01-02T00:30:00Z",
+      "start_time_utc": "2027-01-02T00:30Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -79,14 +78,13 @@
         "Franz Wagner (Out)",
         "Paolo Banchero (Out)",
         "Goga Bitadze (Out)"
-      ],
-      "pick_result": "W"
+      ]
     },
     {
       "espn_id": "401910237",
       "date": "2027-01-01",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2027-01-02T00:30:00Z",
+      "start_time_utc": "2027-01-02T00:30Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Final",
       "game_state": "Final",
@@ -117,16 +115,15 @@
       "away_injuries": [
         "Darius Garland (Out)",
         "Baba Miller (Out)"
-      ],
-      "pick_result": "L"
+      ]
     },
     {
       "espn_id": "401910238",
       "date": "2027-01-01",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2027-01-02T01:00:00Z",
+      "start_time_utc": "2027-01-02T01:00Z",
       "start_time_pt": "5:00 PM PT",
-      "status": "Live",
+      "status": "Final",
       "game_state": "Final",
       "status_detail": "Final",
       "lineup_status": "OFF",
@@ -142,11 +139,11 @@
       "prediction": -9.35,
       "difference": 2.15,
       "home_off_delta": 0.29,
-      "home_def_delta": -0.7,
-      "away_off_delta": 1.28,
-      "away_def_delta": 0.45,
-      "home_inj_delta": -2.22,
-      "away_inj_delta": -1.24,
+      "home_def_delta": -0.74,
+      "away_off_delta": 1.42,
+      "away_def_delta": 0.42,
+      "home_inj_delta": -2.31,
+      "away_inj_delta": -1.28,
       "home_injuries": [
         "Ryan Rollins (Out)",
         "Kyle Kuzma (Out)",
@@ -156,18 +153,17 @@
       "away_injuries": [
         "VJ Edgecombe (Out)",
         "Kentavious Caldwell-Pope (Out)"
-      ],
-      "pick_result": "L"
+      ]
     },
     {
       "espn_id": "401910239",
       "date": "2027-01-01",
       "tip_pt": "5:30 PM PT",
-      "start_time_utc": "2027-01-02T01:30:00Z",
+      "start_time_utc": "2027-01-02T01:30Z",
       "start_time_pt": "5:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "10:09 - 4th",
+      "status_detail": "7:19 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -175,8 +171,8 @@
       "home_abbr": "HOU",
       "away_name": "Dallas Mavericks",
       "home_name": "Houston Rockets",
-      "away_score": 95,
-      "home_score": 78,
+      "away_score": 99,
+      "home_score": 87,
       "spread": 13.5,
       "prediction": 12.83,
       "difference": -0.67,
@@ -194,18 +190,17 @@
         "Kyrie Irving (Out)",
         "P.J. Washington (Out)",
         "Caleb Martin (Out)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910240",
       "date": "2027-01-01",
       "tip_pt": "6:30 PM PT",
-      "start_time_utc": "2027-01-02T02:30:00Z",
+      "start_time_utc": "2027-01-02T02:30Z",
       "start_time_pt": "6:30 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "4:08 - 2nd",
+      "status_detail": "1:36 - 2nd",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -213,8 +208,8 @@
       "home_abbr": "UTA",
       "away_name": "Boston Celtics",
       "home_name": "Utah Jazz",
-      "away_score": 52,
-      "home_score": 52,
+      "away_score": 64,
+      "home_score": 57,
       "spread": -8.5,
       "prediction": -7.9,
       "difference": 0.6,
@@ -233,9 +228,7 @@
       "away_injuries": [
         "Jayson Tatum (Out)",
         "Mitchell Robinson (Out)"
-      ],
-      "pick_result": null
+      ]
     }
-  ],
-  "scores_updated_at": "2027-01-01 07:28 PM PST"
+  ]
 }
