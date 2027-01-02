@@ -1328,5 +1328,6 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2027-01-01,cbb,Niagara,Sacred Heart,0,5.5,5.06,-0.44,72,89,17,L
 2027-01-01,cbb,Presbyterian,Radford,0,1.5,2.79,1.29,69,77,8,W
 2027-01-01,cbb,St. Peter's,Quinnipiac,0,3.5,4.17,0.67,60,61,1,L
+2027-01-01,cbb,UIC,Belmont,0,-1.5,0.24,1.74,66,78,12,W
 2027-01-01,cbb,UNC Asheville,USC Upstate,0,-1.5,-1.07,0.43,68,76,8,W
 2027-01-01,cfb,Iowa,Notre Dame,1,11.5,9.39,-2.11,21,34,13,L

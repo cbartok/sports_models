@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01 04:05 PM PST",
+  "updated_at": "2027-01-01 04:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
-        "w": 563,
+        "w": 564,
         "l": 553,
         "p": 0
       },
       "edge_1": {
-        "w": 350,
+        "w": 351,
         "l": 348,
         "p": 0
       },
@@ -150,14 +150,6 @@
         "spread": 4.5,
         "prediction": 5.61
       },
-      "2027-01-01|UIC|Belmont": {
-        "game_date": "2027-01-01",
-        "away_name": "UIC",
-        "home_name": "Belmont",
-        "neutral": 0,
-        "spread": -1.5,
-        "prediction": 0.24
-      },
       "2027-01-01|Fairfield|Rider": {
         "game_date": "2027-01-01",
         "away_name": "Fairfield",
@@ -213,7 +205,7 @@
         "away_name": "Texas",
         "home_name": "Wake Forest",
         "neutral": 1,
-        "spread": -3.5,
+        "spread": -3.0,
         "prediction": -0.59
       }
     },
