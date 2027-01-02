@@ -206,11 +206,11 @@
       "difference": 1.11,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "0:19 - 2nd",
-      "away_score": 71,
-      "home_score": 70,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 75,
+      "home_score": 71,
+      "pick_result": "L"
     },
     {
       "date": "Jan 1",
@@ -249,11 +249,11 @@
       "away_injuries": [],
       "home_injuries": [],
       "game_state": "Live",
-      "status_detail": "17:37 - 1st",
-      "away_score": 9,
-      "home_score": 0,
+      "status_detail": "10:42 - 1st",
+      "away_score": 27,
+      "home_score": 12,
       "pick_result": null
     }
   ],
-  "scores_updated_at": "2027-01-01 04:08 PM PST"
+  "scores_updated_at": "2027-01-01 04:28 PM PST"
 }

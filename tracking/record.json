@@ -1,15 +1,15 @@
 {
-  "updated_at": "2027-01-01 04:08 PM PST",
+  "updated_at": "2027-01-01 04:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 564,
-        "l": 553,
+        "l": 554,
         "p": 0
       },
       "edge_1": {
         "w": 351,
-        "l": 348,
+        "l": 349,
         "p": 0
       },
       "edge_2": {
@@ -26,12 +26,12 @@
     "cfb": {
       "all": {
         "w": 23,
-        "l": 26,
+        "l": 27,
         "p": 0
       },
       "edge_1": {
         "w": 20,
-        "l": 20,
+        "l": 21,
         "p": 0
       },
       "edge_2": {
@@ -103,12 +103,12 @@
     "nba": {
       "all": {
         "w": 88,
-        "l": 96,
+        "l": 97,
         "p": 0
       },
       "edge_1": {
         "w": 59,
-        "l": 61,
+        "l": 62,
         "p": 0
       },
       "edge_2": {
@@ -142,14 +142,6 @@
   },
   "pending": {
     "cbb": {
-      "2027-01-01|Charleston Southern|Longwood": {
-        "game_date": "2027-01-01",
-        "away_name": "Charleston Southern",
-        "home_name": "Longwood",
-        "neutral": 0,
-        "spread": 4.5,
-        "prediction": 5.61
-      },
       "2027-01-01|Fairfield|Rider": {
         "game_date": "2027-01-01",
         "away_name": "Fairfield",
@@ -191,14 +183,6 @@
         "neutral": 1,
         "spread": -2.5,
         "prediction": 1.88
-      },
-      "2027-01-01|Brigham Young|Georgia": {
-        "game_date": "2027-01-01",
-        "away_name": "Brigham Young",
-        "home_name": "Georgia",
-        "neutral": 1,
-        "spread": 18.5,
-        "prediction": 19.94
       },
       "2027-01-01|Texas|Wake Forest": {
         "game_date": "2027-01-01",
@@ -334,14 +318,6 @@
     "mlb": {},
     "golf": {},
     "nba": {
-      "2027-01-01|San Antonio Spurs|Washington Wizards": {
-        "game_date": "2027-01-01",
-        "away_name": "San Antonio Spurs",
-        "home_name": "Washington Wizards",
-        "neutral": 0,
-        "spread": -11.5,
-        "prediction": -9.79
-      },
       "2027-01-01|Orlando Magic|Detroit Pistons": {
         "game_date": "2027-01-01",
         "away_name": "Orlando Magic",

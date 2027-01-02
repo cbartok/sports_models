@@ -1321,6 +1321,7 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2026-12-31,nba,San Antonio Spurs,Charlotte Hornets,0,-8.5,-8.25,0.25,115,93,-22,L
 2026-12-31,nfl,Baltimore,Cincinnati,0,11.5,7.49,-4.01,30,37,7,W
 2027-01-01,cbb,Canisius,Marist,0,13.5,11.35,-2.15,54,82,28,L
+2027-01-01,cbb,Charleston Southern,Longwood,0,4.5,5.61,1.11,75,71,-4,L
 2027-01-01,cbb,Drake,Murray State,0,15.5,15.65,0.15,67,88,21,W
 2027-01-01,cbb,Gardner-Webb,Winthrop,0,5.5,7.17,1.67,72,90,18,W
 2027-01-01,cbb,Iona,Siena,0,7.5,6.38,-1.12,71,84,13,L
@@ -1330,4 +1331,6 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2027-01-01,cbb,St. Peter's,Quinnipiac,0,3.5,4.17,0.67,60,61,1,L
 2027-01-01,cbb,UIC,Belmont,0,-1.5,0.24,1.74,66,78,12,W
 2027-01-01,cbb,UNC Asheville,USC Upstate,0,-1.5,-1.07,0.43,68,76,8,W
+2027-01-01,cfb,Brigham Young,Georgia,1,18.5,19.94,1.44,15,31,16,L
 2027-01-01,cfb,Iowa,Notre Dame,1,11.5,9.39,-2.11,21,34,13,L
+2027-01-01,nba,San Antonio Spurs,Washington Wizards,0,-11.5,-9.79,1.71,120,101,-19,L

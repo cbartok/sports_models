@@ -25,11 +25,11 @@
       "spread_move": 0.0,
       "away_injuries": [],
       "home_injuries": [],
-      "game_state": "Live",
-      "status_detail": "2:34 - 4th",
-      "away_score": 7,
-      "home_score": 24,
-      "pick_result": null
+      "game_state": "Final",
+      "status_detail": "Final",
+      "away_score": 15,
+      "home_score": 31,
+      "pick_result": "L"
     },
     {
       "date": "Jan 1",
@@ -186,5 +186,5 @@
       "home_injuries": []
     }
   ],
-  "scores_updated_at": "2027-01-01 04:08 PM PST"
+  "scores_updated_at": "2027-01-01 04:28 PM PST"
 }
