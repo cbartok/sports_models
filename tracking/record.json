@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 05:08 PM PST",
+  "updated_at": "2027-01-01 05:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -125,18 +125,18 @@
     "tennis": {
       "all_ev": {
         "w": 10,
-        "l": 17,
-        "units": -7.53
+        "l": 18,
+        "units": -8.53
       },
       "ev_2_5": {
         "w": 10,
-        "l": 17,
-        "units": -7.53
+        "l": 18,
+        "units": -8.53
       },
       "ev_5_0": {
         "w": 8,
-        "l": 17,
-        "units": -9.69
+        "l": 18,
+        "units": -10.69
       }
     }
   },
@@ -360,17 +360,6 @@
       }
     },
     "tennis": {
-      "wta_188983": {
-        "match_date": "2027-01-01",
-        "tour": "WTA",
-        "tournament": "ASB Classic",
-        "player_a": "Veronika Erjavec",
-        "player_b": "Elizabeth Mandlik",
-        "best_bet_side": "A",
-        "best_bet_player": "Veronika Erjavec",
-        "best_ml": 121,
-        "best_ev": 0.1516
-      },
       "wta_188961": {
         "match_date": "2027-01-02",
         "tour": "WTA",
