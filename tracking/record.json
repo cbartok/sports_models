@@ -1,15 +1,15 @@
 {
-  "updated_at": "2027-01-01 06:05 PM PST",
+  "updated_at": "2027-01-01 06:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
         "w": 564,
-        "l": 554,
+        "l": 555,
         "p": 0
       },
       "edge_1": {
         "w": 351,
-        "l": 349,
+        "l": 350,
         "p": 0
       },
       "edge_2": {
@@ -141,16 +141,7 @@
     }
   },
   "pending": {
-    "cbb": {
-      "2027-01-01|Fairfield|Rider": {
-        "game_date": "2027-01-01",
-        "away_name": "Fairfield",
-        "home_name": "Rider",
-        "neutral": 0,
-        "spread": -9.5,
-        "prediction": -8.0
-      }
-    },
+    "cbb": {},
     "cfb": {
       "2027-01-02|Iowa State|LSU": {
         "game_date": "2027-01-02",
