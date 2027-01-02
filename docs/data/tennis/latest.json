@@ -2034,7 +2034,7 @@
       "status_detail": "2nd",
       "player_a": "Emiliana Arango",
       "player_b": "Justina Mikulskyte",
-      "score": "6-4, 2-2",
+      "score": "6-4, 3-5",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Emiliana Arango",
@@ -2274,7 +2274,7 @@
       "status_detail": "2nd",
       "player_a": "Jil Teichmann",
       "player_b": "Maria Timofeeva",
-      "score": "7-6(7), 2-2",
+      "score": "7-6(7), 4-4",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Maria Timofeeva",
@@ -3821,5 +3821,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2027-01-01 09:48 PM PST"
+  "scores_updated_at": "2027-01-01 10:08 PM PST"
 }
