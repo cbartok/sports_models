@@ -1,17 +1,17 @@
 {
   "slate_date": "2027-01-01",
-  "updated_at": "2027-01-01 03:36 PM PST",
+  "updated_at": "2027-01-01 04:05 PM PST",
   "model_mode": "FULL",
   "games": [
     {
       "espn_id": "401910235",
       "date": "2027-01-01",
       "tip_pt": "2:00 PM PT",
-      "start_time_utc": "2027-01-01T22:00:00Z",
+      "start_time_utc": "2027-01-01T22:00Z",
       "start_time_pt": "2:00 PM PT",
       "status": "Live",
       "game_state": "Live",
-      "status_detail": "44.8 - 3rd",
+      "status_detail": "8:03 - 4th",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -19,8 +19,8 @@
       "home_abbr": "WAS",
       "away_name": "San Antonio Spurs",
       "home_name": "Washington Wizards",
-      "away_score": 99,
-      "home_score": 71,
+      "away_score": 111,
+      "home_score": 80,
       "spread": -11.5,
       "prediction": -9.79,
       "difference": 1.71,
@@ -40,14 +40,13 @@
         "Julian Champagnie (Out)",
         "Stephon Castle (Out)",
         "De'Aaron Fox (Out)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910236",
       "date": "2027-01-01",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2027-01-02T00:30:00Z",
+      "start_time_utc": "2027-01-02T00:30Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -59,8 +58,8 @@
       "home_abbr": "DET",
       "away_name": "Orlando Magic",
       "home_name": "Detroit Pistons",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": 6.5,
       "prediction": 7.19,
       "difference": 0.69,
@@ -78,27 +77,26 @@
         "Franz Wagner (Out)",
         "Paolo Banchero (Out)",
         "Goga Bitadze (Out)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910237",
       "date": "2027-01-01",
       "tip_pt": "4:30 PM PT",
-      "start_time_utc": "2027-01-02T00:30:00Z",
+      "start_time_utc": "2027-01-02T00:30Z",
       "start_time_pt": "4:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
       "status_detail": "1/1 - 7:30 PM EST",
-      "lineup_status": "PROJ",
+      "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
       "away_abbr": "LAC",
       "home_abbr": "TOR",
       "away_name": "LA Clippers",
       "home_name": "Toronto Raptors",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": 9.5,
       "prediction": 7.33,
       "difference": -2.17,
@@ -116,14 +114,13 @@
       "away_injuries": [
         "Darius Garland (Out)",
         "Baba Miller (Out)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910238",
       "date": "2027-01-01",
       "tip_pt": "5:00 PM PT",
-      "start_time_utc": "2027-01-02T01:00:00Z",
+      "start_time_utc": "2027-01-02T01:00Z",
       "start_time_pt": "5:00 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -135,17 +132,17 @@
       "home_abbr": "MIL",
       "away_name": "Philadelphia 76ers",
       "home_name": "Milwaukee Bucks",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -11.5,
-      "prediction": -9.46,
-      "difference": 2.04,
+      "prediction": -9.34,
+      "difference": 2.16,
       "home_off_delta": 0.29,
       "home_def_delta": -0.7,
-      "away_off_delta": 1.74,
-      "away_def_delta": 0.73,
+      "away_off_delta": 1.28,
+      "away_def_delta": 0.45,
       "home_inj_delta": -2.22,
-      "away_inj_delta": -0.51,
+      "away_inj_delta": -1.24,
       "home_injuries": [
         "Ryan Rollins (Out)",
         "Kyle Kuzma (Out)",
@@ -153,16 +150,15 @@
         "Jaime Jaquez Jr. (Out)"
       ],
       "away_injuries": [
-        "VJ Edgecombe (Q)",
-        "Kentavious Caldwell-Pope (Q)"
-      ],
-      "pick_result": null
+        "VJ Edgecombe (Out)",
+        "Kentavious Caldwell-Pope (Out)"
+      ]
     },
     {
       "espn_id": "401910239",
       "date": "2027-01-01",
       "tip_pt": "5:30 PM PT",
-      "start_time_utc": "2027-01-02T01:30:00Z",
+      "start_time_utc": "2027-01-02T01:30Z",
       "start_time_pt": "5:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -174,19 +170,18 @@
       "home_abbr": "HOU",
       "away_name": "Dallas Mavericks",
       "home_name": "Houston Rockets",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": 13.5,
-      "prediction": 9.9,
-      "difference": -3.6,
-      "home_off_delta": 1.38,
-      "home_def_delta": -0.14,
-      "away_off_delta": -0.11,
-      "away_def_delta": -1.02,
-      "home_inj_delta": -0.18,
-      "away_inj_delta": -4.62,
+      "prediction": 12.27,
+      "difference": -1.23,
+      "home_off_delta": 1.41,
+      "home_def_delta": 0.19,
+      "away_off_delta": -1.77,
+      "away_def_delta": -1.73,
+      "home_inj_delta": 0.17,
+      "away_inj_delta": -6.99,
       "home_injuries": [
-        "Tari Eason (Q)",
         "Marcus Smart (Q)"
       ],
       "away_injuries": [
@@ -194,14 +189,13 @@
         "Kyrie Irving (Out)",
         "P.J. Washington (Out)",
         "Caleb Martin (Q)"
-      ],
-      "pick_result": null
+      ]
     },
     {
       "espn_id": "401910240",
       "date": "2027-01-01",
       "tip_pt": "6:30 PM PT",
-      "start_time_utc": "2027-01-02T02:30:00Z",
+      "start_time_utc": "2027-01-02T02:30Z",
       "start_time_pt": "6:30 PM PT",
       "status": "Preview",
       "game_state": "Preview",
@@ -213,8 +207,8 @@
       "home_abbr": "UTA",
       "away_name": "Boston Celtics",
       "home_name": "Utah Jazz",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "spread": -8.5,
       "prediction": -7.9,
       "difference": 0.6,
@@ -233,9 +227,7 @@
       "away_injuries": [
         "Jayson Tatum (Out)",
         "Mitchell Robinson (Out)"
-      ],
-      "pick_result": null
+      ]
     }
-  ],
-  "scores_updated_at": "2027-01-01 03:48 PM PST"
+  ]
 }
