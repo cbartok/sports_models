@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 06:08 PM PST",
+  "updated_at": "2027-01-01 06:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -124,19 +124,19 @@
     },
     "tennis": {
       "all_ev": {
-        "w": 11,
+        "w": 13,
         "l": 18,
-        "units": -6.78
+        "units": -2.44
       },
       "ev_2_5": {
-        "w": 11,
+        "w": 13,
         "l": 18,
-        "units": -6.78
+        "units": -2.44
       },
       "ev_5_0": {
-        "w": 9,
+        "w": 11,
         "l": 18,
-        "units": -8.94
+        "units": -4.6
       }
     }
   },
@@ -384,17 +384,6 @@
         "best_ml": -175,
         "best_ev": 0.0717
       },
-      "atp_189010": {
-        "match_date": "2027-01-02",
-        "tour": "ATP",
-        "tournament": "Brisbane International presented by ANZ",
-        "player_a": "Henrique Rocha",
-        "player_b": "SoonWoo Kwon",
-        "best_bet_side": "A",
-        "best_bet_player": "Henrique Rocha",
-        "best_ml": 184,
-        "best_ev": 0.3212
-      },
       "atp_189009": {
         "match_date": "2027-01-02",
         "tour": "ATP",
@@ -405,17 +394,6 @@
         "best_bet_player": "Marco Trungelliti",
         "best_ml": 178,
         "best_ev": 0.179
-      },
-      "atp_189006": {
-        "match_date": "2027-01-02",
-        "tour": "ATP",
-        "tournament": "Brisbane International presented by ANZ",
-        "player_a": "Stefano Travaglia",
-        "player_b": "Toby Samuel",
-        "best_bet_side": "A",
-        "best_bet_player": "Stefano Travaglia",
-        "best_ml": 250,
-        "best_ev": 0.2197
       },
       "atp_189007": {
         "match_date": "2027-01-02",
