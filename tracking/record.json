@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:48 PM PST",
+  "updated_at": "2027-01-01 11:28 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -124,19 +124,19 @@
     },
     "tennis": {
       "all_ev": {
-        "w": 15,
+        "w": 16,
         "l": 23,
-        "units": -5.37
+        "units": -4.87
       },
       "ev_2_5": {
-        "w": 15,
+        "w": 16,
         "l": 23,
-        "units": -5.37
+        "units": -4.87
       },
       "ev_5_0": {
-        "w": 13,
+        "w": 14,
         "l": 22,
-        "units": -6.53
+        "units": -6.03
       }
     }
   },
@@ -320,17 +320,6 @@
         "best_bet_player": "Maria Timofeeva",
         "best_ml": -175,
         "best_ev": 0.0717
-      },
-      "atp_189005": {
-        "match_date": "2027-01-02",
-        "tour": "ATP",
-        "tournament": "Brisbane International presented by ANZ",
-        "player_a": "Lloyd Harris",
-        "player_b": "Dane Sweeny",
-        "best_bet_side": "A",
-        "best_bet_player": "Lloyd Harris",
-        "best_ml": -202,
-        "best_ev": 0.1192
       },
       "atp_189000": {
         "match_date": "2027-01-02",

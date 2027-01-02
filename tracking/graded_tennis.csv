@@ -37,3 +37,4 @@ date,match_id,tour,tournament,player_a,player_b,best_bet_player,best_ml,best_ev,
 2027-01-02,wta_188982,WTA,ASB Classic,Sara Sorribes Tormo,Lisa Pigato,Sara Sorribes Tormo,-110,0.0471,"3-6, 4-6",L,-1.0
 2027-01-02,atp_189004,ATP,Brisbane International presented by ANZ,Grigor Dimitrov,Zachary Svajda,Zachary Svajda,113,0.0763,"6-3, 5-7, 6-3",L,-1.0
 2027-01-02,wta_188963,WTA,Brisbane International presented by ANZ,Elizara Yaneva,Zhang Shuai,Elizara Yaneva,178,0.6166,"4-6, 3-6",L,-1.0
+2027-01-02,atp_189005,ATP,Brisbane International presented by ANZ,Lloyd Harris,Dane Sweeny,Lloyd Harris,-202,0.1192,"6-4, 6-4",W,0.495
