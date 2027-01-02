@@ -2034,7 +2034,7 @@
       "status_detail": "2nd",
       "player_a": "Emiliana Arango",
       "player_b": "Justina Mikulskyte",
-      "score": "6-4, 1-1",
+      "score": "6-4, 2-2",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Emiliana Arango",
@@ -2210,12 +2210,12 @@
       "best_of": 3,
       "match_date": "2027-01-02",
       "start_time": "2027-01-02T03:00Z",
-      "status": "Live",
-      "status_detail": "2nd",
+      "status": "Final",
+      "status_detail": "Final",
       "player_a": "Elizara Yaneva",
       "player_b": "Zhang Shuai",
-      "score": "4-6, 3-5",
-      "winner_side": null,
+      "score": "4-6, 3-6",
+      "winner_side": "B",
       "fav_side": "A",
       "fav_player": "Elizara Yaneva",
       "fav_prob": 0.5815,
@@ -2274,7 +2274,7 @@
       "status_detail": "2nd",
       "player_a": "Jil Teichmann",
       "player_b": "Maria Timofeeva",
-      "score": "7-6(7), 0-1",
+      "score": "7-6(7), 2-2",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Maria Timofeeva",
@@ -3821,5 +3821,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2027-01-01 09:28 PM PST"
+  "scores_updated_at": "2027-01-01 09:48 PM PST"
 }

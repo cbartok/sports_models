@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:28 PM PST",
+  "updated_at": "2027-01-01 09:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -125,18 +125,18 @@
     "tennis": {
       "all_ev": {
         "w": 15,
-        "l": 22,
-        "units": -4.37
+        "l": 23,
+        "units": -5.37
       },
       "ev_2_5": {
         "w": 15,
-        "l": 22,
-        "units": -4.37
+        "l": 23,
+        "units": -5.37
       },
       "ev_5_0": {
         "w": 13,
-        "l": 21,
-        "units": -5.53
+        "l": 22,
+        "units": -6.53
       }
     }
   },
@@ -310,17 +310,6 @@
     "golf": {},
     "nba": {},
     "tennis": {
-      "wta_188963": {
-        "match_date": "2027-01-02",
-        "tour": "WTA",
-        "tournament": "Brisbane International presented by ANZ",
-        "player_a": "Elizara Yaneva",
-        "player_b": "Zhang Shuai",
-        "best_bet_side": "A",
-        "best_bet_player": "Elizara Yaneva",
-        "best_ml": 178,
-        "best_ev": 0.6166
-      },
       "wta_188962": {
         "match_date": "2027-01-02",
         "tour": "WTA",
