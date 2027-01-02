@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 04:35 PM PST",
+  "updated_at": "2027-01-01 05:05 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -348,7 +348,7 @@
         "home_name": "Houston Rockets",
         "neutral": 0,
         "spread": 13.5,
-        "prediction": 12.98
+        "prediction": 12.83
       },
       "2027-01-01|Boston Celtics|Utah Jazz": {
         "game_date": "2027-01-01",
