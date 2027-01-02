@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 08:08 PM PST",
+  "updated_at": "2027-01-01 09:08 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -103,7 +103,7 @@
     "nba": {
       "all": {
         "w": 90,
-        "l": 99,
+        "l": 100,
         "p": 0
       },
       "edge_1": {
@@ -125,13 +125,13 @@
     "tennis": {
       "all_ev": {
         "w": 15,
-        "l": 20,
-        "units": -2.37
+        "l": 21,
+        "units": -3.37
       },
       "ev_2_5": {
         "w": 15,
-        "l": 20,
-        "units": -2.37
+        "l": 21,
+        "units": -3.37
       },
       "ev_5_0": {
         "w": 13,
@@ -308,16 +308,7 @@
     },
     "mlb": {},
     "golf": {},
-    "nba": {
-      "2027-01-01|Boston Celtics|Utah Jazz": {
-        "game_date": "2027-01-01",
-        "away_name": "Boston Celtics",
-        "home_name": "Utah Jazz",
-        "neutral": 0,
-        "spread": -8.5,
-        "prediction": -7.9
-      }
-    },
+    "nba": {},
     "tennis": {
       "wta_188963": {
         "match_date": "2027-01-02",
@@ -373,17 +364,6 @@
         "best_bet_player": "Borna Gojo",
         "best_ml": 126,
         "best_ev": 0.1955
-      },
-      "wta_188982": {
-        "match_date": "2027-01-02",
-        "tour": "WTA",
-        "tournament": "ASB Classic",
-        "player_a": "Sara Sorribes Tormo",
-        "player_b": "Lisa Pigato",
-        "best_bet_side": "A",
-        "best_bet_player": "Sara Sorribes Tormo",
-        "best_ml": -110,
-        "best_ev": 0.0471
       }
     }
   }

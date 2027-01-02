@@ -204,8 +204,8 @@
       "start_time_utc": "2027-01-02T02:30:00Z",
       "start_time_pt": "6:30 PM PT",
       "status": "Live",
-      "game_state": "Live",
-      "status_detail": "3:12 - 4th",
+      "game_state": "Final",
+      "status_detail": "Final",
       "lineup_status": "OFF",
       "is_playoffs": 0,
       "neutral": 0,
@@ -213,8 +213,8 @@
       "home_abbr": "UTA",
       "away_name": "Boston Celtics",
       "home_name": "Utah Jazz",
-      "away_score": 116,
-      "home_score": 101,
+      "away_score": 121,
+      "home_score": 107,
       "spread": -8.5,
       "prediction": -7.9,
       "difference": 0.6,
@@ -234,8 +234,8 @@
         "Jayson Tatum (Out)",
         "Mitchell Robinson (Out)"
       ],
-      "pick_result": null
+      "pick_result": "L"
     }
   ],
-  "scores_updated_at": "2027-01-01 08:48 PM PST"
+  "scores_updated_at": "2027-01-01 09:08 PM PST"
 }
