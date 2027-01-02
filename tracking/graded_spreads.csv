@@ -1334,4 +1334,6 @@ date,sport,away_name,home_name,neutral,spread,prediction,edge,away_score,home_sc
 2027-01-01,cbb,UNC Asheville,USC Upstate,0,-1.5,-1.07,0.43,68,76,8,W
 2027-01-01,cfb,Brigham Young,Georgia,1,18.5,19.94,1.44,15,31,16,L
 2027-01-01,cfb,Iowa,Notre Dame,1,11.5,9.39,-2.11,21,34,13,L
+2027-01-01,nba,LA Clippers,Toronto Raptors,0,9.5,7.33,-2.17,95,130,35,L
+2027-01-01,nba,Orlando Magic,Detroit Pistons,0,6.5,7.19,0.69,104,119,15,W
 2027-01-01,nba,San Antonio Spurs,Washington Wizards,0,-11.5,-9.79,1.71,120,101,-19,L
