@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:28 PM PST",
+  "updated_at": "2027-01-01 11:48 PM PST",
   "totals": {
     "cbb": {
       "all": {
@@ -125,18 +125,18 @@
     "tennis": {
       "all_ev": {
         "w": 16,
-        "l": 23,
-        "units": -4.87
+        "l": 24,
+        "units": -5.87
       },
       "ev_2_5": {
         "w": 16,
-        "l": 23,
-        "units": -4.87
+        "l": 24,
+        "units": -5.87
       },
       "ev_5_0": {
         "w": 14,
-        "l": 22,
-        "units": -6.03
+        "l": 23,
+        "units": -7.03
       }
     }
   },
@@ -310,17 +310,6 @@
     "golf": {},
     "nba": {},
     "tennis": {
-      "wta_188962": {
-        "match_date": "2027-01-02",
-        "tour": "WTA",
-        "tournament": "Brisbane International presented by ANZ",
-        "player_a": "Jil Teichmann",
-        "player_b": "Maria Timofeeva",
-        "best_bet_side": "B",
-        "best_bet_player": "Maria Timofeeva",
-        "best_ml": -175,
-        "best_ev": 0.0717
-      },
       "atp_189000": {
         "match_date": "2027-01-02",
         "tour": "ATP",
