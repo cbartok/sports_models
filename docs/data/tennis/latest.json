@@ -1612,7 +1612,7 @@
       "status_detail": "2nd",
       "player_a": "Mai Hontama",
       "player_b": "Irene Burillo",
-      "score": "6-2, 3-2",
+      "score": "6-2, 5-3",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Irene Burillo",
@@ -1669,10 +1669,10 @@
       "match_date": "2027-01-01",
       "start_time": "2027-01-01T23:30Z",
       "status": "Live",
-      "status_detail": "1st",
+      "status_detail": "2nd",
       "player_a": "Veronika Erjavec",
       "player_b": "Elizabeth Mandlik",
-      "score": "6-6",
+      "score": "6-7(6), 0-0",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Veronika Erjavec",
@@ -1732,7 +1732,7 @@
       "status_detail": "2nd",
       "player_a": "Yeonwoo Ku",
       "player_b": "Julia Grabher",
-      "score": "6-2, 2-0",
+      "score": "6-2, 5-2",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Julia Grabher",
@@ -1792,7 +1792,7 @@
       "status_detail": "1st",
       "player_a": "Lizette Cabrera",
       "player_b": "Aliaksandra Sasnovich",
-      "score": "1-2",
+      "score": "2-5",
       "winner_side": null,
       "fav_side": "B",
       "fav_player": "Aliaksandra Sasnovich",
@@ -1852,7 +1852,7 @@
       "status_detail": "1st",
       "player_a": "Noma Noha Akugue",
       "player_b": "Olivia Gadecki",
-      "score": "2-3",
+      "score": "5-5",
       "winner_side": null,
       "fav_side": "A",
       "fav_player": "Noma Noha Akugue",
@@ -3821,5 +3821,5 @@
       "best_kelly": null
     }
   ],
-  "scores_updated_at": "2027-01-01 04:28 PM PST"
+  "scores_updated_at": "2027-01-01 04:48 PM PST"
 }
